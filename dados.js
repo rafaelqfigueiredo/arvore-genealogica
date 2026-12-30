@@ -1464,7 +1464,8 @@ window.DADOS = {
     "[documentado] Avô paterno de Francisca Maria (casamento de 1831). Da freguesia do Marmelete.",
     "[documentado] Em 1805 ele e a mulher são dados «do mesmo sítio», o Val d'Horta, no batismo da neta Maria.",
     "[documentado] Em 1789, no casamento do filho Manoel, ele e a mulher são dados do Val d'Horta.",
-    "[provável, forte] Casou solteiro no Marmelete a 30 de abril de 1754 com Maria Pacheca. O assento dá-o filho de João Rodrigues e de Joanna Maria, já defunta, do Val da Cerva(?). É o único casal Bartholomeu Dias e Maria Pacheca encontrado no livro de 1733 a 1787; o assento não diz o sítio de 1789, o Val d'Horta."
+    "[provável, forte] Casou solteiro no Marmelete a 30 de abril de 1754 com Maria Pacheca. O assento dá-o filho de João Rodrigues e de Joanna Maria, já defunta, do Val da Cerva. É o único casal Bartholomeu Dias e Maria Pacheca encontrado no livro de 1733 a 1787; o assento não diz o sítio de 1789, o Val d'Horta.",
+    "[documentado] As irmãs Izidora Maria e Anna Maria aparecem no batismo de 1757 do sobrinho João: Izidora casou com António Justo, irmão de Maria Pacheca. As duas famílias cruzaram-se duas vezes."
    ]
   },
   {
@@ -1480,7 +1481,8 @@ window.DADOS = {
     "[documentado] Avó paterna de Francisca Maria (casamento de 1831). «Da mesma freguesia» do Marmelete.",
     "[não sei] Se é a mesma Maria Pacheca(?) que aparece como avó no batismo de Joaquim José Barbudo, em Bensafrim, em 1772: o nome é comum e essa leitura tem dúvida.",
     "[documentado] Em 1789, no casamento do filho Manoel, o nome dela é escrito «Maria Pacheca», do Val d'Horta.",
-    "[provável, forte] Casou solteira no Marmelete a 30 de abril de 1754 com Bartholomeu Dias. O assento dá-a filha de Manoel Dias e de Maria Rodrigues, da Rua Nova, freguesia do Marmelete."
+    "[provável, forte] Casou solteira no Marmelete a 30 de abril de 1754 com Bartholomeu Dias. O assento dá-a filha de Manoel Dias e de Maria Rodrigues, da Rua Nova, freguesia do Marmelete.",
+    "[documentado] O irmão António Justo casou com Izidora Maria, irmã de Bartholomeu Dias; viviam no Val da Cerva em 1757."
    ]
   },
   {
@@ -1839,9 +1841,10 @@ window.DADOS = {
    "anos": "",
    "estado": "provável",
    "aka": "",
-   "lugar": "Val da Cerva(?), Marmelete",
+   "lugar": "Val da Cerva, Marmelete",
    "texto": [
-    "[provável] Pai de Bartholomeu Dias (68), do Val da Cerva(?). Sabe-se só pelo casamento do filho, a 30 de abril de 1754, no Marmelete. O nome do sítio lê-se com dúvida."
+    "[provável] Pai de Bartholomeu Dias (68), do Val da Cerva, no Marmelete. Aparece no casamento do filho, a 30 de abril de 1754.",
+    "[documentado] Em fevereiro de 1757 é avô materno de João, filho de António Justo e de Izidora Maria, do Val da Cerva; a filha Anna Maria, solteira, foi madrinha."
    ]
   },
   {
@@ -1852,9 +1855,10 @@ window.DADOS = {
    "anos": "",
    "estado": "provável",
    "aka": "",
-   "lugar": "Val da Cerva(?), Marmelete",
+   "lugar": "Val da Cerva, Marmelete",
    "texto": [
-    "[provável] Mãe de Bartholomeu Dias (68). Já tinha morrido em abril de 1754, quando o filho casou no Marmelete."
+    "[provável] Mãe de Bartholomeu Dias (68). O casamento do filho, a 30 de abril de 1754, dá-a já morta.",
+    "[documentado] Em fevereiro de 1757 é avó materna de João, filho de António Justo e de Izidora Maria, do Val da Cerva. Esse assento não diz se era viva."
    ]
   },
   {
@@ -1867,7 +1871,8 @@ window.DADOS = {
    "aka": "",
    "lugar": "Rua Nova, Marmelete",
    "texto": [
-    "[provável] Pai de Maria Pacheca (69), da Rua Nova, freguesia do Marmelete. Sabe-se só pelo casamento da filha, a 30 de abril de 1754."
+    "[provável] Pai de Maria Pacheca (69), da Rua Nova, freguesia do Marmelete. Sabe-se só pelo casamento da filha, a 30 de abril de 1754.",
+    "[documentado] Em fevereiro de 1757 é avô paterno de João, filho de António Justo e de Izidora Maria, do Val da Cerva: António Justo era irmão de Maria Pacheca."
    ]
   },
   {
@@ -1880,7 +1885,8 @@ window.DADOS = {
    "aka": "",
    "lugar": "Rua Nova, Marmelete",
    "texto": [
-    "[provável] Mãe de Maria Pacheca (69), da Rua Nova, freguesia do Marmelete (casamento da filha, 30 de abril de 1754). O apelido está partido em «Rodri-/gues». Não se sabe de onde vem o apelido Pacheca da filha."
+    "[provável] Mãe de Maria Pacheca (69), da Rua Nova, freguesia do Marmelete (casamento da filha, 30 de abril de 1754). O apelido está partido em «Rodri-/gues». Não se sabe de onde vem o apelido Pacheca da filha.",
+    "[documentado] Em fevereiro de 1757 é avó paterna de João, filho de António Justo, «Maria Rodrigues da Rua nova»."
    ]
   },
   {
@@ -3259,6 +3265,63 @@ window.DADOS = {
      "mesmosPais": true
     }
    ]
+  },
+  {
+   "id": "r-irmas-bartholomeu",
+   "lado": "paterno",
+   "ancora": [
+    "p68",
+    "p136",
+    "p137"
+   ],
+   "nome": "Izidora Maria e Anna Maria",
+   "relacao": "irmãs de Bartholomeu Dias",
+   "texto": "Filhas de João Rodrigues e de Joanna Maria, do Val da Cerva, no Marmelete. Izidora Maria casou com António Justo, irmão de Maria Pacheca; o filho João nasceu no Val da Cerva a 10 de fevereiro de 1757. Anna Maria, solteira, foi madrinha desse sobrinho.",
+   "estado": "documentado",
+   "membros": [
+    {
+     "nome": "Izidora Maria",
+     "anos": "",
+     "relacao": "irmã de Bartholomeu Dias",
+     "docs": [
+      "p-1757-joao-justo"
+     ],
+     "mesmosPais": true
+    },
+    {
+     "nome": "Anna Maria",
+     "anos": "",
+     "relacao": "irmã de Bartholomeu Dias",
+     "docs": [
+      "p-1757-joao-justo"
+     ],
+     "mesmosPais": true
+    }
+   ]
+  },
+  {
+   "id": "r-antonio-justo",
+   "lado": "paterno",
+   "ancora": [
+    "p69",
+    "p138",
+    "p139"
+   ],
+   "nome": "António Justo",
+   "relacao": "irmão de Maria Pacheca",
+   "texto": "Filho de Manoel Dias e de Maria Rodrigues, da Rua Nova, no Marmelete. Casado com Izidora Maria, irmã de Bartholomeu Dias; moravam no Val da Cerva, onde o filho João nasceu a 10 de fevereiro de 1757.",
+   "estado": "documentado",
+   "membros": [
+    {
+     "nome": "António Justo",
+     "anos": "",
+     "relacao": "irmão de Maria Pacheca",
+     "docs": [
+      "p-1757-joao-justo"
+     ],
+     "mesmosPais": true
+    }
+   ]
   }
  ],
  "documentos": [
@@ -3586,13 +3649,13 @@ window.DADOS = {
    ],
    "parentes": [],
    "estado": "provável",
-   "nota": "É muito provavelmente o casamento dos pais de Manoel Pacheco (34). Os nomes dos noivos são os mesmos do casamento de 1789 e do de 1831. Li as margens de todos os casamentos do Marmelete de novembro de 1749 a 1770 (C3, imagens 50 a 97) e não há outro casal com estes nomes. O assento não diz o Val d'Horta, onde o casal morava em 1789: o noivo é do Val da Cerva(?) e a noiva da Rua Nova. Os dois casaram solteiros. As testemunhas eram de Odiáxere. O apelido Pacheca da noiva não vem dos pais, Manoel Dias e Maria Rodrigues.",
+   "nota": "É muito provavelmente o casamento dos pais de Manoel Pacheco (34). Os nomes dos noivos são os mesmos do casamento de 1789 e do de 1831. Li as margens de todos os casamentos do Marmelete de novembro de 1749 a 1770 (C3, imagens 50 a 97) e não há outro casal com estes nomes. O assento não diz o Val d'Horta, onde o casal morava em 1789: o noivo é do Val da Cerva e a noiva da Rua Nova. Os dois casaram solteiros. As testemunhas eram de Odiáxere. O apelido Pacheca da noiva não vem dos pais, Manoel Dias e Maria Rodrigues.",
    "transcricao": [
     "[margem:] Bertm.eu Dias e M.a Pacheca",
-    "Aos trinta dias do mez de Abril de mil settecentos e sincoenta e quatro annos, nesta Parochial Igreja de Nossa Senhora da Encarnação do lugar do Marmelete, na prezença de mim o Padre Domingos Coelho de Almeyda, Cura desta mesma Igreja, e das testemunhas Simão Rodriguez e Thomé Lourenço, ambos cazados e moradores na freguezia do Diaxere(?), celebrarão o Sacramento do Matrimonio por palavras de prezente na forma do Sagrado Concilio Tridentino e Constituiçoens deste Bispado Bertholameu Dias, solteyro, filho legitimo de João Rodriguez e de Joanna Maria, já defunta, do Val da Cerva(?), e Maria Pacheca, solteyra, filha legitima de Manoel Dias e de Maria Rodriguez, da Rua nova, freguezia deste lugar do Marmelete: de que fiz este termo, que comigo assignarão as ditas testemunhas, dia ut supra.",
+    "Aos trinta dias do mez de Abril de mil settecentos e sincoenta e quatro annos, nesta Parochial Igreja de Nossa Senhora da Encarnação do lugar do Marmelete, na prezença de mim o Padre Domingos Coelho de Almeyda, Cura desta mesma Igreja, e das testemunhas Simão Rodriguez e Thomé Lourenço, ambos cazados e moradores na freguezia do Diaxere(?), celebrarão o Sacramento do Matrimonio por palavras de prezente na forma do Sagrado Concilio Tridentino e Constituiçoens deste Bispado Bertholameu Dias, solteyro, filho legitimo de João Rodriguez e de Joanna Maria, já defunta, do Val da Cerva, e Maria Pacheca, solteyra, filha legitima de Manoel Dias e de Maria Rodriguez, da Rua nova, freguezia deste lugar do Marmelete: de que fiz este termo, que comigo assignarão as ditas testemunhas, dia ut supra.",
     "[assinaturas:] O Cura Dom.os Coelho de Almeyda — Simão Roiz — [cruz da testemunha] Thomé Lour.ço"
    ],
-   "duvidas": "O nome do sítio do noivo lê-se «Val da Cerva», com dúvida («Corva»?). A freguesia das testemunhas está escrita «do Diaxere», que deve ser Odiáxere. A identidade com o casal de 1789 é provável e não certa: o assento não liga os noivos ao Val d'Horta. Os nomes dos noivos e dos quatro pais leem-se bem. Havia outro Bartholomeu Dias no Marmelete: a 10 de novembro de 1749 casou um Bartholomeu Dias, viúvo, morador em «Val da Gorta»(?), talvez o Val d'Horta, com Anna de Santiago (C3, imagem 50, página da direita). Não é o noivo de 1754, que casou solteiro; pode ser parente dele."
+   "duvidas": "O nome do sítio do noivo lê-se mal aqui, mas o batismo de 1757 do sobrinho João escreve claramente «Val da Cerva» para os mesmos João Rodrigues e Joanna Maria. A freguesia das testemunhas está escrita «do Diaxere», que deve ser Odiáxere. A identidade com o casal de 1789 é provável e não certa: o assento não liga os noivos ao Val d'Horta. Os nomes dos noivos e dos quatro pais leem-se bem. Havia outro Bartholomeu Dias no Marmelete: a 10 de novembro de 1749 casou um Bartholomeu Dias, viúvo, morador em «Val da Gorta»(?), talvez o Val d'Horta, com Anna de Santiago (C3, imagem 50, página da direita). Não é o noivo de 1754, que casou solteiro; pode ser parente dele."
   },
   {
    "id": "p-1756-casamento",
@@ -3660,6 +3723,41 @@ window.DADOS = {
     "Maria filha de Jozé Rodrigues Andrez, e de sua legitima mulher Vicencia de Jezus Maria moradores na Rua nova limitte desta freguezia do Marmelete, netta pela parte paterna de Lourenço Rodrigues Andrez, e de Izabel de Souza do mesmo sitio, e pela materna de Domingos Pires, e de Francisca de Jezus deste Lugar: nasceo aos nove dias do mez de Setembro de mil, sette centos e sincoenta e sette annos; e foy baptizada por mim o Padre Domingos Coelho de Almeyda Cura desta Igreja de Nossa Senhora da Encarnação Parochial destes Pays, e lhe puz os Santos oleos aos quinze dias do dito mez e era assima. Foraõ padrinhos Elias(?) Pires(?) Vianna solteyro filho de Domingos Pires, e de Francisca de Jezus, e Izabel Fernandes viuva de Pedro Vicente da Rua nova: de que fiz este termo, que assigney dia ut supra. O Cura Domingos Coelho de Almeyda"
    ],
    "duvidas": "Leituras com dúvida: o nome do padrinho. Seja qual for, é filho de Domingos Pires e de Francisca de Jesus, ou seja, irmão da mãe. O apelido «Pires» do pai de Vicência, que se leu com dúvida no casamento de 1756, aparece claro aqui e nos batismos de Claudina, Daniel e Manoel."
+  },
+  {
+   "id": "p-1757-joao-justo",
+   "lado": "paterno",
+   "ano": 1757,
+   "tipo": "Batismo",
+   "titulo": "Batismo de João, filho de António Justo e Izidora Maria",
+   "data": "nasceu a 10 de fevereiro de 1757; batizado a 17",
+   "local": "Marmelete, Monchique",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B4, imagem 6, página da direita, último assento",
+   "link": "https://digitarq.arquivos.pt/details?id=21d4b04cf3834d848bf996fc720c27e4",
+   "imagens": [
+    {
+     "f": "1757-batismo-joao-filho-de-antonio-justo-marmelete-b4-img06.jpg",
+     "legenda": "Página da direita da imagem 6, último assento. Na margem: «João». As linhas do alto são o fim do assento anterior."
+    }
+   ],
+   "pessoas": [
+    "p136",
+    "p137",
+    "p138",
+    "p139"
+   ],
+   "parentes": [
+    "r-irmas-bartholomeu",
+    "r-antonio-justo"
+   ],
+   "estado": "documentado",
+   "nota": "O menino João é primo direito de Manoel Pacheco (34). O pai, António Justo, é filho de Manoel Dias e Maria Rodrigues, da Rua Nova: irmão de Maria Pacheca (69). A mãe, Izidora Maria, é filha de João Rodrigues e Joanna Maria, do Val da Cerva: irmã de Bartholomeu Dias (68). A madrinha, Anna Maria, solteira, é outra filha de João Rodrigues e Joanna Maria. Os quatro nomes e os dois sítios são os mesmos do casamento de 1754, e aqui o «Val da Cerva» lê-se sem dúvida.",
+   "transcricao": [
+    "[margem:] João",
+    "João filho de Antonio Justo e de sua legitima mulher Izidora Maria, moradores em Val da Cerva, limitte desta freguezia do Marmelete, netto pela parte paterna de Manoel Dias e de Maria Rodriguez da Rua nova, e pela materna de João Rodriguez e de Joanna Maria de Val da Cerva: nasceo aos dez dias do mez de Fevereyro de mil sette centos e sincoenta e sette annos, e foy baptizado por mim o Padre Domingos Coelho de Almeyda, Cura desta Igreja de Nossa Senhora da Encarnação Parochial de Seus Pays, e lhe puz os Santos Oleos aos dezasette dias do dito mez e era assima. Forão Padrinhos Xavier Duarte, solteyro, filho de Manoel Vicente e de Margarida Fela(?), de Gueyna, e Anna Maria, solteyra, filha de João Rodriguez e de Joanna Maria de Val da Cerva: de que fiz este termo, que assignei dia ut supra.",
+    "[assinatura:] O Cura Dom.os Coelho de Almeyda"
+   ],
+   "duvidas": "O apelido da mãe do padrinho lê-se «Fela», com dúvida. O resto lê-se bem. O assento não diz que Izidora Maria e Anna Maria são irmãs de Bartholomeu Dias: deduz-se dos pais e do sítio, iguais aos do casamento de 1754."
   },
   {
    "id": "p-1759-casamento",
@@ -8128,6 +8226,11 @@ window.DADOS = {
      "Casamento de Bartholomeu Dias e Maria Pacheca (68, 69) e de José Fernandes e Maria Rodrigues (70, 71)",
      "Marmelete C3, margens das imagens 50–97 (novembro de 1749 a 1770)",
      "Encontrado o de Bartholomeu Dias e Maria Pacheca: 30-4-1754, imagem 59. O de José Fernandes e Maria Rodrigues não está nestes anos."
+    ],
+    [
+     "Batismos de Manoel Pacheco (34) e Ignácia Maria (35)",
+     "Marmelete B4 (1756–1778), lido assento a assento a partir da imagem 1",
+     "Em curso. Na imagem 6 (fevereiro de 1757) está o batismo de João, filho de António Justo e Izidora Maria: primo direito de Manoel Pacheco, confirma o Val da Cerva e os quatro pais do casamento de 1754."
     ]
    ],
    "armadilhas": [
