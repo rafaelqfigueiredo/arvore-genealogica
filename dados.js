@@ -1535,7 +1535,8 @@ window.DADOS = {
     "[provável] Em dezembro de 1759 o mesmo casal de «Gueyna» batizou o filho Ignacio, nascido a 13; o assento repete os quatro avós do batismo de Maria (1757).",
     "[provável] Em março de 1762 batizou o filho Lourenço; padrinhos João Rodrigues e a filha Suzana Maria, do Val da Cerva, avô e tia de Manoel Pacheco (34).",
     "[provável] Em fevereiro de 1765 batizou o filho António, ainda em «Gueyna».",
-    "[documentado] Em fevereiro de 1768 batizou a filha Ignácia, em «Gueyna»: muito provavelmente Ignácia Maria (35)."
+    "[documentado] Em fevereiro de 1768 batizou a filha Ignácia, em «Gueyna»: muito provavelmente Ignácia Maria (35).",
+    "[provável] Nasceu, o mais tardar, em 1740: o pai, Domingos Fernandes, já tinha morrido em agosto de 1739 (casamento da irmã Izabel). O batismo ainda não foi procurado."
    ]
   },
   {
@@ -1994,14 +1995,15 @@ window.DADOS = {
     "[provável] Em dezembro de 1759 é avô paterno de Ignacio, filho de José Fernandes e Maria Rodrigues, de «Gueyna».",
     "[provável] Em março de 1762 é avô paterno de Lourenço, filho de José Fernandes e Maria Rodrigues, de «Gueyna».",
     "[provável] Em fevereiro de 1765 é avô paterno de António, filho de José Fernandes e Maria Rodrigues, de «Gueyna».",
-    "[documentado] Em fevereiro de 1768 é avô paterno de Ignácia, filha de José Fernandes e Maria Rodrigues, de «Gueyna»: muito provavelmente Ignácia Maria (35)."
+    "[documentado] Em fevereiro de 1768 é avô paterno de Ignácia, filha de José Fernandes e Maria Rodrigues, de «Gueyna»: muito provavelmente Ignácia Maria (35).",
+    "[provável] Já tinha morrido a 25(?) de agosto de 1739, quando a filha Izabel Fernandes de Freitas casou no Marmelete; a mulher, Catherina Fella, ainda morava em Gueina."
    ]
   },
   {
    "id": "p141",
    "lado": "paterno",
    "sosa": 141,
-   "nome": "Catherina Fella(?)",
+   "nome": "Catherina Fella",
    "anos": "",
    "estado": "provável",
    "aka": "",
@@ -2012,7 +2014,8 @@ window.DADOS = {
     "[provável] Em dezembro de 1759 é avó paterna de Ignacio, filho de José Fernandes e Maria Rodrigues, de «Gueyna».",
     "[provável] Em março de 1762 é avó paterna de Lourenço, filho de José Fernandes e Maria Rodrigues, de «Gueyna».",
     "[provável] Em fevereiro de 1765 é avó paterna de António, filho de José Fernandes e Maria Rodrigues, de «Gueyna».",
-    "[documentado] Em fevereiro de 1768 é avó paterna de Ignácia, filha de José Fernandes e Maria Rodrigues, de «Gueyna»: muito provavelmente Ignácia Maria (35)."
+    "[documentado] Em fevereiro de 1768 é avó paterna de Ignácia, filha de José Fernandes e Maria Rodrigues, de «Gueyna»: muito provavelmente Ignácia Maria (35).",
+    "[provável] Em agosto de 1739 era viúva e morava em Gueina; a filha Izabel Fernandes de Freitas casou nesse mês. O assento escreve claramente «Fella»."
    ]
   },
   {
@@ -2326,20 +2329,22 @@ window.DADOS = {
    "aka": "",
    "lugar": "Carvalhoso, Marmelete",
    "texto": [
-    "[provável] Pai de José Alves (142), do Carvalhoso, no Marmelete. Sabe-se só pelo casamento do filho, a 18 de abril de 1735."
+    "[provável] Pai de José Alves (142), do Carvalhoso, no Marmelete. Sabe-se só pelo casamento do filho, a 18 de abril de 1735.",
+    "[provável] Já tinha morrido a 6 de outubro de 1739, quando a filha Anna Camacha Duarte casou no Marmelete."
    ]
   },
   {
    "id": "p285",
    "lado": "paterno",
    "sosa": 285,
-   "nome": "Maria Camacha(?)",
+   "nome": "Maria Camacha",
    "anos": "",
    "estado": "provável",
    "aka": "",
    "lugar": "Carvalhoso, Marmelete",
    "texto": [
-    "[provável] Mãe de José Alves (142), do Carvalhoso (casamento do filho, 18 de abril de 1735). O apelido lê-se com dúvida."
+    "[provável] Mãe de José Alves (142), do Carvalhoso (casamento do filho, 18 de abril de 1735). O apelido lê-se com dúvida.",
+    "[provável] Em outubro de 1739 a filha Anna Camacha Duarte casou no Marmelete; a nota da margem escreve claramente «Maria Camacha» e dá a família na Malhada(?) Velha."
    ]
   },
   {
@@ -3809,6 +3814,30 @@ window.DADOS = {
    ]
   },
   {
+   "id": "r-anna-camacha",
+   "lado": "paterno",
+   "ancora": [
+    "p142",
+    "p284",
+    "p285"
+   ],
+   "nome": "Anna Camacha Duarte",
+   "relacao": "irmã provável de José Alves",
+   "texto": "Filha de Manoel Luis, já defunto, e de Maria Camacha, da Malhada(?) Velha, no Marmelete. Casou solteira a 6 de outubro de 1739 com Joze Lourenço, filho de Felipe Lourenço e de Maria Nunes.",
+   "estado": "provável",
+   "membros": [
+    {
+     "nome": "Anna Camacha Duarte",
+     "anos": "",
+     "relacao": "irmã provável de José Alves",
+     "docs": [
+      "p-1739-casamento-anna-camacha"
+     ],
+     "mesmosPais": true
+    }
+   ]
+  },
+  {
    "id": "r-theodora",
    "lado": "paterno",
    "ancora": [
@@ -3816,9 +3845,9 @@ window.DADOS = {
     "p140",
     "p141"
    ],
-   "nome": "Theodora(?) Maria",
-   "relacao": "irmã provável de José Fernandes",
-   "texto": "Filha de Domingos Fernandes e de Catherina Fella, de «Gueyna». Casada com Paulo Duarte, irmão de Maria Rodrigues; moravam no Brandão, no Marmelete, onde o filho Manoel nasceu a 9 de janeiro de 1758. O nome lê-se com dúvida.",
+   "nome": "Theodora(?) Maria e Izabel Fernandes de Freitas",
+   "relacao": "irmãs prováveis de José Fernandes",
+   "texto": "Filha de Domingos Fernandes e de Catherina Fella, de «Gueyna». Casada com Paulo Duarte, irmão de Maria Rodrigues; moravam no Brandão, no Marmelete, onde o filho Manoel nasceu a 9 de janeiro de 1758. O nome lê-se com dúvida. Izabel Fernandes de Freitas, solteira, filha de Domingos Fernandes, já defunto, e de Catherina Fella, moradora em Gueina, casou no Marmelete a 25(?) de agosto de 1739 com Fernando(?) Vicente Duarte, da Rua Nova.",
    "estado": "provável",
    "membros": [
     {
@@ -3827,6 +3856,15 @@ window.DADOS = {
      "relacao": "irmã provável de José Fernandes",
      "docs": [
       "p-1758-manoel-paulo-duarte"
+     ],
+     "mesmosPais": true
+    },
+    {
+     "nome": "Izabel Fernandes de Freitas",
+     "anos": "",
+     "relacao": "irmã provável de José Fernandes",
+     "docs": [
+      "p-1739-casamento-izabel-fernandes"
      ],
      "mesmosPais": true
     }
@@ -4090,6 +4128,71 @@ window.DADOS = {
     "[assinaturas:] O Cura Joseph de Santhiago Duarte — Joseph [cruz] Vicente — Domingos Jorge"
    ],
    "duvidas": "A letra é muito abreviada e o papel está manchado. O apelido do noivo está debaixo de uma mancha de tinta; lê-se «Alz» (Alves) na margem. O apelido da mãe do noivo («Camacha») e o nome do pai da noiva («Fr.co», Francisco) leem-se com dúvida. Este livro só tem casamentos; não li os batismos dos noivos."
+  },
+  {
+   "id": "p-1739-casamento-izabel-fernandes",
+   "lado": "paterno",
+   "ano": 1739,
+   "tipo": "Casamento",
+   "titulo": "Casamento de Izabel Fernandes de Freitas, filha de Domingos Fernandes e Catherina Fella",
+   "data": "25(?) de agosto de 1739",
+   "local": "Marmelete, Monchique",
+   "cota": "PT/TT/PRQ/PMCQ02/002/C3, imagem 24, página da esquerda, segundo assento",
+   "link": "https://digitarq.arquivos.pt/details?id=332b2cf0d7d9497b9711543764c299e0",
+   "imagens": [
+    {
+     "f": "1739-casamento-izabel-fernandes-de-freitas-marmelete-c3-img24.jpg",
+     "legenda": "Página da esquerda da imagem 24. Na margem: «Fern.do(?) V.te Duarte, Izabel Frz de Freitas»."
+    }
+   ],
+   "pessoas": [
+    "p140",
+    "p141"
+   ],
+   "parentes": [
+    "r-theodora"
+   ],
+   "estado": "provável",
+   "nota": "A noiva, Izabel Fernandes de Freitas, solteira, é filha de Domingos Fernandes, já defunto, e de Catherina Fella, moradora em Gueina: os mesmos nomes e o mesmo sítio dos pais de José Fernandes (70). É muito provavelmente irmã dele. O assento confirma o apelido «Fella», que nos batismos se lia com dúvida, e mostra que Domingos Fernandes (140) já tinha morrido em agosto de 1739. Logo José Fernandes (70) nasceu, o mais tardar, em 1740.",
+   "transcricao": [
+    "[margem:] Fern.do(?) V.te Duarte, Izabel Frz de Freitas",
+    "Aos vinte e sinco(?) do mes de Agosto de mil e sette centos e trinta e nove annos em presença de mim o Padre Alexandre Pereira Aguas, Cura nesta Parochial do Marmelete, e das testemunhas abaixo assignadas se celebrarão por palavras de presente conforme o Sagrado Concilio Tridentino e Constituições deste Bispado Fern.do(?) Vicente Duarte, filho de Paulo Duarte e de Marg.da(?) Vicente, morador em a Rua Nova, com Izabel Frz de Freitas, filha de Domingos Frz já defunto e de Catherina Fella, moradora em Gueina, todos desta freguezia, ambos solteiros. Testemunhas Vicente Duarte, morador [...], e Sebastião [...], morador em [...] limite desta freguezia: de que fis este termo, que com as testemunhas assignei dia, mes e era ut supra.",
+    "[assinaturas:] O Cura Alexandre Pereira Aguas — Sebastião [cruz] do Rio(?) — [outra assinatura]"
+   ],
+   "duvidas": "Letra muito corrida. O dia («vinte e sinco») e o nome do noivo («Fern.do», talvez Fernando) leem-se com dúvida, tal como o nome da mãe do noivo. As moradas das testemunhas não estão lidas. O pai do noivo, Paulo Duarte, não deve ser o Paulo Duarte casado com Theodora(?) Maria, que era filho de José Alves e Margarida Vicente, casados só em 1735."
+  },
+  {
+   "id": "p-1739-casamento-anna-camacha",
+   "lado": "paterno",
+   "ano": 1739,
+   "tipo": "Casamento",
+   "titulo": "Casamento de Anna Camacha Duarte, filha de Manoel Luis e Maria Camacha",
+   "data": "6 de outubro de 1739",
+   "local": "Marmelete, Monchique",
+   "cota": "PT/TT/PRQ/PMCQ02/002/C3, imagem 24, página da direita, segundo assento",
+   "link": "https://digitarq.arquivos.pt/details?id=332b2cf0d7d9497b9711543764c299e0",
+   "imagens": [
+    {
+     "f": "1739-casamento-anna-camacha-duarte-marmelete-c3-img24.jpg",
+     "legenda": "Página da direita da imagem 24. Na margem, a emenda do cura: «Declaro que a contrahente he Anna Camacha Duarte, f.a de Mel Luis já def.to e de M.a Camacha»."
+    }
+   ],
+   "pessoas": [
+    "p284",
+    "p285"
+   ],
+   "parentes": [
+    "r-anna-camacha"
+   ],
+   "estado": "provável",
+   "nota": "O texto do assento dá à noiva outro nome, mas a nota da margem corrige: a noiva é Anna Camacha Duarte, filha de Manoel Luis, já defunto, e de Maria Camacha. São os nomes dos pais de José Alves (142) no casamento dele, em 1735; Anna deve ser irmã dele. A nota confirma o apelido «Camacha» e mostra que Manoel Luis (284) morreu antes de outubro de 1739. Em 1739 a família morava na Malhada(?) Velha, no Marmelete; em 1735 o filho era dado do Carvalhoso.",
+   "transcricao": [
+    "[margem:] Joze L.co, Anna Camacha Duarte",
+    "Aos seis dias do mes de outubro de mil e sette centos e trinta e nove annos em presença de mim o Padre Alexandre Pereira Aguas e das testemunhas abaixo assignadas se receberão por palavras de presente conforme o Sagrado Concilio Tridentino e Constituições deste Bispado Joze Lourenço, solteiro, filho de Felipe Lourenço e de Maria Nunes, já defuntos, moradores em o Bosco(?), limitte desta freguezia, e Ma-rea(?) Frz, solteira, filha de Pedro Andre e de Maria Fr[...], já defuntos, moradores na Bott[oreira], limitte desta freguezia. Forão testemunhas Fr.co(?) Alz(?) Jorge, morador em o Covelino(?) desta freguezia, e [...]: de que fis este termo, que assignei dia, mes e era ut supra.",
+    "O Cura Alexandre Pereira Aguas",
+    "[margem, mais abaixo:] Declaro que a contrahente he Anna Camacha Duarte, filha de Manoel Luis já defunto e de Maria Camacha, moradores em a Malhada(?) Velha desta freguezia. [cruz]"
+   ],
+   "duvidas": "A noiva tem dois nomes no mesmo assento; vale a emenda da margem, que é do cura. O nome do sítio («Malhada Velha») e o do noivo («Bosco») leem-se com dúvida. Não li o batismo de Anna."
   },
   {
    "id": "m-1743-casamento",
@@ -10047,8 +10150,8 @@ window.DADOS = {
     ],
     [
      "Casamentos dos pais de 68 a 71 (136 a 143)",
-     "Marmelete C3, margens das imagens 2–9 (1733 a 1735)",
-     "Em curso. Encontrado o de José Alves e Margarida Vicente (142, 143): 18-4-1735, imagens 7 e 8. Nas imagens 2 a 9 há outros nomes da família, sem ligação provada: a 13-10-1733 (imagem 3) casou um Bartholomeu Dias, filho de Domingos António(?) e de Helena(?) Dias, do Casal de Cima, com Maria Maria(?), filha de António Luis e de Maria Luis, do «Cotofio»; a 16-3-1735 (imagem 7) Francisca Pacheca(?), da Rua Nova, filha de Maria Pacheca(?), já defunta, casou com Manoel Rodrigues, viúvo, da Torre de Gueina, e Manoel Dias, da Rua Nova, foi testemunha (documento publicado); a 18-4-1735 (imagem 8) casou Joseph Duarte Pacheco, filho de Manoel Pacheco(?), já defunto, e de Margarida Duarte, de Monchique, com Izabel Maria, filha de António Luis e de Maria Pacheca, já defuntos, dos Cazais, em Monchique."
+     "Marmelete C3, margens das imagens 2–24 (1733 a outubro de 1739)",
+     "Em curso. Encontrado o de José Alves e Margarida Vicente (142, 143): 18-4-1735, imagens 7 e 8. Nas imagens 2 a 9 há outros nomes da família, sem ligação provada: a 13-10-1733 (imagem 3) casou um Bartholomeu Dias, filho de Domingos António(?) e de Helena(?) Dias, do Casal de Cima, com Maria Maria(?), filha de António Luis e de Maria Luis, do «Cotofio»; a 16-3-1735 (imagem 7) Francisca Pacheca(?), da Rua Nova, filha de Maria Pacheca(?), já defunta, casou com Manoel Rodrigues, viúvo, da Torre de Gueina, e Manoel Dias, da Rua Nova, foi testemunha (documento publicado); a 18-4-1735 (imagem 8) casou Joseph Duarte Pacheco, filho de Manoel Pacheco(?), já defunto, e de Margarida Duarte, de Monchique, com Izabel Maria, filha de António Luis e de Maria Pacheca, já defuntos, dos Cazais, em Monchique. Nas imagens 10 a 24 não estão os casamentos de 136 a 141, mas estão duas irmãs prováveis: Izabel Fernandes de Freitas, filha de Domingos Fernandes (já defunto) e Catherina Fella (agosto de 1739), e Anna Camacha Duarte, filha de Manoel Luis (já defunto) e Maria Camacha (outubro de 1739)."
     ]
    ],
    "armadilhas": [
