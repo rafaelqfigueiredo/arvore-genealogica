@@ -765,7 +765,8 @@ window.DADOS = {
    "texto": [
     "[provável] Pai de Antónia Joaquina (221), pelo casamento dela em Sacavém, em 1726, onde se diz que foi batizado na freguesia de Frielas(?). Não sei mais nada.",
     "[provável] Pais de uma Antónia batizada em Sacavém em 1712 e de Manuel George, que casou em Sacavém em 1724; este casamento repete as terras dos pais.",
-    "[provável] Já tinha morrido a 8-8-1728, quando a filha Catarina Luísa casou em Sacavém. Esse assento e o do filho Pedro de Almeida, no dia seguinte, dizem que era natural do lugar de Frielas, freguesia de São Julião."
+    "[provável] Já tinha morrido a 8-8-1728, quando a filha Catarina Luísa casou em Sacavém. Esse assento e o do filho Pedro de Almeida, no dia seguinte, dizem que era natural do lugar de Frielas, freguesia de São Julião.",
+    "[provável] Casou em Sacavém a 25-4-1700 com Antónia Baptista. Era filho de Francisco George e de Domingas Delgada, do lugar de Frielas."
    ]
   },
   {
@@ -780,7 +781,60 @@ window.DADOS = {
    "texto": [
     "[provável] Mulher de Francisco George e mãe de Antónia Joaquina (221), pelo casamento dela em Sacavém, em 1726, onde se diz que foi batizada em Sacavém. Não sei mais nada.",
     "[provável] Pais de uma Antónia batizada em Sacavém em 1712 e de Manuel George, que casou em Sacavém em 1724; este casamento repete as terras dos pais.",
-    "[provável] Viúva em agosto de 1728, quando casaram em Sacavém os filhos Catarina Luísa e Pedro de Almeida."
+    "[provável] Viúva em agosto de 1728, quando casaram em Sacavém os filhos Catarina Luísa e Pedro de Almeida.",
+    "[provável] Casou em Sacavém a 25-4-1700 com Francisco George. Era filha de António Antunes e de Maria(?) Baptista, natural e moradora em Sacavém."
+   ]
+  },
+  {
+   "id": "m884",
+   "lado": "materno",
+   "sosa": 884,
+   "nome": "Francisco George",
+   "anos": "",
+   "estado": "provável",
+   "aka": "",
+   "lugar": "Frielas(?)",
+   "texto": [
+    "[provável] Pai de Francisco George (442), pelo casamento deste em Sacavém, a 25-4-1700. Não sei mais nada."
+   ]
+  },
+  {
+   "id": "m885",
+   "lado": "materno",
+   "sosa": 885,
+   "nome": "Domingas Delgada",
+   "anos": "",
+   "estado": "provável",
+   "aka": "",
+   "lugar": "Frielas",
+   "texto": [
+    "[provável] Mulher de Francisco George (884) e mãe de Francisco George (442), pelo casamento do filho em Sacavém, a 25-4-1700, que a diz natural do lugar de Frielas. O apelido lê-se com alguma dúvida. Não sei mais nada."
+   ]
+  },
+  {
+   "id": "m886",
+   "lado": "materno",
+   "sosa": 886,
+   "nome": "António Antunes",
+   "anos": "",
+   "estado": "provável",
+   "aka": "",
+   "lugar": "Sacavém(?)",
+   "texto": [
+    "[provável] Pai de Antónia Baptista (443), pelo casamento dela em Sacavém, a 25-4-1700. Não sei mais nada."
+   ]
+  },
+  {
+   "id": "m887",
+   "lado": "materno",
+   "sosa": 887,
+   "nome": "Maria(?) Baptista",
+   "anos": "",
+   "estado": "provável",
+   "aka": "",
+   "lugar": "Sacavém(?)",
+   "texto": [
+    "[provável] Mãe de Antónia Baptista (443), pelo casamento dela em Sacavém, a 25-4-1700. O nome próprio lê-se com dúvida. Não sei mais nada."
    ]
   },
   {
@@ -11842,6 +11896,48 @@ window.DADOS = {
    "duvidas": "Não leio quem tocou por procuração em nome do padrinho. Nada no assento liga este João ao João da Silva Campos que casou com Jozefa Maria, além dos nomes e da terra; José da Silva e Maria Tereza eram nomes comuns em Sacavém."
   },
   {
+   "id": "m-1700-casamento-george",
+   "lado": "materno",
+   "ano": 1700,
+   "tipo": "Casamento",
+   "titulo": "Casamento de Francisco George e Antónia Baptista, pais de Antónia Joaquina",
+   "data": "25 de abril de 1700",
+   "local": "Igreja Matriz de Nossa Senhora da Purificação, Sacavém, Loures",
+   "cota": "PT/TT/PRQ/PLRS12/002/C1, imagens m0142 (fl. 139, em baixo) e m0143 (fl. 139v, em cima)",
+   "link": "https://digitarq.arquivos.pt/fileViewer/8c2d7fb4189f460d9a2886ae38c87b04?isRepresentation=false&selectedFile=26517453&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "casamento1700-francisco-george.jpg",
+     "legenda": "O assento, com «Fr.co George e Ant.ª Bap.ta» à margem: começa no fim da folha 139 (imagem m0142) e acaba no alto da folha seguinte (imagem m0143)"
+    },
+    {
+     "f": "plrs12-002-c1-m0142.jpg",
+     "legenda": "As duas páginas do livro de casamentos de Sacavém de 1628–1701 (imagem m0142)"
+    },
+    {
+     "f": "plrs12-002-c1-m0143.jpg",
+     "legenda": "As duas páginas seguintes (imagem m0143)"
+    }
+   ],
+   "pessoas": [
+    "m442",
+    "m443",
+    "m884",
+    "m885",
+    "m886",
+    "m887"
+   ],
+   "parentes": [],
+   "estado": "provável",
+   "nota": "Francisco George, filho de Francisco George e de Domingas Delgada, natural do lugar de Frielas, casou em Sacavém a 25 de abril de 1700 com Antónia Baptista, filha de António Antunes e de Maria(?) Baptista, natural e moradora em Sacavém. Os noivos têm os nomes e as terras que os casamentos dos filhos (1724, 1726 e 1728) dão a Francisco George e Antónia Baptista, e o casamento é anterior a todos esses filhos. Por isso ponho os pais dos noivos na árvore como «provável».",
+   "transcricao": [
+    "À margem: «Fr.co George e Ant.ª Bap.ta».",
+    "Aos vinte e cinco dias do mez de Abril de mil e sete centos, na forma do Sagrado Concilio Tridentino e Constituições deste Arcebispado, á porta desta Igreja de N. S.ra da Purificação de Sacavem, recebi por marido e mulher a Fr.co George, f.º de Fr.co George e de [folha seguinte] Domingas Delgada, n.al do lugar de Frielas, com Antonia Bap.ta, f.ª de Ant.º Antunes e de M.ª(?) Bap.ta, natural e moradora nesta sobredita freg.ª de Sacavem. O qual recebim.to foi perante Joseph Roiz(?), Rodrigo(?) Marcelos(?) e outras m.tas pessoas.",
+    "O Prior João [...] de Macedo."
+   ],
+   "duvidas": "A tinta está gasta. O nome da mãe da noiva lê-se «M.ª» com dúvida, e os nomes das testemunhas e do prior leem-se mal. Não se diz onde foi batizado o noivo; o assento diz só que a mãe dele (ou ele) era natural do lugar de Frielas."
+  },
+  {
    "id": "m-1712-antonia",
    "lado": "materno",
    "ano": 1712,
@@ -17490,7 +17586,7 @@ window.DADOS = {
     "Primeiro casamento de Maria da Conceição com José da Cunha (Sacavém, c. 1790–1805) e irmãos mais velhos de Maximiana (1807–1812); batismo de Anna Tereza em São Silvestre de Unhos; casamento de João da Silva e Jozefa Maria em Santo Antão do Tojal, antes de 1773 (o batismo dele pode ser o de 1733).",
     "Batismo de Maria Adelaide de Campos, filha de José Ignacio e Lucia Maria. Já procurei nos índices de batismos de Sacavém de 1876, 1877, 1880, 1885 a 1887 e 1889 a 1902, e nas margens dos livros de junho de 1867 a 1876, 1878, 1879 e 1881 a 1884; antes de 1867 Lucia tinha menos de 13 anos (nasceu por volta de 1854). Falta também o batismo de Lucia Maria (c. 1853–1854; não está em Sacavém de abril de 1853 a outubro de 1854).",
     "Casamento civil de Luiz de Campos (n. 1886/87) com Mariana Fernandes em Loures (10-6-1911) e o óbito dele em Sacavém (24-8-1927, assento n.º 123).",
-    "Batismo de José Antunes no Lumiar (antes de 1710); confirmar no livro de batismos de Sacavém de 1667–1705, sem índice, que não há outra Antónia de Francisco George e Antónia Baptista; casamento de Francisco George e Antónia Baptista (antes de 1701); primeiro casamento de José Antunes com Damiana da Cruz (índice de Sacavém, folha 43).",
+    "Batismo de José Antunes no Lumiar (antes de 1710); confirmar no livro de batismos de Sacavém de 1667–1705, sem índice, que não há outra Antónia de Francisco George e Antónia Baptista entre 1700 e 1705; batismos de Francisco George (Frielas) e de Antónia Baptista (Sacavém), antes de 1685; primeiro casamento de José Antunes com Damiana da Cruz (índice de Sacavém, folha 43).",
     "Confirmar os pais de João da Silva Campos (108): o casamento dele com Jozefa Maria, antes de 1773, não está no índice de casamentos de Sacavém de 1701–1762 nem, que eu consiga ler, no de Santo Antão do Tojal de 1660–1813 (parte do índice está apagada); falta o livro de Sacavém depois de 1762, e a idade dele no óbito."
    ],
    "procuras": [
@@ -17882,7 +17978,7 @@ window.DADOS = {
     [
      "Casamento de Francisco George e Antónia Baptista",
      "Índice dos noivos do livro de casamentos de Sacavém de 1701–1762 (letra F)",
-     "Não está; só aparece um Francisco Jorge casado com Teresa de Jesus. Devem ter casado antes de 1701."
+     "Não está no livro de 1701–1762 (só um Francisco Jorge casado com Teresa de Jesus). Encontrado no livro de 1628–1701: 25 de abril de 1700, imagens m0142 e m0143 (folha 139)."
     ],
     [
      "Casamento de João da Silva e Jozefa Maria",
@@ -17893,6 +17989,11 @@ window.DADOS = {
      "Irmãos de Antónia Joaquina",
      "Livro de casamentos de Sacavém de 1701–1762, imagem m0059",
      "Encontrados os casamentos de Catarina Luísa e de Pedro de Almeida, a 8 e 9 de agosto de 1728; o pai, Francisco George, já tinha morrido."
+    ],
+    [
+     "Casamento de João da Silva e Jozefa Maria",
+     "Índice de noivos do livro de casamentos de Sacavém de 1763–1792 (letra J)",
+     "Não está. Há casamentos de João da Silva com Anna Joaquina e com Rosa Maria, e de João Silva com Maria da Conceição, viúva (folha 136), mas nenhum com Jozefa Maria."
     ]
    ],
    "livros": [
