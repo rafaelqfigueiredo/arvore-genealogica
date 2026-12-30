@@ -1958,7 +1958,8 @@ window.DADOS = {
     "[documentado] Em setembro de 1769 é avô materno de Manoel, filho de Bartholomeu Dias e Maria Pacheca: Manoel Pacheco (34).",
     "[documentado] Em outubro de 1769 o filho José Dias batizou a filha Maria, nos Três Figos.",
     "[provável] Em 16 de março de 1735 um Manoel Dias, da Rua Nova, foi testemunha do casamento de Francisca Pacheca(?), da Rua Nova, filha de uma Maria Pacheca(?) já falecida. É uma pista para o apelido Pacheca dos filhos, sem ligação provada.",
-    "[documentado] Em 27 de novembro de 1741 o filho Manoel Rodrigues, solteiro, casou no Marmelete com Catherina Jorge; o assento dá os pais «moradores em a Rua nova». Manoel Dias devia estar casado com Maria Rodrigues por volta de 1720 ou antes."
+    "[documentado] Em 27 de novembro de 1741 o filho Manoel Rodrigues, solteiro, casou no Marmelete com Catherina Jorge; o assento dá os pais «moradores em a Rua nova». Manoel Dias devia estar casado com Maria Rodrigues por volta de 1720 ou antes.",
+    "[provável] Em 20 de setembro de 1749 um Simão Pacheco, filho de Manoel Dias e de Maria Rodrigues, casou no Marmelete com Maria Duarte. O assento não diz onde moravam os pais, mas os nomes e o apelido coincidem com os de Simão Pacheco, irmão de Maria Pacheca."
    ]
   },
   {
@@ -1984,7 +1985,8 @@ window.DADOS = {
     "[documentado] Em fevereiro de 1767 é avó materna de João, filho de Bartholomeu Dias e Maria Pacheca.",
     "[documentado] Em setembro de 1769 é avó materna de Manoel, filho de Bartholomeu Dias e Maria Pacheca: Manoel Pacheco (34).",
     "[documentado] Em outubro de 1769 o filho José Dias batizou a filha Maria, nos Três Figos.",
-    "[documentado] Em 27 de novembro de 1741 o filho Manoel Rodrigues, solteiro, casou no Marmelete com Catherina Jorge. Era portanto mãe já por volta de 1720."
+    "[documentado] Em 27 de novembro de 1741 o filho Manoel Rodrigues, solteiro, casou no Marmelete com Catherina Jorge. Era portanto mãe já por volta de 1720.",
+    "[provável] Em 20 de setembro de 1749 o filho Simão Pacheco casou no Marmelete com Maria Duarte; o assento chama à mãe «[...] Maria Roiz», com uma palavra antes que não consigo ler."
    ]
   },
   {
@@ -3593,7 +3595,7 @@ window.DADOS = {
    ],
    "nome": "António Justo, Manoel Rodrigues Dias, João Rodrigues Dias, Simão Pacheco, José Justo, José Dias, Francisca Angélica e Angélica Maria",
    "relacao": "irmãos de Maria Pacheca",
-   "texto": "Filhos de Manoel Dias e de Maria Rodrigues, da Rua Nova, no Marmelete. António Justo era casado com Izidora Maria, irmã de Bartholomeu Dias; moravam no Val da Cerva, onde nasceram os filhos João (10-2-1757) e Maria (16-1-1759). Em setembro de 1765 foram padrinhos da sobrinha Angélica, irmã de Manoel Pacheco. Manoel Rodrigues Dias, casado com Suzana Maria, batizou a filha Thereza em janeiro de 1758. João Rodrigues Dias, casado com Anna Maria, irmã de Bartholomeu Dias, batizou a filha Izabel no Monte Alegre em novembro de 1760. Simão Pacheco, casado com Guiomar da Costa, de Budens, batizou o filho António na Rua Nova em março de 1760. José Justo, solteiro, foi padrinho com a mãe em junho de 1766. José Dias, casado com Andreza Maria, batizou a filha Maria nos Três Figos em outubro de 1769; não sei se é o mesmo José Justo. Francisca Angélica, casada com Vicente Marreiro, de Aljezur, batizou o filho Manoel no Marmelete a 4-1-1759. Angélica Maria, solteira, foi madrinha dos sobrinhos José (1757), Manoel (1759) e António (1760). Em 27 de novembro de 1741 um Manoel Rodrigues, solteiro, filho de Manoel Dias e Maria Rodrigues, da Rua Nova, casou com Catherina Jorge, filha de Sebastião Dias e Leonor Fernandes; não sei se é o mesmo Manoel Rodrigues Dias, casado outra vez, ou outro irmão com o mesmo nome.",
+   "texto": "Filhos de Manoel Dias e de Maria Rodrigues, da Rua Nova, no Marmelete. António Justo era casado com Izidora Maria, irmã de Bartholomeu Dias; moravam no Val da Cerva, onde nasceram os filhos João (10-2-1757) e Maria (16-1-1759). Em setembro de 1765 foram padrinhos da sobrinha Angélica, irmã de Manoel Pacheco. Manoel Rodrigues Dias, casado com Suzana Maria, batizou a filha Thereza em janeiro de 1758. João Rodrigues Dias, casado com Anna Maria, irmã de Bartholomeu Dias, batizou a filha Izabel no Monte Alegre em novembro de 1760. Simão Pacheco, casado com Guiomar da Costa, de Budens, batizou o filho António na Rua Nova em março de 1760. José Justo, solteiro, foi padrinho com a mãe em junho de 1766. José Dias, casado com Andreza Maria, batizou a filha Maria nos Três Figos em outubro de 1769; não sei se é o mesmo José Justo. Francisca Angélica, casada com Vicente Marreiro, de Aljezur, batizou o filho Manoel no Marmelete a 4-1-1759. Angélica Maria, solteira, foi madrinha dos sobrinhos José (1757), Manoel (1759) e António (1760). Em 27 de novembro de 1741 um Manoel Rodrigues, solteiro, filho de Manoel Dias e Maria Rodrigues, da Rua Nova, casou com Catherina Jorge, filha de Sebastião Dias e Leonor Fernandes; não sei se é o mesmo Manoel Rodrigues Dias, casado outra vez, ou outro irmão com o mesmo nome. Em 20 de setembro de 1749 um Simão Pacheco, filho de Manoel Dias e de Maria Rodrigues, casou no Marmelete com Maria Duarte, filha de Francisco Duarte e Izabel Ma[...](?); não sei se é o mesmo Simão Pacheco que em 1760 era casado com Guiomar da Costa.",
    "estado": "documentado",
    "membros": [
     {
@@ -3635,6 +3637,7 @@ window.DADOS = {
      "anos": "",
      "relacao": "irmão de Maria Pacheca",
      "docs": [
+      "p-1749-casamento-simao-pacheco-maria-duarte",
       "p-1760-antonio-pacheco"
      ],
      "mesmosPais": true
@@ -4345,6 +4348,38 @@ window.DADOS = {
     "O Cura Leandro Coelho"
    ],
    "duvidas": "Os nomes dos lugares e freguesias dos avós leem-se mal. O assento não dá a data de nascimento. A ligação a Elena Maria é provável."
+  },
+  {
+   "id": "p-1749-casamento-simao-pacheco-maria-duarte",
+   "lado": "paterno",
+   "ano": 1749,
+   "tipo": "Casamento",
+   "titulo": "Casamento de Simão Pacheco, filho de Manoel Dias e Maria Rodrigues, com Maria Duarte",
+   "data": "20 de setembro de 1749",
+   "local": "Marmelete, Monchique",
+   "cota": "PT/TT/PRQ/PMCQ02/002/C3, imagem 49, página da direita, segundo assento",
+   "link": "https://digitarq.arquivos.pt/details?id=332b2cf0d7d9497b9711543764c299e0",
+   "imagens": [
+    {
+     "f": "1749-casamento-simao-pacheco-maria-duarte-marmelete-c3-img49.jpg",
+     "legenda": "Imagem 49, página da direita, segundo assento. Na margem: «Simão Pacheco e Mª D.te»."
+    }
+   ],
+   "pessoas": [
+    "p138",
+    "p139"
+   ],
+   "parentes": [
+    "r-antonio-justo"
+   ],
+   "estado": "provável",
+   "nota": "O noivo, Simão Pacheco, é filho de Manoel Dias e de Maria Rodrigues: os mesmos nomes dos pais de Maria Pacheca (69), e o mesmo apelido Pacheco. O assento não diz onde moravam os pais do noivo, por isso a ligação é provável, não provada. Em 1760 um Simão Pacheco, irmão de Maria Pacheca, era casado com Guiomar da Costa, de Budens; se for o mesmo homem, Maria Duarte morreu antes disso e ele casou segunda vez. Não sei se é o mesmo. A noiva, Maria Duarte, é filha de Francisco Duarte e de Izabel Ma[...](?), da Corte Cebrão(?).",
+   "transcricao": [
+    "[margem:] Simão Pacheco e Mª D.te",
+    "Aos vinte dias do mes de Setembro da era de mil e settecentos e quarenta e nove annos em minha presença e das testemunhas abaixo nomeadas celebrarão matrimonio por palavras de presente na forma do Sagrado Concilio Tridentino e Constituição deste Bispado Simão Paxeco, filho de Manoel Dias e de [...](?) Maria Roiz, e Maria Duarte, filha de Francisco Duarte e de Izabel Ma[...](?), da Corte Cebrão(?). Forão testemunhas José da Costa e Francisco Duarte, de que fis este termo, que comigo assignarão dia, mes e era ut supra.",
+    "[assinaturas:] O Cura Manoel Nunes Varella — Francisco [cruz] Duarte — José da Costa"
+   ],
+   "duvidas": "Antes de «Maria Roiz» há uma palavra abreviada que não consigo ler (talvez «Leonarda»). O apelido da mãe da noiva e o sítio «Corte Cebrão» leem-se com dúvida. O mês está abreviado «7br.º», setembro."
   },
   {
    "id": "p-1750-casamento",
@@ -10091,7 +10126,7 @@ window.DADOS = {
     "Batismo de José Joaquim (16), nascido entre 1801 e 1804: não está no Marmelete de novembro de 1802 a abril de 1805 (B7, imagens 3–26); talvez numa página ilegível de Odiáxere ou noutra freguesia. Segundo casamento de Francisca Maria (33), entre 1804 e 1811: não está em Odiáxere C4 de 1805 a 1812; talvez em São Sebastião de Lagos, a freguesia do noivo.",
     "Assento de nascimento de Isabel Maria Alves (1), de 28 de dezembro de 1931: registo civil com menos de 100 anos, só por certidão de uma conservatória. Confirmaria onde nasceu (Olhão?).",
     "Batismo e data de nascimento de Teresa Joaquina (3) e os pais dela. Os livros de Bensafrim de 1906 a 1911 e o Registo Civil de Lagos não aparecem no DigitArq.",
-    "Batismos dos filhos André(?) e Manoel, entre 1790 e 1802: não estão em linha. Casamento dos pais de Ignácia Maria (70, 71), da Gurina, no Marmelete, anterior a 1757 se a Maria batizada nesse ano for irmã de Ignácia: não está nas margens do Marmelete de 1747 a 1774 (C3); falta o C3 antes de 1747, Bensafrim e a Mexilhoeira Grande. Batismos de Bartholomeu Dias (68) e Maria Pacheca (69), antes de 1736: Marmelete B1 a B3. Pais de 128 a 135: Marmelete e Montes Ruivos, em Odiáxere. Pais de 68 a 79: Marmelete, Bordeira, Lagos, Cercal, Odemira e Alvor.",
+    "Batismos dos filhos André(?) e Manoel, entre 1790 e 1802: não estão em linha. Casamento dos pais de Ignácia Maria (70, 71), da Gurina, no Marmelete, anterior a 1757 se a Maria batizada nesse ano for irmã de Ignácia: não está nas margens do Marmelete de 1733 a 1774 (C3); falta Bensafrim e a Mexilhoeira Grande. Casamentos dos pais de 68 e 69 (136 a 139) e de Catherina Fella (140, 141): antes de 1733, no Marmelete C2. Batismos de Bartholomeu Dias (68) e Maria Pacheca (69), antes de 1736: Marmelete B1 a B3. Pais de 128 a 135: Marmelete e Montes Ruivos, em Odiáxere. Pais de 68 a 79: Marmelete, Bordeira, Lagos, Cercal, Odemira e Alvor.",
     "Primeiro casamento de Jacinto d'Almeida (20). Batismos de Jacinto e de Joaquina Thereza (21). Pais de 40 a 43: livros de Aljezur, de Budens e de Bensafrim.",
     "Batismos de Domingos dos Reis (46) e Thereza de Jesus (47), por volta de 1770–1785, em Odiáxere e Lagos. Primeiro casamento de Thereza, com Ignacio Rodrigues. Pais de 184 a 187, de Odiáxere.",
     "Primeiro casamento de Joaquim José Barbudo, com Maria da Glória.",
@@ -10283,8 +10318,8 @@ window.DADOS = {
     ],
     [
      "Casamentos dos pais de 68 a 71 (136 a 143)",
-     "Marmelete C3, margens das imagens 2–36 (1733 a 1744)",
-     "Em curso. Encontrado o de José Alves e Margarida Vicente (142, 143): 18-4-1735, imagens 7 e 8. Nas imagens 2 a 9 há outros nomes da família, sem ligação provada: a 13-10-1733 (imagem 3) casou um Bartholomeu Dias, filho de Domingos António(?) e de Helena(?) Dias, do Casal de Cima, com Maria Maria(?), filha de António Luis e de Maria Luis, do «Cotofio»; a 16-3-1735 (imagem 7) Francisca Pacheca(?), da Rua Nova, filha de Maria Pacheca(?), já defunta, casou com Manoel Rodrigues, viúvo, da Torre de Gueina, e Manoel Dias, da Rua Nova, foi testemunha (documento publicado); a 18-4-1735 (imagem 8) casou Joseph Duarte Pacheco, filho de Manoel Pacheco(?), já defunto, e de Margarida Duarte, de Monchique, com Izabel Maria, filha de António Luis e de Maria Pacheca, já defuntos, dos Cazais, em Monchique. Nas imagens 10 a 24 não estão os casamentos de 136 a 141, mas estão duas irmãs prováveis: Izabel Fernandes de Freitas, filha de Domingos Fernandes (já defunto) e Catherina Fella (agosto de 1739), e Anna Camacha Duarte, filha de Manoel Luis (já defunto) e Maria Camacha (outubro de 1739). Na imagem 28 está o casamento de Manoel Rodrigues, filho de Manoel Dias e Maria Rodrigues, da Rua Nova (27-11-1741): os pais de Maria Pacheca (69) já tinham um filho casadoiro em 1741, por isso o casamento deles deve ser anterior a 1733 (livro C2). Na imagem 34 está Barbara Duarte, outra irmã provável de José Alves (1-10-1743). Em fevereiro de 1743 (imagem 32) um João Rodrigues, «morador em a aldeia do Val da Cerva», foi testemunha de um casamento: talvez João Rodrigues (136)."
+     "Marmelete C3, margens das imagens 2–49 (1733 a 1749), e de 1749 a 1774 numa leitura anterior",
+     "Feito no C3. Encontrado o de José Alves e Margarida Vicente (142, 143): 18-4-1735, imagens 7 e 8. Nas imagens 2 a 9 há outros nomes da família, sem ligação provada: a 13-10-1733 (imagem 3) casou um Bartholomeu Dias, filho de Domingos António(?) e de Helena(?) Dias, do Casal de Cima, com Maria Maria(?), filha de António Luis e de Maria Luis, do «Cotofio»; a 16-3-1735 (imagem 7) Francisca Pacheca(?), da Rua Nova, filha de Maria Pacheca(?), já defunta, casou com Manoel Rodrigues, viúvo, da Torre de Gueina, e Manoel Dias, da Rua Nova, foi testemunha (documento publicado); a 18-4-1735 (imagem 8) casou Joseph Duarte Pacheco, filho de Manoel Pacheco(?), já defunto, e de Margarida Duarte, de Monchique, com Izabel Maria, filha de António Luis e de Maria Pacheca, já defuntos, dos Cazais, em Monchique. Nas imagens 10 a 24 não estão os casamentos de 136 a 141, mas estão duas irmãs prováveis: Izabel Fernandes de Freitas, filha de Domingos Fernandes (já defunto) e Catherina Fella (agosto de 1739), e Anna Camacha Duarte, filha de Manoel Luis (já defunto) e Maria Camacha (outubro de 1739). Na imagem 28 está o casamento de Manoel Rodrigues, filho de Manoel Dias e Maria Rodrigues, da Rua Nova (27-11-1741): os pais de Maria Pacheca (69) já tinham um filho casadoiro em 1741, por isso o casamento deles deve ser anterior a 1733 (livro C2). Na imagem 34 está Barbara Duarte, outra irmã provável de José Alves (1-10-1743). Em fevereiro de 1743 (imagem 32) um João Rodrigues, «morador em a aldeia do Val da Cerva», foi testemunha de um casamento: talvez João Rodrigues (136). Nas imagens 37 a 49 (1744 a 1749) não há casamentos de 136 a 143, nem dos pais de Ignácia Maria (70, 71); em janeiro de 1745 (imagem 37) outro João Rodrigues, do Val da Cerva, foi testemunha, e em setembro de 1749 (imagem 49) casou Simão Pacheco, filho de Manoel Dias e Maria Rodrigues (documento publicado). Os casamentos de 136 a 141 devem estar no livro anterior (C2)."
     ]
    ],
    "armadilhas": [
