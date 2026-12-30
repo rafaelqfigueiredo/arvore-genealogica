@@ -7581,8 +7581,8 @@ window.DADOS = {
     "Certidões de nascimento e de óbito de Bebiana Adosinda, pedidas a uma conservatória do registo civil.",
     "Onde nasceu Adelino Queirós e quem foram os pais.",
     "Óbitos de José Mendes (n. 1874) e de Bebiana do Rosário.",
-    "Batismos de Sacavém: resto do livro de 1904 (depois do n.º 17) e livro de 1905, que não têm índice, à procura de filhos de Amélia e João José Vaz.",
-    "Óbito de Bernardino Ferreira Rasteiro, viúvo desde 1904, e se voltou a casar.",
+    "Filhos de Amélia Ferreira e João José Vaz depois de 1890: não estão nos batismos de Sacavém de 1903 a 1905; talvez tenham ido morar para outra freguesia.",
+    "Óbito de Bernardino Ferreira Rasteiro, viúvo desde 1904 (não está nos óbitos de Sacavém de 1904), e se voltou a casar.",
     "Batismo de Aurélio (n. 15-3-1901): não está nos batismos de Apelação de 1902 a 1909, e o livro de Apelação de 1901 não está digitalizado.",
     "Casamento de Ventura Ferreira e Carolina da Conceição em Sacavém, entre setembro de 1899 e agosto de 1903 (até julho de 1900 não está); batismos de Ventura e de Felismina do Rosário em Apelação.",
     "Óbito de Ventura Ferreira, entre julho de 1905 e dezembro de 1908: não está nos óbitos de Apelação de 1905 a 1909; talvez tenha morrido em Sacavém ou em Lisboa.",
@@ -7776,9 +7776,9 @@ window.DADOS = {
      "Morreu a 14-9-2025."
     ],
     [
-     "Mais filhos de Bernardino e Victorina e de Amélia e João José Vaz em Sacavém, depois de 1902",
-     "Batismos de Sacavém de 1903 (todos os assentos, n.º 1 a 73) e de 1904 (n.º 1 a 17); óbitos de Sacavém de 1904 (n.º 1 a 22)",
-     "Em 1903 não há nenhum. Em 1904: Victorino, filho de Bernardino e Victorina, nascido a 15-3-1904 e batizado a 24-4-1904 (n.º 17); o óbito de Victorina a 14-4-1904 (n.º 14) e o de Victorino a 3-6-1904 (n.º 21)."
+     "Mais filhos de Bernardino e Victorina e de Amélia e João José Vaz em Sacavém, depois de 1902; óbito de Bernardino",
+     "Batismos de Sacavém de 1903 (todos os assentos, n.º 1 a 73), de 1904 (todos, n.º 1 a 69) e de 1905 (todos, n.º 1 a 72); óbitos de Sacavém de 1904 (todos, n.º 1 a 44)",
+     "Em 1903 e em 1905 não há nenhum. Em 1904: Victorino, filho de Bernardino e Victorina, nascido a 15-3-1904 e batizado a 24-4-1904 (n.º 17); o óbito de Victorina a 14-4-1904 (n.º 14) e o de Victorino a 3-6-1904 (n.º 21). Bernardino não morreu em Sacavém em 1904. Outras famílias Ferreira destes livros têm outros avós (por exemplo, os netos de Joaquim José Ferreira e de Agostinho Ferreira, em 1905)."
     ]
    ],
    "livros": [
