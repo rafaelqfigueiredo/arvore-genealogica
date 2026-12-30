@@ -17901,7 +17901,7 @@ window.DADOS = {
     "r-aurelio"
    ],
    "estado": "documentado",
-   "nota": "Batizada «em perigo de vida», três meses depois de nascer. O assento não tem averbamentos: não se sabe se sobreviveu.",
+   "nota": "Batizada «em perigo de vida», três meses depois de nascer. O assento não tem averbamentos: não se sabe se sobreviveu. Não está nos óbitos de Massarelos de outubro de 1903 a dezembro de 1905.",
    "transcricao": [
     "À margem: «N.º 163 — Bibiana».",
     "Aos sete dias do mez de outubro do anno de mil novecentos e tres, n'esta Egreja parochial de Massarellos, Bairro Occidental, cidade e diocese do Porto, baptizei solemnemente e em perigo de vida um individuo do sexo feminino a quem dei o nome de Bibiana, que nasceu n'esta freguezia ás quatro horas da tarde do dia quatro do mez de julho do anno de mil novecentos e tres, filho legitimo de José Mendes, trabalhador, e de Bibiana do Rozario, domestica, naturaes elle da freguezia de Sacavem e ella da d'Appellação, ambas do concelho de Loures, diocese de Lisboa, recebidos e parochianos d'esta de Massarellos, moradores na rua da Praia; neta paterna de José Mendes e de Maria José, e materna de Bernardino Ferreira e de Victorina do Rozario.",
@@ -18883,7 +18883,7 @@ window.DADOS = {
     "Filhos de Amélia Ferreira e João José Vaz depois de 1890: não estão nos batismos de Sacavém de 1903 a 1905; talvez tenham ido morar para outra freguesia.",
     "Batismo de Aurélio (n. 15-3-1901): não está nos batismos de Apelação de 1902 a 1909, e o livro de Apelação de 1901 não está digitalizado.",
     "Casamento de Ventura Ferreira e Carolina da Conceição em Sacavém, entre setembro de 1899 e agosto de 1903 (até julho de 1900 não está); batismos de Ventura (c. 1860–1861, pela idade no óbito) e de Felismina do Rosário em Apelação.",
-    "Se Bibiana (n. 1903) sobreviveu: o batismo não tem averbamentos.",
+    "Se Bibiana (n. 1903) sobreviveu: o batismo não tem averbamentos e ela não está nos óbitos de Massarelos de outubro de 1903 a dezembro de 1905; faltam os de 1906 a 1910.",
     "Nome próprio do marido de Maria José (casamento n.º 274 de 1927, no Porto); filhos dela e de Leopoldo, já no registo civil: os livros do registo civil do Porto e de Matosinhos depois de 1911 não estão no DigitArq, e os nascimentos depois de 1925 ainda não são públicos.",
     "Se Maria Fernanda e Perfeito de Jesus Monteiro tiveram filhos, e os nomes: só a família o sabe.",
     "Batismo de José Mendes (pai, c. 1844) fora dos anos já lidos, ou noutra freguesia de Oleiros.",
@@ -19366,6 +19366,11 @@ window.DADOS = {
      "Casamento de Hortência e Américo Soares de Albuquerque (registo n.º 68, 3.ª Conservatória de Lisboa)",
      "Livros de casamentos da 3.ª Conservatória de Lisboa de 1913, 1914, 1915, 1916, 1917, 1918 e 1919 (Torre do Tombo, PT/TT/RC/CRCLSB3/002)",
      "Em todos, o n.º 68 é de outros noivos. A nota à margem do batismo lê-se 1957; os livros dessa conservatória depois de 1950 não estão em linha."
+    ],
+    [
+     "Óbito de Bibiana (n. 4-7-1903, batizada em perigo de vida)",
+     "Óbitos de Massarelos, Porto, de 1903 (livro PT/ADPRT/PRQ/PPRT07/003/0034, assentos n.º 125 a 167) e de 1904 e 1905 (livro PT/ADPRT/PRQ/PPRT07/003/0035, todos os nomes à margem)",
+     "Não está. Não morreu em Massarelos nesses anos."
     ]
    ],
    "livros": [
