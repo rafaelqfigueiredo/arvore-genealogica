@@ -4306,6 +4306,41 @@ window.DADOS = {
    "duvidas": "O assento não diz qual das gémeas teve António de Almeida por padrinho; pela nota final, deve ser Victorina. «Sua mãe», na nota, deve ser a mãe do padrinho José Rodrigues, não a das gémeas, que se chama Maria Victorina."
   },
   {
+   "id": "p-1832-miguel",
+   "lado": "paterno",
+   "ano": 1832,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Miguel, filho de Jacinto d'Almeida e Joaquina Thereza",
+   "data": "10 de janeiro de 1832 (nasceu a 23 de dezembro de 1831)",
+   "local": "Bensafrim",
+   "cota": "PT/TT/PRQ/PLGS02/001/B2, imagem 201, página da direita",
+   "link": "https://digitarq.arquivos.pt/details?id=905d11a3a8eb4e4795e66459dc964ca7",
+   "imagens": [
+    {
+     "f": "1832-batismo-miguel-bensafrim-b2-img201.jpg",
+     "legenda": "Recorte do assento, com o nome «Miguel» na margem e a assinatura do pároco"
+    }
+   ],
+   "pessoas": [
+    "p10",
+    "p20",
+    "p21",
+    "p40",
+    "p41",
+    "p42",
+    "p43"
+   ],
+   "parentes": [],
+   "estado": "documentado",
+   "nota": "Os pais, Jacinto d'Almeida e Joaquina Thereza, de Bensafrim, são os do casamento de Miguel em 1867. Por isso é o Miguel da linha direta. O apelido Correia vem do avô materno.",
+   "transcricao": [
+    "[margem:] Miguel",
+    "Miguel, primeiro filho deste nome do segundo matrimonio de Jacinto d'Almeida, e primeiro de Joaquina Thereza, moradores neste povo de Bensafrim, neto paterno de Estevão(?) André(?) Amado(?) e Maria d'Almeida, naturaes d'Aljezur, e materno de José Correa Gallo, natural da Figueira, freguezia de Budens, e Maria Thereza de Santa Roza, natural de Bensafrim; naceu a vinte e tres de Dezembro de mil oito centos e trinta e hum, e eu Joaquim Verissimo dos Reis Almeida, Parocho desta Igreja, e baptizei, digo, concedi licença ao Reverendo Padre Definidor Fr. José de Lagos, morador no Convento de Nossa Senhora da Gloria de Lagos, para lhe administrar o sacramento do baptismo e pôr os Santos Oleos no dia dez de Janeiro de mil oito centos e trinta e dois. Foram Padrinhos o Major do Regimento d'Infantaria de Lagos Ludovico José de Brito(?), e sua mulher D. Maria do C[armo?]… nacula(?), de que fiz este termo que assignei dia, mez e anno ut supra.",
+    "O Parocho Joaquim Verissimo dos Reis Almeida"
+   ],
+   "duvidas": "O nome do avô paterno («Estevão André Amado») lê-se com dúvida. O apelido do padrinho («Brito») e o nome da madrinha também. Miguel teria 35 anos no casamento de 1867, que diz 36."
+  },
+  {
    "id": "p-1832-manoel",
    "lado": "paterno",
    "ano": 1832,
@@ -4340,41 +4375,6 @@ window.DADOS = {
     "O P.e Fr. Antonio Dias André"
    ],
    "duvidas": "O nome do sítio dos padrinhos, em Bensafrim, lê-se mal. O assento não diz «Joaquim»: o nome composto aparece só nos assentos posteriores."
-  },
-  {
-   "id": "p-1832-miguel",
-   "lado": "paterno",
-   "ano": 1832,
-   "tipo": "Batismo",
-   "titulo": "Batismo de Miguel, filho de Jacinto d'Almeida e Joaquina Thereza",
-   "data": "10 de janeiro de 1832 (nasceu a 23 de dezembro de 1831)",
-   "local": "Bensafrim",
-   "cota": "PT/TT/PRQ/PLGS02/001/B2, imagem 201, página da direita",
-   "link": "https://digitarq.arquivos.pt/details?id=905d11a3a8eb4e4795e66459dc964ca7",
-   "imagens": [
-    {
-     "f": "1832-batismo-miguel-bensafrim-b2-img201.jpg",
-     "legenda": "Recorte do assento, com o nome «Miguel» na margem e a assinatura do pároco"
-    }
-   ],
-   "pessoas": [
-    "p10",
-    "p20",
-    "p21",
-    "p40",
-    "p41",
-    "p42",
-    "p43"
-   ],
-   "parentes": [],
-   "estado": "documentado",
-   "nota": "Os pais, Jacinto d'Almeida e Joaquina Thereza, de Bensafrim, são os do casamento de Miguel em 1867. Por isso é o Miguel da linha direta. O apelido Correia vem do avô materno.",
-   "transcricao": [
-    "[margem:] Miguel",
-    "Miguel, primeiro filho deste nome do segundo matrimonio de Jacinto d'Almeida, e primeiro de Joaquina Thereza, moradores neste povo de Bensafrim, neto paterno de Estevão(?) André(?) Amado(?) e Maria d'Almeida, naturaes d'Aljezur, e materno de José Correa Gallo, natural da Figueira, freguezia de Budens, e Maria Thereza de Santa Roza, natural de Bensafrim; naceu a vinte e tres de Dezembro de mil oito centos e trinta e hum, e eu Joaquim Verissimo dos Reis Almeida, Parocho desta Igreja, e baptizei, digo, concedi licença ao Reverendo Padre Definidor Fr. José de Lagos, morador no Convento de Nossa Senhora da Gloria de Lagos, para lhe administrar o sacramento do baptismo e pôr os Santos Oleos no dia dez de Janeiro de mil oito centos e trinta e dois. Foram Padrinhos o Major do Regimento d'Infantaria de Lagos Ludovico José de Brito(?), e sua mulher D. Maria do C[armo?]… nacula(?), de que fiz este termo que assignei dia, mez e anno ut supra.",
-    "O Parocho Joaquim Verissimo dos Reis Almeida"
-   ],
-   "duvidas": "O nome do avô paterno («Estevão André Amado») lê-se com dúvida. O apelido do padrinho («Brito») e o nome da madrinha também. Miguel teria 35 anos no casamento de 1867, que diz 36."
   },
   {
    "id": "p-1835-casamento",
