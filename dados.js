@@ -3123,7 +3123,8 @@ window.DADOS = {
     "[provável] Outra neta em 1742: Thereza, filha do filho Vicente Francisco e de Ignes Duarte, nascida na Malhada Velha a 12 de agosto (Marmelete B3, imagem 150).",
     "[hipótese] Talvez um neto em 1743: António, filho de Manoel Fernandes Justo e de Barbara Lourenço, da Esmoitada, nascido em fevereiro, se este Manoel for o filho nascido em 1721 (Marmelete B3, imagens 156 e 157).",
     "[provável] Outro neto em 1744: Pedro, filho da filha Izabel e de António da Costa, nascido na Esmoitada a 14 de janeiro (Marmelete B3, imagem 164).",
-    "[provável] Netos em 1744: os gémeos Francisco e Catharina, filhos do filho Silvestre Dias e de Marianna Duarte, da Barreira, nascidos a 18 de janeiro. O assento dá por extenso os avós paternos, «Antonio Justo e Izabel Fernandes, moradores em a Esmoitada» (Marmelete B3, imagem 166)."
+    "[provável] Netos em 1744: os gémeos Francisco e Catharina, filhos do filho Silvestre Dias e de Marianna Duarte, da Barreira, nascidos a 18 de janeiro. O assento dá por extenso os avós paternos, «Antonio Justo e Izabel Fernandes, moradores em a Esmoitada» (Marmelete B3, imagem 166).",
+    "[provável] Outro neto em 1742: José, filho do filho Silvestre Dias e de Marianna Duarte, da Barreira, nascido em maio; os padrinhos foram Manoel Fernandes Justo e Barbara Lourenço, da Esmoitada (Marmelete B3, imagem 147)."
    ]
   },
   {
@@ -3155,7 +3156,8 @@ window.DADOS = {
     "[provável] Outra neta em 1742: Thereza, filha do filho Vicente Francisco e de Ignes Duarte, nascida na Malhada Velha a 12 de agosto (Marmelete B3, imagem 150).",
     "[hipótese] Talvez um neto em 1743: António, filho de Manoel Fernandes Justo e de Barbara Lourenço, da Esmoitada, nascido em fevereiro, se este Manoel for o filho nascido em 1721 (Marmelete B3, imagens 156 e 157).",
     "[provável] Outro neto em 1744: Pedro, filho da filha Izabel e de António da Costa, nascido na Esmoitada a 14 de janeiro (Marmelete B3, imagem 164).",
-    "[provável] Netos em 1744: os gémeos Francisco e Catharina, filhos do filho Silvestre Dias e de Marianna Duarte, da Barreira, nascidos a 18 de janeiro. O assento dá por extenso os avós paternos, «Antonio Justo e Izabel Fernandes, moradores em a Esmoitada» (Marmelete B3, imagem 166)."
+    "[provável] Netos em 1744: os gémeos Francisco e Catharina, filhos do filho Silvestre Dias e de Marianna Duarte, da Barreira, nascidos a 18 de janeiro. O assento dá por extenso os avós paternos, «Antonio Justo e Izabel Fernandes, moradores em a Esmoitada» (Marmelete B3, imagem 166).",
+    "[provável] Outro neto em 1742: José, filho do filho Silvestre Dias e de Marianna Duarte, da Barreira, nascido em maio; os padrinhos foram Manoel Fernandes Justo e Barbara Lourenço, da Esmoitada (Marmelete B3, imagem 147)."
    ]
   },
   {
@@ -5204,7 +5206,7 @@ window.DADOS = {
    ],
    "nome": "Vicente Francisco, Izabel, Maria Rodrigues, Manoel, José Rodrigues e Silvestre Dias",
    "relacao": "irmãos prováveis de Manoel Dias",
-   "texto": "Filhos de António Justo e de Izabel Fernandes(?), da Esmoitada, como Manoel Dias (138). Os dois casaram no Marmelete no mesmo dia, 9 de outubro de 1731: Vicente Francisco com Ignes Duarte, filha de Luis Camacho e de Thereza(?) Duarte, da Matta da Velha; Izabel com António da Costa, filho de Francisco(?) [...] e de Margarida Martins, de Palhas(?). Em novembro de 1720 Maria Rodrigues, filha de António Justo, da Esmoitada, foi madrinha de Manoel, filho de Manoel Vicente(?) e de Margarida Fella, de Gueina. Em abril de 1721 António Justo e Izabel Fernandes, da Esmoitada, batizaram mais um filho, Manoel, com o mesmo nome de Manoel Dias. Em outubro de 1733 Vicente Francisco e Ignes Duarte, da Malhada Velha, batizaram um filho, Francisco, com Manoel Dias e Maria Rodrigues (138 e 139) por padrinhos; no mesmo mês António da Costa e Izabel Fernandes, da Esmoitada, batizaram Manoel. Em abril de 1735 António da Costa e Izabel Fernandes, ainda na Esmoitada, batizaram outro filho, Domingos; em fevereiro desse ano Vicente Francisco e Ignes Duarte, da Malhada Velha, foram padrinhos de Theresa, filha de António Duarte e Maria Fernandes. Em outubro de 1736 Vicente Francisco e Ignes Duarte batizaram a filha Thereza; o padrinho foi José Rodrigues, solteiro, «filho de António Justo, da Esmoitada», que deve ser outro irmão. Em fevereiro(?) de 1737 António da Costa e Izabel Fernandes, ainda na Esmoitada, batizaram a filha Izabel, com padrinhos de Bensafrim. Em março de 1739 nasceu-lhes na Esmoitada a filha Maria. Em janeiro de 1740 Vicente Francisco e Ignes Duarte, da Malhada Velha, batizaram a filha Juliana. Em março de 1741 batizaram a filha Izabel, com padrinhos José Vicente e Margarida Vicente, do mesmo sítio. Em setembro de 1741 António da Costa e Izabel Fernandes, da Esmoitada, batizaram outra filha, Maria(?), com padrinhos Manoel Dias e Maria Rodrigues, da Rua Nova. Em agosto de 1742 batizaram outra filha, também Thereza, com padrinhos Francisco Ferreira(?) e Catharina Duarte, do mesmo sítio. Em fevereiro de 1743 um Manoel Fernandes Justo e Barbara Lourenço, da Esmoitada, batizaram o filho António. Pode ser o irmão Manoel, nascido em 1721, mas nenhum assento o diz. Em janeiro de 1744 António da Costa e Izabel Fernandes, da Esmoitada, batizaram o filho Pedro, com padrinhos Manoel Marreiros e Izabel Marreira, da Mariola. Em janeiro de 1744 Silvestre Dias e Marianna Duarte, da Barreira, batizaram os gémeos Francisco e Catharina; o assento diz que são netos, pela parte paterna, de António Justo e Izabel Fernandes, da Esmoitada, e pela materna de Manoel Lourenço e Maria Fernandes, da Ribeira de Santa Maria.",
+   "texto": "Filhos de António Justo e de Izabel Fernandes(?), da Esmoitada, como Manoel Dias (138). Os dois casaram no Marmelete no mesmo dia, 9 de outubro de 1731: Vicente Francisco com Ignes Duarte, filha de Luis Camacho e de Thereza(?) Duarte, da Matta da Velha; Izabel com António da Costa, filho de Francisco(?) [...] e de Margarida Martins, de Palhas(?). Em novembro de 1720 Maria Rodrigues, filha de António Justo, da Esmoitada, foi madrinha de Manoel, filho de Manoel Vicente(?) e de Margarida Fella, de Gueina. Em abril de 1721 António Justo e Izabel Fernandes, da Esmoitada, batizaram mais um filho, Manoel, com o mesmo nome de Manoel Dias. Em outubro de 1733 Vicente Francisco e Ignes Duarte, da Malhada Velha, batizaram um filho, Francisco, com Manoel Dias e Maria Rodrigues (138 e 139) por padrinhos; no mesmo mês António da Costa e Izabel Fernandes, da Esmoitada, batizaram Manoel. Em abril de 1735 António da Costa e Izabel Fernandes, ainda na Esmoitada, batizaram outro filho, Domingos; em fevereiro desse ano Vicente Francisco e Ignes Duarte, da Malhada Velha, foram padrinhos de Theresa, filha de António Duarte e Maria Fernandes. Em outubro de 1736 Vicente Francisco e Ignes Duarte batizaram a filha Thereza; o padrinho foi José Rodrigues, solteiro, «filho de António Justo, da Esmoitada», que deve ser outro irmão. Em fevereiro(?) de 1737 António da Costa e Izabel Fernandes, ainda na Esmoitada, batizaram a filha Izabel, com padrinhos de Bensafrim. Em março de 1739 nasceu-lhes na Esmoitada a filha Maria. Em janeiro de 1740 Vicente Francisco e Ignes Duarte, da Malhada Velha, batizaram a filha Juliana. Em março de 1741 batizaram a filha Izabel, com padrinhos José Vicente e Margarida Vicente, do mesmo sítio. Em setembro de 1741 António da Costa e Izabel Fernandes, da Esmoitada, batizaram outra filha, Maria(?), com padrinhos Manoel Dias e Maria Rodrigues, da Rua Nova. Em agosto de 1742 batizaram outra filha, também Thereza, com padrinhos Francisco Ferreira(?) e Catharina Duarte, do mesmo sítio. Em fevereiro de 1743 um Manoel Fernandes Justo e Barbara Lourenço, da Esmoitada, batizaram o filho António. Pode ser o irmão Manoel, nascido em 1721, mas nenhum assento o diz. Em janeiro de 1744 António da Costa e Izabel Fernandes, da Esmoitada, batizaram o filho Pedro, com padrinhos Manoel Marreiros e Izabel Marreira, da Mariola. Em janeiro de 1744 Silvestre Dias e Marianna Duarte, da Barreira, batizaram os gémeos Francisco e Catharina; o assento diz que são netos, pela parte paterna, de António Justo e Izabel Fernandes, da Esmoitada, e pela materna de Manoel Lourenço e Maria Fernandes, da Ribeira de Santa Maria. Já em maio de 1742 Silvestre Dias e Marianna Duarte, da Barreira, tinham batizado o filho José, com padrinhos Manoel Fernandes Justo e Barbara Lourenço, da Esmoitada.",
    "estado": "provável",
    "membros": [
     {
@@ -5269,6 +5271,7 @@ window.DADOS = {
      "anos": "",
      "relacao": "irmão provável de Manoel Dias",
      "docs": [
+      "p-1742-batismo-jose-filho-de-silvestre-dias-marianna-duarte",
       "p-1744-batismo-francisco-catharina-gemeos-filhos-de-silvestre-dias-marianna-duarte"
      ],
      "mesmosPais": true
@@ -10548,6 +10551,38 @@ window.DADOS = {
     "O Cura Alexandre Pereira Agoas"
    ],
    "duvidas": "O apelido do padrinho lê-se com dúvida."
+  },
+  {
+   "id": "p-1742-batismo-jose-filho-de-silvestre-dias-marianna-duarte",
+   "lado": "paterno",
+   "ano": 1742,
+   "tipo": "Batismo",
+   "titulo": "Batismo de José, filho de Silvestre Dias e Marianna Duarte, da Barreira; padrinhos Manoel Fernandes Justo e Barbara Lourenço, da Esmoitada",
+   "data": "Nascido a 31 (?) de maio de 1742; batizado a 10 (?) de junho",
+   "local": "Marmelete, Monchique (pais moradores na Barreira)",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B3, imagem 147, página direita, segundo assento",
+   "link": "https://digitarq.arquivos.pt/details?id=c8d30e7165fb4115add4844098f73634",
+   "imagens": [
+    {
+     "f": "1742-batismo-jose-filho-de-silvestre-dias-marianna-duarte-marmelete-b3-img147.jpg",
+     "legenda": "Imagem 147 do livro B3 de batismos do Marmelete: batismo de José, filho de Silvestre Dias e de Marianna Duarte, da Barreira, em 1742. Os padrinhos foram Manoel Fernandes Justo e a mulher, Barbara Lourenço, da Esmoitada."
+    }
+   ],
+   "pessoas": [
+    "p276",
+    "p277"
+   ],
+   "parentes": [
+    "r-vicente-francisco"
+   ],
+   "estado": "provável",
+   "nota": "Silvestre Dias é filho de António Justo e Izabel Fernandes, da Esmoitada (276 e 277), como diz o batismo dos gémeos dele, em 1744. Aqui os padrinhos são Manoel Fernandes Justo e Barbara Lourenço, também da Esmoitada. É mais um sinal de que Manoel Fernandes Justo é o irmão Manoel, nascido em 1721, mas este assento não o diz.",
+   "transcricao": [
+    "[margem:] Joze",
+    "Filho de Silvestre Dias e de sua molher Marianna Duarte, moradores em a Barreira, limitte desta freguezia; nasceo aos trinta e hum(?) dias de Maio; foi baptizado e postos os Santos Oleos aos des(?) do mes de Junho da era de mil e settecentos e quarenta e dois annos, por mim o Padre Alexandre Pereira Agoas, Cura nesta Parochial do Marmelete, aonde seus pais são freguezes. Forão padrinhos Manoel Fernandes Justo e sua molher Barbora Lourenço, moradores em a Esmoitada, limitte desta freguezia, de que fis este termo que assignei dia, mes e era ut supra.",
+    "O Cura Alexandre Pereira Agoas"
+   ],
+   "duvidas": "Leio com dúvida os dias: o do nascimento («trinta e hum») e o do batismo («des»). Os nomes dos pais, dos padrinhos e dos sítios lêem-se bem. O assento não dá os avós."
   },
   {
    "id": "m-1743-casamento",
