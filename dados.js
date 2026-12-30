@@ -1201,7 +1201,8 @@ window.DADOS = {
     "[provável] O apelido Pacheco vem-lhe da mãe, Maria Pacheca; o pai chama-se Dias.",
     "[documentado] Casado com Ignacia Maria e morador no Val d'Horta em 1805, quando a filha Maria foi batizada no Marmelete.",
     "[documentado] Em 1807 continua casado com Ignacia Maria e morador no Val d'Horta (batismo do filho Joaquim).",
-    "[documentado] Em 1811 continua casado com Ignacia Maria e morador no Val d'Horta (batismo da filha Francisca)."
+    "[documentado] Em 1811 continua casado com Ignacia Maria e morador no Val d'Horta (batismo da filha Francisca).",
+    "[documentado] Em 1803 já era casado com Ignacia Maria e morador no Val d'Horta: dois filhos deles, André(?) e Manoel, foram crismados na visita de 1803 ao Marmelete. [provável] Um terceiro, de nome abreviado («Joad.º»?), aparece no segundo dia da mesma visita, sem sítio."
    ]
   },
   {
@@ -1218,7 +1219,8 @@ window.DADOS = {
     "[documentado] Do Val d'Horta, freguesia do Marmelete (casamento da filha, 1831). Filha de José Fernandes e de Maria Ro[drigues?].",
     "[documentado] Em 1805, no batismo da filha Maria, os pais dela são José Fernandes e Maria Rodrigues, do sítio da Gurina(?), no Marmelete.",
     "[documentado] Em 1807, no batismo do filho Joaquim, os pais dela voltam a ser José Fernandes e Maria Rodrigues, do sítio da Gurina.",
-    "[documentado] Em 1811, no batismo da filha Francisca, os pais dela são outra vez José Fernandes e Maria Rodrigues, do sítio da Gurina."
+    "[documentado] Em 1811, no batismo da filha Francisca, os pais dela são outra vez José Fernandes e Maria Rodrigues, do sítio da Gurina.",
+    "[documentado] Em 1803, na lista de crismados da visita ao Marmelete, é mãe de André(?) e de Manoel, do Val d'Horta. O casamento com Manoel Pacheco é por isso anterior a 1803, e não está nos casamentos do Marmelete de novembro de 1802 a fevereiro de 1805."
    ]
   },
   {
@@ -3143,6 +3145,48 @@ window.DADOS = {
      "mesmosPais": true
     }
    ]
+  },
+  {
+   "id": "r-crisma-1803",
+   "lado": "paterno",
+   "ancora": [
+    "p17",
+    "p34",
+    "p35"
+   ],
+   "nome": "André(?) e Manoel",
+   "relacao": "irmãos mais velhos de Francisca Maria",
+   "texto": "Filhos de Manoel Pacheco e de Ignacia Maria, do Val d'Horta, crismados na visita de 1803 ao Marmelete; nasceram antes de 1803. A lista não diz idades nem datas de nascimento. Um terceiro filho de Manoel Pacheco e Ignacia Maria, de nome abreviado («Joad.º»?, talvez João ou Joaquim), foi crismado no segundo dia da visita; essa linha não diz o sítio, por isso fica como provável.",
+   "estado": "documentado",
+   "membros": [
+    {
+     "nome": "André(?)",
+     "anos": "antes de 1803",
+     "relacao": "irmão de Francisca Maria",
+     "docs": [
+      "p-1803-crisma-filhos-pacheco"
+     ],
+     "mesmosPais": true
+    },
+    {
+     "nome": "Manoel",
+     "anos": "antes de 1803",
+     "relacao": "irmão de Francisca Maria",
+     "docs": [
+      "p-1803-crisma-filhos-pacheco"
+     ],
+     "mesmosPais": true
+    },
+    {
+     "nome": "Jo…(?), provável",
+     "anos": "antes de 1803",
+     "relacao": "provável irmão de Francisca Maria",
+     "docs": [
+      "p-1803-crisma-filhos-pacheco"
+     ],
+     "mesmosPais": true
+    }
+   ]
   }
  ],
  "documentos": [
@@ -4027,6 +4071,44 @@ window.DADOS = {
     "O Cura Vicente Fr.co dos Santos"
    ],
    "duvidas": "Lê-se com dúvida a palavra depois de «Antonio Fernandes» («Massianno»?), que pode ser uma alcunha ou um segundo apelido. O ano lê-se «mil e outo sentos e tres» e as páginas vizinhas são de 1802 e 1803."
+  },
+  {
+   "id": "p-1803-crisma-filhos-pacheco",
+   "lado": "paterno",
+   "ano": 1803,
+   "tipo": "Crisma",
+   "titulo": "Crisma de André(?) e Manoel, filhos de Manoel Pacheco",
+   "data": "1803 (visita; a lista não traz o dia)",
+   "local": "Marmelete, Monchique",
+   "cota": "PT/TT/PRQ/PMCQ02/002/C4, imagens 73 (página da direita, «Crismados em Vizita de 1803») e 75 (página da direita, segundo dia)",
+   "link": "https://digitarq.arquivos.pt/details?id=953e390bfb464696a2b4dbfe8f59306b",
+   "imagens": [
+    {
+     "f": "1803-crisma-filhos-manoel-pacheco-marmelete-c4-img73.jpg",
+     "legenda": "Título da lista, «Crismados em Vizita de 1803», e as linhas de André(?) (primeira) e Manoel (terceira), filhos de Manoel Pacheco e Ignacia Maria, do Val d'Horta. Imagem 73, página da direita."
+    },
+    {
+     "f": "1803-crisma-filhos-manoel-pacheco-marmelete-c4-img75.jpg",
+     "legenda": "Segundo dia da visita: a linha do meio, «Joad.º(?) f.º de M.el Pacheco e de Ign.a M.a», sem sítio. Imagem 75, página da direita."
+    }
+   ],
+   "pessoas": [
+    "p34",
+    "p35"
+   ],
+   "parentes": [
+    "r-crisma-1803"
+   ],
+   "estado": "documentado",
+   "nota": "No fim do livro de casamentos de 1788–1803 do Marmelete, o pároco copiou a lista dos crismados na visita de 1803: uma linha por criança, com os pais e o padrinho ou madrinha. Duas linhas são de filhos de Manoel Pacheco e de Ignacia Maria, do Val d'Horta, os pais de Francisca Maria (17). Por isso André(?) e Manoel são irmãos mais velhos dela, nascidos antes de 1803, e os pais já estavam casados antes de 1803. A lista das meninas (imagens 74 a 76) não tem nenhuma filha deste casal.",
+   "transcricao": [
+    "[imagem 73, página da direita, no alto:] Crismados em Vizita de 1803",
+    "[…] André(?) f.º de M.el Pacheco e de Ignacia M.a do Val de Orta. Pad.º o mesmo.",
+    "Fran.co f.º de Ign.o J.e e de Izabel M.a do Borad.(?) Pad.º o mesmo.",
+    "M.el f.º de M.el Pacheco e de Ign.a M.a do Val de Orta. Pad.º Seb.am Lebres(?).",
+    "[imagem 75, página da direita, segundo dia da visita:] Joad.º(?) f.º de M.el Pacheco e de Ign.a M.a. Pad.º M.el Roiz."
+   ],
+   "duvidas": "O primeiro nome lê-se «And.e» ou «Andr.º», por isso André(?). O nome da linha da imagem 75 está abreviado («Joad.º» ou «Jad.º») e não sei se é João ou Joaquim; essa linha não diz o sítio, e por isso não é certo que seja do mesmo casal, embora os nomes dos pais sejam iguais. O apelido do padrinho de Manoel lê-se com dúvida («Lebres»). O padrinho de André é «o mesmo» da linha anterior, que não transcrevi."
   },
   {
    "id": "p-1804-casamento",
@@ -7548,7 +7630,7 @@ window.DADOS = {
     "Batismo de José Joaquim (16), nascido entre 1801 e 1804: não está no Marmelete de novembro de 1802 a abril de 1805 (B7, imagens 3–26); talvez numa página ilegível de Odiáxere ou noutra freguesia. Segundo casamento de Francisca Maria (33), entre 1804 e 1811: não está em Odiáxere C4 de 1805 a 1812; talvez em São Sebastião de Lagos, a freguesia do noivo.",
     "Assento de nascimento de Isabel Maria Alves (1), de 28 de dezembro de 1931: registo civil com menos de 100 anos, só por certidão de uma conservatória. Confirmaria onde nasceu (Olhão?).",
     "Batismo e data de nascimento de Teresa Joaquina (3) e os pais dela. Os livros de Bensafrim de 1906 a 1911 e o Registo Civil de Lagos não aparecem no DigitArq.",
-    "Batismos de Manoel Pacheco (34) e Ignácia Maria (35), por volta de 1775–1785, e o casamento deles, antes de 1805: Marmelete B5, B6 e C5. Pais de Ignácia Maria (70, 71), da Gurina: talvez em Bensafrim, onde fica a Terra da Gurina. Pais de 128 a 135: Marmelete e Montes Ruivos, em Odiáxere. Pais de 68 a 79: Marmelete, Bordeira, Lagos, Cercal, Odemira e Alvor.",
+    "Batismos de Manoel Pacheco (34) e Ignácia Maria (35), por volta de 1775–1785, e o casamento deles, antes de 1803 (dois filhos foram crismados em 1803): Marmelete C4, antes de novembro de 1802, e batismos dos filhos André(?) e Manoel, que não estão em linha antes de 1802. Pais de Ignácia Maria (70, 71), da Gurina: talvez em Bensafrim, onde fica a Terra da Gurina. Pais de 128 a 135: Marmelete e Montes Ruivos, em Odiáxere. Pais de 68 a 79: Marmelete, Bordeira, Lagos, Cercal, Odemira e Alvor.",
     "Primeiro casamento de Jacinto d'Almeida (20). Batismos de Jacinto e de Joaquina Thereza (21). Pais de 40 a 43: livros de Aljezur, de Budens e de Bensafrim.",
     "Batismos de Domingos dos Reis (46) e Thereza de Jesus (47), por volta de 1770–1785, em Odiáxere e Lagos. Primeiro casamento de Thereza, com Ignacio Rodrigues. Pais de 184 a 187, de Odiáxere.",
     "Primeiro casamento de Joaquim José Barbudo, com Maria da Glória.",
@@ -7722,6 +7804,11 @@ window.DADOS = {
      "Batismo de Francisca Maria (17)",
      "Marmelete B8, imagens 5–26 (1808 a fevereiro de 1811), as margens de todos os assentos",
      "Encontrado: nasceu a 11 de fevereiro de 1811 (imagem 26). As outras Franciscas destas páginas são filhas de Manoel José, Manoel e Maria Joachina (do segundo matrimónio dele), Vicente Xavier, Ignacio, Antonio e Augusto(?)."
+    ],
+    [
+     "Casamento de Manoel Pacheco e Ignácia Maria (34, 35)",
+     "Marmelete C5, margens das imagens 4–12 (novembro de 1802 a 1805); Marmelete C4, imagens 69–76",
+     "Não está no C5. No fim do C4 (imagens 73–76) está a lista dos crismados de 1803, com dois filhos deles, André(?) e Manoel, e talvez um terceiro."
     ]
    ],
    "armadilhas": [
