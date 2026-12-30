@@ -5201,7 +5201,7 @@ window.DADOS = {
    ],
    "nome": "Domingos Ignacio de Campos, Leocadia e José Ignacio de Campos",
    "relacao": "irmãos de Maria José",
-   "texto": "Filhos de Luiz Ignacio e Maximiana Maria da Conceição, com os mesmos quatro avós de Maria José. Domingos nasceu a 14-7-1842 e foi batizado a 7-8-1842 em Sacavém. Foi comerciante, morou na Rua da Palmeira, em Sacavém, casou com Dona Joanna da Conceição(?) Campos e morreu a 24-8-1908, com 65 anos, deixando quatro filhos menores; o assento dá aos pais o apelido Campos. Leocadia nasceu a 1-11-1843 e foi batizada a 10-12-1843; não sei o que foi feito dela. José nasceu a 29-4-1849 e foi batizado a 2-8-1849 em Sacavém. É muito provavelmente José Ignacio de Campos, pedreiro, que, casado com Lucia Maria, natural de Sacavém, morreu na Calçada do Chafariz a 25-3-1909, com 61 anos, sem filhos menores. Com Lucia Maria, filha de Manuel Marques e de Jesuina Maria, José Ignacio teve pelo menos cinco filhos batizados em Sacavém: Maria Adelaide (mais velha; madrinha da irmã em 1895), Maximiana (n. 23-12-1888, morreu em 1949), Manuel (n. 16-2-1889; os dois foram batizados no mesmo dia, em 1893), Izabel (n. 10-6-1895) e Leandro (n. 26-5-1898, casou em 1935 com Maria Guilhermina dos Santos). Os quatro assentos dão os avós paternos Luiz Ignacio de Campos e Maximiana Maria, o que confirma a ligação. Em 1909 Izabel e Leandro ainda eram menores, ao contrário do que diz o óbito do pai. José Ignacio e Lucia Maria casaram em Sacavém a 27-2-1893, no dia em que batizaram Maximiana e Manuel; ele tinha 43 anos e ela 39. Lucia nasceu por volta de 1853–1854 em Sacavém, filha natural de Manuel Marques, do Milharado, e de Jesuina Maria, de Igreja Nova.",
+   "texto": "Filhos de Luiz Ignacio e Maximiana Maria da Conceição, com os mesmos quatro avós de Maria José. Domingos nasceu a 14-7-1842 e foi batizado a 7-8-1842 em Sacavém. Foi comerciante, morou na Rua da Palmeira, em Sacavém, casou com Dona Joanna da Conceição(?) Campos e morreu a 24-8-1908, com 65 anos, deixando quatro filhos menores; o assento dá aos pais o apelido Campos. Leocadia nasceu a 1-11-1843 e foi batizada a 10-12-1843; não sei o que foi feito dela. José nasceu a 29-4-1849 e foi batizado a 2-8-1849 em Sacavém. É muito provavelmente José Ignacio de Campos, pedreiro, que, casado com Lucia Maria, natural de Sacavém, morreu na Calçada do Chafariz a 25-3-1909, com 61 anos, sem filhos menores. Com Lucia Maria, filha de Manuel Marques e de Jesuina Maria, José Ignacio teve pelo menos cinco filhos batizados em Sacavém: Maria Adelaide (mais velha; madrinha da irmã em 1895), Maximiana (n. 23-12-1888, morreu em 1949), Manuel (n. 16-2-1889; os dois foram batizados no mesmo dia, em 1893), Izabel (n. 10-6-1895) e Leandro (n. 26-5-1898, casou em 1935 com Maria Guilhermina dos Santos). Os quatro assentos dão os avós paternos Luiz Ignacio de Campos e Maximiana Maria, o que confirma a ligação. Em 1909 Izabel e Leandro ainda eram menores, ao contrário do que diz o óbito do pai. José Ignacio e Lucia Maria casaram em Sacavém a 27-2-1893, no dia em que batizaram Maximiana e Manuel; ele tinha 43 anos e ela 39. Lucia nasceu por volta de 1853–1854 em Sacavém, filha natural de Manuel Marques, do Milharado, e de Jesuina Maria, de Igreja Nova. Antes do casamento já tinham pelo menos mais dois filhos, Jesuina (n. 11-9-1883) e Luiz (n. 4-1-1886 ou 1887), batizados juntos em Sacavém a 30-10-1887; os assentos dão o avô materno como Manoel Marques Vidinhas. Luiz casou em 1911 com Mariana Fernandes e morreu em Sacavém em 1927.",
    "estado": "documentado",
    "membros": [
     {
@@ -5248,20 +5248,24 @@ window.DADOS = {
       "m-1893-manuel",
       "m-1895-izabel",
       "m-1899-leandro",
-      "m-1893-jose-campos-casamento"
+      "m-1893-jose-campos-casamento",
+      "m-1887-jesuina",
+      "m-1887-luiz"
      ]
     },
     {
      "nome": "Lucia Maria",
      "anos": "c. 1854",
-     "relacao": "mulher de José Ignacio; filha de Manuel Marques e Jesuina Maria",
+     "relacao": "mulher de José Ignacio; filha de Manuel Marques (Vidinhas) e Jesuina Maria",
      "docs": [
       "m-1893-jose-campos-casamento",
       "m-1893-maximiana",
       "m-1893-manuel",
       "m-1895-izabel",
       "m-1899-leandro",
-      "m-1909-jose-campos"
+      "m-1909-jose-campos",
+      "m-1887-jesuina",
+      "m-1887-luiz"
      ]
     },
     {
@@ -5270,6 +5274,22 @@ window.DADOS = {
      "relacao": "filha de José Ignacio",
      "docs": [
       "m-1895-izabel"
+     ]
+    },
+    {
+     "nome": "Jesuina",
+     "anos": "1883",
+     "relacao": "filha de José Ignacio",
+     "docs": [
+      "m-1887-jesuina"
+     ]
+    },
+    {
+     "nome": "Luiz",
+     "anos": "1886/87 – 1927",
+     "relacao": "filho de José Ignacio; casou em 1911 com Mariana Fernandes",
+     "docs": [
+      "m-1887-luiz"
      ]
     },
     {
@@ -11471,6 +11491,84 @@ window.DADOS = {
    "duvidas": "As notas à margem de Hortência estão escritas muito pequenas: o ano do casamento (1917?), o número do maço e o ano da nota 2 (1967?) leem-se com dúvida. A nota 2 não escreve o ano da morte de Américo. Não sei se Hortência e Américo tiveram filhos."
   },
   {
+   "id": "m-1887-jesuina",
+   "lado": "materno",
+   "ano": 1887,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Jesuina, filha de José Ignacio de Campos e Lucia Maria",
+   "data": "30 de outubro de 1887 (nasceu a 11 de setembro de 1883)",
+   "local": "Igreja de Nossa Senhora da Purificação, Sacavém, Loures",
+   "cota": "PT/TT/PRQ/PLRS12/001/B20, 1887, n.º 30, fl. 14v–15, imagem m0016",
+   "link": "https://digitarq.arquivos.pt/fileViewer/e187ad55289f4dd78967920574af3abe?isRepresentation=false&selectedFile=26517233&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "jose-campos1887-jesuina.jpg",
+     "legenda": "Recorte do assento n.º 30, do fundo da folha 14v ao cimo da folha 15 (imagem m0016)"
+    },
+    {
+     "f": "plrs12-001-b20-m0016.jpg",
+     "legenda": "Folhas 14v e 15 do livro de batismos de Sacavém de 1887 (imagem m0016)"
+    },
+    {
+     "f": "plrs12-001-b20-m0020.jpg",
+     "legenda": "Índice do livro de 1887, onde aparecem Jesuina e Luiz, filhos de José Ignacio de Campos e Lucia Maria (imagem m0020)"
+    }
+   ],
+   "pessoas": [
+    "m26",
+    "m27"
+   ],
+   "parentes": [
+    "r-campos"
+   ],
+   "estado": "documentado",
+   "nota": "Jesuina foi batizada com quatro anos, no mesmo dia que o irmão Luiz. Tem o nome da avó materna. É a filha mais velha de José Ignacio e Lucia Maria que se conhece por documento. Os pais ainda eram solteiros; a nota à margem diz que foi legitimada pelo casamento dos pais. Os avós paternos, Luiz Ignacio de Campos e Maximiana Maria da Conceição, são os pais de Maria José, por isso Jesuina é prima direita de José Mendes (n. 1874). O padrinho, José Mendes, casado, trabalhador, pode ser o tio José Mendes (c. 1844), marido de Maria José, mas o assento não o diz.",
+   "transcricao": [
+    "À margem: «N.º 30 — Jesuina — 30 de Outubro de 1887 — legitimada por matrimonio subsequente, L.º(?) n.º 26(?) fl.»",
+    "Aos trinta dias do mez de Outubro do anno de mil e oito centos e oitenta e sette, n'esta Egreja Parochial de Nossa Senhora da Purificação de Sacavem fora de muros, concelho de Loures, Diocese de Lisboa, baptizei solemnemente um individuo do sexo feminino a quem dei o nome de Jesuina, primeira do nome, nascida n'esta freguezia entre muros, no primeiro Bairro de Lisboa, pelas oito horas da manhã do dia onze do mez de Setembro do anno de mil e oito centos e oitenta e tres, filha natural de José Ignacio de Campos, solteiro, de profissão pedreiro, e de Lucia Maria, solteira, de profissão domestica, ambos nascidos, baptizados e moradores n'esta freguezia de Sacavem entre muros; neta paterna de Luiz Ignacio de Campos e de Maximiana Maria da Conceição, e materna de Jesuina Maria e de Manoel Marques Vidinhas. Foi padrinho José Mendes, casado, de profissão trabalhador, e madrinha Lucia Monice(?), solteira, de profissão domestica, ambos moradores n'esta freguezia de Sacavem entre muros, os quaes sei serem os proprios. E para constar lavrei em duplicado este assento, que depois de lido e conferido perante os padrinhos e o pae, que reconheceu na minha presença e na dos padrinhos a baptizada por sua filha, só eu assignei em razão de todos não saberem escrever. Era ut supra.",
+    "O Prior Adriano Joaquim Borges."
+   ],
+   "duvidas": "O apelido da madrinha («Monice») e a referência ao livro na nota de legitimação («L.º n.º 26 fl.») leem-se com dúvida. O apelido «Vidinhas» do avô materno lê-se bem nos dois assentos de 1887, mas não aparece no casamento de 1893, que diz só «Manuel Marques»."
+  },
+  {
+   "id": "m-1887-luiz",
+   "lado": "materno",
+   "ano": 1887,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Luiz, filho de José Ignacio de Campos e Lucia Maria",
+   "data": "30 de outubro de 1887 (nasceu a 4 de janeiro de 1887)",
+   "local": "Igreja de Nossa Senhora da Purificação, Sacavém, Loures",
+   "cota": "PT/TT/PRQ/PLRS12/001/B20, 1887, n.º 31, fl. 15–15v, imagens m0016–m0017",
+   "link": "https://digitarq.arquivos.pt/fileViewer/e187ad55289f4dd78967920574af3abe?isRepresentation=false&selectedFile=26517233&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "jose-campos1887-luiz.jpg",
+     "legenda": "Recorte do assento n.º 31, da folha 15 ao cimo da folha 15v, com os averbamentos do casamento e do óbito à margem (imagens m0016 e m0017)"
+    },
+    {
+     "f": "plrs12-001-b20-m0017.jpg",
+     "legenda": "Folhas 15v e 16 do livro de batismos de Sacavém de 1887 (imagem m0017)"
+    }
+   ],
+   "pessoas": [
+    "m26",
+    "m27"
+   ],
+   "parentes": [
+    "r-campos"
+   ],
+   "estado": "documentado",
+   "nota": "Luiz foi batizado no mesmo dia que a irmã Jesuina, com quase dez meses. Tem o nome do avô paterno. Os averbamentos à margem dizem que casou com Mariana Fernandes no registo civil de Loures a 10-6-1911 e que morreu na freguesia de Sacavém a 24-8-1927 (assento n.º 123, de 25 do mesmo mês).",
+   "transcricao": [
+    "À margem: «N.º 31 — Luiz — 30 de Outubro de 1887 — legitimado por matrimonio subsequente, L.º(?) n.º 26(?) fl.»",
+    "Averbamento à margem: «N.º 1 — Casou com Mariana Fernandes na Repartição do Registo Civil de Loures em 10 de junho de 1911. Averbamento n.º 9 da mesma data.»",
+    "Averbamento à margem: «N.º 2 — Faleceu na freguesia de Sacavem, concelho de Loures, em 24 de Agosto de 1927. Assento n.º 123 de 25 do dito mez e anno.»",
+    "Aos trinta dias do mez de Outubro do anno de mil e oito centos e oitenta e sette, n'esta Egreja Parochial de Nossa Senhora da Purificação de Sacavem fora de muros, concelho de Loures, Diocese de Lisboa, baptizei solemnemente um individuo do sexo masculino a quem dei o nome de Luiz, primeiro do nome, nascido n'esta freguezia entre muros, no primeiro Bairro de Lisboa, pelo meio dia do dia quatro do mez de Janeiro do anno proximo passado [sic], filho natural de José Ignacio de Campos, solteiro, de profissão pedreiro, e de Lucia Maria, solteira, de profissão domestica, ambos nascidos, baptizados e moradores n'esta freguezia entre muros; neto paterno de Luiz Ignacio de Campos e de Maximiana Maria da Conceição, e materno de Jesuina Maria e de Manoel Marques Vidinhas. Foi padrinho Manoel Pereira, solteiro, de profissão pedreiro, morador n'esta freguezia de Sacavem fora de muros, e madrinha Amalia Maria Coelho, solteira, de profissão domestica, moradora n'esta freguezia de Sacavem entre muros, os quaes sei serem os proprios. E para constar lavrei em duplicado este assento, que depois de lido e conferido perante os padrinhos e o pae, que reconheceu na minha presença e na dos padrinhos o baptizado por seu filho, só eu assignei em razão de todos não saberem escrever. Era ut supra.",
+    "O Prior Adriano Joaquim Borges."
+   ],
+   "duvidas": "O assento diz «quatro do mez de Janeiro do anno proximo passado», o que daria 1886; mas o livro é de 1887 e o índice põe-no em 1887, por isso não sei se nasceu a 4-1-1886 ou a 4-1-1887. A data e a assinatura do segundo averbamento estão gastas; o dia (24) e o ano (1927) leem-se bem."
+  },
+  {
    "id": "m-1893-jose-campos-casamento",
    "lado": "materno",
    "ano": 1893,
@@ -13230,7 +13328,8 @@ window.DADOS = {
     "Casamento de Domingos Ignacio de Campos e Joanna da Conceição(?) Campos, e os batismos dos quatro filhos (menores em 1908): não estão nos índices de batismos de Sacavém de 1889 a 1902; talvez tenham nascido noutra freguesia.",
     "Que foi feito de Leocadia (n. 1843); mais filhos de Luiz Ignacio e Maximiana nos batismos de Sacavém de 1838 a 1859; batismo de Luiz Ignacio em Santa Iria de Azóia (depois de 1809); o parentesco entre os dois (dispensa de consanguinidade em 1838).",
     "Primeiro casamento de Maria da Conceição com José da Cunha (Sacavém, c. 1790–1805) e irmãos mais velhos de Maximiana (1807–1812); batismo de Marcos Antunes em Sacavém (c. 1725–1736) e de Anna Tereza em São Silvestre de Unhos; casamento de João da Silva e Jozefa Maria em Santo Antão do Tojal, antes de 1773, e o batismo dele em Sacavém.",
-    "Batismo de Maria Adelaide de Campos, filha mais velha de José Ignacio e Lucia Maria, e o de Lucia Maria (c. 1853–1854, Sacavém).",
+    "Batismo de Maria Adelaide de Campos, filha de José Ignacio e Lucia Maria (não está nos índices de batismos de Sacavém de 1885 a 1887 nem de 1889 a 1902), e o de Lucia Maria (c. 1853–1854; não está em Sacavém de abril de 1853 a outubro de 1854).",
+    "Casamento civil de Luiz de Campos (n. 1886/87) com Mariana Fernandes em Loures (10-6-1911) e o óbito dele em Sacavém (24-8-1927, assento n.º 123).",
     "Óbito de Luiza do Rosário, antes de dezembro de 1896: não está nos óbitos de Apelação de 1885 a 1896; talvez tenha morrido antes de 1885 ou noutra freguesia."
    ],
    "procuras": [
@@ -13488,6 +13587,16 @@ window.DADOS = {
      "Casamento de José Ignacio de Campos e Lucia Maria",
      "Casamentos de Sacavém de 1872 a 1884 (todas as margens) e de 1893",
      "Não está de 1872 a 1884. Encontrado a 27-2-1893 (n.º 4, imagens m0009–m0010), no dia dos batismos de Maximiana e Manuel."
+    ],
+    [
+     "Outros filhos de José Ignacio de Campos e Lucia Maria",
+     "Índices dos livros de batismos de Sacavém de 1885, 1886 e 1887",
+     "Encontrados Jesuina (n. 1883) e Luiz (n. 1886/87), batizados a 30-10-1887. Maria Adelaide não aparece."
+    ],
+    [
+     "Batismo de Lucia Maria (c. 1853–1854)",
+     "Batismos de Sacavém de abril de 1853 a outubro de 1854 (livro B7, imagens m0162–m0172)",
+     "Não encontrado."
     ]
    ],
    "livros": [
