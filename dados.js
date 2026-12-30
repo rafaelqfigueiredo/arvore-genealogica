@@ -1064,12 +1064,13 @@ window.DADOS = {
    "lado": "paterno",
    "sosa": 23,
    "nome": "Ignácia Maria",
-   "anos": "",
+   "anos": "1815",
    "estado": "documentado",
    "aka": "Ignácia da Conceição; Ignácia de Jesus",
    "lugar": "São Sebastião de Lagos (Saragaçal)",
    "texto": [
-    "[documentado] Da freguesia de São Sebastião de Lagos, do Saragaçal (1844). Filha legítima de Domingos dos Reis, de Odiáxere, e de Thereza de Jesus, de Lagos (casamento de 1837). Batismo por procurar."
+    "[documentado] Nasceu a 25 de janeiro de 1815 e foi batizada em fevereiro de 1815 na Colegiada de São Sebastião de Lagos, «primeira de nome», filha do primeiro casamento de Domingos dos Reis, de Odiáxere, e do segundo de Thereza de Jesus, de Lagos. Os quatro avós do batismo são os mesmos do casamento de 1837, por isso é a mesma Ignácia.",
+    "[documentado] Da freguesia de São Sebastião de Lagos, do Saragaçal (1844). Casou em Odiáxere a 29 de agosto de 1837 com Manuel Rodrigues Barbudo."
    ]
   },
   {
@@ -1215,7 +1216,8 @@ window.DADOS = {
    "aka": "",
    "lugar": "Odiáxere",
    "texto": [
-    "[documentado] De Odiáxere, filho de José Gonçalves, da Mexilhoeira, e de Ignácia Maria, de Odiáxere (casamento da filha, 1837)."
+    "[documentado] De Odiáxere, filho de José Gonçalves, da Mexilhoeira, e de Ignácia Maria, de Odiáxere (batismo da filha, 1815, e casamento dela, 1837).",
+    "[documentado] Em 1815 a filha Ignácia é «do primeiro matrimónio» dele. O casamento com Thereza de Jesus, antes de 1815, ainda não foi lido."
    ]
   },
   {
@@ -1228,7 +1230,8 @@ window.DADOS = {
    "aka": "",
    "lugar": "Lagos",
    "texto": [
-    "[documentado] De Lagos, filha de Luís António, de Lagos, e de Maria da Conceição, da Bordeira (casamento da filha, 1837)."
+    "[documentado] De Lagos, filha de Luís António, de Lagos, e de Maria da Conceição, da Bordeira (batismo da filha, 1815, e casamento dela, 1837).",
+    "[documentado] Em 1815 a filha Ignácia é do «segundo» matrimónio dela: Thereza era viúva quando casou com Domingos dos Reis. [não sei] Quem foi o primeiro marido."
    ]
   },
   {
@@ -1295,7 +1298,7 @@ window.DADOS = {
    "aka": "",
    "lugar": "Mexilhoeira",
    "texto": [
-    "[documentado] Avô paterno de Ignácia Maria (casamento de 1837)."
+    "[documentado] Avô paterno de Ignácia Maria (batismo de 1815 e casamento de 1837)."
    ]
   },
   {
@@ -1308,7 +1311,7 @@ window.DADOS = {
    "aka": "",
    "lugar": "Odiáxere",
    "texto": [
-    "[documentado] Avó paterna de Ignácia Maria (casamento de 1837)."
+    "[documentado] Avó paterna de Ignácia Maria (batismo de 1815 e casamento de 1837)."
    ]
   },
   {
@@ -1321,7 +1324,7 @@ window.DADOS = {
    "aka": "",
    "lugar": "Lagos",
    "texto": [
-    "[documentado] Avô materno de Ignácia Maria (casamento de 1837)."
+    "[documentado] Avô materno de Ignácia Maria (batismo de 1815 e casamento de 1837)."
    ]
   },
   {
@@ -1334,7 +1337,7 @@ window.DADOS = {
    "aka": "",
    "lugar": "Bordeira",
    "texto": [
-    "[documentado] Avó materna de Ignácia Maria (casamento de 1837)."
+    "[documentado] Avó materna de Ignácia Maria (batismo de 1815 e casamento de 1837)."
    ]
   },
   {
@@ -3254,6 +3257,41 @@ window.DADOS = {
    "duvidas": "A pesquisa leu o nome como Maria; na imagem a margem e o início parecem «Mena», que poderia ser Elena (Helena, a irmã madrinha em 1831). Não sei qual é. Datas e padrinhos com dúvida."
   },
   {
+   "id": "p-1815-ignacia",
+   "lado": "paterno",
+   "ano": 1815,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Ignácia, filha de Domingos dos Reis e Thereza de Jesus",
+   "data": "Fevereiro de 1815 (nasceu a 25 de janeiro de 1815)",
+   "local": "São Sebastião de Lagos",
+   "cota": "PT/TT/PRQ/PLGS06/001/B12, imagem 143, página da direita, último assento",
+   "link": "https://digitarq.arquivos.pt/details?id=5944edf2fb414f16aed25ab27fad34b9",
+   "imagens": [
+    {
+     "f": "1815-batismo-ignacia-sao-sebastiao-lagos-b12-img143.jpg",
+     "legenda": "Recorte do assento, com o nome «Ignacia» na margem"
+    }
+   ],
+   "pessoas": [
+    "p23",
+    "p46",
+    "p47",
+    "p92",
+    "p93",
+    "p94",
+    "p95"
+   ],
+   "parentes": [],
+   "estado": "documentado",
+   "nota": "Os quatro avós são os mesmos do casamento de 1837 (José Gonçalves, da Mexilhoeira, e Ignácia Maria, de Odiáxere; Luís António, de Lagos, e Maria da Conceição, da Bordeira): por isso é a Ignácia da linha direta.",
+   "transcricao": [
+    "[margem:] Ignacia",
+    "Ignacia, primeira de nome, filha do primeiro matrimonio de Domingos dos Reys e do segundo de Thereza de Jezus, esta de Lagos e aquelle do Diaxere — netta paterna de Jozé Gonçalves, da Mixilhoeira, e Ignacia Maria, do Diaxere — materna de Luiz Antonio e Maria da Conceição, da Bordeira, e aquelle de Lagos; nasceo no dia vinte sinco de Janeiro de mil oitto centos e quinze, e no dia d[ez?] de Fevereiro do ditto anno foi baptizada nesta Igreja Collegiada de São Sebastião de Lagos por mim o Ajudador Fr. Antonio de Santa Roza de Cintra, e lhe puz os Santos Oleos, sendo Padrinho Antonio Feliz de Lacerda Lirio(?). Fiz este termo dia ut supra.",
+    "O Ajudador Fr. Antonio de Santa Roza de Cintra"
+   ],
+   "duvidas": "O dia do batismo lê-se «dez» com dúvida (pode ser «dois»). «Diaxere» lê-se Odiáxere. O último apelido do padrinho («Lirio»?) lê-se com dúvida."
+  },
+  {
    "id": "p-1817-antonio",
    "lado": "paterno",
    "ano": 1817,
@@ -5085,7 +5123,7 @@ window.DADOS = {
     "Batismo e data de nascimento de Teresa Joaquina (3) e os pais dela. Os livros de Bensafrim de 1906 a 1911 e o Registo Civil de Lagos não aparecem no DigitArq.",
     "Batismos de Manuel Joaquim (8) e Victorina Maria (9); casamentos dos pais deles (16 a 19).",
     "Pais de Jacinto d'Almeida (20) e Joaquina Theresa (21); batismo de Miguel (10).",
-    "Batismo de Ignácia (23); casamento e batismos de Domingos dos Reis (46) e Thereza de Jesus (47); os avós de Ignácia (92 a 95).",
+    "Casamento de Domingos dos Reis (46) e Thereza de Jesus (47), antes de 1815: dele o primeiro, dela o segundo. Primeiro marido de Thereza; batismos dos dois; os avós de Ignácia (92 a 95).",
     "Primeiro casamento de Joaquim José Barbudo, com Maria da Glória.",
     "Pais de António de Barbudo e Maria Caxeda/Paxeca (176, 177) e de António de Carvalho e Maria Fernandes (178, 179): antes de 1738 Bensafrim não tem livros em linha.",
     "Bisavós de Thereza Maria Pacheca (pais de 360 a 367), no livro C2 do Marmelete.",
@@ -5172,13 +5210,19 @@ window.DADOS = {
      "Filhos de Manuel e Ignácia",
      "Bensafrim, batismos março de 1832 a julho de 1847",
      "Carolina 1841, Maria 1844, Thereza 1847. Faltam páginas de setembro de 1835 a janeiro de 1836."
+    ],
+    [
+     "Batismo de Ignácia (23)",
+     "São Sebastião de Lagos B12, margens das imagens 30–157 (setembro de 1811 a meados de 1815)",
+     "Encontrado (1815, imagem 143). Descartadas três outras Ignácias: filha de João dos Reis e Maria da Cruz (1811), uma exposta (1813), e filha de Lourenço Rodrigues e de uma «… de Jesus» (1814)."
     ]
    ],
    "armadilhas": [
     "Um casal mais velho Manoel Rodrigues e Ignácia Maria, avós em 1827 e 1842, da Carrapateira e do Lagarinho: não é o da linha direta.",
     "Domingos dos Reis, filho de Joaquim dos Reis e Apolonia Joaquina, casou em Odiáxere em 1836: homónimo mais novo.",
     "Em São Sebastião, a 1-8-1836, casa «Ignacia Maria viúva de Domingos dos Reis»; o Domingos da linha direta não aparece como defunto em 1837.",
-    "Joaquim António Barbudo (Bensafrim, 1843) é filho de António Vicente e Maria Theresa: não é irmão de Manuel."
+    "Joaquim António Barbudo (Bensafrim, 1843) é filho de António Vicente e Maria Theresa: não é irmão de Manuel.",
+    "Ignácia, filha de Lourenço Rodrigues e de uma mãe «… de Jesus», de Lagos, nasceu a 12-4-1814 em São Sebastião: não é a da linha direta. Em 1813 há também um Domingos dos Reis casado com Luiza Maria Roza (ama de uma exposta)."
    ],
    "livros": [
     [
@@ -5265,6 +5309,11 @@ window.DADOS = {
      "Luz (Lagos)",
      "Batismos 1896, PT/ADFAR/PRQ/LGS03/001/0037",
      ""
+    ],
+    [
+     "São Sebastião de Lagos",
+     "Batismos 1811–1816, PT/TT/PRQ/PLGS06/001/B12",
+     "5944edf2fb414f16aed25ab27fad34b9"
     ]
    ]
   }
