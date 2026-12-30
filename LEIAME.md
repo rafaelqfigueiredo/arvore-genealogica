@@ -15,8 +15,8 @@ a imagem como evidência, uma legenda e a transcrição em texto. Funciona sem s
 
 ## O que há em cada parte
 
-- **Árvore**: lado materno (a partir da avó materna) e lado paterno (a partir da avó paterna, viva, que
-  fica fora). Arrastar para mover, roda do rato ou dois dedos para o zoom, clicar numa pessoa para a ficha.
+- **Árvore**: uma só vista, vertical, com os dois lados: o materno (a partir da avó materna) à esquerda e o paterno (a partir da avó paterna, viva, que
+  fica fora) à direita, com as gerações a subir. Roda do rato para subir e descer, Ctrl + roda ou dois dedos para o zoom, arrastar para mover, clicar numa pessoa para a ficha.
 - **Documentos**: todos os assentos lidos, filtráveis por lado, tipo e texto da transcrição.
 - **Pesquisa**: o que falta, onde já se procurou sem resultado e os livros consultados.
 - **Sobre**: rótulos (documentado, provável, hipótese, informação, não sei), privacidade e fontes.

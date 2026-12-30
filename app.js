@@ -57,7 +57,7 @@
   function imagem(f, mini) { return 'imagens/' + (mini ? 'mini/' : '') + f; }
 
   // ---------------- Navegação por endereço (#/…) ----------------
-  var estado = { lado: 'materno', sel: null };
+  var estado = { sel: null };
   function ir(h) { if (location.hash !== h) location.hash = h; else rota(); }
   window.addEventListener('hashchange', rota);
 
@@ -68,20 +68,19 @@
     });
   }
 
-  var vistaAnterior = '#/arvore/materno';
+  var vistaAnterior = '#/arvore';
   function rota() {
     var partes = location.hash.replace(/^#\/?/, '').split('/');
     var r = partes[0] || 'arvore';
     if (r !== 'doc') fecharVisor(true);
     if (r === 'arvore') {
-      estado.lado = partes[1] === 'paterno' ? 'paterno' : 'materno';
       estado.sel = null;
       mostrarVista('arvore'); desenharArvore(true); fecharPainel();
       vistaAnterior = location.hash;
     } else if (r === 'pessoa' && pessoas[partes[1]]) {
       var p = pessoas[partes[1]];
-      var mudou = estado.lado !== p.lado || !arvoreDesenhada;
-      estado.lado = p.lado; estado.sel = p.id;
+      var mudou = !arvoreDesenhada;
+      estado.sel = p.id;
       mostrarVista('arvore');
       desenharArvore(mudou);
       abrirPainel(p);
@@ -97,12 +96,12 @@
     } else if (r === 'sobre') {
       mostrarVista('sobre'); desenharSobre(); vistaAnterior = location.hash;
     } else {
-      ir('#/arvore/materno');
+      ir('#/arvore');
     }
   }
 
   // ---------------- Árvore ----------------
-  var LARG = 212, ALT = 52, COL = 252, LINHA = 62, MARGEM = 40, TOPO = 40;
+  var LARG = 156, ALT = 62, FILA = 120, LINHA = LARG + 12, MARGEM = 40, TOPO = 40, ESPACO = 120;
   var svg = $('#arvore');
   var camada, vista = { x: 0, y: 0, k: 1 }, limites = null, posicoes = {}, arvoreDesenhada = false;
   var TITULOS = ['avó', 'bisavós', 'trisavós', 'tetravós', 'pentavós', 'hexavós', 'heptavós', 'octavós', 'eneavós', 'decavós', 'undecavós', 'duodecavós'];
@@ -121,18 +120,30 @@
     while (n > 4) { n--; el.textContent = t.slice(0, n).trim() + '…'; if (el.getComputedTextLength() <= larg) return; }
   }
 
+  // O nome ocupa até duas linhas: as palavras que cabem vão para a primeira e o resto, encurtado, para a segunda.
+  function quebrar(el1, el2, t, larg) {
+    el1.textContent = t;
+    if (el1.getComputedTextLength() <= larg) { el1.setAttribute('y', 26); return; }
+    var pal = t.split(' '), n = pal.length - 1;
+    while (n > 1) { el1.textContent = pal.slice(0, n).join(' '); if (el1.getComputedTextLength() <= larg) break; n--; }
+    if (n < 1) n = 1;
+    encaixar(el1, pal.slice(0, n).join(' '), larg);
+    encaixar(el2, pal.slice(n).join(' '), larg);
+  }
+
+  var LADOS = ['materno', 'paterno'];
+
   function desenharArvore(reajustar) {
-    var mapa = porLado[estado.lado];
     posicoes = {};
-    var maxG = 0;
+    var maxG = 0, blocos = [], base = TOPO;
     // Disposição compacta (Reingold–Tilford): cada geração tem a sua coluna, por isso um ramo curto pode
     // ficar à altura de um ramo comprido do vizinho. Junta-se o ramo do pai e o da mãe com o mínimo de
     // afastamento que, em cada coluna comum, deixa uma linha entre eles; a pessoa fica a meio dos pais.
-    function ramo(n) {
+    function ramo(n, mapa) {
       var g = geracao(n); if (g > maxG) maxG = g;
       var r = { nos: [[n, 0]], cima: {}, baixo: {} };
       r.cima[g] = 0; r.baixo[g] = 0;
-      var pai = mapa[2 * n] ? ramo(2 * n) : null, mae = mapa[2 * n + 1] ? ramo(2 * n + 1) : null;
+      var pai = mapa[2 * n] ? ramo(2 * n, mapa) : null, mae = mapa[2 * n + 1] ? ramo(2 * n + 1, mapa) : null;
       if (pai && mae) {
         var d = LINHA;
         Object.keys(pai.baixo).forEach(function (k) { if (k in mae.cima) d = Math.max(d, pai.baixo[k] - mae.cima[k] + LINHA); });
@@ -149,28 +160,46 @@
         r.baixo[k] = k in r.baixo ? Math.max(r.baixo[k], sub.baixo[k] + dy) : sub.baixo[k] + dy;
       });
     }
-    var tudo = ramo(1);
-    var topo = Math.min.apply(null, tudo.nos.map(function (x) { return x[1]; }));
-    tudo.nos.forEach(function (x) {
-      posicoes[mapa[x[0]].id] = { x: MARGEM + geracao(x[0]) * COL, y: TOPO + x[1] - topo, n: x[0] };
+    // Árvore vertical: cada geração é uma fila, com as avós em baixo e os antepassados a subir. Os dois
+    // lados partilham a mesma tela, o materno à esquerda e o paterno à direita, e cada um fica
+    // centrado sobre a sua avó.
+    var desloc = MARGEM, maxX = 0;
+    LADOS.forEach(function (lado) {
+      var mapa = porLado[lado], tudo = ramo(1, mapa);
+      var esq = Math.min.apply(null, tudo.nos.map(function (x) { return x[1]; }));
+      var dir = Math.max.apply(null, tudo.nos.map(function (x) { return x[1]; }));
+      tudo.nos.forEach(function (x) {
+        posicoes[mapa[x[0]].id] = { x: desloc + x[1] - esq, g: geracao(x[0]), n: x[0] };
+      });
+      blocos.push({ lado: lado, x: desloc - esq, ini: desloc });
+      desloc += dir - esq + LARG + ESPACO;
     });
+    Object.keys(posicoes).forEach(function (id) { posicoes[id].y = TOPO + (maxG - posicoes[id].g) * FILA; });
+    var chao = TOPO + maxG * FILA + ALT;
     svg.innerHTML = '';
     camada = criar('g', {}, svg);
     for (var g = 0; g <= maxG; g++) {
-      var t = criar('text', { x: MARGEM + g * COL, y: 18, 'class': 'col-titulo' }, camada);
+      var t = criar('text', { x: MARGEM, y: TOPO + (maxG - g) * FILA - 12, 'class': 'col-titulo' }, camada);
       t.textContent = 'Geração ' + (g + 1) + ' · ' + (TITULOS[g] || '');
     }
+    blocos.forEach(function (b) {
+      var raiz = posicoes[porLado[b.lado][1].id];
+      var t = criar('text', { x: raiz.x + LARG / 2, y: chao + 30, 'class': 'lado-titulo ' + b.lado, 'text-anchor': 'middle' }, camada);
+      t.textContent = 'Lado ' + b.lado;
+    });
     var linhaDireta = {};
-    if (estado.sel && pessoas[estado.sel] && pessoas[estado.sel].lado === estado.lado) {
-      for (var s = pessoas[estado.sel].sosa; s >= 1; s = Math.floor(s / 2)) if (mapa[s]) linhaDireta[mapa[s].id] = true;
+    if (estado.sel && pessoas[estado.sel]) {
+      var mapaSel = porLado[pessoas[estado.sel].lado];
+      for (var s = pessoas[estado.sel].sosa; s >= 1; s = Math.floor(s / 2)) if (mapaSel[s]) linhaDireta[mapaSel[s].id] = true;
     }
     var ramos = criar('g', {}, camada);
     Object.keys(posicoes).forEach(function (id) {
       var p = pessoas[id], a = posicoes[id];
       if (p.sosa === 1) return;
+      var mapa = porLado[p.lado];
       var filho = posicoes[mapa[Math.floor(p.sosa / 2)].id];
-      var x1 = filho.x + LARG, y1 = filho.y + ALT / 2, x2 = a.x, y2 = a.y + ALT / 2, xm = x1 + (x2 - x1) / 2;
-      criar('path', { d: 'M' + x1 + ',' + y1 + 'H' + xm + 'V' + y2 + 'H' + x2, 'class': 'ramo' + (linhaDireta[id] && linhaDireta[mapa[Math.floor(p.sosa / 2)].id] ? ' linha' : '') }, ramos);
+      var x1 = filho.x + LARG / 2, y1 = filho.y, x2 = a.x + LARG / 2, y2 = a.y + ALT, ym = y2 + (y1 - y2) / 2;
+      criar('path', { d: 'M' + x1 + ',' + y1 + 'V' + ym + 'H' + x2 + 'V' + y2, 'class': 'ramo' + (linhaDireta[id] && linhaDireta[mapa[Math.floor(p.sosa / 2)].id] ? ' linha' : '') }, ramos);
     });
     var largura = 0, altura = 0;
     Object.keys(posicoes).forEach(function (id) {
@@ -182,46 +211,34 @@
         'aria-label': p.nome + (p.anos ? ', ' + p.anos : '') + ', ' + p.estado + ', ' + nd + ' documentos', 'data-id': id }, camada);
       criar('rect', { 'class': 'caixa', width: LARG, height: ALT, rx: 7 }, g);
       criar('rect', { x: 0, y: 0, width: 6, height: ALT, rx: 3, fill: COR[CLASSE[p.estado]] || '#999' }, g);
-      var nome = criar('text', { x: 14, y: 21, 'class': 'nome' }, g);
-      encaixar(nome, p.nome, LARG - 46);
-      var info = criar('text', { x: 14, y: 39, 'class': 'info' }, g);
+      var nome = criar('text', { x: 14, y: 20, 'class': 'nome' }, g);
+      var nome2 = criar('text', { x: 14, y: 34, 'class': 'nome' }, g);
+      quebrar(nome, nome2, p.nome, LARG - 40);
+      var info = criar('text', { x: 14, y: 51, 'class': 'info' }, g);
       encaixar(info, [p.anos, p.lugar && p.lugar.split(/[;(]/)[0].trim()].filter(Boolean).join(' · '), LARG - (nd ? 54 : 22));
       var so = criar('text', { x: LARG - 8, y: 15, 'class': 'sosa', 'text-anchor': 'end' }, g);
       so.textContent = p.sosa;
       if (nd) {
-        var dd = criar('text', { x: LARG - 8, y: 41, 'class': 'ndocs', 'text-anchor': 'end' }, g);
+        var dd = criar('text', { x: LARG - 8, y: 51, 'class': 'ndocs', 'text-anchor': 'end' }, g);
         dd.textContent = '▤ ' + nd;
       }
       var tt = criar('title', {}, g); tt.textContent = p.nome + (p.anos ? ' (' + p.anos + ')' : '') + ' — ' + p.estado;
     });
-    limites = { w: largura + MARGEM, h: altura + MARGEM };
+    limites = { w: largura + MARGEM, h: chao + 56 };
     arvoreDesenhada = true;
-    $$('.segmento [data-lado]').forEach(function (a) { a.setAttribute('aria-current', a.getAttribute('data-lado') === estado.lado ? 'true' : 'false'); });
-    var raiz = porLado[estado.lado][1];
-    $('#raiz-nota').innerHTML = estado.lado === 'materno'
-      ? 'A árvore começa na avó materna, <strong>' + esc(raiz.nome) + '</strong>, e sobe para os pais, avós e bisavós dela. Clique numa pessoa para ver a ficha e os documentos.'
-      : 'A árvore começa na avó paterna, que está viva e por isso fica fora deste documento, e sobe para os pais, avós e bisavós dela. Clique numa pessoa para ver a ficha e os documentos.';
+    $('#raiz-nota').innerHTML = 'Os dois lados da família numa só árvore, de baixo para cima: à esquerda o lado materno, a partir da avó materna, <strong>' + esc(porLado.materno[1].nome) + '</strong>; à direita o lado paterno, a partir da avó paterna, que está viva e por isso fica fora deste documento. Cada lado sobe para os pais, avós e bisavós. Use a roda do rato para subir e descer; clique numa pessoa para ver a ficha e os documentos.';
     if (reajustar) inicial(); else aplicar();
   }
 
-  // Ao abrir, a árvore inteira ficaria ilegível: mostram-se as quatro primeiras gerações se couberem legíveis, senão o início da árvore, e «Ver tudo» mostra o resto.
+  // Ao abrir mostra-se o fundo da árvore, com as duas avós, num tamanho legível; a roda do rato sobe pelas gerações e «Ver tudo» mostra a árvore inteira.
   function inicial() {
     var r = svg.getBoundingClientRect();
     if (!r.width || !limites) return;
-    var k = Math.min(r.width / limites.w, r.height / limites.h, 1.1);
-    if (k >= 0.6) { ajustar(); return; }
-    var y0 = Infinity, y1 = -Infinity, x1 = 0;
-    Object.keys(posicoes).forEach(function (id) {
-      var a = posicoes[id];
-      if (geracao(a.n) > 3) return;
-      y0 = Math.min(y0, a.y); y1 = Math.max(y1, a.y + ALT); x1 = Math.max(x1, a.x + LARG);
-    });
-    y0 = Math.min(y0, 0);
-    k = Math.min((r.width - 24) / x1, (r.height - 24) / (y1 - y0), 1);
-    vista.k = Math.max(k, 0.65);
-    vista.x = 12;
-    if (k >= 0.65) vista.y = 12 - y0 * vista.k;
-    else vista.y = r.height / 2 - (posicoes[porLado[estado.lado][1].id].y + ALT / 2) * vista.k;
+    var m = posicoes[porLado.materno[1].id], p = posicoes[porLado.paterno[1].id];
+    var k = Math.min(1, Math.max(0.3, (r.width - 2 * MARGEM) / (p.x + LARG - m.x)));
+    vista.k = k;
+    vista.x = r.width / 2 - ((m.x + p.x + LARG) / 2) * k;
+    vista.y = r.height - limites.h * k;
     aplicar();
   }
 
@@ -230,14 +247,14 @@
     var r = svg.getBoundingClientRect();
     if (!r.width || !limites) return;
     var k = Math.min(r.width / limites.w, r.height / limites.h, 1.1);
-    k = Math.max(k, 0.2);
+    k = Math.max(k, 0.08);
     vista.k = k; vista.x = (r.width - limites.w * k) / 2; vista.y = Math.max(0, (r.height - limites.h * k) / 2);
     aplicar();
   }
   function zoomEm(f, cx, cy) {
     var r = svg.getBoundingClientRect();
     if (cx == null) { cx = r.width / 2; cy = r.height / 2; }
-    var k = Math.min(3, Math.max(0.15, vista.k * f));
+    var k = Math.min(3, Math.max(0.08, vista.k * f));
     vista.x = cx - (cx - vista.x) * (k / vista.k); vista.y = cy - (cy - vista.y) * (k / vista.k); vista.k = k;
     aplicar();
   }
@@ -289,7 +306,12 @@
   svg.addEventListener('wheel', function (e) {
     e.preventDefault();
     var r = svg.getBoundingClientRect();
-    zoomEm(Math.exp(-e.deltaY * 0.0015), e.clientX - r.left, e.clientY - r.top);
+    if (e.ctrlKey || e.metaKey) { zoomEm(Math.exp(-e.deltaY * 0.01), e.clientX - r.left, e.clientY - r.top); return; }
+    // Não deixa a árvore sair toda do ecrã: o topo e o fundo ficam sempre ao alcance.
+    var alto = limites.h * vista.k;
+    vista.y = Math.min(80, Math.max(r.height - alto - 80, vista.y - e.deltaY));
+    vista.x -= e.deltaX;
+    aplicar();
   }, { passive: false });
   svg.addEventListener('click', function (e) {
     if (moveu) return;
@@ -369,7 +391,7 @@
   }
   $('#painel').addEventListener('click', function (e) {
     var b = e.target.closest('button'); if (!b) return;
-    if (b.classList.contains('fechar')) { ir('#/arvore/' + estado.lado); return; }
+    if (b.classList.contains('fechar')) { ir('#/arvore'); return; }
     if (b.hasAttribute('data-pessoa')) ir('#/pessoa/' + b.getAttribute('data-pessoa'));
     if (b.hasAttribute('data-doc')) ir('#/doc/' + b.getAttribute('data-doc'));
   });
