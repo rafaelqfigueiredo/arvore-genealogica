@@ -2089,12 +2089,12 @@ window.DADOS = {
    ],
    "nome": "Maria Fernanda Mendes Queiroz Monteiro",
    "relacao": "irmã de Bebiana Adosinda",
-   "texto": "Nasceu a 25 de junho de 1944 e era do Porto. Casou com Perfeito de Jesus Monteiro. Já faleceu; a data não se sabe. Fonte: informação da família, sem assento lido.",
+   "texto": "Nasceu a 25 de junho de 1944 e era do Porto. Casou com Perfeito de Jesus Monteiro. Morreu a 14 de setembro de 2025. Fonte: informação da família, sem assento lido.",
    "estado": "informação",
    "membros": [
     {
      "nome": "Maria Fernanda Mendes Queiroz Monteiro",
-     "anos": "1944",
+     "anos": "1944 – 2025",
      "relacao": "irmã de Bebiana Adosinda",
      "docs": [],
      "mesmosPais": true
@@ -7465,6 +7465,11 @@ window.DADOS = {
      "Óbito de Ventura Ferreira e dos filhos dele",
      "Óbitos de Apelação de 1905 a 1909 (todos os assentos, livros duplicados)",
      "Ventura não está. Encontrados o óbito do filho Diogo, a 24-3-1906, e o de Justino, filho de Leopoldina, a 5-6-1909. A 1-12-1908 morreu Amélia de Jesus, de 47 anos, casada com Manuel de Castro Matacães(?), filha de José dos Santos e de Cypriana Gertrudes: talvez irmã de Francisco dos Santos, marido de Leopoldina; não a acrescentei porque não é parente de sangue."
+    ],
+    [
+     "Data da morte de Maria Fernanda Mendes Queiroz Monteiro",
+     "Informação da família (dezembro de 2026), sem assento lido",
+     "Morreu a 14-9-2025."
     ]
    ],
    "livros": [
