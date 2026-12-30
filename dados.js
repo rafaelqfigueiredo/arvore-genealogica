@@ -2228,7 +2228,8 @@ window.DADOS = {
    "lugar": "Marmelete (Rua Nova)",
    "texto": [
     "[documentado] Primeiro casamento a 24 de janeiro de 1752 com Maria Vicente, filha de Domingos Vicente e Catherina Pacheca. Segundo casamento a 3 de fevereiro de 1756, viúvo, com Vicência de Jesus. Filho de Lourenço Rodrigues Andrez e Izabel de Souza.",
-    "[provável, forte] Que é o avô materno de Thereza Maria Pacheca. O batismo de Maria Vicência (1757) mostra que a mãe é a segunda mulher; Catherina Pacheca fica fora da linha direta."
+    "[provável, forte] Que é o avô materno de Thereza Maria Pacheca. O batismo de Maria Vicência (1757) mostra que a mãe é a segunda mulher; Catherina Pacheca fica fora da linha direta.",
+    "[provável] Nasceu depois de 30 de junho de 1728, quando os pais casaram no Marmelete."
    ]
   },
   {
@@ -2465,9 +2466,10 @@ window.DADOS = {
    "anos": "",
    "estado": "documentado",
    "aka": "",
-   "lugar": "",
+   "lugar": "Rua Nova, Marmelete",
    "texto": [
-    "[documentado] Pai de José Rodrigues Andrez (batismo de 1757)."
+    "[documentado] Pai de José Rodrigues Andrez (batismo de 1757).",
+    "[provável] Casou no Marmelete a 30 de junho de 1728 com Izabel de Souza. Era viúvo de Domingas(?) Francisca(?) e morava na Rua Nova."
    ]
   },
   {
@@ -2478,9 +2480,10 @@ window.DADOS = {
    "anos": "",
    "estado": "documentado",
    "aka": "",
-   "lugar": "",
+   "lugar": "Grelhos; Rua Nova, Marmelete",
    "texto": [
-    "[documentado] Mãe de José Rodrigues Andrez (batismo de 1757)."
+    "[documentado] Mãe de José Rodrigues Andrez (batismo de 1757).",
+    "[provável] Casou no Marmelete a 30 de junho de 1728 com Lourenço Rodrigues Andrez, viúvo, da Rua Nova. Era solteira, filha de Francisco(?) de Souza e de Maria Jorge(?), já defuntos, dos Grelhos."
    ]
   },
   {
@@ -2674,6 +2677,32 @@ window.DADOS = {
    "lugar": "Bottoreira, Marmelete",
    "texto": [
     "[provável] Mãe de Margarida Vicente (143), da Bottoreira, no Marmelete (casamento da filha, 18 de abril de 1735). Tem o nome da neta, Maria Rodrigues (71)."
+   ]
+  },
+  {
+   "id": "p730",
+   "lado": "paterno",
+   "sosa": 730,
+   "nome": "Francisco(?) de Souza",
+   "anos": "",
+   "estado": "provável",
+   "aka": "",
+   "lugar": "Grelhos, Marmelete",
+   "texto": [
+    "[provável] Pai de Izabel de Souza (365). Sabe-se pelo casamento da filha com Lourenço Rodrigues Andrez, a 30 de junho de 1728, no Marmelete; já tinha morrido e a família morava nos Grelhos. O nome próprio está abreviado «Fr.co». A filha usa o apelido dele."
+   ]
+  },
+  {
+   "id": "p731",
+   "lado": "paterno",
+   "sosa": 731,
+   "nome": "Maria Jorge(?)",
+   "anos": "",
+   "estado": "provável",
+   "aka": "",
+   "lugar": "Grelhos, Marmelete",
+   "texto": [
+    "[provável] Mãe de Izabel de Souza (365). Já tinha morrido quando a filha casou no Marmelete, a 30 de junho de 1728. O apelido lê-se com dúvida."
    ]
   },
   {
@@ -4716,12 +4745,45 @@ window.DADOS = {
    "nota": "António Pires da Costa, filho de Pedro(?) Gonçalves(?) e de Margarida Luis, já defuntos, casou com Izabel de Freitas, filha de Domingos Alvares e de Maria de Freitas, todos dos «Gr[...]os», talvez os Grelhos, onde moravam os pais de Catherina Fella em 1711. São os nomes dos avós maternos de Joaquim Duarte (32) no casamento dele em 1801: António Pires e Isabel de Freitas, do Marmelete. A noiva é filha do mesmo casal que Catherina Fella (141): as duas eram irmãs, e por isso Domingos Alvares e Maria de Freitas aparecem duas vezes na árvore (262 e 263, 282 e 283). Os noivos tiveram dispensa de parentesco no 4.º grau.",
    "transcricao": [
     "[margem:] Ant.º Pires e Izabel de Freitas",
-    "Aos quatro dias do mes de Junho(?) de mil e settecentos e vinte e cinco annos, em prezença de mim o Padre João de Thiago Duarte, Cura nesta Igreja de Nossa Senhora da Encarnação do lugar do Marmelete, e das testemunhas abaixo nomeadas e assignadas, se celebraram por palavras de prezente na forma do Sagrado Concilio Tridentino e Constituições do Bispado Antonio Pires da Costa, filho de Pedro(?) Gonçalves(?) e de Margarida Luis, já defuntos, moradores no lugar dos Gr[...]os(?), e Izabel de Freitas, filha de Domingos Alvres e de Maria de Freitas, todos(?) do mesmo lugar. Foram testemunhas Alexandre(?) [...] Agoas(?), ajudador desta Igreja(?), e Manoel Roiz, dos [...](?), de que fiz este termo que assignei com as dittas testemunhas, dia, mes, era ut supra.",
+    "Aos quatro dias do mes de Junho(?) de mil e settecentos e vinte e cinco annos, em prezença de mim o Padre João de Thiago Duarte, Cura nesta Igreja de Nossa Senhora da Encarnação do lugar do Marmelete, e das testemunhas abaixo nomeadas e assignadas, se celebraram por palavras de prezente na forma do Sagrado Concilio Tridentino e Constituições do Bispado Antonio Pires da Costa, filho de Pedro(?) Gonçalves(?) e de Margarida Luis, já defuntos, moradores no lugar dos Gr[...]os(?), e Izabel de Freitas, filha de Domingos Alvres e de Maria de Freitas, todos(?) do mesmo lugar. Foram testemunhas Alexandre Lourenço(?) Agoas(?), ajudador desta Igreja(?), e Manoel Roiz, dos [...](?), de que fiz este termo que assignei com as dittas testemunhas, dia, mes, era ut supra.",
     "O Cura João de Thiago Duarte",
     "[assinaturas e sinais das testemunhas]",
     "[à direita:] Foram dispensados no 4.º grao de consanguinidade(?). Duarte"
    ],
-   "duvidas": "Leio com dúvida o mês (junho ou julho), o nome do pai do noivo («P.º Glz», talvez Pedro Gonçalves ou Pedro Gil), o sítio («dos Gr[...]os», talvez Grelhos ou Gravatos) e os nomes das testemunhas. Não sei por que grau de parentesco os noivos precisaram de dispensa."
+   "duvidas": "Leio com dúvida o mês (junho ou julho), o nome do pai do noivo («P.º Glz», talvez Pedro Gonçalves ou Pedro Gil), o sítio («dos Gr[...]os», talvez Grelhos ou Gravatos) e os nomes das testemunhas. Não sei por que grau de parentesco os noivos precisaram de dispensa. Em 1726 o coadjutor do Marmelete assina Alexandre Lourenço(?) Agoas(?): deve ser a primeira testemunha."
+  },
+  {
+   "id": "p-1728-casamento-lourenco-rodrigues-andrez-izabel-de-souza",
+   "lado": "paterno",
+   "ano": 1728,
+   "tipo": "Casamento",
+   "titulo": "Casamento de Lourenço Rodrigues Andrez e Izabel de Souza, pais de José Rodrigues Andrez",
+   "data": "30 de junho de 1728",
+   "local": "Marmelete, Monchique",
+   "cota": "PT/TT/PRQ/PMCQ02/002/C2, imagem 42, fundo da página da direita",
+   "link": "https://digitarq.arquivos.pt/details?id=06a440034d1d4281963725c4891ec0e6",
+   "imagens": [
+    {
+     "f": "1728-casamento-lourenco-rodrigues-andrez-izabel-de-souza-marmelete-c2-img42.jpg",
+     "legenda": "Imagem 42, página da direita, com a margem «L.º Roiz Andrez e Izabel de Souza»."
+    }
+   ],
+   "pessoas": [
+    "p364",
+    "p365",
+    "p730",
+    "p731"
+   ],
+   "parentes": [],
+   "estado": "provável",
+   "nota": "Lourenço Rodrigues Andrez, viúvo, morador na Rua Nova, casou com Izabel de Souza, solteira, filha de Francisco(?) de Souza e de Maria Jorge(?), já defuntos, moradores nos Grelhos, limite da freguesia. São os nomes dos pais de José Rodrigues Andrez (182), também da Rua Nova, no batismo da filha Maria Vicência em 1757. Por isso este deve ser o casamento de 364 e 365; José nasceu depois dele. O casamento precisou de licença do provisor do bispado, que o assento não explica.",
+   "transcricao": [
+    "[margem:] L.º Roiz Andrez e Izabel de Souza",
+    "Aos trinta dias do mes de Junho de mil settecentos e vinte oito annos, em prezença de mim o Padre João de Thiago Duarte, Cura desta Igreja de Nossa Senhora da Encarnação do lugar do Marmelete, e das testemunhas abaixo nomeadas e assinadas, por licença que tiveram do Muito Reverendo Senhor Doutor Jorge(?) [...] Dias(?) Costa(?), Vigario Geral e Provisor deste Bispado, de celebrarem por palavras de prezente na forma do Sagrado Concilio Tridentino e Constituições deste Bispado, Lourenço Roiz Andrez, viuvo de Domingas(?) Francisca(?), morador na Rua Nova, e Izabel de Souza, solteira, filha de Francisco(?) de Souza e de Maria Jorge(?), já defuntos, moradores nos Grelhos, limite desta freguesia. Foram testemunhas Antonio Roiz da Costa e Paulo Duarte, ambos desta freguesia, de que fiz este termo que todos assignamos, dia, mes, era ut supra.",
+    "O Cura João de Thiago Duarte",
+    "Paulo Duarte(?) · [sinal de] Antonio Roiz da Costa"
+   ],
+   "duvidas": "Leio com dúvida o nome da primeira mulher do noivo (abreviado «D.as Fr.ca»), o nome próprio do pai da noiva (abreviado «Fr.co») e o apelido da mãe dela, e o nome do provisor. Não sei por que foi precisa a licença do provisor."
   },
   {
    "id": "p-1735-casamento-rodrigues-pacheca",
@@ -10859,8 +10921,8 @@ window.DADOS = {
     "Batismos de Domingos dos Reis (46) e Thereza de Jesus (47), por volta de 1770–1785, em Odiáxere e Lagos. Primeiro casamento de Thereza, com Ignacio Rodrigues. Pais de 184 a 187, de Odiáxere.",
     "Primeiro casamento de Joaquim José Barbudo, com Maria da Glória.",
     "Pais de António de Barbudo e Maria Caxeda/Paxeca (176, 177) e de António de Carvalho e Maria Fernandes (178, 179): antes de 1738 Bensafrim não tem livros em linha.",
-    "Bisavós de Thereza Maria Pacheca (pais de 360 a 367), no livro C2 do Marmelete.",
-    "De onde vem o apelido Pacheca de Thereza. Pistas: Manuel Pacheco (34), do Marmelete; Maria Pacheca (177, leitura com dúvida); Manoel Pacheco, do Madronhal, padrinho em 1819; José Rodrigues Pacheco, talvez irmão de Thereza. Manuel Pacheco (34) é filho de Bartholomeu Dias e de Maria Pacheca (69), do Marmelete (casamento de 1831). Em 1760 Simão Pacheco, irmão de Maria Pacheca e filho de Manoel Dias e Maria Rodrigues, da Rua Nova, já usava o apelido; em 1719 a mãe de Maria Rodrigues (139) chamava-se Maria Pacheca (279), da Rua Nova: o apelido vem dela (casamento de 138 e 139, publicado). Em 1769 os padrinhos de Manoel Pacheco foram Gregorio Rodrigues e a mulher, Maria Pacheca, do Val de Carros, freguesia de Bensafrim: outra Maria Pacheca, talvez parente. Em 1735, no Marmelete: Francisca Pacheca(?), da Rua Nova, filha de uma Maria Pacheca(?) já falecida, casou com Manoel Rodrigues, viúvo, e Manoel Dias, da Rua Nova, foi testemunha; e Joseph Duarte Pacheco casou com Izabel Maria, filha de António Luis e de Maria Pacheca, dos Cazais, em Monchique.",
+    "Bisavós de Thereza Maria Pacheca: pais de 360 a 363 e de 364, no livro C2 do Marmelete (os de 365 a 367 estão nos casamentos de 1718 e 1728).",
+    "De onde vem o apelido Pacheca de Thereza. Pistas: Manuel Pacheco (34), do Marmelete; Maria Pacheca (177, leitura com dúvida); Manoel Pacheco, do Madronhal, padrinho em 1819; José Rodrigues Pacheco, talvez irmão de Thereza. Manuel Pacheco (34) é filho de Bartholomeu Dias e de Maria Pacheca (69), do Marmelete (casamento de 1831). Em 1760 Simão Pacheco, irmão de Maria Pacheca e filho de Manoel Dias e Maria Rodrigues, da Rua Nova, já usava o apelido; em 1719 a mãe de Maria Rodrigues (139) chamava-se Maria Pacheca (279), da Rua Nova: o apelido vem dela (casamento de 138 e 139, publicado). Em 1769 os padrinhos de Manoel Pacheco foram Gregorio Rodrigues e a mulher, Maria Pacheca, do Val de Carros, freguesia de Bensafrim: outra Maria Pacheca, talvez parente. Em 1735, no Marmelete: Francisca Pacheca(?), da Rua Nova, filha de uma Maria Pacheca(?) já falecida, casou com Manoel Rodrigues, viúvo, e Manoel Dias, da Rua Nova, foi testemunha; e Joseph Duarte Pacheco casou com Izabel Maria, filha de António Luis e de Maria Pacheca, dos Cazais, em Monchique. Em novembro de 1726, no Marmelete, José Duarte, filho de Manoel Pacheco, já defunto, e de Margarida Duarte, da Quinta de Santo António(?), em Monchique, casou com Maria Christina(?), viúva de António Simões.",
     "Óbitos: só o de Joaquim Duarte (32), de 1804, foi lido neste lado."
    ],
    "procuras": [
@@ -11052,7 +11114,7 @@ window.DADOS = {
     [
      "Casamentos de 128 a 141 e de 360 a 367, anteriores a 1733",
      "Marmelete C2 (1710 a 1733), margens a partir da imagem 3",
-     "Em curso (imagens 3 a 34 lidas). Na imagem 32 está o casamento de António Pires da Costa e Izabel de Freitas (130, 131), em junho(?) de 1725, com os pais de ambos (260 a 263); a noiva é irmã de Catherina Fella (141) (documento publicado). Na imagem 24 está o casamento de João Rodrigues Duarte e Maria da Encarnação Faria (128, 129), a 6-10-1721, com os pais de ambos (256 a 259) (documento publicado). Na imagem 21 está o casamento de Maria de Freitas, irmã de Catherina Fella (141), em outubro de 1719 (documento publicado). Na imagem 20 está o casamento de Manoel Dias e Maria Rodrigues (138, 139), a 18-9-1719, com os pais de ambos (276 a 279); a mãe da noiva chama-se Maria Pacheca (documento publicado). Na imagem 4 está o casamento de Domingos Fernandes e Catherina Fella (140, 141), a 27-7-1711, com os pais de ambos (280 a 283); na imagem 17, o de Domingos Pires e Francisca de Jesus (366, 367), a 5-9-1718, com os pais de ambos (732 a 735); na imagem 19, a 25-7-1719, o de um João Rodrigues, de São Teotónio, com Joanna Maria, viúva de Manoel Luiz (hipótese para 136 e 137) (documentos publicados). Menções sem documento próprio: a 30-7-1714 Lourenço Rodrigues Andrez (364?) foi testemunha e assinou no casamento de João Andrez, da Rua Nova; a 17-10-1718 uma Margarida Fella, filha de Domingos e de Catherina Fella, já defuntos, casou com Manoel Vicente; não pode ser filha de 140 e 141, que casaram em 1711. Na imagem 27, em fevereiro de 1722, outra Maria de Freitas, filha de Manoel Martins(?), casou com Vicente Gonçalves; não é a irmã de 141."
+     "Em curso (imagens 3 a 43 lidas). Na imagem 42 está o casamento de Lourenço Rodrigues Andrez e Izabel de Souza (364, 365), a 30-6-1728, com os pais dela (730, 731) (documento publicado). Na imagem 32 está o casamento de António Pires da Costa e Izabel de Freitas (130, 131), em junho(?) de 1725, com os pais de ambos (260 a 263); a noiva é irmã de Catherina Fella (141) (documento publicado). Na imagem 24 está o casamento de João Rodrigues Duarte e Maria da Encarnação Faria (128, 129), a 6-10-1721, com os pais de ambos (256 a 259) (documento publicado). Na imagem 21 está o casamento de Maria de Freitas, irmã de Catherina Fella (141), em outubro de 1719 (documento publicado). Na imagem 20 está o casamento de Manoel Dias e Maria Rodrigues (138, 139), a 18-9-1719, com os pais de ambos (276 a 279); a mãe da noiva chama-se Maria Pacheca (documento publicado). Na imagem 4 está o casamento de Domingos Fernandes e Catherina Fella (140, 141), a 27-7-1711, com os pais de ambos (280 a 283); na imagem 17, o de Domingos Pires e Francisca de Jesus (366, 367), a 5-9-1718, com os pais de ambos (732 a 735); na imagem 19, a 25-7-1719, o de um João Rodrigues, de São Teotónio, com Joanna Maria, viúva de Manoel Luiz (hipótese para 136 e 137) (documentos publicados). Menções sem documento próprio: a 30-7-1714 Lourenço Rodrigues Andrez (364?) foi testemunha e assinou no casamento de João Andrez, da Rua Nova; a 17-10-1718 uma Margarida Fella, filha de Domingos e de Catherina Fella, já defuntos, casou com Manoel Vicente; não pode ser filha de 140 e 141, que casaram em 1711. Na imagem 27, em fevereiro de 1722, outra Maria de Freitas, filha de Manoel Martins(?), casou com Vicente Gonçalves; não é a irmã de 141."
     ]
    ],
    "armadilhas": [
