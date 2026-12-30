@@ -2486,7 +2486,7 @@ window.DADOS = {
    ],
    "nome": "Leopoldina do Rosário e Francisco dos Santos",
    "relacao": "provável irmã de Victorina, e o marido",
-   "texto": "Leopoldina do Rosário, doméstica, natural e moradora em Apelação, era casada com Francisco dos Santos, trabalhador (1902) e fabricante (1903), também natural de Apelação, filho de José dos Santos e de Cypriana Gertrudes. O batismo da filha Albertina (1903) dá como avós maternos Manoel Ferreira e Luiza do Rosário, os nomes dos pais de Victorina; por isso Leopoldina é provavelmente irmã de Victorina e de Ventura. Fica provável até eu ler o batismo ou o casamento dela. A 9-8-1902 morreu-lhes, na Rua da Fonte, um filho recém-nascido, batizado em casa pela parteira; Albertina nasceu a 23-4-1903 e foi batizada a 21-6-1903. Jayme nasceu a 13-10-1904 e foi batizado a 1-1-1905; a nota à margem diz que casou.",
+   "texto": "Leopoldina do Rosário, doméstica, natural e moradora em Apelação, era casada com Francisco dos Santos, trabalhador (1902) e fabricante (1903), também natural de Apelação, filho de José dos Santos e de Cypriana Gertrudes. O batismo da filha Albertina (1903) dá como avós maternos Manoel Ferreira e Luiza do Rosário, os nomes dos pais de Victorina; por isso Leopoldina é provavelmente irmã de Victorina e de Ventura. Fica provável até eu ler o batismo ou o casamento dela. A 9-8-1902 morreu-lhes, na Rua da Fonte, um filho recém-nascido, batizado em casa pela parteira; Albertina nasceu a 23-4-1903 e foi batizada a 21-6-1903. Jayme nasceu a 13-10-1904 e foi batizado a 1-1-1905; a nota à margem diz que casou. Leonor nasceu a 24-2-1906 e foi batizada a 6-1-1907; casou com Silvestre Ferreira Gomes, que morreu antes dela, na freguesia dos Anjos, em Lisboa.",
    "estado": "provável",
    "membros": [
     {
@@ -2496,7 +2496,8 @@ window.DADOS = {
      "docs": [
       "m-1902-filho-leopoldina",
       "m-1903-albertina",
-      "m-1905-jayme"
+      "m-1905-jayme",
+      "m-1907-leonor"
      ]
     },
     {
@@ -2506,7 +2507,8 @@ window.DADOS = {
      "docs": [
       "m-1902-filho-leopoldina",
       "m-1903-albertina",
-      "m-1905-jayme"
+      "m-1905-jayme",
+      "m-1907-leonor"
      ]
     },
     {
@@ -2531,6 +2533,14 @@ window.DADOS = {
      "relacao": "provável primo direito de Bebiana do Rosário",
      "docs": [
       "m-1905-jayme"
+     ]
+    },
+    {
+     "nome": "Leonor",
+     "anos": "1906",
+     "relacao": "provável prima direita de Bebiana do Rosário",
+     "docs": [
+      "m-1907-leonor"
      ]
     }
    ]
@@ -6721,6 +6731,46 @@ window.DADOS = {
    "duvidas": "O livro de 1905 está em linha com pouca resolução. O texto lê-se, mas a nota à margem, muito pequena, só em parte."
   },
   {
+   "id": "m-1907-leonor",
+   "lado": "materno",
+   "ano": 1907,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Leonor, filha de Francisco dos Santos e Leopoldina do Rosário",
+   "data": "6 de janeiro de 1907 (nasceu a 24 de fevereiro de 1906, às onze da manhã)",
+   "local": "Apelação, Loures",
+   "cota": "PT/TT/PRQ/PLRS01/005/dB41, 1907, n.º 1, fl. 1, imagem m0001",
+   "link": "https://digitarq.arquivos.pt/fileViewer/c1b277ee7d764b9e8abffe7309d6eac9?isRepresentation=false&selectedFile=26460413&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "leonor1907-batismo.jpg",
+     "legenda": "Recorte do assento n.º 1, com as duas notas à margem (folha 1, imagem m0001)"
+    },
+    {
+     "f": "plrs01-005-db41-m0001.jpg",
+     "legenda": "Folha 1 do livro de batismos de 1907 (imagem m0001)"
+    }
+   ],
+   "pessoas": [
+    "m30",
+    "m31"
+   ],
+   "parentes": [
+    "r-leopoldina"
+   ],
+   "estado": "provável",
+   "nota": "Os mesmos pais e os mesmos quatro avós de Albertina (1903) e Jayme (1905): Leonor é irmã deles. As notas à margem dizem que casou com Silvestre Ferreira Gomes e que o casamento acabou com a morte dele, na freguesia dos Anjos, em Lisboa. Fica provável pela mesma razão dos irmãos.",
+   "transcricao": [
+    "À margem: «N.º 1 — Leonor».",
+    "Nota 1 à margem: «N.º 1 — Casou em 26 do ano findo na …ª Conservatória de Lisboa(?) com Silvestre Ferreira Gomes. Reg. 118, Cert. 1421(?), maço 3. Lisboa, 2 de abril de 1956(?). [rubrica]».",
+    "Nota 2 à margem: «N.º 2 — O casamento referido no averbamento n.º 1 foi dissolvido por óbito do cônjuge Silvestre Ferreira Gomes, falecido na freguesia dos Anjos, Lisboa, no dia 13(?). Boletim n.º 3044, maço 39(?). Em 18 de dezembro de 1963(?). [rubrica]».",
+    "Aos seis dias do mez de janeiro de mil novecentos e sete, n'esta parochial egreja de Nossa Senhora da Encarnação da freguezia da Appellação, do concelho de Loures, Patriarchado de Lisboa, baptizei solemnemente um individuo do sexo feminino a quem dei o nome de Leonor, e que nasceu n'esta freguezia ás onze horas da manhã do dia vinte e quatro do mez de fevereiro do anno de mil novecentos e seis, filha legitima de Francisco dos Santos, operario, e de Leopoldina do Rozario, de profissão domestica, ambos naturaes, recebidos e moradores e parochianos n'esta freguezia; neta paterna de José dos Santos e de Cypriana Gertrudes, e materna de Manoel Ferreira e de Luiza do Rozario. Foi padrinho Guilherme Constantino, solteiro, morador na freguezia de Nossa Senhora da Purificação de Sacavem, d'este concelho e d'este Patriarchado, e madrinha Izaura Maria de Sequeira, de profissão domestica, moradora n'esta freguezia da Appellação, ambos solteiros, os quaes todos sei serem os proprios. E para constar lavrei em duplicado este assento, que, depois de ser lido e conferido perante os padrinhos, commigo o assignaram. Era ut supra. Vae collada e inutilisada uma estampilha do imposto do sello de cem reis.",
+    "Guilherme Constantino",
+    "Izaura Maria Sequeira",
+    "O Parocho, Diogo da Piedade Costa(?)"
+   ],
+   "duvidas": "O livro de 1907 está em linha com pouca resolução. O mês do nascimento lê-se «fevereiro». Nas notas à margem, os anos lêem-se com dúvida: a primeira parece 1956 e a segunda 1963, mas também pode ser 1943; se for 1943, a primeira nota será de 1934. Não diz em que ano Silvestre morreu."
+  },
+  {
    "id": "m-1905-julia",
    "lado": "materno",
    "ano": 1905,
@@ -6871,8 +6921,8 @@ window.DADOS = {
     "Onde nasceu Adelino Queirós e quem foram os pais.",
     "Óbitos de José Mendes (n. 1874) e de Bebiana do Rosário.",
     "Batismos de Sacavém: livros de 1903 a 1905, que não têm índice, à procura de mais filhos de Bernardino e Victorina e de Amélia e João José Vaz.",
-    "Batismo de Aurélio (n. 15-3-1901): não está nos batismos de Apelação de 1902 a 1905, e o livro de Apelação de 1901 não está digitalizado.",
-    "Casamento de Ventura Ferreira e Carolina da Conceição em Sacavém, entre setembro de 1899 e agosto de 1903 (até julho de 1900 não está); filhos deles depois de 1905; batismos de Ventura e de Felismina do Rosário em Apelação.",
+    "Batismo de Aurélio (n. 15-3-1901): não está nos batismos de Apelação de 1902 a 1907, e o livro de Apelação de 1901 não está digitalizado.",
+    "Casamento de Ventura Ferreira e Carolina da Conceição em Sacavém, entre setembro de 1899 e agosto de 1903 (até julho de 1900 não está); filhos deles depois de 1907; batismos de Ventura e de Felismina do Rosário em Apelação.",
     "Se Bibiana (n. 1903) sobreviveu: o batismo não tem averbamentos.",
     "Nome próprio do marido de Maria José (casamento n.º 274 de 1927, no Porto); filhos dela e de Leopoldo, já no registo civil.",
     "Se Maria Fernanda e Perfeito de Jesus Monteiro tiveram filhos, e os nomes: só a família o sabe.",
@@ -6893,7 +6943,7 @@ window.DADOS = {
     "Óbito de Manuel Ferreira Sénior, entre 1836 e 1878.",
     "Casamento de Manoel (n. 1888), filho de Bernardino, em Bucelas (1914?), e o óbito dele em Bucelas, no registo civil; filhos dele.",
     "Se Cezaltina (n. 1893) sobreviveu; filhos de Hortência e Américo Soares de Albuquerque, já no registo civil de Lisboa.",
-    "Batismo de Leopoldina do Rosário em Apelação, ou o casamento dela com Francisco dos Santos (não está nos casamentos de Apelação de 1897 a 1902), para confirmar que é irmã de Victorina; mais filhos dela depois de 1905.",
+    "Batismo de Leopoldina do Rosário em Apelação, ou o casamento dela com Francisco dos Santos (não está nos casamentos de Apelação de 1897 a 1902), para confirmar que é irmã de Victorina; mais filhos dela depois de 1907.",
     "Óbito de Manuel Ferreira Aresta, viúvo em 1896: não está nos óbitos de Apelação de 1897 a 1905; talvez tenha morrido noutra freguesia."
    ],
    "procuras": [
@@ -7049,8 +7099,8 @@ window.DADOS = {
     ],
     [
      "Óbito de Manuel Ferreira Aresta e mais netos dele em Apelação",
-     "Óbitos de Apelação de 1897 a 1905 (todos os assentos); batismos de Apelação de 1902 a 1905 (todos os assentos; o livro de 1901 não está digitalizado); casamentos de Apelação de 1897 a 1902 (margens)",
-     "Manuel não aparece: o Manuel de c. 80 anos que morreu em 1900 era casado com Gertrudes do Carmo, e o nosso já era viúvo em 1896. Encontrados: Domingos (n. 1901) e Ilda (1903–1904), filhos de Ventura; e Albertina (1903) e um recém-nascido (1902), filhos de Leopoldina do Rosário, que o batismo de Albertina dá como filha de Manoel Ferreira e Luiza do Rosário. Em 1905 apareceram mais dois: Jayme, filho de Leopoldina, e Diogo, filho de Ventura. Nos batismos de 1902 não há nenhum deles, nem Aurélio."
+     "Óbitos de Apelação de 1897 a 1905 (todos os assentos); batismos de Apelação de 1902 a 1907 (todos os assentos; o livro de 1901 não está digitalizado); casamentos de Apelação de 1897 a 1902 (margens)",
+     "Manuel não aparece: o Manuel de c. 80 anos que morreu em 1900 era casado com Gertrudes do Carmo, e o nosso já era viúvo em 1896. Encontrados: Domingos (n. 1901) e Ilda (1903–1904), filhos de Ventura; e Albertina (1903) e um recém-nascido (1902), filhos de Leopoldina do Rosário, que o batismo de Albertina dá como filha de Manoel Ferreira e Luiza do Rosário. Em 1905 apareceram mais dois: Jayme, filho de Leopoldina, e Diogo, filho de Ventura. Nos batismos de 1902 não há nenhum deles, nem Aurélio. Em 1906 não há nenhum. Em 1907 há Leonor, filha de Leopoldina; nenhum de Ventura."
     ]
    ],
    "livros": [
