@@ -737,7 +737,7 @@ window.DADOS = {
    "lado": "materno",
    "sosa": 440,
    "nome": "Francisco Antunes",
-   "anos": "",
+   "anos": "1677",
    "estado": "provável",
    "aka": "",
    "lugar": "Campo Grande (Lisboa)",
@@ -745,7 +745,8 @@ window.DADOS = {
     "[provável] Pai de José Antunes (220), pelo casamento deste em Sacavém, em 1726, onde se diz que foi batizado na freguesia dos Santos Reis do Campo Grande. O nome próprio está abreviado e lê-se com dúvida. Não sei mais nada.",
     "[provável] O primeiro casamento do filho José, em Sacavém, a 16-11-1722, escreve o nome por inteiro: «Fran.co Antunes».",
     "[provável] Pai de José, batizado no Lumiar a 5-12-1705.",
-    "[provável] Casou, já viúvo de Maria Antunes, com Maria da Conceição no Lumiar, a 14-2-1705. Era filho de Manuel Duarte e de Ana(?) Antunes, natural da freguesia dos Santos Reis (Campo Grande), onde vivia."
+    "[provável] Casou, já viúvo de Maria Antunes, com Maria da Conceição no Lumiar, a 14-2-1705. Era filho de Manuel Duarte e de Ana(?) Antunes, natural da freguesia dos Santos Reis (Campo Grande), onde vivia.",
+    "[provável] Batizado nos Santos Reis do Campo Grande a 2-8(?)-1677, filho de Manuel Duarte e de Joana(?) Antunes, moradores na freguesia."
    ]
   },
   {
@@ -807,7 +808,8 @@ window.DADOS = {
    "aka": "",
    "lugar": "Santos Reis, Campo Grande (Lisboa)",
    "texto": [
-    "[provável] Pai de Francisco Antunes (440), pelo casamento deste no Lumiar, a 14-2-1705, que o diz natural e batizado na freguesia dos Santos Reis (Campo Grande). Não sei mais nada."
+    "[provável] Pai de Francisco Antunes (440), pelo casamento deste no Lumiar, a 14-2-1705, que o diz natural e batizado na freguesia dos Santos Reis (Campo Grande). Não sei mais nada.",
+    "[provável] Morava no Campo Grande em 1677, quando batizou lá o filho Francisco."
    ]
   },
   {
@@ -817,10 +819,11 @@ window.DADOS = {
    "nome": "Ana(?) Antunes",
    "anos": "",
    "estado": "provável",
-   "aka": "",
+   "aka": "Joana(?) Antunes",
    "lugar": "Santos Reis, Campo Grande (Lisboa)",
    "texto": [
-    "[provável] Mulher de Manuel Duarte (880) e mãe de Francisco Antunes (440), pelo casamento do filho no Lumiar, a 14-2-1705. O nome próprio lê-se «Anna» com alguma dúvida. Não sei mais nada."
+    "[provável] Mulher de Manuel Duarte (880) e mãe de Francisco Antunes (440), pelo casamento do filho no Lumiar, a 14-2-1705. O nome próprio lê-se «Anna» com alguma dúvida. Não sei mais nada.",
+    "[provável] No batismo do filho Francisco, no Campo Grande, em 1677, o nome próprio parece «Joanna». Não sei qual das leituras está certa."
    ]
   },
   {
@@ -12480,6 +12483,41 @@ window.DADOS = {
    "duvidas": "A tinta está gasta. O nome da mãe da noiva lê-se «M.ª» com dúvida, e os nomes das testemunhas e do prior leem-se mal. Não se diz onde foi batizado o noivo; o assento diz só que a mãe dele (ou ele) era natural do lugar de Frielas."
   },
   {
+   "id": "m-1677-francisco-antunes",
+   "lado": "materno",
+   "ano": 1677,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Francisco, filho de Manuel Duarte e de Joana(?) Antunes (Francisco Antunes)",
+   "data": "2 de agosto(?) de 1677",
+   "local": "Igreja dos Santos Reis do Campo Grande, Lisboa",
+   "cota": "PT/TT/PRQ/PLSB09/001/B2, imagem m0992 (fl. 66)",
+   "link": "https://digitarq.arquivos.pt/fileViewer/33fde650c6044a0185f10cd2bb566004?isRepresentation=false&selectedFile=26692448&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "batismo1677-francisco-antunes.jpg",
+     "legenda": "O assento, o último da folha 66, com «Fran.co» à margem (imagem m0992)"
+    },
+    {
+     "f": "plsb09-001-b2-m0992.jpg",
+     "legenda": "As duas páginas do livro de batismos do Campo Grande de 1663–1683, no ano de 1677 (imagem m0992)"
+    }
+   ],
+   "pessoas": [
+    "m440",
+    "m880",
+    "m881"
+   ],
+   "parentes": [],
+   "estado": "provável",
+   "nota": "No casamento de 1705, no Lumiar, Francisco Antunes diz-se natural e batizado na freguesia dos Santos Reis (Campo Grande), filho de Manuel Duarte e de Anna(?) Antunes. Este é o batismo de um Francisco filho de Manuel Duarte e de sua mulher, de apelido Antunes, moradores no Campo Grande. O nome próprio da mãe parece-me «Joanna», e no casamento li «Anna»; as duas leituras têm dúvida. Por isso fica como provável. Se for ele, tinha 27 anos quando casou pela segunda vez, em 1705.",
+   "transcricao": [
+    "À margem: «Fran.co».",
+    "Em os dous dias do mes de Agosto(?) de mil e seis centos e setenta e sete annos, nesta Igr.a dos Santos Reys do Campo grande, baptizei a Fran.co, filho de Man.el Duarte e de sua mulher Joanna(?) Antunes, mor.es nesta freguezia; foi padr.o Fran.co(?) Roiz(?) Ferreira(?), mor. nesta freg.a; e de tudo fis este assento que assinei, dia, mes e anno ut supra.",
+    "Assinatura: o Cura Leonardo(?) Dias(?)."
+   ],
+   "duvidas": "Leio com dúvida o mês (a página é de 1677 e o assento anterior é de 22 de julho), o nome próprio da mãe («Joanna» ou «Anna»), o padrinho e o nome do cura. O assento não diz quando a criança nasceu nem quem eram os avós. O livro não tem índice: li à margem os nomes dos batizados de 1668 a 1677 e li os assentos dos outros «Francisco» desses anos (pais Manuel Filipe(?), Manuel Pires, Lourenço Duarte e outros): nenhum é filho de Manuel Duarte."
+  },
+  {
    "id": "m-1687-marianna",
    "lado": "materno",
    "ano": 1687,
@@ -18312,7 +18350,7 @@ window.DADOS = {
     "Casamento civil de Luiz de Campos (n. 1886/87) com Mariana Fernandes em Loures (10-6-1911) e o óbito dele em Sacavém (24-8-1927, assento n.º 123).",
     "Confirmar no livro de batismos de Sacavém de 1667–1705, sem índice, que não há outra Antónia de Francisco George e Antónia Baptista entre 1700 e 1705; batismos de Francisco George (Frielas) e de Antónia Baptista (Sacavém), antes de 1685.",
     "Confirmar os pais de João da Silva Campos (108): o casamento dele com Jozefa Maria, antes de 1773, não está no índice de casamentos de Sacavém de 1701–1762 nem, que eu consiga ler, no de Santo Antão do Tojal de 1660–1813 (parte do índice está apagada); falta o livro de Sacavém depois de 1762, e a idade dele no óbito.",
-    "Batismos de Francisco Antunes (Santos Reis, Campo Grande) e de Maria da Conceição (Lumiar; talvez a Marianna de 1687); primeiro casamento de Francisco Antunes, com Maria Antunes.",
+    "Batismo de Maria da Conceição (Lumiar; talvez a Marianna de 1687); primeiro casamento de Francisco Antunes, com Maria Antunes.",
     "Casamento de João Francisco e Francisca da Costa: não está no livro de casamentos do Lumiar de 1665–1710.",
     "Casamento de João Marques e Escolástica Maria (antes de 1737) e os pais deles. Em Unhos há um casamento de um João Marques, viúvo, a 30-11-1733, mas não consigo ler o nome da noiva."
    ],
@@ -18756,6 +18794,11 @@ window.DADOS = {
      "Casamento de João Marques e Escolástica Maria",
      "Livro de casamentos de São Silvestre de Unhos de 1732–1792, sem índice: nomes à margem de 1732 a 1739",
      "Só um João Marques: viúvo de Laura(?) Maria, natural de Unhos, casou a 30-11-1733 (imagem m0005) com uma noiva de nome «An…(?) Maria», filha de António da Loja(?) e de Maria Simões(?), batizada em Unhos e moradora em São Julião(?) de Lisboa. A tinta está gasta e não leio o nome dela com certeza; pode ser Escolástica Maria, mas não o pus na árvore."
+    ],
+    [
+     "Batismo de Francisco Antunes, filho de Manuel Duarte e de Ana(?) Antunes",
+     "Livro de batismos dos Santos Reis do Campo Grande de 1663–1683, sem índice: nomes à margem de 1668 a 1683 e os assentos dos «Francisco» de 1668 a 1677",
+     "Encontrado: Francisco, batizado a 2-8(?)-1677 (imagem m0992, fl. 66); a mãe parece chamar-se Joanna Antunes."
     ]
    ],
    "livros": [
