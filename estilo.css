@@ -17,6 +17,8 @@
   --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
 }
 * { box-sizing: border-box; }
+/* Sem isto o Safari do iPhone aumenta o texto ao rodar e o Chrome do Android pode "ampliar" blocos de texto. */
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
 html, body { margin: 0; height: 100%; }
 body { background: var(--fundo); color: var(--tinta); font: 15px/1.5 var(--sans); display: flex; flex-direction: column; }
 a { color: var(--acento); }
@@ -179,6 +181,12 @@ main { flex: 1; min-height: 0; display: flex; flex-direction: column; }
   .procura { flex: 1 1 100%; }
   .zoom { margin-left: 0; }
   .palco { margin: 0 6px 6px; }
-  .painel { top: auto; height: 62%; width: 100%; border-left: 0; border-top: 1px solid var(--linha); box-shadow: 0 -6px 18px rgba(60, 40, 20, .12); }
+  /* Com menos de 16px o Safari do iPhone amplia a página ao tocar no campo e não volta atrás. */
+  .procura input { font-size: 16px; }
+  /* No telemóvel a ficha ocupa o ecrã inteiro, como o visor de documentos; por baixo dela o palco é pequeno demais. */
+  .painel { position: fixed; inset: 0; z-index: 5; width: 100%; border: 0; box-shadow: none; padding: 14px 16px 28px; font-size: 14px; overscroll-behavior: contain; }
+  .painel h2 { font-size: 20px; }
+  .painel .fechar { position: fixed; top: 8px; right: 8px; background: var(--papel); }
+  .mini-doc img { object-fit: contain; }
   .grelha { padding: 4px 12px 20px; }
 }
