@@ -301,7 +301,8 @@ window.DADOS = {
     "[provável] No batismo da filha Maximiana (1813) chama-se João da Silva Campos, natural de Sacavém, filho de João da Silva Campos e de Jozefa Maria. Os batismos dos netos chamam-lhe José; não sei qual dos dois nomes está certo.",
     "[documentado] No batismo do neto José (1849) chama-se «João de Campos», já falecido, com a mulher «Maria dos Santos». É mais um assento que lhe chama João.",
     "[provável] Casou em Sacavém a 19-8-1806 com Maria da Conceição, viúva de José da Cunha, com dispensa por serem parentes em terceiro grau. O assento chama-lhe João da Silva, natural e batizado em Sacavém, filho de João da Silva e de Jozefa Maria.",
-    "[provável] Nasceu a 5-5-1773 e foi batizado a 8-6-1773 em Sacavém, filho de João da Silva e de Jozefa Maria; neto paterno de José da Silva e Maria Tereza, materno de António Francisco e Francisca Maria."
+    "[provável] Nasceu a 5-5-1773 e foi batizado a 8-6-1773 em Sacavém, filho de João da Silva e de Jozefa Maria; neto paterno de José da Silva e Maria Tereza, materno de António Francisco e Francisca Maria.",
+    "[documentado] No batismo da neta Maria (1839) chama-se «João de Campos». É mais um assento que lhe chama João."
    ]
   },
   {
@@ -15144,7 +15145,7 @@ window.DADOS = {
     "Batismo de Leopoldina do Rosário em Apelação, ou o casamento dela com Francisco dos Santos (não está nos casamentos de Apelação de 1897 a 1902), para confirmar que é irmã de Victorina; mais filhos dela depois de 1909.",
     "Óbito de Manuel Ferreira Aresta, viúvo em 1896: não está nos óbitos de Apelação de 1897 a 1905 nem nos de Sacavém de 1897 a 1910; talvez tenha morrido noutra freguesia.",
     "Batismos dos outros filhos de Domingos Ignacio de Campos e Joanna da Encarnação Gil: depois de 1880, e os quatro menores em 1908 (não estão nos índices de batismos de Sacavém de 1889 a 1902). Já encontrados: Luiz (1868), Izabel (1869), Agostinha e Augusto (1874), as gémeas Anna Maria e Guilhermina (1875) e Joaquim (1878); de junho de 1867 a 1873 e em 1876, 1877, 1879 e 1880 não há mais nenhum. Nas margens de 1881 a 1884 também não vi nenhum, mas li-as à procura de Maria Adelaide; Joanna tinha então mais de 40 anos.",
-    "Que foi feito de Maria (n. 1839) e de Leocadia (n. 1843); mais filhos de Luiz Ignacio e Maximiana nos batismos de Sacavém de meados de 1842 a 1859 (de agosto de 1838 a meados de 1842 só há Maria); batismo de Luiz Ignacio em Santa Iria de Azóia (depois de 1809); o parentesco entre os dois (dispensa de consanguinidade em 1838).",
+    "Que foi feito de Maria (n. 1839) e de Leocadia (n. 1843); se houve filhos de Luiz Ignacio e Maximiana batizados fora de Sacavém (nas margens dos batismos de Sacavém de agosto de 1838 a 1859 só encontrei Maria, Domingos, Leocadia, José e a Maria de 1853); batismo de Luiz Ignacio em Santa Iria de Azóia (depois de 1809); o parentesco entre os dois (dispensa de consanguinidade em 1838).",
     "Primeiro casamento de Maria da Conceição com José da Cunha (Sacavém, c. 1790–1805) e irmãos mais velhos de Maximiana (1807–1812); batismo de Marcos Antunes em Sacavém (c. 1725–1736) e de Anna Tereza em São Silvestre de Unhos; casamento de João da Silva e Jozefa Maria em Santo Antão do Tojal, antes de 1773, e o batismo dele em Sacavém.",
     "Batismo de Maria Adelaide de Campos, filha de José Ignacio e Lucia Maria. Já procurei nos índices de batismos de Sacavém de 1876, 1877, 1880, 1885 a 1887 e 1889 a 1902, e nas margens dos livros de junho de 1867 a 1876, 1878, 1879 e 1881 a 1884; antes de 1867 Lucia tinha menos de 13 anos (nasceu por volta de 1854). Falta também o batismo de Lucia Maria (c. 1853–1854; não está em Sacavém de abril de 1853 a outubro de 1854).",
     "Casamento civil de Luiz de Campos (n. 1886/87) com Mariana Fernandes em Loures (10-6-1911) e o óbito dele em Sacavém (24-8-1927, assento n.º 123).",
@@ -15460,6 +15461,11 @@ window.DADOS = {
      "Filhos de Luiz Ignacio e Maximiana Maria da Conceição",
      "Margens do livro de batismos de Sacavém de 1825–1859, de agosto de 1838 a meados de 1842 (imagens 66 a 93), incluindo as margens interiores das páginas da esquerda",
      "Encontrada Maria, batizada a 3-3-1839 (imagem 72). Nenhum outro filho do casal nesses anos."
+    ],
+    [
+     "Filhos de Luiz Ignacio e Maximiana Maria da Conceição",
+     "Margens do livro de batismos de Sacavém de 1825–1859, de meados de 1842 a 1846 (imagens 95 a 119), de 1849 a 1853 (imagens 140 a 160) e de 1854 ao fim do livro, em 1859 (imagens 173 a 201), incluindo as margens interiores das páginas da esquerda",
+     "Só Leocadia (1843), já conhecida. Nenhum outro filho do casal. Os anos de 1846 a 1849 e de 1853 a 1854 já tinham sido lidos."
     ]
    ],
    "livros": [
