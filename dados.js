@@ -1681,7 +1681,8 @@ window.DADOS = {
     "[documentado] Em setembro de 1769 batizou o filho Manoel, o futuro Manoel Pacheco (34), no «Cotofo».",
     "[provável] Nasceu a 7 de dezembro de 1720 no Val da Cerva, gémeo de um irmão Francisco, e foi batizado a 15 no Marmelete. Os pais são João Rodrigues e Joanna Maria; os padrinhos, Bartholomeu Dias e a mulher, Maria Domingues, da Cova de Gueina, de quem deve vir o nome.",
     "[provável] Em fevereiro de 1723 os pais batizaram a filha Joanna, no Val da Cerva: deve ser irmã dele, dois anos mais nova.",
-    "[provável] Um irmão, Pedro, nasceu no Val da Cerva a 23 de abril de 1725."
+    "[provável] Um irmão, Pedro, nasceu no Val da Cerva a 23 de abril de 1725.",
+    "[provável] A irmã Izidora Maria deve ter nascido a 26 de março de 1727: o batismo dá-a filha de João Rodrigues e Joanna Maria, sem dizer o sítio."
    ]
   },
   {
@@ -2126,7 +2127,8 @@ window.DADOS = {
     "[provável] Em dezembro de 1720, já no Val da Cerva, batizou os gémeos Bartholomeu e Francisco; Bartholomeu deve ser Bartholomeu Dias (68).",
     "[provável] Este batismo, de dezembro de 1720, cabe bem depois do casamento de julho de 1719 com Joanna Maria, viúva de Manoel Luiz, e reforça a hipótese de serem o mesmo casal.",
     "[provável] Em fevereiro de 1723 ele e Joanna Maria batizaram a filha Joanna, no Val da Cerva; o padrinho, por procuração, foi Affonso de Almeida Corte Real, de Lagos.",
-    "[provável] Em abril de 1725 batizou no Marmelete um filho, Pedro; morava no Val da Cerva."
+    "[provável] Em abril de 1725 batizou no Marmelete um filho, Pedro; morava no Val da Cerva.",
+    "[provável] Em abril de 1727 batizou a filha Izidora no Marmelete; o padrinho foi o cura."
    ]
   },
   {
@@ -2156,7 +2158,8 @@ window.DADOS = {
     "[provável] Em dezembro de 1720 teve gémeos, Bartholomeu e Francisco, no Val da Cerva; Bartholomeu deve ser Bartholomeu Dias (68).",
     "[provável] Em fevereiro de 1723 batizou a filha Joanna, no Val da Cerva.",
     "[provável] Mãe de Pedro, nascido no Val da Cerva a 23 de abril de 1725.",
-    "[provável] Em outubro de 1725 foi madrinha de José, filho de Domingos Fernandes e Catherina Fella, dos Grelhos: deve ser José Fernandes (70), pai de Ignácia Maria (35), que casou com o neto dela, Manoel Pacheco (34)."
+    "[provável] Em outubro de 1725 foi madrinha de José, filho de Domingos Fernandes e Catherina Fella, dos Grelhos: deve ser José Fernandes (70), pai de Ignácia Maria (35), que casou com o neto dela, Manoel Pacheco (34).",
+    "[provável] Mãe de Izidora, nascida a 26 de março de 1727: deve ser Izidora Maria, que casou com António Justo."
    ]
   },
   {
@@ -4417,14 +4420,15 @@ window.DADOS = {
    ],
    "nome": "Izidora Maria, Anna Maria e Suzana Maria",
    "relacao": "irmãs de Bartholomeu Dias",
-   "texto": "Filhas de João Rodrigues e de Joanna Maria, do Val da Cerva, no Marmelete. Izidora Maria casou com António Justo, irmão de Maria Pacheca; os filhos João e Maria nasceram no Val da Cerva a 10 de fevereiro de 1757 e a 16 de janeiro de 1759. Em setembro de 1765 foi madrinha, com o marido, da sobrinha Angélica. Anna Maria, solteira, foi madrinha desse sobrinho; em novembro de 1760 já era casada com João Rodrigues Dias, outro irmão de Maria Pacheca, e batizou a filha Izabel no Monte Alegre. Suzana Maria, solteira, foi madrinha com o pai, já viúvo, em janeiro de 1758, e de novo em março de 1762: da sobrinha Izidora e, com o pai, de Lourenço, filho de José Fernandes e Maria Rodrigues, de «Gueyna». Em maio de 1766 estava casada com Manoel da Costa, filho de António Duarte e de Maria Fernandes, e batizou o filho Francisco na Corte Cibrão. Em janeiro de 1768 batizou o filho António, com o marido agora escrito Manoel Marreyro da Costa, filho de António da Costa e de Izabel Fernandes.",
+   "texto": "Filhas de João Rodrigues e de Joanna Maria, do Val da Cerva, no Marmelete. Izidora Maria casou com António Justo, irmão de Maria Pacheca; os filhos João e Maria nasceram no Val da Cerva a 10 de fevereiro de 1757 e a 16 de janeiro de 1759. Em setembro de 1765 foi madrinha, com o marido, da sobrinha Angélica. Anna Maria, solteira, foi madrinha desse sobrinho; em novembro de 1760 já era casada com João Rodrigues Dias, outro irmão de Maria Pacheca, e batizou a filha Izabel no Monte Alegre. Suzana Maria, solteira, foi madrinha com o pai, já viúvo, em janeiro de 1758, e de novo em março de 1762: da sobrinha Izidora e, com o pai, de Lourenço, filho de José Fernandes e Maria Rodrigues, de «Gueyna». Em maio de 1766 estava casada com Manoel da Costa, filho de António Duarte e de Maria Fernandes, e batizou o filho Francisco na Corte Cibrão. Em janeiro de 1768 batizou o filho António, com o marido agora escrito Manoel Marreyro da Costa, filho de António da Costa e de Izabel Fernandes. Uma Izidora, filha de João Rodrigues e Joanna Maria, nasceu a 26 de março de 1727 e foi batizada no Marmelete a 1 de abril: deve ser Izidora Maria.",
    "estado": "documentado",
    "membros": [
     {
      "nome": "Izidora Maria",
-     "anos": "",
+     "anos": "1727",
      "relacao": "irmã de Bartholomeu Dias",
      "docs": [
+      "p-1727-batismo-izidora-filha-de-joao-rodrigues-joanna-maria",
       "p-1757-joao-justo",
       "p-1759-maria-justo",
       "p-1765-angelica-dias"
@@ -7227,6 +7231,39 @@ window.DADOS = {
     "O Cura João de S. Tiago Dte."
    ],
    "duvidas": "O dia do nascimento lê-se mal; tem de ser antes de 9, o dia dos santos óleos. Ainda não li os batismos do Marmelete depois de março de 1727: se aparecer outro Manoel do mesmo casal, este pode ter morrido pequeno."
+  },
+  {
+   "id": "p-1727-batismo-izidora-filha-de-joao-rodrigues-joanna-maria",
+   "lado": "paterno",
+   "ano": 1727,
+   "tipo": "Batismo",
+   "titulo": "Izidora, filha de João Rodrigues e Joanna Maria",
+   "data": "26 de março de 1727 (nascimento); batismo a 1 de abril",
+   "local": "Marmelete, Monchique",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B3, imagem 49, página da direita, topo",
+   "link": "https://digitarq.arquivos.pt/details?id=c8d30e7165fb4115add4844098f73634",
+   "imagens": [
+    {
+     "f": "1727-batismo-izidora-filha-de-joao-rodrigues-joanna-maria-marmelete-b3-img49.jpg",
+     "legenda": "O assento: «Izidora, filha de João Rodrigues e de sua molher Joanna Maria»; padrinho o cura, João de S. Tiago Duarte."
+    }
+   ],
+   "pessoas": [
+    "p68",
+    "p136",
+    "p137"
+   ],
+   "parentes": [
+    "r-irmas-bartholomeu"
+   ],
+   "estado": "provável",
+   "nota": "Izidora, filha de João Rodrigues (136) e de Joanna Maria (137), nasceu a 26 de março de 1727. O assento não diz onde moravam. Deve ser Izidora Maria, irmã de Bartholomeu Dias (68), que casou com António Justo e teve filhos no Val da Cerva em 1757 e 1759: os pais têm os mesmos nomes, e não encontrei outro casal João Rodrigues e Joanna Maria a batizar no Marmelete nestes anos.",
+   "transcricao": [
+    "[margem:] Izidora",
+    "Izidora, filha de João Rodrigues e de sua molher Joanna Maria; nasceo aos vinte e seis de Março de mil e settecentos e vinte e sette annos; e foi baptizada por mim o Padre Alexandre Pereira Agoas, Coadjutor desta freg.a, a primeiro de Abril desta era, e depois os santos oleos; foi padrinho o Reverendo Padre João de S. Tiago Duarte, Cura desta freg.a, de que fiz este termo que assignei dia, mes e era ut supra.",
+    "O P.e Alexandre P.a Agoas"
+   ],
+   "duvidas": "O assento não diz o sítio dos pais. Uma Joanna Maria, mulher de João Rodrigues, de Gueina, foi madrinha em 1724; se for outro casal, esta Izidora pode ser filha dele."
   },
   {
    "id": "p-1728-casamento-lourenco-rodrigues-andrez-izabel-de-souza",
@@ -14329,7 +14366,7 @@ window.DADOS = {
     [
      "Batismos de 64, 65 e 68 a 71 e dos irmãos, de 1720 a 1750",
      "Marmelete B3 (1719 a 1756), imagem a imagem",
-     "Em curso (imagens 1 a 48, de dezembro de 1719 a março de 1727). Na imagem 4 Izabel de Souza (365), solteira, é madrinha em fevereiro de 1720 (documento publicado). Na imagem 7 estão o batismo de Catherina, filha de José Rodrigues e de Anna do Corpo de Deos (junho de 1720), e o do primeiro filho de Manoel Dias e Maria Rodrigues (138 e 139), com uma Pachela, filha de Francisco Rodrigues Lopes (726), por madrinha (documentos publicados). Pista: em maio de 1720 (imagem 6) Andreza da Graça foi madrinha duas vezes, com Manoel Luis e com Manoel Alvares (talvez 259). Na imagem 9 Maria Rodrigues, filha de António Justo (276), da Esmoitada, é madrinha em novembro de 1720 (documento publicado). Pista: a mãe dessa criança, Margarida Fella, de Gueina, tem o apelido de Catherina Fella (141). Na imagem 10 está o batismo provável de Bartholomeu Dias (68), gémeo de Francisco, a 7 de dezembro de 1720 (documento publicado). Na imagem 13 António Justo e Izabel Fernandes (276, 277) batizam mais um filho Manoel em abril de 1721, com Maria Pachela (727) por madrinha (documento publicado). Pista: Francisco Rodrigues Andrez, casado, da Rua Nova, é padrinho em janeiro (imagem 12) e abril de 1721. Na imagem 15 Manoel Dias e Maria Rodrigues (138, 139), da Rua Nova, são padrinhos em julho de 1721 (documento publicado). Atenção: na imagem 14 há outro António Justo, casado com uma Francisca, no Besteiro(?). Em novembro de 1721 (imagem 16) Manoel Dias e Maria Rodrigues, da Rua Nova, voltam a ser padrinhos, de uma Maria de Gueyna. Na imagem 20 está o batismo de Ignes, filha de José Rodrigues e Anna do Corpo de Deos, em agosto de 1722 (documento publicado). Em novembro de 1722 (imagem 22) Manoel Dias e Maria Rodrigues, da Rua Nova, são padrinhos pela terceira vez, de Vicente, filho de António Rodrigues da Costa e de Catherina Jorge, dos Grelhos. Na imagem 23 está o batismo de Maria, filha de João Rodrigues Duarte e Maria da Encarnação Faria, em dezembro de 1722 (documento publicado). Em janeiro de 1723 (imagem 25) a madrinha de Francisco, filho de José Vicente e Madalena Vicente, da Malhada Velha, é «Maria Andreza», solteira, filha de António Justo, da Esmoitada: não sei se é a mesma Maria Rodrigues de 1720 ou outra irmã. Na mesma imagem está o batismo de António, filho de Domingos Fernandes e Catherina Fella, dos Grelhos (documento publicado). Na imagem 26 está o batismo de Joanna, filha de João Rodrigues e Joanna Maria, do Val da Cerva, em fevereiro de 1723 (documento publicado). Na imagem 29 está o batismo de António, filho de Izabel de Freitas, solteira, dos Grelhos, em junho de 1723 (documento publicado). Em outubro de 1723 (imagem 30) Manoel Dias e Maria Rodrigues, da Rua Nova, são padrinhos pela quarta vez, de Marianna, filha de Matheus Rodrigues e Agnes Luis, de Gueina. Na mesma imagem está o batismo de Simão, filho deles, em outubro de 1723 (documento publicado), e outro filho do António Justo casado com Francisca, do Besteiro(?). Em janeiro de 1724 (imagem 31) a madrinha de Francisco, filho de António Rodrigues da Costa e Catherina Jorge, dos Grelhos, é Madalena Lopes, solteira, filha de Francisco Rodrigues Lopes (726). Em agosto de 1724 (imagem 33) a filha de António Justo, da Esmoitada, volta a ser madrinha, com o mesmo apelido abreviado de 1723; o padrinho é Manoel Rodrigues, filho de António Pires «o Velho», dos Grelhos. Em outubro e novembro de 1724 (imagem 34) uma Joanna Maria, mulher de João Rodrigues, de Gueina, e depois João Rodrigues e Joanna Maria, do Val da Cerva (136 e 137), são padrinhos. Em fevereiro de 1725 (imagem 37) o padrinho de Angélica, dos Grelhos, é um filho solteiro de António Pires «o Velho»; não sei se tem relação com António Pires da Costa (130), que casou nos Grelhos nesse ano. Na mesma imagem João Rodrigues Duarte e Andreza da Graça, do Espigueiro, são padrinhos (documento publicado). Na imagem 38 (março e abril de 1725) estão António, filho de 128 e 129, e Pedro, filho de 136 e 137 (documentos publicados). Na mesma imagem André da Costa, filho de Manoel Rodrigues, dos Silos, é padrinho outra vez, de Cecília, do Pé do Frio. Na imagem 39 António Pires da Costa (130) aparece morador nos Grelhos em junho de 1725, e António Justo (276) batiza em casa um recém-nascido de Gueina em agosto (documentos publicados). Em setembro de 1725 (imagem 40) António Justo e a mulher, Izabel Fernandes (276 e 277), são padrinhos de Francisco, filho de António Duarte e Mariana de Faria, do Brandão. Não sei se António Duarte é parente de João Rodrigues Duarte (128), nem se Mariana de Faria é parente de Maria da Encarnação Faria (129). Em outubro de 1725 (imagem 41) está José, filho de Domingos Fernandes e Catherina Fella, dos Grelhos: deve ser o batismo de José Fernandes (70) (documento publicado). Na imagem 43 (março de 1726) estão Izabel, filha de 138 e 139, e Albano, filho de 130 e 131 (documentos publicados). Na mesma imagem há uma Joanna, filha de outro António Justo e de Joanna(?) Francisca, da Botteira(?). Em novembro de 1726 (imagem 45) António Duarte e Mariana de Faria, do Brandão, batizaram outro Francisco. Em março de 1727 (imagem 48) está Manoel, filho de João Rodrigues e Maria da Encarnação Faria, do Espigueiro: deve ser o batismo de Manoel Duarte (64) (documento publicado)."
+     "Em curso (imagens 1 a 49, de dezembro de 1719 a abril de 1727). Na imagem 4 Izabel de Souza (365), solteira, é madrinha em fevereiro de 1720 (documento publicado). Na imagem 7 estão o batismo de Catherina, filha de José Rodrigues e de Anna do Corpo de Deos (junho de 1720), e o do primeiro filho de Manoel Dias e Maria Rodrigues (138 e 139), com uma Pachela, filha de Francisco Rodrigues Lopes (726), por madrinha (documentos publicados). Pista: em maio de 1720 (imagem 6) Andreza da Graça foi madrinha duas vezes, com Manoel Luis e com Manoel Alvares (talvez 259). Na imagem 9 Maria Rodrigues, filha de António Justo (276), da Esmoitada, é madrinha em novembro de 1720 (documento publicado). Pista: a mãe dessa criança, Margarida Fella, de Gueina, tem o apelido de Catherina Fella (141). Na imagem 10 está o batismo provável de Bartholomeu Dias (68), gémeo de Francisco, a 7 de dezembro de 1720 (documento publicado). Na imagem 13 António Justo e Izabel Fernandes (276, 277) batizam mais um filho Manoel em abril de 1721, com Maria Pachela (727) por madrinha (documento publicado). Pista: Francisco Rodrigues Andrez, casado, da Rua Nova, é padrinho em janeiro (imagem 12) e abril de 1721. Na imagem 15 Manoel Dias e Maria Rodrigues (138, 139), da Rua Nova, são padrinhos em julho de 1721 (documento publicado). Atenção: na imagem 14 há outro António Justo, casado com uma Francisca, no Besteiro(?). Em novembro de 1721 (imagem 16) Manoel Dias e Maria Rodrigues, da Rua Nova, voltam a ser padrinhos, de uma Maria de Gueyna. Na imagem 20 está o batismo de Ignes, filha de José Rodrigues e Anna do Corpo de Deos, em agosto de 1722 (documento publicado). Em novembro de 1722 (imagem 22) Manoel Dias e Maria Rodrigues, da Rua Nova, são padrinhos pela terceira vez, de Vicente, filho de António Rodrigues da Costa e de Catherina Jorge, dos Grelhos. Na imagem 23 está o batismo de Maria, filha de João Rodrigues Duarte e Maria da Encarnação Faria, em dezembro de 1722 (documento publicado). Em janeiro de 1723 (imagem 25) a madrinha de Francisco, filho de José Vicente e Madalena Vicente, da Malhada Velha, é «Maria Andreza», solteira, filha de António Justo, da Esmoitada: não sei se é a mesma Maria Rodrigues de 1720 ou outra irmã. Na mesma imagem está o batismo de António, filho de Domingos Fernandes e Catherina Fella, dos Grelhos (documento publicado). Na imagem 26 está o batismo de Joanna, filha de João Rodrigues e Joanna Maria, do Val da Cerva, em fevereiro de 1723 (documento publicado). Na imagem 29 está o batismo de António, filho de Izabel de Freitas, solteira, dos Grelhos, em junho de 1723 (documento publicado). Em outubro de 1723 (imagem 30) Manoel Dias e Maria Rodrigues, da Rua Nova, são padrinhos pela quarta vez, de Marianna, filha de Matheus Rodrigues e Agnes Luis, de Gueina. Na mesma imagem está o batismo de Simão, filho deles, em outubro de 1723 (documento publicado), e outro filho do António Justo casado com Francisca, do Besteiro(?). Em janeiro de 1724 (imagem 31) a madrinha de Francisco, filho de António Rodrigues da Costa e Catherina Jorge, dos Grelhos, é Madalena Lopes, solteira, filha de Francisco Rodrigues Lopes (726). Em agosto de 1724 (imagem 33) a filha de António Justo, da Esmoitada, volta a ser madrinha, com o mesmo apelido abreviado de 1723; o padrinho é Manoel Rodrigues, filho de António Pires «o Velho», dos Grelhos. Em outubro e novembro de 1724 (imagem 34) uma Joanna Maria, mulher de João Rodrigues, de Gueina, e depois João Rodrigues e Joanna Maria, do Val da Cerva (136 e 137), são padrinhos. Em fevereiro de 1725 (imagem 37) o padrinho de Angélica, dos Grelhos, é um filho solteiro de António Pires «o Velho»; não sei se tem relação com António Pires da Costa (130), que casou nos Grelhos nesse ano. Na mesma imagem João Rodrigues Duarte e Andreza da Graça, do Espigueiro, são padrinhos (documento publicado). Na imagem 38 (março e abril de 1725) estão António, filho de 128 e 129, e Pedro, filho de 136 e 137 (documentos publicados). Na mesma imagem André da Costa, filho de Manoel Rodrigues, dos Silos, é padrinho outra vez, de Cecília, do Pé do Frio. Na imagem 39 António Pires da Costa (130) aparece morador nos Grelhos em junho de 1725, e António Justo (276) batiza em casa um recém-nascido de Gueina em agosto (documentos publicados). Em setembro de 1725 (imagem 40) António Justo e a mulher, Izabel Fernandes (276 e 277), são padrinhos de Francisco, filho de António Duarte e Mariana de Faria, do Brandão. Não sei se António Duarte é parente de João Rodrigues Duarte (128), nem se Mariana de Faria é parente de Maria da Encarnação Faria (129). Em outubro de 1725 (imagem 41) está José, filho de Domingos Fernandes e Catherina Fella, dos Grelhos: deve ser o batismo de José Fernandes (70) (documento publicado). Na imagem 43 (março de 1726) estão Izabel, filha de 138 e 139, e Albano, filho de 130 e 131 (documentos publicados). Na mesma imagem há uma Joanna, filha de outro António Justo e de Joanna(?) Francisca, da Botteira(?). Em novembro de 1726 (imagem 45) António Duarte e Mariana de Faria, do Brandão, batizaram outro Francisco. Em março de 1727 (imagem 48) está Manoel, filho de João Rodrigues e Maria da Encarnação Faria, do Espigueiro: deve ser o batismo de Manoel Duarte (64) (documento publicado). Na imagem 49 (abril de 1727) está Izidora, filha de João Rodrigues e Joanna Maria: deve ser Izidora Maria, irmã de Bartholomeu Dias (documento publicado)."
     ]
    ],
    "armadilhas": [
