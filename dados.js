@@ -2662,7 +2662,8 @@ window.DADOS = {
     "[provável] Pai de Manoel Dias (138). Sabe-se pelo casamento do filho com Maria Rodrigues, a 18 de setembro de 1719, no Marmelete; vivia no sítio da «Esmoutada»(?). Dois netos, António Justo e José Justo, têm o nome dele.",
     "[provável] Em outubro de 1731 o filho Vicente Francisco casou no Marmelete; o assento dá os pais «moradores na Esmoitada», o sítio que em 1719 se lia «Esmoutada».",
     "[provável] No mesmo dia, 9 de outubro de 1731, a filha Izabel casou no Marmelete com António da Costa.",
-    "[provável] Casou no Marmelete a 9 de outubro de 1696 com Izabel Fernandes; o assento dá-o como filho de António Justo, já defunto, e de Margarida Andreza (552, 553)."
+    "[provável] Casou no Marmelete a 9 de outubro de 1696 com Izabel Fernandes; o assento dá-o como filho de António Justo, já defunto, e de Margarida Andreza (552, 553).",
+    "[provável] Em abril de 1692 o irmão Domingos Justo, filho dos mesmos António Justo e Margarida Andreza, casou no Marmelete com Catherina Fella, irmã de Izabel Fernandes (277)."
    ]
   },
   {
@@ -2678,7 +2679,8 @@ window.DADOS = {
     "[provável] Mãe de Manoel Dias (138) (casamento do filho, 18 de setembro de 1719, no Marmelete).",
     "[provável] Em outubro de 1731 o filho Vicente Francisco casou no Marmelete; a família morava na Esmoitada.",
     "[provável] No mesmo dia, 9 de outubro de 1731, a filha Izabel casou no Marmelete com António da Costa.",
-    "[provável] Casou no Marmelete a 9 de outubro de 1696 com António Justo; o assento dá-a como filha de António Fernandes e de Maria Fella (554, 555), já defuntos."
+    "[provável] Casou no Marmelete a 9 de outubro de 1696 com António Justo; o assento dá-a como filha de António Fernandes e de Maria Fella (554, 555), já defuntos.",
+    "[provável] Em abril de 1692 duas irmãs, Briatis Fernandes e Catherina Fella, filhas dos mesmos António Fernandes e Maria Fella, casaram no Marmelete no mesmo dia; Catherina com Domingos Justo, irmão de António Justo (276)."
    ]
   },
   {
@@ -2889,7 +2891,8 @@ window.DADOS = {
    "aka": "",
    "lugar": "Marmelete",
    "texto": [
-    "[provável] Pai de António Justo (276), pelo casamento do filho com Izabel Fernandes, no Marmelete, a 9 de outubro de 1696. Já tinha morrido nessa data. A mulher chamava-se Margarida Andreza. O neto e um bisneto têm o nome dele."
+    "[provável] Pai de António Justo (276), pelo casamento do filho com Izabel Fernandes, no Marmelete, a 9 de outubro de 1696. Já tinha morrido nessa data. A mulher chamava-se Margarida Andreza. O neto e um bisneto têm o nome dele.",
+    "[provável] Pai também de Domingos Justo, que casou no Marmelete a 14 de abril de 1692 com Catherina Fella. O assento não o diz defunto."
    ]
   },
   {
@@ -2902,7 +2905,8 @@ window.DADOS = {
    "aka": "",
    "lugar": "Marmelete",
    "texto": [
-    "[provável] Mãe de António Justo (276), pelo casamento do filho, no Marmelete, a 9 de outubro de 1696. Era viva: o assento só diz defunto o marido."
+    "[provável] Mãe de António Justo (276), pelo casamento do filho, no Marmelete, a 9 de outubro de 1696. Era viva: o assento só diz defunto o marido.",
+    "[provável] Mãe também de Domingos Justo, que casou no Marmelete a 14 de abril de 1692."
    ]
   },
   {
@@ -2915,7 +2919,8 @@ window.DADOS = {
    "aka": "",
    "lugar": "Marmelete",
    "texto": [
-    "[provável] Pai de Izabel Fernandes (277), pelo casamento da filha com António Justo, no Marmelete, a 9 de outubro de 1696. Já tinha morrido nessa data. A filha usa o apelido dele."
+    "[provável] Pai de Izabel Fernandes (277), pelo casamento da filha com António Justo, no Marmelete, a 9 de outubro de 1696. Já tinha morrido nessa data. A filha usa o apelido dele.",
+    "[provável] Pai também de Briatis Fernandes e de Catherina Fella, que casaram no Marmelete a 14 de abril de 1692; já tinha morrido nessa data."
    ]
   },
   {
@@ -2929,7 +2934,8 @@ window.DADOS = {
    "lugar": "Marmelete",
    "texto": [
     "[provável] Mãe de Izabel Fernandes (277), pelo casamento da filha, no Marmelete, a 9 de outubro de 1696. Já tinha morrido nessa data.",
-    "[não sei] Se é parente de Catherina Fella (567), mulher de Braz de Freitas: o nome Fella aparece nas duas famílias, no Marmelete, mas nenhum assento lido as liga."
+    "[não sei] Se é parente de Catherina Fella (567), mulher de Braz de Freitas: o nome Fella aparece nas duas famílias, no Marmelete, mas nenhum assento lido as liga.",
+    "[provável] Mãe também de Briatis Fernandes e de Catherina Fella, que casaram no Marmelete a 14 de abril de 1692; já tinha morrido nessa data. A filha Catherina usa o nome Fella, como ela."
    ]
   },
   {
@@ -4735,6 +4741,63 @@ window.DADOS = {
    ]
   },
   {
+   "id": "r-irmas-izabel-fernandes",
+   "lado": "paterno",
+   "ancora": [
+    "p277",
+    "p554",
+    "p555"
+   ],
+   "nome": "Briatis Fernandes e Catherina Fella",
+   "relacao": "irmãs prováveis de Izabel Fernandes",
+   "texto": "Filhas de António Fernandes e de Maria Fella, já defuntos, da freguesia do Marmelete. Casaram as duas no Marmelete a 14 de abril de 1692: Briatis com André Leão(?) e Catherina com Domingos Justo, irmão provável de António Justo (276).",
+   "estado": "provável",
+   "membros": [
+    {
+     "nome": "Briatis Fernandes",
+     "anos": "",
+     "relacao": "irmã provável de Izabel Fernandes",
+     "docs": [
+      "p-1692-casamentos-irmas-de-izabel-fernandes"
+     ],
+     "mesmosPais": true
+    },
+    {
+     "nome": "Catherina Fella",
+     "anos": "",
+     "relacao": "irmã provável de Izabel Fernandes",
+     "docs": [
+      "p-1692-casamentos-irmas-de-izabel-fernandes"
+     ],
+     "mesmosPais": true
+    }
+   ]
+  },
+  {
+   "id": "r-domingos-justo",
+   "lado": "paterno",
+   "ancora": [
+    "p276",
+    "p552",
+    "p553"
+   ],
+   "nome": "Domingos Justo",
+   "relacao": "irmão provável de António Justo",
+   "texto": "Filho de António Justo e de Margarida Andreza, da freguesia do Marmelete. Casou solteiro a 14 de abril de 1692 com Catherina Fella, irmã provável de Izabel Fernandes (277).",
+   "estado": "provável",
+   "membros": [
+    {
+     "nome": "Domingos Justo",
+     "anos": "",
+     "relacao": "irmão provável de António Justo",
+     "docs": [
+      "p-1692-casamentos-irmas-de-izabel-fernandes"
+     ],
+     "mesmosPais": true
+    }
+   ]
+  },
+  {
    "id": "r-marcos-vicente",
    "lado": "paterno",
    "ancora": [
@@ -5104,6 +5167,46 @@ window.DADOS = {
     "Domingos Frz. De testemunha Pedro [cruz] Furtado."
    ],
    "duvidas": "O dia lê-se mal: «vinte e» e uma palavra apagada; o assento anterior é de 16 de janeiro de 1690. Há uma frase no fim que não leio («em primeira [...]»). «Roiz» e «Frz» são abreviaturas de Rodrigues e Fernandes. Não li o batismo de Marcos."
+  },
+  {
+   "id": "p-1692-casamentos-irmas-de-izabel-fernandes",
+   "lado": "paterno",
+   "ano": 1692,
+   "tipo": "Casamento",
+   "titulo": "Dois casamentos no mesmo dia: Briatis Fernandes e Catherina Fella, irmãs de Izabel Fernandes; Catherina com Domingos Justo, irmão de António Justo",
+   "data": "14 de abril de 1692",
+   "local": "Marmelete, Monchique",
+   "cota": "PT/TT/PRQ/PMCQ02/002/C1, imagem 44, página da direita, dois assentos",
+   "link": "https://digitarq.arquivos.pt/details?id=2c38ca3acf16450181b99e38acfcf7f2",
+   "imagens": [
+    {
+     "f": "1692-casamentos-irmas-de-izabel-fernandes-marmelete-c1-img44.jpg",
+     "legenda": "Página da direita da imagem 44, com os dois assentos de 14 de abril de 1692. Nas margens: «André Leão(?) e Briatis Frz(?)» e «Dom.os Justo e Cath.na Fella»."
+    }
+   ],
+   "pessoas": [
+    "p276",
+    "p277",
+    "p552",
+    "p553",
+    "p554",
+    "p555"
+   ],
+   "parentes": [
+    "r-irmas-izabel-fernandes",
+    "r-domingos-justo"
+   ],
+   "estado": "provável",
+   "nota": "No mesmo dia casaram duas filhas de António Fernandes e de Maria Fella, já defuntos: Briatis Fernandes, com André Leão(?), e Catherina Fella, com Domingos Justo, filho de António Justo e de Margarida Andreza. São os pais de Izabel Fernandes (277) e de António Justo (276) no casamento deles, em 1696. Briatis e Catherina devem ser irmãs de Izabel, e Domingos irmão de António: dois irmãos casaram com duas irmãs.",
+   "transcricao": [
+    "[primeiro assento; margem:] André Leão(?) e Briatis Frz(?)",
+    "Aos quatorze dias do mez de Abril de mil seis centos e noventa e dous annos, eu João Frz Queimado, Cura desta Igreja de N. S. da Encarnação do Marmelete, em presença das testemunhas [...] Alvares(?) e [...] Furtado(?), recebi em matrimonio na forma do S. Concilio Tridentino e Constituições do Bispado a André Leão(?), filho de Francisco Bezerra(?) e de Leonor Leão(?), defuntos, moradores nesta freguesia, com Briatis Frz, solteira, filha de Ant.o Frz e de M.a Fella, defuntos, moradores nesta freguesia. E de tudo fiz este termo que assinei com as mesmas testemunhas, dia, mes e era ut supra.",
+    "João Frz Queimado [e cruzes das testemunhas]",
+    "[segundo assento; margem:] Dom.os Justo e Cath.na Fella",
+    "Aos quatorze dias do mez de Abril de mil seis centos e noventa e dous annos, eu João Frz Queimado, Cura desta Igreja, em presença das testemunhas [...] Freitas(?) e Ant.o [...], uni em matrimonio na forma do S. Concilio Tridentino a Domingos Justo, solteiro, filho de Ant.o Justo e de Margarida Andreza, com Cath.na Fella, solteira, filha de Ant.o Frz e de M.a Fella, defuntos, todos moradores nesta freguesia. E de tudo fiz este termo que comigo assinarão, dia, mes e era ut supra.",
+    "João Frz Queimado. Luis [cruz] [...]"
+   ],
+   "duvidas": "A letra do cura é muito rápida. Leio com dúvida os nomes do noivo do primeiro assento e dos pais dele, e não leio as testemunhas. «M.a Fella» lê-se melhor no primeiro assento; no segundo li antes «Marcella», mas é a mesma abreviatura. No segundo assento o «defuntos» refere-se aos pais da noiva; não sei se António Justo já tinha morrido (em 1696 já era defunto). «Frz» é a abreviatura de Fernandes."
   },
   {
    "id": "p-1696-casamento-antonio-justo-izabel-fernandes",
@@ -12164,7 +12267,7 @@ window.DADOS = {
     [
      "Casamentos de 256 a 287 e de 360 e 361, anteriores a 1710",
      "Marmelete C1 (1679 a 1710), página a página a partir da imagem 4",
-     "Em curso (imagens 4 a 53 lidas, de 1679 a novembro de 1696). Na imagem 53 está o casamento de António Justo e Izabel Fernandes (276, 277), a 9-10-1696, com os pais de ambos (552 a 555) (documento publicado). Na imagem 39 está o casamento de Marcos Vicente, irmão provável de Domingos Alvares (282), em janeiro de 1690 (documento publicado). Nas imagens 27 e 28 está o casamento de Barbara Fella, irmã provável de Maria de Freitas (283), a 26-11-1685 (documento publicado). Na imagem 24 está o casamento de Phelippe Lourenço e Margarida Lourenço (280, 281), a 13-11-1684, com os pais de ambos (560 a 563) (documento publicado). Na imagem 22 está o casamento de Domingos Alvares e Maria de Freitas (282, 283, os mesmos que 262 e 263), a 11-9-1684, com os pais de ambos (564 a 567) (documento publicado). Na imagem 17 está o casamento de Manoel Rodrigues e Beatris da Costa (256, 257), a 30-8-1683, com os pais de ambos (512 a 515) (documento publicado). Pistas sem documento próprio: em outubro de 1680 casou uma Briatis Luis, filha de António Justo e de Margarida Andrez: os pais de António Justo (276) chamavam-se assim (casamento de 1696), por isso deve ser irmã dele; em agosto de 1684 casou um Luis, filho do mesmo António Justo e de Margarida [Andrez](?). Em agosto de 1681 casou Valentim Cardozo de Souza, de Portimão, com Maria Fernandes, dos Grelhos; pode ser da família de Francisco(?) de Souza (730), dos Grelhos. Em fevereiro(?) de 1686 casou um Rodrigo, filho de António Justo e de Margarida Andrez (imagem 32). Em maio de 1687 casou uma Maria Camacha, filha de Vicente Francisco e de Leonor Rodrigues, com Gaspar de Navais, de Aljezur (imagem 32); os nomes lembram 285 e 286, mas a mãe não é a de 143 e não sei se há ligação. A 14-4-1692 (imagem 44) um Domingos Justo(?), filho dos mesmos António Justo e Margarida Andrez, casou com Catherina Fella, filha de António Fernandes e de uma mãe que li «Marcella»(?): talvez dois irmãos casados com duas irmãs; a confirmar. Em maio(?) de 1691 (imagem 42) Catherina Esteves, filha de António Justo, do Val da Cerva, casou com Luis Alvares; o assento não dá a mãe. Em outubro(?) de 1691 (imagem 43) Domingos Jorge, filho de Gaspar(?) Francisco e de Maria Jorge, já defunta, da Bottoreira, casou com Maria da Encarnação; em setembro de 1696 (imagem 53) Catherina Jorge, filha de Pedro Francisco e de Maria Jorge, já defunta, casou com Francisco Affonso, e Domingos Jorge foi testemunha. Não são os pais de 286 e 287, nem se prova que esta Maria Jorge seja a 731. Em agosto de 1696 (imagem 52) Manoel Pacheco, filho de João Pacheco e de Catherina Andrez, casou com Maria Dias; em junho de 1696 (imagem 51) Luis Camacho e Manoel Vicente, do Carvalhoso, foram testemunhas de um casamento: pistas para os apelidos Pacheco e Camacho, sem ligação provada. Em maio de 1684 aparecem uma Catherina Fella e uma Maria Camacha, nomes da família de 141 e de 285; não sei se há ligação."
+     "Em curso (imagens 4 a 53 lidas, de 1679 a novembro de 1696). Na imagem 53 está o casamento de António Justo e Izabel Fernandes (276, 277), a 9-10-1696, com os pais de ambos (552 a 555) (documento publicado). Na imagem 44 estão os casamentos de Briatis Fernandes e Catherina Fella, irmãs prováveis de Izabel Fernandes (277), a 14-4-1692; Catherina casou com Domingos Justo, irmão provável de António Justo (276) (documento publicado). Na imagem 39 está o casamento de Marcos Vicente, irmão provável de Domingos Alvares (282), em janeiro de 1690 (documento publicado). Nas imagens 27 e 28 está o casamento de Barbara Fella, irmã provável de Maria de Freitas (283), a 26-11-1685 (documento publicado). Na imagem 24 está o casamento de Phelippe Lourenço e Margarida Lourenço (280, 281), a 13-11-1684, com os pais de ambos (560 a 563) (documento publicado). Na imagem 22 está o casamento de Domingos Alvares e Maria de Freitas (282, 283, os mesmos que 262 e 263), a 11-9-1684, com os pais de ambos (564 a 567) (documento publicado). Na imagem 17 está o casamento de Manoel Rodrigues e Beatris da Costa (256, 257), a 30-8-1683, com os pais de ambos (512 a 515) (documento publicado). Pistas sem documento próprio: em outubro de 1680 casou uma Briatis Luis, filha de António Justo e de Margarida Andrez: os pais de António Justo (276) chamavam-se assim (casamento de 1696), por isso deve ser irmã dele; em agosto de 1684 casou um Luis, filho do mesmo António Justo e de Margarida [Andrez](?). Em agosto de 1681 casou Valentim Cardozo de Souza, de Portimão, com Maria Fernandes, dos Grelhos; pode ser da família de Francisco(?) de Souza (730), dos Grelhos. Em fevereiro(?) de 1686 casou um Rodrigo, filho de António Justo e de Margarida Andrez (imagem 32). Em maio de 1687 casou uma Maria Camacha, filha de Vicente Francisco e de Leonor Rodrigues, com Gaspar de Navais, de Aljezur (imagem 32); os nomes lembram 285 e 286, mas a mãe não é a de 143 e não sei se há ligação. Em maio(?) de 1691 (imagem 42) Catherina Esteves, filha de António Justo, do Val da Cerva, casou com Luis Alvares; o assento não dá a mãe. Em outubro(?) de 1691 (imagem 43) Domingos Jorge, filho de Gaspar(?) Francisco e de Maria Jorge, já defunta, da Bottoreira, casou com Maria da Encarnação; em setembro de 1696 (imagem 53) Catherina Jorge, filha de Pedro Francisco e de Maria Jorge, já defunta, casou com Francisco Affonso, e Domingos Jorge foi testemunha. Não são os pais de 286 e 287, nem se prova que esta Maria Jorge seja a 731. Em agosto de 1696 (imagem 52) Manoel Pacheco, filho de João Pacheco e de Catherina Andrez, casou com Maria Dias; em junho de 1696 (imagem 51) Luis Camacho e Manoel Vicente, do Carvalhoso, foram testemunhas de um casamento: pistas para os apelidos Pacheco e Camacho, sem ligação provada. Em maio de 1684 aparecem uma Catherina Fella e uma Maria Camacha, nomes da família de 141 e de 285; não sei se há ligação."
     ]
    ],
    "armadilhas": [
