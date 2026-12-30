@@ -1500,7 +1500,15 @@ window.DADOS = {
    "nome": "Maria Fernanda Mendes Queiroz Monteiro",
    "relacao": "irmã de Bebiana Adosinda",
    "texto": "Nasceu a 25 de junho de 1944 e era do Porto. Casou com Perfeito de Jesus Monteiro. Já faleceu; a data não se sabe. Fonte: informação da família, sem assento lido.",
-   "estado": "informação"
+   "estado": "informação",
+   "membros": [
+    {
+     "nome": "Maria Fernanda Mendes Queiroz Monteiro",
+     "anos": "1944",
+     "relacao": "irmã de Bebiana Adosinda",
+     "docs": []
+    }
+   ]
   },
   {
    "id": "r-perfeito",
@@ -1511,7 +1519,16 @@ window.DADOS = {
    "nome": "Perfeito de Jesus Monteiro",
    "relacao": "marido de Maria Fernanda, cunhado de Bebiana Adosinda",
    "texto": "Nasceu a 9 de agosto de 1946, é do Porto e está vivo. Fonte: informação da família, sem assento lido.",
-   "estado": "informação"
+   "estado": "informação",
+   "membros": [
+    {
+     "nome": "Perfeito de Jesus Monteiro",
+     "anos": "1946",
+     "relacao": "marido de Maria Fernanda",
+     "docs": []
+    }
+   ],
+   "casadoCom": "r-fernanda"
   },
   {
    "id": "r-aurelio",
@@ -1524,7 +1541,49 @@ window.DADOS = {
    "nome": "Aurelina, Aurélio, Bibiana, Leopoldo e Maria José",
    "relacao": "irmãos de Júlia",
    "texto": "Aurelina nasceu a 16-6-1899 em Sacavém e foi batizada lá a 15-4-1900; os pais reconheceram-na no batismo. Aurélio nasceu a 15-3-1901 em Sacavém e foi reconhecido no casamento dos pais, em 1903. Bibiana nasceu a 4-7-1903 e foi batizada em perigo de vida; não se sabe se sobreviveu. Leopoldo (30-10-1907 – 11-10-1990, Matosinhos) casou em 1928 com Laurinda da Silva Rodrigues, que morreu em 1970. Maria José (21-11-1909 – 6-12-1960, São Nicolau, Porto) casou em 1927 com um homem de apelido Fernandes da Costa, natural de Touguinhó, Vila do Conde. Bibiana, Leopoldo e Maria José foram batizados em Massarelos. O índice do GeneaPT não mostra outros filhos do casal em Massarelos entre 1901 e 1910.",
-   "estado": "documentado"
+   "estado": "documentado",
+   "membros": [
+    {
+     "nome": "Aurelina",
+     "anos": "1899",
+     "relacao": "irmã de Júlia",
+     "docs": [
+      "m-1900-aurelina"
+     ]
+    },
+    {
+     "nome": "Aurélio",
+     "anos": "1901",
+     "relacao": "irmão de Júlia",
+     "docs": [
+      "m-1903-casamento"
+     ]
+    },
+    {
+     "nome": "Bibiana",
+     "anos": "1903",
+     "relacao": "irmã de Júlia",
+     "docs": [
+      "m-1903-bibiana"
+     ]
+    },
+    {
+     "nome": "Leopoldo",
+     "anos": "1907 – 1990",
+     "relacao": "irmão de Júlia",
+     "docs": [
+      "m-1909-leopoldo"
+     ]
+    },
+    {
+     "nome": "Maria José",
+     "anos": "1909 – 1960",
+     "relacao": "irmã de Júlia",
+     "docs": [
+      "m-1910-maria-jose"
+     ]
+    }
+   ]
   },
   {
    "id": "r-margarida",
@@ -1537,7 +1596,17 @@ window.DADOS = {
    "nome": "Margarida",
    "relacao": "irmã de José Mendes (1874)",
    "texto": "Nasceu em novembro de 1872 (dia provável 17) e foi batizada a 2 de janeiro de 1873 em Sacavém. Não se encontraram outros filhos de José Mendes e Maria José nos batismos de Sacavém de 1875 a 1881.",
-   "estado": "documentado"
+   "estado": "documentado",
+   "membros": [
+    {
+     "nome": "Margarida",
+     "anos": "1872",
+     "relacao": "irmã de José Mendes (1874)",
+     "docs": [
+      "m-1873-margarida"
+     ]
+    }
+   ]
   },
   {
    "id": "r-avelino",
@@ -1550,7 +1619,41 @@ window.DADOS = {
    "nome": "Avelino, Joaquim, Luiz e Arthur",
    "relacao": "irmãos de Bebiana do Rosário",
    "texto": "Todos batizados em Sacavém. Avelino nasceu a 26-1-1886 e foi batizado a 18-7-1886; padrinhos Ventura Ferreira e Felismina do Rosário, «tios maternos do baptizado»; nota à margem: «fallecido» em outubro de 1903 (provável). Joaquim nasceu a 19-11-1890 e morreu a 12-8-1894, com três anos (nota à margem). Luiz nasceu a 9-9-1896; o padrinho foi o avô Manoel Ferreira, já viúvo. Arthur nasceu a 21-2-1901, quase dois anos depois da sobrinha Aurelina.",
-   "estado": "documentado"
+   "estado": "documentado",
+   "membros": [
+    {
+     "nome": "Avelino",
+     "anos": "1886",
+     "relacao": "irmão de Bebiana do Rosário",
+     "docs": [
+      "m-1886-avelino"
+     ]
+    },
+    {
+     "nome": "Joaquim",
+     "anos": "1890 – 1894",
+     "relacao": "irmão de Bebiana do Rosário",
+     "docs": [
+      "m-1891-joaquim"
+     ]
+    },
+    {
+     "nome": "Luiz",
+     "anos": "1896",
+     "relacao": "irmão de Bebiana do Rosário",
+     "docs": [
+      "m-1896-luiz"
+     ]
+    },
+    {
+     "nome": "Arthur",
+     "anos": "1901",
+     "relacao": "irmão de Bebiana do Rosário",
+     "docs": [
+      "m-1901-arthur"
+     ]
+    }
+   ]
   },
   {
    "id": "r-ventura",
@@ -1563,7 +1666,25 @@ window.DADOS = {
    "nome": "Ventura Ferreira e Felismina do Rosário",
    "relacao": "irmãos de Victorina",
    "texto": "Solteiros, moradores em Apelação em 1886. O batismo do Avelino chama-lhes tios maternos.",
-   "estado": "documentado"
+   "estado": "documentado",
+   "membros": [
+    {
+     "nome": "Ventura Ferreira",
+     "anos": "",
+     "relacao": "irmão de Victorina",
+     "docs": [
+      "m-1886-avelino"
+     ]
+    },
+    {
+     "nome": "Felismina do Rosário",
+     "anos": "",
+     "relacao": "irmã de Victorina",
+     "docs": [
+      "m-1886-avelino"
+     ]
+    }
+   ]
   },
   {
    "id": "r-amelia",
@@ -1576,7 +1697,18 @@ window.DADOS = {
    "nome": "Amélia Ferreira",
    "relacao": "irmã de Bernardino",
    "texto": "Casou a 1 de junho de 1884 em Sacavém com João José Vaz, trabalhador (no assento do casamento o apelido lê-se «Braz»?; o batismo do filho Manoel, de 1890, escreve claramente «Vaz»). Tinha 19 anos e era filha de Daniel Ferreira Rasteiro e Anna de Jesus. Mesma testemunha do casamento do irmão, uma semana depois. Filhos conhecidos: Daniel (1885) e Manoel (1890).",
-   "estado": "documentado"
+   "estado": "documentado",
+   "membros": [
+    {
+     "nome": "Amélia Ferreira",
+     "anos": "c. 1865",
+     "relacao": "irmã de Bernardino",
+     "docs": [
+      "m-1884-amelia",
+      "m-1890-manoel-vaz"
+     ]
+    }
+   ]
   },
   {
    "id": "r-rasteiros",
@@ -1589,7 +1721,25 @@ window.DADOS = {
    "nome": "José Ferreira Rasteiro e Maria de Jesus Rasteiro",
    "relacao": "prováveis irmãos de Bernardino",
    "texto": "Solteiros, de Sacavém; padrinhos do Daniel (1885), filho da Amélia. O assento não diz que são tios.",
-   "estado": "provável"
+   "estado": "provável",
+   "membros": [
+    {
+     "nome": "José Ferreira Rasteiro",
+     "anos": "",
+     "relacao": "provável irmão de Bernardino",
+     "docs": [
+      "m-1885-daniel"
+     ]
+    },
+    {
+     "nome": "Maria de Jesus Rasteiro",
+     "anos": "",
+     "relacao": "provável irmã de Bernardino",
+     "docs": [
+      "m-1885-daniel"
+     ]
+    }
+   ]
   },
   {
    "id": "r-manuel-rasteiro",
@@ -1600,7 +1750,15 @@ window.DADOS = {
    "nome": "Manuel Rasteiro",
    "relacao": "parente de Bernardino (hipótese)",
    "texto": "Casado, trabalhador, testemunha do casamento de Bernardino em 1884. Pode ser irmão ou outro parente.",
-   "estado": "hipótese"
+   "estado": "hipótese",
+   "membros": [
+    {
+     "nome": "Manuel Rasteiro",
+     "anos": "",
+     "relacao": "parente de Bernardino (hipótese)",
+     "docs": []
+    }
+   ]
   },
   {
    "id": "r-daniel",
@@ -1613,7 +1771,17 @@ window.DADOS = {
    "nome": "Daniel",
    "relacao": "primo direito de Bebiana do Rosário",
    "texto": "Filho de João José Vaz e de Amélia Ferreira. Nasceu a 8 de março de 1885 em Sacavém e foi batizado a 24 de maio de 1885. Casou a 7 de novembro de 1937 no Posto do Registo Civil de Sacavém com Lectónia(?) Fernandes de Oliveira, natural da freguesia da Ajuda, Lisboa (averbamento no batismo).",
-   "estado": "documentado"
+   "estado": "documentado",
+   "membros": [
+    {
+     "nome": "Daniel",
+     "anos": "1885",
+     "relacao": "primo direito de Bebiana do Rosário",
+     "docs": [
+      "m-1885-daniel"
+     ]
+    }
+   ]
   },
   {
    "id": "r-manoel-vaz",
@@ -1626,7 +1794,17 @@ window.DADOS = {
    "nome": "Manoel Vaz",
    "relacao": "primo direito de Bebiana do Rosário",
    "texto": "Filho de João José Vaz e de Amélia Ferreira, irmão do Daniel. Nasceu a 29 de outubro de 1890 em Sacavém e foi batizado a 25 de dezembro de 1890. Avós paternos: Manoel Simões de Loureiro e Gertrudes da Conceição.",
-   "estado": "documentado"
+   "estado": "documentado",
+   "membros": [
+    {
+     "nome": "Manoel Vaz",
+     "anos": "1890",
+     "relacao": "primo direito de Bebiana do Rosário",
+     "docs": [
+      "m-1890-manoel-vaz"
+     ]
+    }
+   ]
   },
   {
    "id": "r-filhos-ventura",
@@ -1639,7 +1817,21 @@ window.DADOS = {
    "nome": "Hermínia e Francisco",
    "relacao": "possíveis primos direitos de Bebiana do Rosário",
    "texto": "Filhos de Ventura Ferreira e de Carolina da Conceição, batizados em Sacavém: Hermínia em 1897 e Francisco em 1899. Só se leu o índice dos livros, não os assentos; que este Ventura seja o irmão de Victorina fica por confirmar.",
-   "estado": "hipótese"
+   "estado": "hipótese",
+   "membros": [
+    {
+     "nome": "Hermínia",
+     "anos": "bat. 1897",
+     "relacao": "possível prima direita de Bebiana do Rosário",
+     "docs": []
+    },
+    {
+     "nome": "Francisco",
+     "anos": "bat. 1899",
+     "relacao": "possível primo direito de Bebiana do Rosário",
+     "docs": []
+    }
+   ]
   },
   {
    "id": "r-jose-1836",
@@ -1652,7 +1844,17 @@ window.DADOS = {
    "nome": "José",
    "relacao": "irmão de Manuel Ferreira Júnior",
    "texto": "Nasceu a 18 de novembro de 1836 e foi batizado a 26 de dezembro de 1836 em Apelação.",
-   "estado": "documentado"
+   "estado": "documentado",
+   "membros": [
+    {
+     "nome": "José",
+     "anos": "1836",
+     "relacao": "irmão de Manuel Ferreira Júnior",
+     "docs": [
+      "m-1836-jose"
+     ]
+    }
+   ]
   },
   {
    "id": "r-joao-ferreira",
@@ -1665,7 +1867,17 @@ window.DADOS = {
    "nome": "João Ferreira",
    "relacao": "provável irmão de Manuel Ferreira Júnior",
    "texto": "Casou em Apelação a 26 de janeiro de 1863, com 43 anos, com Joaquina da Encarnação, viúva. O pai era natural do Bispado de Aveiro e a mãe de Apelação.",
-   "estado": "provável"
+   "estado": "provável",
+   "membros": [
+    {
+     "nome": "João Ferreira",
+     "anos": "c. 1820",
+     "relacao": "provável irmão de Manuel Ferreira Júnior",
+     "docs": [
+      "m-1863-joao-ferreira"
+     ]
+    }
+   ]
   },
   {
    "id": "r-fortunato",
@@ -1678,7 +1890,18 @@ window.DADOS = {
    "nome": "Fortunato José",
    "relacao": "irmão de Joaquim José de Sequeira",
    "texto": "Nasceu a 25 de fevereiro de 1810 e foi batizado a 25 de março de 1810 em Camarate. Casou a 19(?) de agosto de 1833 no Milharado com Catharina da Conceição.",
-   "estado": "documentado"
+   "estado": "documentado",
+   "membros": [
+    {
+     "nome": "Fortunato José",
+     "anos": "1810",
+     "relacao": "irmão de Joaquim José de Sequeira",
+     "docs": [
+      "m-1810-fortunato",
+      "m-1833-fortunato"
+     ]
+    }
+   ]
   },
   {
    "id": "r-outro-joaquim",
@@ -1691,7 +1914,17 @@ window.DADOS = {
    "nome": "Outro Joaquim de Camarate (1807)",
    "relacao": "outro casal com nomes parecidos",
    "texto": "Filho de Joaquim José de Sequeira, de Apelação, e de Gertrudes Magna do Amor Divino, com avós José de Sequeira e Micaela Rosa. Os avós são outros, por isso não é o mesmo casal; o pai pode ser irmão mais novo de José de Sequeira (248).",
-   "estado": "hipótese"
+   "estado": "hipótese",
+   "membros": [
+    {
+     "nome": "Outro Joaquim de Camarate",
+     "anos": "1807",
+     "relacao": "outro casal com nomes parecidos",
+     "docs": [
+      "m-1808-joaquim-outro"
+     ]
+    }
+   ]
   },
   {
    "id": "r-joaquim-1774",
@@ -1704,7 +1937,23 @@ window.DADOS = {
    "nome": "Joaquim e Constança",
    "relacao": "irmãos de José Tiburcio",
    "texto": "Joaquim, nascido a 4 de dezembro de 1774; Constança, nascida a 29 de dezembro de 1780 e batizada a 11 de janeiro de 1781, madrinha do sobrinho Joaquim em 1808. Ambos batizados em Apelação.",
-   "estado": "provável"
+   "estado": "provável",
+   "membros": [
+    {
+     "nome": "Joaquim",
+     "anos": "1774",
+     "relacao": "irmão de José Tiburcio",
+     "docs": []
+    },
+    {
+     "nome": "Constança",
+     "anos": "1780",
+     "relacao": "irmã de José Tiburcio",
+     "docs": [
+      "m-1781-constanca"
+     ]
+    }
+   ]
   },
   {
    "id": "r-irmas-helena",
@@ -1717,7 +1966,27 @@ window.DADOS = {
    "nome": "Domingas, Maxima e Maria",
    "relacao": "irmãs de Elena Maria",
    "texto": "Batizadas em Rio de Mouro: Domingas (16-5-1745), Maxima (29-5-1749) e Maria (9-2-1752). Os quatro batismos dão os mesmos avós.",
-   "estado": "provável"
+   "estado": "provável",
+   "membros": [
+    {
+     "nome": "Domingas",
+     "anos": "1745",
+     "relacao": "irmã de Elena Maria",
+     "docs": []
+    },
+    {
+     "nome": "Maxima",
+     "anos": "1749",
+     "relacao": "irmã de Elena Maria",
+     "docs": []
+    },
+    {
+     "nome": "Maria",
+     "anos": "1752",
+     "relacao": "irmã de Elena Maria",
+     "docs": []
+    }
+   ]
   },
   {
    "id": "r-domingos-1717",
@@ -1730,7 +1999,15 @@ window.DADOS = {
    "nome": "Domingos",
    "relacao": "possível irmão de João Simões",
    "texto": "Batizado a 28 de novembro de 1717 em Almargem do Bispo, filho de Domingos João e Domingas João, dos Negrais. O nome do pai está escrito de forma estranha.",
-   "estado": "hipótese"
+   "estado": "hipótese",
+   "membros": [
+    {
+     "nome": "Domingos",
+     "anos": "bat. 1717",
+     "relacao": "possível irmão de João Simões",
+     "docs": []
+    }
+   ]
   },
   {
    "id": "r-gemeo-jose",
@@ -1743,7 +2020,18 @@ window.DADOS = {
    "nome": "José Barbudo",
    "relacao": "irmão gémeo de Manuel",
    "texto": "Casou em Odiáxere a 12-4-1836 com Brittes Maria. Filhos no Cotifo: Maria (1837), Joaquim (1839), Francisco (1842) e Francisca (1845).",
-   "estado": "documentado"
+   "estado": "documentado",
+   "membros": [
+    {
+     "nome": "José Barbudo",
+     "anos": "1809",
+     "relacao": "irmão gémeo de Manuel",
+     "docs": [
+      "p-1809-gemeos",
+      "p-1836-jose"
+     ]
+    }
+   ]
   },
   {
    "id": "r-elena",
@@ -1756,7 +2044,18 @@ window.DADOS = {
    "nome": "Elena Joaquina",
    "relacao": "irmã de Manuel",
    "texto": "Madrinha em 1831. Casou em Odiáxere a 29-8-1837, no mesmo dia que Manuel, com Manoel do Nascimento.",
-   "estado": "documentado"
+   "estado": "documentado",
+   "membros": [
+    {
+     "nome": "Elena Joaquina",
+     "anos": "",
+     "relacao": "irmã de Manuel",
+     "docs": [
+      "p-1831-joao",
+      "p-1837-elena"
+     ]
+    }
+   ]
   },
   {
    "id": "r-francisca-thereza",
@@ -1769,7 +2068,17 @@ window.DADOS = {
    "nome": "Francisca Thereza",
    "relacao": "irmã de Manuel",
    "texto": "Casou em São Sebastião de Lagos a 28-4-1835 com Manoel Dias.",
-   "estado": "documentado"
+   "estado": "documentado",
+   "membros": [
+    {
+     "nome": "Francisca Thereza",
+     "anos": "",
+     "relacao": "irmã de Manuel",
+     "docs": [
+      "p-1835-casamento"
+     ]
+    }
+   ]
   },
   {
    "id": "r-irmaos-barbudo",
@@ -1782,7 +2091,47 @@ window.DADOS = {
    "nome": "Maria (1806), Maria (1807), Maria (1813), António (1817) e Joaquina (1820)",
    "relacao": "irmãos de Manuel",
    "texto": "Batizados em Bensafrim. António Joaquim Barbudo, «do Cotifo», testemunha em 1860 e 1867 e padrinho da sobrinha Thereza em 1847, é provavelmente o António de 1817.",
-   "estado": "documentado"
+   "estado": "documentado",
+   "membros": [
+    {
+     "nome": "Maria",
+     "anos": "1806",
+     "relacao": "irmã de Manuel",
+     "docs": [
+      "p-1806-maria"
+     ]
+    },
+    {
+     "nome": "Maria",
+     "anos": "1807",
+     "relacao": "irmã de Manuel",
+     "docs": []
+    },
+    {
+     "nome": "Maria",
+     "anos": "1813",
+     "relacao": "irmã de Manuel",
+     "docs": [
+      "p-1813-maria"
+     ]
+    },
+    {
+     "nome": "António",
+     "anos": "1817",
+     "relacao": "irmão de Manuel",
+     "docs": [
+      "p-1817-antonio"
+     ]
+    },
+    {
+     "nome": "Joaquina",
+     "anos": "1820",
+     "relacao": "irmã de Manuel",
+     "docs": [
+      "p-1820-joaquina"
+     ]
+    }
+   ]
   },
   {
    "id": "r-filhos-manuel",
@@ -1795,7 +2144,32 @@ window.DADOS = {
    "nome": "Carolina (1841), Maria (1844) e António (1849)",
    "relacao": "irmãos de Theresa de Jesus",
    "texto": "Batizados em Bensafrim, moradores no Cotifo. António, batizado a 28-10-1849, fica provável.",
-   "estado": "documentado"
+   "estado": "documentado",
+   "membros": [
+    {
+     "nome": "Carolina",
+     "anos": "1841",
+     "relacao": "irmã de Theresa de Jesus",
+     "docs": [
+      "p-1841-carolina"
+     ]
+    },
+    {
+     "nome": "Maria",
+     "anos": "1844",
+     "relacao": "irmã de Theresa de Jesus",
+     "docs": [
+      "p-1844-maria"
+     ]
+    },
+    {
+     "nome": "António",
+     "anos": "1849",
+     "relacao": "irmão de Theresa de Jesus",
+     "docs": [],
+     "estado": "provável"
+    }
+   ]
   },
   {
    "id": "r-thereza-maria",
@@ -1808,7 +2182,15 @@ window.DADOS = {
    "nome": "Thereza Maria",
    "relacao": "irmã de Victorina Maria",
    "texto": "Casou a 10-1-1860 em Odiáxere com António de Jesus, viúvo, como filha de «José Duarte Netto» e Maria Victorina.",
-   "estado": "documentado"
+   "estado": "documentado",
+   "membros": [
+    {
+     "nome": "Thereza Maria",
+     "anos": "",
+     "relacao": "irmã de Victorina Maria",
+     "docs": []
+    }
+   ]
   },
   {
    "id": "r-irmaos-vicencia",
@@ -1821,7 +2203,41 @@ window.DADOS = {
    "nome": "Ignacio, Claudina, Daniel e Manoel",
    "relacao": "irmãos de Maria Vicência",
    "texto": "Ignacio (n. 1-3-1753, da primeira mulher do pai), Claudina (n. 10-1-1760), Daniel (n. 3-5-1765) e Manoel (n. 24-1-1768), batizados no Marmelete.",
-   "estado": "documentado"
+   "estado": "documentado",
+   "membros": [
+    {
+     "nome": "Ignacio",
+     "anos": "1753",
+     "relacao": "irmão de Maria Vicência",
+     "docs": [
+      "p-1753-ignacio"
+     ]
+    },
+    {
+     "nome": "Claudina",
+     "anos": "1760",
+     "relacao": "irmã de Maria Vicência",
+     "docs": [
+      "p-1760-claudina"
+     ]
+    },
+    {
+     "nome": "Daniel",
+     "anos": "1765",
+     "relacao": "irmão de Maria Vicência",
+     "docs": [
+      "p-1765-daniel"
+     ]
+    },
+    {
+     "nome": "Manoel",
+     "anos": "1768",
+     "relacao": "irmão de Maria Vicência",
+     "docs": [
+      "p-1768-manoel"
+     ]
+    }
+   ]
   },
   {
    "id": "r-brizida",
@@ -1835,7 +2251,15 @@ window.DADOS = {
    "nome": "Brízida Joaquina",
    "relacao": "filha de José da Conceição Barbudo",
    "texto": "Casou com José Rodrigues, filho de Manoel Rodrigues e Maria Vicência: as duas famílias cruzaram-se duas vezes.",
-   "estado": "provável"
+   "estado": "provável",
+   "membros": [
+    {
+     "nome": "Brízida Joaquina",
+     "anos": "",
+     "relacao": "filha de José da Conceição Barbudo",
+     "docs": []
+    }
+   ]
   }
  ],
  "documentos": [
