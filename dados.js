@@ -1541,7 +1541,8 @@ window.DADOS = {
     "[provável] Em março de 1762 batizou o filho Lourenço; padrinhos João Rodrigues e a filha Suzana Maria, do Val da Cerva, avô e tia de Manoel Pacheco (34).",
     "[provável] Em fevereiro de 1765 batizou o filho António, ainda em «Gueyna».",
     "[documentado] Em fevereiro de 1768 batizou a filha Ignácia, em «Gueyna»: muito provavelmente Ignácia Maria (35).",
-    "[provável] Nasceu, o mais tardar, em 1740: o pai, Domingos Fernandes, já tinha morrido em agosto de 1739 (casamento da irmã Izabel). O batismo ainda não foi procurado."
+    "[provável] Nasceu, o mais tardar, em 1740: o pai, Domingos Fernandes, já tinha morrido em agosto de 1739 (casamento da irmã Izabel). O batismo ainda não foi procurado.",
+    "[provável] Nasceu entre 1712 e 1740: os pais casaram a 27 de julho de 1711 e o pai já tinha morrido em agosto de 1739."
    ]
   },
   {
@@ -2005,7 +2006,8 @@ window.DADOS = {
     "[provável] Em março de 1762 é avô paterno de Lourenço, filho de José Fernandes e Maria Rodrigues, de «Gueyna».",
     "[provável] Em fevereiro de 1765 é avô paterno de António, filho de José Fernandes e Maria Rodrigues, de «Gueyna».",
     "[documentado] Em fevereiro de 1768 é avô paterno de Ignácia, filha de José Fernandes e Maria Rodrigues, de «Gueyna»: muito provavelmente Ignácia Maria (35).",
-    "[provável] Já tinha morrido a 25(?) de agosto de 1739, quando a filha Izabel Fernandes de Freitas casou no Marmelete; a mulher, Catherina Fella, ainda morava em Gueina."
+    "[provável] Já tinha morrido a 25(?) de agosto de 1739, quando a filha Izabel Fernandes de Freitas casou no Marmelete; a mulher, Catherina Fella, ainda morava em Gueina.",
+    "[provável] Casou no Marmelete a 27 de julho de 1711 com Catherina Fella; o assento dá-o como filho de Phelipe Lourenço e de Margarida Lourenço, todos moradores nos Grelhos."
    ]
   },
   {
@@ -2024,7 +2026,8 @@ window.DADOS = {
     "[provável] Em março de 1762 é avó paterna de Lourenço, filho de José Fernandes e Maria Rodrigues, de «Gueyna».",
     "[provável] Em fevereiro de 1765 é avó paterna de António, filho de José Fernandes e Maria Rodrigues, de «Gueyna».",
     "[documentado] Em fevereiro de 1768 é avó paterna de Ignácia, filha de José Fernandes e Maria Rodrigues, de «Gueyna»: muito provavelmente Ignácia Maria (35).",
-    "[provável] Em agosto de 1739 era viúva e morava em Gueina; a filha Izabel Fernandes de Freitas casou nesse mês. O assento escreve claramente «Fella»."
+    "[provável] Em agosto de 1739 era viúva e morava em Gueina; a filha Izabel Fernandes de Freitas casou nesse mês. O assento escreve claramente «Fella».",
+    "[provável] Casou no Marmelete a 27 de julho de 1711 com Domingos Fernandes; o assento dá-a como filha de Domingos Alvares e de Maria de Freitas, moradores nos Grelhos. Daí deve vir o apelido «de Freitas» da filha Izabel."
    ]
   },
   {
@@ -2329,6 +2332,58 @@ window.DADOS = {
    "lugar": "",
    "texto": [
     "[documentado] Mãe de Vicência de Jesus (casamento de 1756, batismo de 1757)."
+   ]
+  },
+  {
+   "id": "p280",
+   "lado": "paterno",
+   "sosa": 280,
+   "nome": "Phelipe Lourenço",
+   "anos": "",
+   "estado": "provável",
+   "aka": "",
+   "lugar": "Grelhos, Marmelete",
+   "texto": [
+    "[provável] Pai de Domingos Fernandes (140). Sabe-se só pelo casamento do filho com Catherina Fella, a 27 de julho de 1711, no Marmelete, onde a família é dada como moradora nos Grelhos."
+   ]
+  },
+  {
+   "id": "p281",
+   "lado": "paterno",
+   "sosa": 281,
+   "nome": "Margarida Lourenço",
+   "anos": "",
+   "estado": "provável",
+   "aka": "",
+   "lugar": "Grelhos, Marmelete",
+   "texto": [
+    "[provável] Mãe de Domingos Fernandes (140) (casamento do filho, 27 de julho de 1711). O apelido está partido entre duas linhas («Lou-renço»)."
+   ]
+  },
+  {
+   "id": "p282",
+   "lado": "paterno",
+   "sosa": 282,
+   "nome": "Domingos Alvares",
+   "anos": "",
+   "estado": "provável",
+   "aka": "",
+   "lugar": "Grelhos, Marmelete",
+   "texto": [
+    "[provável] Pai de Catherina Fella (141). Sabe-se só pelo casamento da filha com Domingos Fernandes, a 27 de julho de 1711, no Marmelete; moradores nos Grelhos."
+   ]
+  },
+  {
+   "id": "p283",
+   "lado": "paterno",
+   "sosa": 283,
+   "nome": "Maria de Freitas",
+   "anos": "",
+   "estado": "provável",
+   "aka": "",
+   "lugar": "Grelhos, Marmelete",
+   "texto": [
+    "[provável] Mãe de Catherina Fella (141) (casamento da filha, 27 de julho de 1711). A neta Izabel Fernandes de Freitas, que casou em 1739, usa o apelido dela."
    ]
   },
   {
@@ -4082,6 +4137,43 @@ window.DADOS = {
     "O Cura Manoel Simões"
    ],
    "duvidas": "O lugar e a freguesia do noivo («Ribroeira», «Pacigal»?) e o apelido do pai («Ribeiro»?) leem-se com dúvida."
+  },
+  {
+   "id": "p-1711-casamento-domingos-fernandes-catherina-fella",
+   "lado": "paterno",
+   "ano": 1711,
+   "tipo": "Casamento",
+   "titulo": "Casamento de Domingos Fernandes e Catherina Fella, avós paternos de Ignácia Maria",
+   "data": "27 de julho de 1711",
+   "local": "Marmelete, Monchique",
+   "cota": "PT/TT/PRQ/PMCQ02/002/C2, imagem 4, página da direita, segundo assento",
+   "link": "https://digitarq.arquivos.pt/details?id=06a440034d1d4281963725c4891ec0e6",
+   "imagens": [
+    {
+     "f": "1711-casamento-domingos-fernandes-catherina-fella-marmelete-c2-img4.jpg",
+     "legenda": "Imagem 4, página da direita, segundo assento. Na margem: «D.os Frz e Catherina Fella»."
+    }
+   ],
+   "pessoas": [
+    "p140",
+    "p141",
+    "p280",
+    "p281",
+    "p282",
+    "p283"
+   ],
+   "parentes": [
+    "r-theodora"
+   ],
+   "estado": "provável",
+   "nota": "Domingos Fernandes, filho de Phelipe Lourenço e de Margarida Lourenço, casou com Catherina Fella, filha de Domingos Alvares e de Maria de Freitas, todos moradores nos Grelhos, no Marmelete. São os nomes dos avós paternos de Ignácia Maria (35); «Fella» é um apelido raro, e a filha Izabel Fernandes de Freitas (1739) usa o apelido da avó, Maria de Freitas. Por isso este deve ser o casamento de 140 e 141; mais tarde a família aparece em Gueina. O assento dá a geração seguinte: os pais de Domingos Fernandes (280, 281) e os de Catherina Fella (282, 283). Os filhos nasceram depois de 1711, por isso José Fernandes (70) nasceu entre 1712 e 1740.",
+   "transcricao": [
+    "[margem:] D.os Frz e Catherina Fella",
+    "Aos vinte e sete dias do mes de Julho de mil sete sentos e honze annos em prezença de mim o Padre Francisco Simões Guerreiro, Cura nesta Parochial de Nossa Senhora da Encarnação do lugar do Marmeleite, e das testemunhas que prezentes estavão, [...] Padre(?) e Sebastião Martins [...] e Vicente Lourenço, todos desta freguezia, se cazarão por palavras de prezente em face de Igreja Domingos Fernandes, filho de Phelipe Lourenço e de Margarida Lourenço, e Catherina Fella, filha de Domingos Alvares e de Maria de Freitas, todos moradores nos Grelhos desta freguezia, de que fiz este termo, que assignei.",
+    "O Cura Francisco Simões Guerreiro",
+    "[assinaturas das testemunhas:] V.te [...] — Sebastião Martins(?)"
+   ],
+   "duvidas": "Não consigo ler o nome da primeira testemunha («Lau[...] Padre»?). O apelido da mãe do noivo está partido entre duas linhas («Lou-renço»). O livro C2 tem folhas fora de ordem: esta página é de 1711, a anterior de 1733."
   },
   {
    "id": "m-1720-joao",
@@ -10185,7 +10277,7 @@ window.DADOS = {
     "Batismo de José Joaquim (16), nascido entre 1801 e 1804: não está no Marmelete de novembro de 1802 a abril de 1805 (B7, imagens 3–26); talvez numa página ilegível de Odiáxere ou noutra freguesia. Segundo casamento de Francisca Maria (33), entre 1804 e 1811: não está em Odiáxere C4 de 1805 a 1812; talvez em São Sebastião de Lagos, a freguesia do noivo.",
     "Assento de nascimento de Isabel Maria Alves (1), de 28 de dezembro de 1931: registo civil com menos de 100 anos, só por certidão de uma conservatória. Confirmaria onde nasceu (Olhão?).",
     "Batismo e data de nascimento de Teresa Joaquina (3) e os pais dela. Os livros de Bensafrim de 1906 a 1911 e o Registo Civil de Lagos não aparecem no DigitArq.",
-    "Batismos dos filhos André(?) e Manoel, entre 1790 e 1802: não estão em linha. Casamento dos pais de Ignácia Maria (70, 71), da Gurina, no Marmelete, anterior a 1757 se a Maria batizada nesse ano for irmã de Ignácia: não está nas margens do Marmelete de 1733 a 1774 (C3); falta Bensafrim e a Mexilhoeira Grande. Casamentos dos pais de 68 e 69 (136 a 139) e de Catherina Fella (140, 141): antes de 1733, no Marmelete C2. Batismos de Bartholomeu Dias (68) e Maria Pacheca (69), antes de 1736: Marmelete B1 a B3. Pais de 128 a 135: Marmelete e Montes Ruivos, em Odiáxere. Pais de 68 a 79: Marmelete, Bordeira, Lagos, Cercal, Odemira e Alvor.",
+    "Batismos dos filhos André(?) e Manoel, entre 1790 e 1802: não estão em linha. Casamento dos pais de Ignácia Maria (70, 71), da Gurina, no Marmelete, anterior a 1757 se a Maria batizada nesse ano for irmã de Ignácia: não está nas margens do Marmelete de 1733 a 1774 (C3); falta Bensafrim e a Mexilhoeira Grande. Casamentos dos pais de 68 e 69 (136 a 139): antes de 1733, no Marmelete C2 (em curso). Batismos de Bartholomeu Dias (68) e Maria Pacheca (69), antes de 1736: Marmelete B1 a B3. Pais de 128 a 135: Marmelete e Montes Ruivos, em Odiáxere. Pais de 68 a 79: Marmelete, Bordeira, Lagos, Cercal, Odemira e Alvor.",
     "Primeiro casamento de Jacinto d'Almeida (20). Batismos de Jacinto e de Joaquina Thereza (21). Pais de 40 a 43: livros de Aljezur, de Budens e de Bensafrim.",
     "Batismos de Domingos dos Reis (46) e Thereza de Jesus (47), por volta de 1770–1785, em Odiáxere e Lagos. Primeiro casamento de Thereza, com Ignacio Rodrigues. Pais de 184 a 187, de Odiáxere.",
     "Primeiro casamento de Joaquim José Barbudo, com Maria da Glória.",
@@ -10379,6 +10471,11 @@ window.DADOS = {
      "Casamentos dos pais de 68 a 71 (136 a 143)",
      "Marmelete C3, margens das imagens 2–49 (1733 a 1749), e de 1749 a 1774 numa leitura anterior",
      "Feito no C3. Encontrado o de José Alves e Margarida Vicente (142, 143): 18-4-1735, imagens 7 e 8. Nas imagens 2 a 9 há outros nomes da família, sem ligação provada: a 13-10-1733 (imagem 3) casou um Bartholomeu Dias, filho de Domingos António(?) e de Helena(?) Dias, do Casal de Cima, com Maria Maria(?), filha de António Luis e de Maria Luis, do «Cotofio»; a 16-3-1735 (imagem 7) Francisca Pacheca(?), da Rua Nova, filha de Maria Pacheca(?), já defunta, casou com Manoel Rodrigues, viúvo, da Torre de Gueina, e Manoel Dias, da Rua Nova, foi testemunha (documento publicado); a 18-4-1735 (imagem 8) casou Joseph Duarte Pacheco, filho de Manoel Pacheco(?), já defunto, e de Margarida Duarte, de Monchique, com Izabel Maria, filha de António Luis e de Maria Pacheca, já defuntos, dos Cazais, em Monchique. Nas imagens 10 a 24 não estão os casamentos de 136 a 141, mas estão duas irmãs prováveis: Izabel Fernandes de Freitas, filha de Domingos Fernandes (já defunto) e Catherina Fella (agosto de 1739), e Anna Camacha Duarte, filha de Manoel Luis (já defunto) e Maria Camacha (outubro de 1739). Na imagem 28 está o casamento de Manoel Rodrigues, filho de Manoel Dias e Maria Rodrigues, da Rua Nova (27-11-1741): os pais de Maria Pacheca (69) já tinham um filho casadoiro em 1741, por isso o casamento deles deve ser anterior a 1733 (livro C2). Na imagem 34 está Barbara Duarte, outra irmã provável de José Alves (1-10-1743). Em fevereiro de 1743 (imagem 32) um João Rodrigues, «morador em a aldeia do Val da Cerva», foi testemunha de um casamento: talvez João Rodrigues (136). Nas imagens 37 a 49 (1744 a 1749) não há casamentos de 136 a 143, nem dos pais de Ignácia Maria (70, 71); em janeiro de 1745 (imagem 37) outro João Rodrigues, do Val da Cerva, foi testemunha, e em setembro de 1749 (imagem 49) casou Simão Pacheco, filho de Manoel Dias e Maria Rodrigues (documento publicado). Os casamentos de 136 a 141 devem estar no livro anterior (C2). Na imagem 39 (fevereiro de 1746) casou Domingas Alves, filha de Manoel Luis, já defunto, e de Catharina da Costa, do Pacil(?): irmã provável de Ponciano da Costa (180) (documento publicado)."
+    ],
+    [
+     "Casamentos de 136 a 141 e de 360 a 367, anteriores a 1733",
+     "Marmelete C2 (1710 a 1733), margens a partir da imagem 3",
+     "Em curso. Na imagem 4 está o casamento de Domingos Fernandes e Catherina Fella (140, 141), a 27-7-1711, com os pais de ambos (280 a 283) (documento publicado)."
     ]
    ],
    "armadilhas": [
