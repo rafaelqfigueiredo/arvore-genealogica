@@ -1480,7 +1480,8 @@ window.DADOS = {
    "lugar": "Marmelete",
    "texto": [
     "[documentado] Avô paterno de José Joaquim (casamento de 1831). Da freguesia do Marmelete, com a mulher, Maria da Costa.",
-    "[documentado] Filho de João Rodrigues e de Maria da Encarnação, do Marmelete (casamento de 1801)."
+    "[documentado] Filho de João Rodrigues e de Maria da Encarnação, do Marmelete (casamento de 1801).",
+    "[provável] Nasceu depois de outubro de 1721, quando os pais casaram no Marmelete. O apelido Duarte vem do pai, João Rodrigues Duarte, e o nome do avô paterno, Manoel Rodrigues."
    ]
   },
   {
@@ -1847,7 +1848,8 @@ window.DADOS = {
    "aka": "",
    "lugar": "Marmelete",
    "texto": [
-    "[documentado] Avô paterno de Joaquim Duarte (casamento de 1801). O assento escreve «João Roiz», abreviatura de Rodrigues. Da freguesia do Marmelete."
+    "[documentado] Avô paterno de Joaquim Duarte (casamento de 1801). O assento escreve «João Roiz», abreviatura de Rodrigues. Da freguesia do Marmelete.",
+    "[provável] Casou no Marmelete a 6 de outubro de 1721 com Maria da Encarnação Faria; o assento chama-lhe João Rodrigues Duarte e dá-o como filho de Manoel Rodrigues e de Briatiz da Costa, dos «Silos»(?). O apelido Duarte passou ao filho Manoel (64)."
    ]
   },
   {
@@ -1860,7 +1862,8 @@ window.DADOS = {
    "aka": "",
    "lugar": "Marmelete",
    "texto": [
-    "[documentado] Avó paterna de Joaquim Duarte (casamento de 1801). Escrito «Maria da Incarnação». Da freguesia do Marmelete."
+    "[documentado] Avó paterna de Joaquim Duarte (casamento de 1801). Escrito «Maria da Incarnação». Da freguesia do Marmelete.",
+    "[provável] Casou no Marmelete a 6 de outubro de 1721 com João Rodrigues Duarte; o assento chama-lhe Maria da Encarnação Faria e dá-a como filha de Lourenço(?) Martins e de Andreza da Costa(?)."
    ]
   },
   {
@@ -2288,6 +2291,58 @@ window.DADOS = {
    "lugar": "Odiáxere",
    "texto": [
     "[documentado] Avó materna de Domingos dos Reis (casamento de 1804). Natural de Odiáxere. O nome lê-se só em parte."
+   ]
+  },
+  {
+   "id": "p256",
+   "lado": "paterno",
+   "sosa": 256,
+   "nome": "Manoel Rodrigues",
+   "anos": "",
+   "estado": "provável",
+   "aka": "",
+   "lugar": "Silos(?), Marmelete",
+   "texto": [
+    "[provável] Pai de João Rodrigues Duarte (128). Sabe-se pelo casamento do filho com Maria da Encarnação Faria, a 6 de outubro de 1721, no Marmelete; a família é dada «dos Silos»(?). O neto Manoel Duarte (64) tem o nome dele."
+   ]
+  },
+  {
+   "id": "p257",
+   "lado": "paterno",
+   "sosa": 257,
+   "nome": "Briatiz da Costa",
+   "anos": "",
+   "estado": "provável",
+   "aka": "",
+   "lugar": "Silos(?), Marmelete",
+   "texto": [
+    "[provável] Mãe de João Rodrigues Duarte (128) (casamento do filho, 6 de outubro de 1721, no Marmelete)."
+   ]
+  },
+  {
+   "id": "p258",
+   "lado": "paterno",
+   "sosa": 258,
+   "nome": "Lourenço(?) Martins",
+   "anos": "",
+   "estado": "provável",
+   "aka": "",
+   "lugar": "",
+   "texto": [
+    "[provável] Pai de Maria da Encarnação Faria (129) (casamento da filha, 6 de outubro de 1721, no Marmelete). O nome próprio está abreviado «L.º» e lê-se com dúvida."
+   ]
+  },
+  {
+   "id": "p259",
+   "lado": "paterno",
+   "sosa": 259,
+   "nome": "Andreza da Costa(?)",
+   "anos": "",
+   "estado": "provável",
+   "aka": "",
+   "lugar": "",
+   "texto": [
+    "[provável] Mãe de Maria da Encarnação Faria (129) (casamento da filha, 6 de outubro de 1721, no Marmelete). O apelido lê-se com dúvida."
    ]
   },
   {
@@ -4535,6 +4590,40 @@ window.DADOS = {
     "O Cura João de Almeida(?) […]"
    ],
    "duvidas": "O nome do lugar («Negrais»?), o dia do nascimento e o nome do cura leem-se com dúvida. A ligação a João Simões (498) é provável."
+  },
+  {
+   "id": "p-1721-casamento-joao-rodrigues-duarte-maria-da-encarnacao",
+   "lado": "paterno",
+   "ano": 1721,
+   "tipo": "Casamento",
+   "titulo": "Casamento de João Rodrigues Duarte e Maria da Encarnação Faria, pais de Manoel Duarte",
+   "data": "6 de outubro de 1721",
+   "local": "Marmelete, Monchique",
+   "cota": "PT/TT/PRQ/PMCQ02/002/C2, imagem 24, fundo da página da direita, e imagem 25, alto da página da esquerda",
+   "link": "https://digitarq.arquivos.pt/details?id=06a440034d1d4281963725c4891ec0e6",
+   "imagens": [
+    {
+     "f": "1721-casamento-joao-rodrigues-duarte-maria-da-encarnacao-marmelete-c2-img24.jpg",
+     "legenda": "Em cima, imagem 24, página da direita, com a margem «João Roiz D.te com M.a da Encarnação Faria»; em baixo, o resto do assento no alto da imagem 25."
+    }
+   ],
+   "pessoas": [
+    "p128",
+    "p129",
+    "p256",
+    "p257",
+    "p258",
+    "p259"
+   ],
+   "parentes": [],
+   "estado": "provável",
+   "nota": "João Rodrigues Duarte, filho de Manoel Rodrigues e de Briatiz da Costa, dos «Silos»(?), casou com Maria da Encarnação Faria, filha de Lourenço(?) Martins e de Andreza da Costa, do «Esp[...]»(?). São os nomes dos pais de Manoel Duarte (64) no casamento do neto Joaquim Duarte, em 1801: João Rodrigues e Maria da Encarnação, do Marmelete. O apelido Duarte do noivo passa ao filho Manoel, que tem o nome do avô Manoel Rodrigues. Por isso este deve ser o casamento de 128 e 129; o assento dá a geração seguinte (256 a 259).",
+   "transcricao": [
+    "[margem:] João Roiz D.te com M.a da Encarnação Faria",
+    "Aos seis dias do mes de Outubro de mil e sette centos e vinte e hum annos, em prezença de mim o Padre João de Thiago Duarte, Cura nesta Igreja, e das testemunhas abaixo nomeadas, se receberam por palavras de prezente na forma do Sagrado Concilio Tridentino e Constituições deste Bispado João Roiz Duarte, filho [mudança de página] de Manoel Roiz e de Briatiz da Costa, dos Silos(?), com Maria da Encarnação Faria, filha de Lourenço(?) Martins e de Andreza da Costa(?), do Esp[...](?). Foram testemunhas Antonio Pires da Costa(?) e Antonio Duarte, da Matta da Velha(?), de que fiz este termo que assignei com os sobreditos, dia, mes, era ut supra.",
+    "O Cura João de Thiago Duarte"
+   ],
+   "duvidas": "Leio com dúvida os dois sítios («dos Silos» e «do Esp[...]», talvez Espargal ou Esporão), o nome do pai da noiva (abreviado «L.º») e o apelido da mãe dela. O nome da primeira testemunha lê-se «Antonio Pires da Costa» ou «da Porta»: um António Pires é pai de Maria da Costa (65), mulher de Manoel Duarte, mas não sei se é o mesmo."
   },
   {
    "id": "p-1735-casamento-rodrigues-pacheca",
@@ -10667,7 +10756,7 @@ window.DADOS = {
     "Assento de nascimento de Isabel Maria Alves (1), de 28 de dezembro de 1931: registo civil com menos de 100 anos, só por certidão de uma conservatória. Confirmaria onde nasceu (Olhão?).",
     "[informação] Recado do avô paterno ao filho, em dezembro de 2026: «O nome do teu Avô paterno era Manuel Gomes de Figueiredo, e o da tua Avó materna era Maria do Céu sem apelidos. Todavia ela pertencia ao clan dos Leandros do Concelho de Viseu.» Manuel Gomes de Figueiredo deve ser o pai do avô paterno, marido de Isabel Maria Alves (1). Onde encaixa Maria do Céu está por confirmar: a mãe de Isabel Maria Alves é Teresa Joaquina, de Bensafrim (3). Nenhum registo lido ainda; a procurar nos livros do concelho de Viseu.",
     "Batismo e data de nascimento de Teresa Joaquina (3) e os pais dela. Os livros de Bensafrim de 1906 a 1911 e o Registo Civil de Lagos não aparecem no DigitArq.",
-    "Batismos dos filhos André(?) e Manoel, entre 1790 e 1802: não estão em linha. Casamento dos pais de Ignácia Maria (70, 71), da Gurina, no Marmelete, anterior a 1757 se a Maria batizada nesse ano for irmã de Ignácia: não está nas margens do Marmelete de 1733 a 1774 (C3); falta Bensafrim e a Mexilhoeira Grande. Casamento dos pais de 68 (136, 137): antes de 1733, no Marmelete C2 (em curso; um João Rodrigues casou com Joanna Maria em 1719, sem prova de que sejam 136 e 137). Batismos de Bartholomeu Dias (68) e Maria Pacheca (69), antes de 1736: Marmelete B1 a B3. Pais de 128 a 135: Marmelete e Montes Ruivos, em Odiáxere. Pais de 68 a 79: Marmelete, Bordeira, Lagos, Cercal, Odemira e Alvor.",
+    "Batismos dos filhos André(?) e Manoel, entre 1790 e 1802: não estão em linha. Casamento dos pais de Ignácia Maria (70, 71), da Gurina, no Marmelete, anterior a 1757 se a Maria batizada nesse ano for irmã de Ignácia: não está nas margens do Marmelete de 1733 a 1774 (C3); falta Bensafrim e a Mexilhoeira Grande. Casamento dos pais de 68 (136, 137): antes de 1733, no Marmelete C2 (em curso; um João Rodrigues casou com Joanna Maria em 1719, sem prova de que sejam 136 e 137). Batismos de Bartholomeu Dias (68) e Maria Pacheca (69), antes de 1736: Marmelete B1 a B3. Pais de 130 a 135: Marmelete e Montes Ruivos, em Odiáxere (os de 128 e 129 estão no casamento de 1721). Pais de 68 a 79: Marmelete, Bordeira, Lagos, Cercal, Odemira e Alvor.",
     "Primeiro casamento de Jacinto d'Almeida (20). Batismos de Jacinto e de Joaquina Thereza (21). Pais de 40 a 43: livros de Aljezur, de Budens e de Bensafrim.",
     "Batismos de Domingos dos Reis (46) e Thereza de Jesus (47), por volta de 1770–1785, em Odiáxere e Lagos. Primeiro casamento de Thereza, com Ignacio Rodrigues. Pais de 184 a 187, de Odiáxere.",
     "Primeiro casamento de Joaquim José Barbudo, com Maria da Glória.",
@@ -10863,9 +10952,9 @@ window.DADOS = {
      "Feito no C3. Encontrado o de José Alves e Margarida Vicente (142, 143): 18-4-1735, imagens 7 e 8. Nas imagens 2 a 9 há outros nomes da família, sem ligação provada: a 13-10-1733 (imagem 3) casou um Bartholomeu Dias, filho de Domingos António(?) e de Helena(?) Dias, do Casal de Cima, com Maria Maria(?), filha de António Luis e de Maria Luis, do «Cotofio»; a 16-3-1735 (imagem 7) Francisca Pacheca(?), da Rua Nova, filha de Maria Pacheca(?), já defunta, casou com Manoel Rodrigues, viúvo, da Torre de Gueina, e Manoel Dias, da Rua Nova, foi testemunha (documento publicado); a 18-4-1735 (imagem 8) casou Joseph Duarte Pacheco, filho de Manoel Pacheco(?), já defunto, e de Margarida Duarte, de Monchique, com Izabel Maria, filha de António Luis e de Maria Pacheca, já defuntos, dos Cazais, em Monchique. Nas imagens 10 a 24 não estão os casamentos de 136 a 141, mas estão duas irmãs prováveis: Izabel Fernandes de Freitas, filha de Domingos Fernandes (já defunto) e Catherina Fella (agosto de 1739), e Anna Camacha Duarte, filha de Manoel Luis (já defunto) e Maria Camacha (outubro de 1739). Na imagem 28 está o casamento de Manoel Rodrigues, filho de Manoel Dias e Maria Rodrigues, da Rua Nova (27-11-1741): os pais de Maria Pacheca (69) já tinham um filho casadoiro em 1741, por isso o casamento deles deve ser anterior a 1733 (livro C2). Na imagem 34 está Barbara Duarte, outra irmã provável de José Alves (1-10-1743). Em fevereiro de 1743 (imagem 32) um João Rodrigues, «morador em a aldeia do Val da Cerva», foi testemunha de um casamento: talvez João Rodrigues (136). Nas imagens 37 a 49 (1744 a 1749) não há casamentos de 136 a 143, nem dos pais de Ignácia Maria (70, 71); em janeiro de 1745 (imagem 37) outro João Rodrigues, do Val da Cerva, foi testemunha, e em setembro de 1749 (imagem 49) casou Simão Pacheco, filho de Manoel Dias e Maria Rodrigues (documento publicado). Os casamentos de 136 a 141 devem estar no livro anterior (C2). Na imagem 39 (fevereiro de 1746) casou Domingas Alves, filha de Manoel Luis, já defunto, e de Catharina da Costa, do Pacil(?): irmã provável de Ponciano da Costa (180) (documento publicado)."
     ],
     [
-     "Casamentos de 136 a 141 e de 360 a 367, anteriores a 1733",
+     "Casamentos de 128 a 141 e de 360 a 367, anteriores a 1733",
      "Marmelete C2 (1710 a 1733), margens a partir da imagem 3",
-     "Em curso (imagens 3 a 22 lidas). Na imagem 21 está o casamento de Maria de Freitas, irmã de Catherina Fella (141), em outubro de 1719 (documento publicado). Na imagem 20 está o casamento de Manoel Dias e Maria Rodrigues (138, 139), a 18-9-1719, com os pais de ambos (276 a 279); a mãe da noiva chama-se Maria Pacheca (documento publicado). Na imagem 4 está o casamento de Domingos Fernandes e Catherina Fella (140, 141), a 27-7-1711, com os pais de ambos (280 a 283); na imagem 17, o de Domingos Pires e Francisca de Jesus (366, 367), a 5-9-1718, com os pais de ambos (732 a 735); na imagem 19, a 25-7-1719, o de um João Rodrigues, de São Teotónio, com Joanna Maria, viúva de Manoel Luiz (hipótese para 136 e 137) (documentos publicados). Menções sem documento próprio: a 30-7-1714 Lourenço Rodrigues Andrez (364?) foi testemunha e assinou no casamento de João Andrez, da Rua Nova; a 17-10-1718 uma Margarida Fella, filha de Domingos e de Catherina Fella, já defuntos, casou com Manoel Vicente; não pode ser filha de 140 e 141, que casaram em 1711."
+     "Em curso (imagens 3 a 25 lidas). Na imagem 24 está o casamento de João Rodrigues Duarte e Maria da Encarnação Faria (128, 129), a 6-10-1721, com os pais de ambos (256 a 259) (documento publicado). Na imagem 21 está o casamento de Maria de Freitas, irmã de Catherina Fella (141), em outubro de 1719 (documento publicado). Na imagem 20 está o casamento de Manoel Dias e Maria Rodrigues (138, 139), a 18-9-1719, com os pais de ambos (276 a 279); a mãe da noiva chama-se Maria Pacheca (documento publicado). Na imagem 4 está o casamento de Domingos Fernandes e Catherina Fella (140, 141), a 27-7-1711, com os pais de ambos (280 a 283); na imagem 17, o de Domingos Pires e Francisca de Jesus (366, 367), a 5-9-1718, com os pais de ambos (732 a 735); na imagem 19, a 25-7-1719, o de um João Rodrigues, de São Teotónio, com Joanna Maria, viúva de Manoel Luiz (hipótese para 136 e 137) (documentos publicados). Menções sem documento próprio: a 30-7-1714 Lourenço Rodrigues Andrez (364?) foi testemunha e assinou no casamento de João Andrez, da Rua Nova; a 17-10-1718 uma Margarida Fella, filha de Domingos e de Catherina Fella, já defuntos, casou com Manoel Vicente; não pode ser filha de 140 e 141, que casaram em 1711."
     ]
    ],
    "armadilhas": [
