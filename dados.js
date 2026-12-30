@@ -1043,7 +1043,7 @@ window.DADOS = {
     "[documentado] Casou solteiro no Marmelete a 27 de setembro de 1831 com Francisca Maria. Filho de Joaquim Duarte, natural do Marmelete, e de Francisca Maria, de Odiáxere.",
     "[documentado] Natural de Odiáxere e lavrador, morador no Val d'Horta, no Marmelete, em 1832 (batismo do filho). Isto concorda com 1867 e não com 1855.",
     "[documentado] Teve uma meia-irmã, Maria, batizada em Odiáxere a 2 de fevereiro de 1812, filha do segundo casamento da mãe com Joaquim António de Paiva(?).",
-    "[provável] Nasceu entre 1801 e 1811, enquanto a mãe esteve casada com Joaquim Duarte. Li os batismos de Odiáxere de 1801 a fevereiro de 1812 (livro B5, imagens 3–75) e não encontrei o dele."
+    "[provável] Nasceu entre maio de 1801, quando os pais casaram, e o fim de 1804: o pai morreu em fevereiro de 1804. Li os batismos de Odiáxere de 1801 a fevereiro de 1812 (livro B5, imagens 3–75) e não encontrei nenhum José destes pais."
    ]
   },
   {
@@ -1152,7 +1152,7 @@ window.DADOS = {
    "lado": "paterno",
    "sosa": 32,
    "nome": "Joaquim Duarte",
-   "anos": "",
+   "anos": "† 1804",
    "estado": "documentado",
    "aka": "",
    "lugar": "Marmelete ou Odiáxere",
@@ -1161,7 +1161,7 @@ window.DADOS = {
     "[documentado] Natural do Marmelete, segundo o casamento do filho (casamento de 1831); o de 1855 dá-o de Odiáxere. Filho de Manoel Duarte e de Maria da Costa, do Marmelete.",
     "[documentado] O batismo do neto (1832) também o dá do Marmelete.",
     "[documentado] Casou solteiro em Odiáxere a 19 de maio de 1801 com Francisca Maria. O assento dá os pais, Manoel Duarte e Maria da Costa, «naturaes de Marmelete», e os avós, João Rodrigues e Maria da Encarnação, António Pires e Isabel de Freitas, todos do Marmelete.",
-    "[provável] Morreu antes de 1811: em fevereiro de 1812 a viúva, Francisca Maria, já tinha uma filha do segundo casamento. O óbito dele não foi lido."
+    "[documentado] Morreu em Odiáxere a 6 de fevereiro de 1804, «casado com Francisca Maria, do Monte Ruivo», com todos os sacramentos. Não fez testamento e foi sepultado na igreja de Odiáxere."
    ]
   },
   {
@@ -1179,7 +1179,8 @@ window.DADOS = {
     "[documentado] O batismo do neto (1832) também a dá de Odiáxere.",
     "[documentado] Casou solteira em Odiáxere a 19 de maio de 1801 com Joaquim Duarte. Filha de Ignacio Vicente e de Catharina Alvares; os avós, Vicente Annes(?) e Maria Gonçalves, Manoel Marreiros e Marianna Dias, são dados como «naturaes dos Montes Ruivos desta freguezia» de Odiáxere.",
     "[documentado] Tinha uma irmã, Vicencia Joaquina, casada com António Pedro, de Monchique, e moradora no Monte Ruivo, em Odiáxere; a filha delas, Ignacia, foi batizada em Odiáxere a 12 de setembro de 1802.",
-    "[documentado] Voltou a casar, com Joaquim António de Paiva(?), natural de São Sebastião de Lagos. A filha deles, Maria, nasceu a 26 de janeiro de 1812 e foi batizada em Odiáxere a 2 de fevereiro de 1812, «segunda [do matrimónio] ex parte matris». O assento dá Francisca Maria natural de Odiáxere, moradora no Monte Ruivo, filha de Ignacio Vicente, de Odiáxere, e de Catharina Alvares, da Bordeira."
+    "[documentado] Voltou a casar, com Joaquim António de Paiva(?), natural de São Sebastião de Lagos. A filha deles, Maria, nasceu a 26 de janeiro de 1812 e foi batizada em Odiáxere a 2 de fevereiro de 1812, «segunda [do matrimónio] ex parte matris». O assento dá Francisca Maria natural de Odiáxere, moradora no Monte Ruivo, filha de Ignacio Vicente, de Odiáxere, e de Catharina Alvares, da Bordeira.",
+    "[documentado] Ficou viúva a 6 de fevereiro de 1804, quando Joaquim Duarte morreu no Monte Ruivo."
    ]
   },
   {
@@ -3983,6 +3984,36 @@ window.DADOS = {
    "duvidas": "Leem-se com dúvida: o nome do Prior; os nomes dos avós paternos do noivo («João Gonçalves», «Ignez de Andrade»); o nome da avó materna, de que só se lê «Maria … da Assumpção»; e o nome da mãe da noiva («Maria de Jesus»?), que em 1815 e 1837 é Maria da Conceição. A página está manchada; as partes marcadas […] não se leem."
   },
   {
+   "id": "p-1804-obito-joaquim-duarte",
+   "lado": "paterno",
+   "ano": 1804,
+   "tipo": "Óbito",
+   "titulo": "Óbito de Joaquim Duarte",
+   "data": "6 de fevereiro de 1804",
+   "local": "Odiáxere, Lagos",
+   "cota": "PT/TT/PRQ/PLGS04/003/O5, imagem 5, página da direita",
+   "link": "https://digitarq.arquivos.pt/details?id=76b5cae469c74c9381680608e44a8265",
+   "imagens": [
+    {
+     "f": "1804-obito-joaquim-duarte-odiaxere-o5-img5.jpg",
+     "legenda": "Segundo assento da página da direita da imagem 5. Na margem: «Joaq.m Duarte, Abint.» (abintestado, sem testamento)."
+    }
+   ],
+   "pessoas": [
+    "p32",
+    "p33"
+   ],
+   "estado": "documentado",
+   "nota": "É o Joaquim Duarte da linha direta: o nome, a mulher (Francisca Maria) e o lugar (o Monte Ruivo) são os do casamento de 1801 e do batismo de 1802. Morreu menos de três anos depois de casar. Por isso o filho José Joaquim (16) nasceu entre 1801 e 1804, e a filha que Francisca Maria teve em 1812 é do segundo casamento dela.",
+   "transcricao": [
+    "[margem:] Joaq.m Duarte. Abint.",
+    "Aos seis dias do mez de Fevereiro de mil oito centos e quatro annos faleceo Joachim Duarte, casado com Francisca Maria, do Monte Ruivo, com todos os sacramentos do costume; não fez testamento; foi por mim encomendado, e jaz sepultado em cova da Fabrica desta Igreja, de que fiz este termo, que assigno, dia, mez, e era, ut supra.",
+    "O Cura Joachim José Cavaco(?)",
+    "[margem direita:] Seg. ...(?) ; Brazão(?) enterrat."
+   ],
+   "duvidas": "Lê-se com dúvida o apelido do cura. As notas da margem direita, talvez sobre o pagamento da sepultura, estão quase ilegíveis. O assento não dá a idade nem os pais do defunto."
+  },
+  {
    "id": "p-1805-casamento",
    "lado": "paterno",
    "ano": 1805,
@@ -4289,13 +4320,13 @@ window.DADOS = {
     "r-maria-1812"
    ],
    "estado": "documentado",
-   "nota": "A mãe é Francisca Maria (33), viúva de Joaquim Duarte: tem os mesmos pais (Ignacio Vicente, de Odiáxere, e Catharina Alvares, da Bordeira) e mora no mesmo sítio, o Monte Ruivo. O assento diz que Maria é do segundo matrimónio da mãe. Por isso Joaquim Duarte (32) já tinha morrido em 1811, e José Joaquim (16) nasceu antes disso.",
+   "nota": "A mãe é Francisca Maria (33), viúva de Joaquim Duarte: tem os mesmos pais (Ignacio Vicente, de Odiáxere, e Catharina Alvares, da Bordeira) e mora no mesmo sítio, o Monte Ruivo. O assento diz que Maria é do segundo matrimónio da mãe; o primeiro marido, Joaquim Duarte (32), morreu em 1804.",
    "transcricao": [
     "[margem:] Maria",
     "Aos dous de Fevereiro de mil oito centos e doze Eu o Padre Miguel Carlos de Mira Escalço, actual Paroco nesta freguezia do Diaxere, solemnemente baptizei e puz os santos oleos em Maria, primeira deste nome, tida do primeiro Matrimonio ex parte patris, segundo ex parte matris, a qual nasceo aos vinte seis de [riscado: Dezembro] Janeiro de mil oito centos e doze, filha de Joaquim Antonio de Paiva(?), natural da freguezia de São Sebastião de Lagos, e Francisca Maria, natural desta freguezia do Diaxere, e nella moradores no monte Ruivo; neta paterna de Vicente Pereira(?), da dita freguezia de São Sebastião, e de Anna Joaquina, natural de Portimão; e materna de Ignacio Vicente e Catharina Alvares, elle desta freguezia, ella da Bordeira. Forão padrinhos João Urbano, solteiro, [palavra riscada] e sua mãi Maria Ignez(?), casada com Antonio Lucio(?), moradores em a Horta do Cavaleiro de Lagos. Dia, mez, era ut supra.",
     "O Par.co Miguel Carlos de Mira Escalço"
    ],
-   "duvidas": "Leem-se com dúvida os apelidos «de Paiva» do pai e «Pereira» do avô, e os nomes da madrinha e do marido. O assento não diz o nome do primeiro marido de Francisca Maria; a ligação a Joaquim Duarte vem dos pais dela e do lugar, que são os mesmos do casamento de 1801 e do batismo de 1802. Não li o segundo casamento nem o óbito de Joaquim Duarte."
+   "duvidas": "Leem-se com dúvida os apelidos «de Paiva» do pai e «Pereira» do avô, e os nomes da madrinha e do marido. O assento não diz o nome do primeiro marido de Francisca Maria; a ligação a Joaquim Duarte vem dos pais dela e do lugar, que são os mesmos do casamento de 1801 e do batismo de 1802. Não encontrei o segundo casamento nos casamentos de Odiáxere de 1805 a 1812 (livro C4, imagens 12–29)."
   },
   {
    "id": "p-1813-maria",
@@ -7052,17 +7083,17 @@ window.DADOS = {
   },
   "paterno": {
    "falta": [
-    "Batismo de José Joaquim (16), nascido entre 1801 e 1811: talvez no Marmelete (B7, B8) ou numa página ilegível de Odiáxere. Segundo casamento de Francisca Maria (33) e óbito de Joaquim Duarte (32), antes de 1811.",
+    "Batismo de José Joaquim (16), nascido entre 1801 e 1804: talvez no Marmelete (B6, B7) ou numa página ilegível de Odiáxere. Segundo casamento de Francisca Maria (33), entre 1804 e 1811: não está em Odiáxere C4 de 1805 a 1812; talvez em São Sebastião de Lagos, a freguesia do noivo.",
     "Assento de nascimento de Isabel Maria Alves (1), de 28 de dezembro de 1931: registo civil com menos de 100 anos, só por certidão de uma conservatória. Confirmaria onde nasceu (Olhão?).",
     "Batismo e data de nascimento de Teresa Joaquina (3) e os pais dela. Os livros de Bensafrim de 1906 a 1911 e o Registo Civil de Lagos não aparecem no DigitArq.",
-    "Batismo de José Joaquim (16), depois de maio de 1801, talvez em Odiáxere (B5) ou no Marmelete. Batismo de Francisca Maria (17), do Marmelete, por volta de 1805–1812. Pais de 128 a 135: Marmelete e Montes Ruivos, em Odiáxere. Pais de 68 a 79: Marmelete, Bordeira, Lagos, Cercal, Odemira e Alvor.",
+    "Batismo de Francisca Maria (17), do Marmelete, por volta de 1805–1812. Pais de 128 a 135: Marmelete e Montes Ruivos, em Odiáxere. Pais de 68 a 79: Marmelete, Bordeira, Lagos, Cercal, Odemira e Alvor.",
     "Primeiro casamento de Jacinto d'Almeida (20). Batismos de Jacinto e de Joaquina Thereza (21). Pais de 40 a 43: livros de Aljezur, de Budens e de Bensafrim.",
     "Batismos de Domingos dos Reis (46) e Thereza de Jesus (47), por volta de 1770–1785, em Odiáxere e Lagos. Primeiro casamento de Thereza, com Ignacio Rodrigues. Pais de 184 a 187, de Odiáxere.",
     "Primeiro casamento de Joaquim José Barbudo, com Maria da Glória.",
     "Pais de António de Barbudo e Maria Caxeda/Paxeca (176, 177) e de António de Carvalho e Maria Fernandes (178, 179): antes de 1738 Bensafrim não tem livros em linha.",
     "Bisavós de Thereza Maria Pacheca (pais de 360 a 367), no livro C2 do Marmelete.",
     "De onde vem o apelido Pacheca de Thereza. Pistas: Manuel Pacheco (34), do Marmelete; Maria Pacheca (177, leitura com dúvida); Manoel Pacheco, do Madronhal, padrinho em 1819; José Rodrigues Pacheco, talvez irmão de Thereza. Manuel Pacheco (34) é filho de Bartholomeu Dias e de Maria Pacheca (69), do Marmelete (casamento de 1831).",
-    "Óbitos: nenhum lido neste lado."
+    "Óbitos: só o de Joaquim Duarte (32), de 1804, foi lido neste lado."
    ],
    "procuras": [
     [
@@ -7204,6 +7235,16 @@ window.DADOS = {
      "Batismo de José Joaquim (16)",
      "Odiáxere B5 (1801–1815), margens das imagens 3–75 (julho de 1801 a fevereiro de 1812), todos os assentos de José",
      "Não encontrado. Encontrado o batismo de Maria (2-2-1812, imagem 75), filha do segundo casamento de Francisca Maria (33)."
+    ],
+    [
+     "Segundo casamento de Francisca Maria (33)",
+     "Odiáxere C4, imagens 12–29 (1805 a novembro de 1812)",
+     "Não encontrado."
+    ],
+    [
+     "Óbito de Joaquim Duarte (32)",
+     "Odiáxere O5 (1802–1818), margens das imagens 1–6",
+     "Encontrado (6-2-1804, imagem 5)."
     ]
    ],
    "armadilhas": [
@@ -7352,6 +7393,11 @@ window.DADOS = {
      "Odiáxere",
      "Batismos 1801–1815, PT/TT/PRQ/PLGS04/001/B5",
      "9ca72def59124324ba075125fdfbf2fc"
+    ],
+    [
+     "Odiáxere",
+     "Óbitos 1802–1818, PT/TT/PRQ/PLGS04/003/O5",
+     "76b5cae469c74c9381680608e44a8265"
     ]
    ]
   }
