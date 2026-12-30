@@ -1950,7 +1950,8 @@ window.DADOS = {
     "[documentado] Em junho de 1766 o filho José Justo, solteiro, foi padrinho na Rua Nova; o assento diz «filho de Manoel Dias e de Maria Rodrigues» sem «defunto».",
     "[documentado] Em fevereiro de 1767 é avô materno de João, filho de Bartholomeu Dias e Maria Pacheca.",
     "[documentado] Em setembro de 1769 é avô materno de Manoel, filho de Bartholomeu Dias e Maria Pacheca: Manoel Pacheco (34).",
-    "[documentado] Em outubro de 1769 o filho José Dias batizou a filha Maria, nos Três Figos."
+    "[documentado] Em outubro de 1769 o filho José Dias batizou a filha Maria, nos Três Figos.",
+    "[provável] Em 16 de março de 1735 um Manoel Dias, da Rua Nova, foi testemunha do casamento de Francisca Pacheca(?), da Rua Nova, filha de uma Maria Pacheca(?) já falecida. É uma pista para o apelido Pacheca dos filhos, sem ligação provada."
    ]
   },
   {
@@ -4025,6 +4026,36 @@ window.DADOS = {
     "O Cura João de Almeida(?) […]"
    ],
    "duvidas": "O nome do lugar («Negrais»?), o dia do nascimento e o nome do cura leem-se com dúvida. A ligação a João Simões (498) é provável."
+  },
+  {
+   "id": "p-1735-casamento-rodrigues-pacheca",
+   "lado": "paterno",
+   "ano": 1735,
+   "tipo": "Casamento",
+   "titulo": "Casamento de Manoel Rodrigues e Francisca Pacheca(?), da Rua Nova",
+   "data": "16 de março de 1735",
+   "local": "Marmelete, Monchique",
+   "cota": "PT/TT/PRQ/PMCQ02/002/C3, imagem 7, página da direita, primeiro assento",
+   "link": "https://digitarq.arquivos.pt/details?id=332b2cf0d7d9497b9711543764c299e0",
+   "imagens": [
+    {
+     "f": "1735-casamento-manoel-rodrigues-francisca-pacheca-marmelete-c3-img7.jpg",
+     "legenda": "Alto da página da direita da imagem 7. Na margem: «Mel Roiz e Fran.ca Pacheca(?)» e, mais abaixo, a nota das bênçãos de 27 de abril."
+    }
+   ],
+   "pessoas": [
+    "p138"
+   ],
+   "parentes": [],
+   "estado": "provável",
+   "nota": "Pista para o apelido Pacheca, sem ligação provada. A noiva, Francisca Pacheca(?), é da Rua Nova, o lugar de Manoel Dias e Maria Rodrigues (138, 139), pais de Maria Pacheca (69) e de Simão Pacheco. A mãe da noiva chamava-se Maria Pacheca(?) e já tinha morrido em 1735. Uma das testemunhas é Manoel Dias, da Rua Nova, muito provavelmente o mesmo Manoel Dias (138). Pode ser daqui que vem o apelido Pacheca dos netos; falta um documento que o prove.",
+   "transcricao": [
+    "[margem:] Mel Roiz e Fran.ca Pacheca(?)",
+    "Aos dezaseis dias do mes de Março de mil e sette centos e trinta e sinco annos em presença de mim o Padre Joseph de Santhiago Duarte, Cura nesta Igreja, e das testemunhas abaixo nomeadas e assignadas se receberão por palavras de presente na forma do Sagrado Concilio Tridentino e Constituição do Bispado, por [dispensa que] alcançarão do Ill.mo Sr. Provisor Joseph [...] [...], Manoel Roiz, viuvo de Maria Dias, morador na Torre de Gueina, limitte da freguezia de Bensafim, e Fran.ca Pacheca(?), solteira, filha de Fran.co Roiz Lopes(?) e de Maria Pacheca(?), já defunta, do limitte da Rua nova desta freguezia. Forão testemunhas Manoel Alz, morador em o monte do Alemo(?), limitte da freguezia de Bensafim, e Manoel Dias, da Rua nova desta freguezia: de que fis este termo, que assignei com as dittas testemunhas dia, mes, era ut supra.",
+    "O Cura Joseph de Santhiago Duarte",
+    "[margem, mais abaixo:] Receberão as Bensãos em vinte e sette de Abril da mesma era nesta Igreja, e por verdade assignei dia, mes, era ut supra. [rubrica]"
+   ],
+   "duvidas": "A letra é muito abreviada. O apelido da noiva e o da mãe leem-se «Pacheca», mas também se pode ler «Pachela»; o apelido do pai («Lopes») e o lugar «Alemo» leem-se com dúvida. A linha da dispensa não está toda lida. Não há prova de que esta Maria Pacheca seja parente de Manoel Dias (138) ou de Maria Rodrigues (139)."
   },
   {
    "id": "p-1735-casamento-alves-vicente",
@@ -9824,7 +9855,7 @@ window.DADOS = {
     "Primeiro casamento de Joaquim José Barbudo, com Maria da Glória.",
     "Pais de António de Barbudo e Maria Caxeda/Paxeca (176, 177) e de António de Carvalho e Maria Fernandes (178, 179): antes de 1738 Bensafrim não tem livros em linha.",
     "Bisavós de Thereza Maria Pacheca (pais de 360 a 367), no livro C2 do Marmelete.",
-    "De onde vem o apelido Pacheca de Thereza. Pistas: Manuel Pacheco (34), do Marmelete; Maria Pacheca (177, leitura com dúvida); Manoel Pacheco, do Madronhal, padrinho em 1819; José Rodrigues Pacheco, talvez irmão de Thereza. Manuel Pacheco (34) é filho de Bartholomeu Dias e de Maria Pacheca (69), do Marmelete (casamento de 1831). Em 1760 Simão Pacheco, irmão de Maria Pacheca e filho de Manoel Dias e Maria Rodrigues, da Rua Nova, já usava o apelido; falta saber de onde vem na geração de Manoel Dias. Em 1769 os padrinhos de Manoel Pacheco foram Gregorio Rodrigues e a mulher, Maria Pacheca, do Val de Carros, freguesia de Bensafrim: outra Maria Pacheca, talvez parente.",
+    "De onde vem o apelido Pacheca de Thereza. Pistas: Manuel Pacheco (34), do Marmelete; Maria Pacheca (177, leitura com dúvida); Manoel Pacheco, do Madronhal, padrinho em 1819; José Rodrigues Pacheco, talvez irmão de Thereza. Manuel Pacheco (34) é filho de Bartholomeu Dias e de Maria Pacheca (69), do Marmelete (casamento de 1831). Em 1760 Simão Pacheco, irmão de Maria Pacheca e filho de Manoel Dias e Maria Rodrigues, da Rua Nova, já usava o apelido; falta saber de onde vem na geração de Manoel Dias. Em 1769 os padrinhos de Manoel Pacheco foram Gregorio Rodrigues e a mulher, Maria Pacheca, do Val de Carros, freguesia de Bensafrim: outra Maria Pacheca, talvez parente. Em 1735, no Marmelete: Francisca Pacheca(?), da Rua Nova, filha de uma Maria Pacheca(?) já falecida, casou com Manoel Dias da Rua Nova por testemunha; e Joseph Duarte Pacheco casou com Izabel Maria, filha de António Luis e de Maria Pacheca, dos Cazais, em Monchique.",
     "Óbitos: só o de Joaquim Duarte (32), de 1804, foi lido neste lado."
    ],
    "procuras": [
@@ -10011,7 +10042,7 @@ window.DADOS = {
     [
      "Casamentos dos pais de 68 a 71 (136 a 143)",
      "Marmelete C3, margens das imagens 2–9 (1733 a 1735)",
-     "Em curso. Encontrado o de José Alves e Margarida Vicente (142, 143): 18-4-1735, imagens 7 e 8. Nas imagens 2 a 9 há outros nomes da família sem ligação provada: um Bartholomeu Dias que casou em 1733 com uma filha de António Luis, do «Cotofio»(?); Manoel Rodrigues e Francisca Pacheca (imagem 7, 1734); Joseph Duarte Pacheco e Izabel Maria (imagem 8)."
+     "Em curso. Encontrado o de José Alves e Margarida Vicente (142, 143): 18-4-1735, imagens 7 e 8. Nas imagens 2 a 9 há outros nomes da família, sem ligação provada: a 13-10-1733 (imagem 3) casou um Bartholomeu Dias, filho de Domingos António(?) e de Helena(?) Dias, do Casal de Cima, com Maria Maria(?), filha de António Luis e de Maria Luis, do «Cotofio»; a 16-3-1735 (imagem 7) Francisca Pacheca(?), da Rua Nova, filha de Maria Pacheca(?), já defunta, casou com Manoel Rodrigues, viúvo, da Torre de Gueina, e Manoel Dias, da Rua Nova, foi testemunha (documento publicado); a 18-4-1735 (imagem 8) casou Joseph Duarte Pacheco, filho de Manoel Pacheco(?), já defunto, e de Margarida Duarte, de Monchique, com Izabel Maria, filha de António Luis e de Maria Pacheca, já defuntos, dos Cazais, em Monchique."
     ]
    ],
    "armadilhas": [
