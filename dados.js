@@ -3690,83 +3690,6 @@ window.DADOS = {
    "duvidas": "Leem-se com dúvida, neste assento, os nomes próprios dos avós e o apelido e a terra do padrinho. O batismo do irmão Felisardo (1803) lê-se melhor e dá José Marques Mendes, Leonoria da Conceição, António Fernandes e Tereza de Jesus. A data, os pais e Cordinhã leem-se bem."
   },
   {
-   "id": "m-1803-felisardo",
-   "lado": "materno",
-   "ano": 1803,
-   "tipo": "Batismo",
-   "titulo": "Batismo de Felisardo, irmão de Gertrudes Ignacia",
-   "data": "20 de maio de 1803 (nasceu a 28 de abril)",
-   "local": "Apelação, Loures",
-   "cota": "PT/TT/PRQ/PLRS01/001/B1, 1803, imagem m0097",
-   "link": "https://digitarq.arquivos.pt/fileViewer/c5af8cc656fa47c9a384d20c44f4bb31?isRepresentation=false&selectedFile=26458620&fileType=IMAGE",
-   "imagens": [
-    {
-     "f": "felisardo1803-batismo.jpg",
-     "legenda": "Recorte do assento, que começa em baixo na página da esquerda e acaba no alto da página da direita"
-    },
-    {
-     "f": "plrs01-001-b1-m0097.jpg",
-     "legenda": "Páginas do livro (imagem m0097)"
-    }
-   ],
-   "pessoas": [
-    "m122",
-    "m123",
-    "m244",
-    "m245",
-    "m246",
-    "m247"
-   ],
-   "parentes": [
-    "r-felisardo"
-   ],
-   "estado": "documentado",
-   "nota": "Felisardo é irmão inteiro de Gertrudes Ignacia: os mesmos pais, a mesma terra do pai e os mesmos quatro avós que no batismo dela de 1795. Morreu menino em 1806. Este assento lê-se melhor do que o de 1795 e confirma os nomes José Marques Mendes e Tereza de Jesus.",
-   "transcricao": [
-    "[Margem:] Felizardo",
-    "Aos vinte dias do mez de Maio de mil e outo sentos e tres annos, eu o P.e Vicente Fr.co dos Santos, Cura nesta freguezia de Nossa Senhora da Incarnação do Lugar da Appellação, termo e Patriarcado de Lisboa, baptizei e pus os santos oleos a hum menino que tinha nascido aos vinte e outo dias do mez de Abril deste prezente anno, filho de José Marques e de sua mulher Maria de São Pedro, e que se lhe pos o nome Felizardo, sendo o Pay natural da freguezia de Santo André de Cordinhã, Bispado de Coimbra, e a May natural desta freguezia da Appellação, donde forão recebidos; neto pella",
-    "[página da direita:] parte paterna de José Marques Mendes e de sua mulher Leonoria da Conceição, naturaes da freguezia de Santo André de Cordinhã, Bispado de Coimbra, e pella materna de Antonio Fernandes Massianno(?) e de sua mulher Tereza de Jezus, moradores nesta freguezia; foi padrinho Caetano dos Reis, cazado e morador nesta freguezia, de que fiz este assento dia, mez e anno ut supra.",
-    "O Cura Vicente Fr.co dos Santos"
-   ],
-   "duvidas": "Lê-se com dúvida a palavra depois de «Antonio Fernandes» («Massianno»?), que pode ser uma alcunha ou um segundo apelido. O ano lê-se «mil e outo sentos e tres» e as páginas vizinhas são de 1802 e 1803."
-  },
-  {
-   "id": "m-1806-felisardo",
-   "lado": "materno",
-   "ano": 1806,
-   "tipo": "Óbito",
-   "titulo": "Óbito de Felisardo, irmão de Gertrudes Ignacia",
-   "data": "22 de outubro de 1806",
-   "local": "Apelação, Loures",
-   "cota": "PT/TT/PRQ/PLRS01/003/O2, 1806, imagem m0023",
-   "link": "https://digitarq.arquivos.pt/fileViewer/20e8214a67af4bd48b03778581570c0e?isRepresentation=false&selectedFile=26459706&fileType=IMAGE",
-   "imagens": [
-    {
-     "f": "felisardo1806-obito.jpg",
-     "legenda": "Recorte do assento"
-    },
-    {
-     "f": "plrs01-003-o2-m0023.jpg",
-     "legenda": "Páginas do livro (imagem m0023), com o assento à esquerda, a meio"
-    }
-   ],
-   "pessoas": [
-    "m122",
-    "m123"
-   ],
-   "parentes": [
-    "r-felisardo"
-   ],
-   "estado": "documentado",
-   "nota": "Menino, filho de José Marques e de Maria de São Pedro, os pais de Gertrudes Ignacia. A idade não é dita.",
-   "transcricao": [
-    "[Margem:] Felisardo(?)",
-    "Aos vinte e dous dias do mez de Outubro de mil [settecentos, riscado] oitto sentos e seis faleceo hum menino por nome Felisardo(?), filho de Jozé Marques e de sua mulher Maria de São Pedro, e está sepultado nesta Igreja, de que fiz este assento dia, mez e anno ut supra.",
-    "O Cura Vicente Fr.co dos Santos"
-   ],
-   "duvidas": "O nome do menino lê-se com alguma dúvida neste assento; o batismo de 1803 escreve-o «Felizardo»."
-  },
-  {
    "id": "p-1801-casamento",
    "lado": "paterno",
    "ano": 1801,
@@ -3808,6 +3731,47 @@ window.DADOS = {
     "O C.(?) Bern.do Luiz Machado Cur.a(?) de B.(?) — Sinal de M.el + Roiz — Sinal de M.el + Furtado"
    ],
    "duvidas": "Leem-se com dúvida: o apelido «An-nes», partido entre duas linhas; o lugar da primeira testemunha («de Gueina»); «montes ruivos», que se lê bem mas sem maiúscula; o título do padre que assina («Cur.a de B.», talvez cura de Bensafrim). Não é claro se «todos naturaes dos montes ruivos» inclui os pais da noiva ou só os avós."
+  },
+  {
+   "id": "m-1803-felisardo",
+   "lado": "materno",
+   "ano": 1803,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Felisardo, irmão de Gertrudes Ignacia",
+   "data": "20 de maio de 1803 (nasceu a 28 de abril)",
+   "local": "Apelação, Loures",
+   "cota": "PT/TT/PRQ/PLRS01/001/B1, 1803, imagem m0097",
+   "link": "https://digitarq.arquivos.pt/fileViewer/c5af8cc656fa47c9a384d20c44f4bb31?isRepresentation=false&selectedFile=26458620&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "felisardo1803-batismo.jpg",
+     "legenda": "Recorte do assento, que começa em baixo na página da esquerda e acaba no alto da página da direita"
+    },
+    {
+     "f": "plrs01-001-b1-m0097.jpg",
+     "legenda": "Páginas do livro (imagem m0097)"
+    }
+   ],
+   "pessoas": [
+    "m122",
+    "m123",
+    "m244",
+    "m245",
+    "m246",
+    "m247"
+   ],
+   "parentes": [
+    "r-felisardo"
+   ],
+   "estado": "documentado",
+   "nota": "Felisardo é irmão inteiro de Gertrudes Ignacia: os mesmos pais, a mesma terra do pai e os mesmos quatro avós que no batismo dela de 1795. Morreu menino em 1806. Este assento lê-se melhor do que o de 1795 e confirma os nomes José Marques Mendes e Tereza de Jesus.",
+   "transcricao": [
+    "[Margem:] Felizardo",
+    "Aos vinte dias do mez de Maio de mil e outo sentos e tres annos, eu o P.e Vicente Fr.co dos Santos, Cura nesta freguezia de Nossa Senhora da Incarnação do Lugar da Appellação, termo e Patriarcado de Lisboa, baptizei e pus os santos oleos a hum menino que tinha nascido aos vinte e outo dias do mez de Abril deste prezente anno, filho de José Marques e de sua mulher Maria de São Pedro, e que se lhe pos o nome Felizardo, sendo o Pay natural da freguezia de Santo André de Cordinhã, Bispado de Coimbra, e a May natural desta freguezia da Appellação, donde forão recebidos; neto pella",
+    "[página da direita:] parte paterna de José Marques Mendes e de sua mulher Leonoria da Conceição, naturaes da freguezia de Santo André de Cordinhã, Bispado de Coimbra, e pella materna de Antonio Fernandes Massianno(?) e de sua mulher Tereza de Jezus, moradores nesta freguezia; foi padrinho Caetano dos Reis, cazado e morador nesta freguezia, de que fiz este assento dia, mez e anno ut supra.",
+    "O Cura Vicente Fr.co dos Santos"
+   ],
+   "duvidas": "Lê-se com dúvida a palavra depois de «Antonio Fernandes» («Massianno»?), que pode ser uma alcunha ou um segundo apelido. O ano lê-se «mil e outo sentos e tres» e as páginas vizinhas são de 1802 e 1803."
   },
   {
    "id": "p-1804-casamento",
@@ -3884,6 +3848,42 @@ window.DADOS = {
     "Aos dezanove dias do mez de Fevereiro de mil oito centos e cinco, na minha presença e das testemunhas abaixo declaradas, na Igreja Parochial de N. Sr.ª da Encarnação do Marmelete, se receberam por palavras de presente, conforme o determinado no Sagrado Concilio e Constituições deste Bispado, Joachim José Barbudo, viuvo de Maria da Gloria, morador no monte do Cotifo, freguezia de Bensafrim, com Thereza Maria Pacheca, solteira, filha de Manoel Rodrigues e de Maria Vicencia, moradores no monte do Pocil, neta paterna de Ponciano da Costa e Francisca Duarte, e materna de José Rodrigues Andrez(?), todos da freguezia do Marmelete; por corridos os banhos e feitas as mais diligencias do estilo, não resultou impedimento algum, em tudo se guardou a forma determinada pela Igreja; e os papeis se acham(?) guardados no Cartorio(?) desta Igreja. Foram testemunhas presentes o Capitão Manoel Machado, da Cidade de Lagos, e o Capitão Antonio Gonçalves Marreiros(?), de Bensafrim; e para constar fiz este termo, que assignei. [Assinaturas cortadas na imagem.]"
    ],
    "duvidas": "Letra muito apagada; várias palavras do meio leem-se com dúvida. «Andrez» é o apelido do avô materno (releitura); o assento não dá o nome da avó materna. O nome do padre que celebrou não é legível com segurança."
+  },
+  {
+   "id": "m-1806-felisardo",
+   "lado": "materno",
+   "ano": 1806,
+   "tipo": "Óbito",
+   "titulo": "Óbito de Felisardo, irmão de Gertrudes Ignacia",
+   "data": "22 de outubro de 1806",
+   "local": "Apelação, Loures",
+   "cota": "PT/TT/PRQ/PLRS01/003/O2, 1806, imagem m0023",
+   "link": "https://digitarq.arquivos.pt/fileViewer/20e8214a67af4bd48b03778581570c0e?isRepresentation=false&selectedFile=26459706&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "felisardo1806-obito.jpg",
+     "legenda": "Recorte do assento"
+    },
+    {
+     "f": "plrs01-003-o2-m0023.jpg",
+     "legenda": "Páginas do livro (imagem m0023), com o assento à esquerda, a meio"
+    }
+   ],
+   "pessoas": [
+    "m122",
+    "m123"
+   ],
+   "parentes": [
+    "r-felisardo"
+   ],
+   "estado": "documentado",
+   "nota": "Menino, filho de José Marques e de Maria de São Pedro, os pais de Gertrudes Ignacia. A idade não é dita.",
+   "transcricao": [
+    "[Margem:] Felisardo(?)",
+    "Aos vinte e dous dias do mez de Outubro de mil [settecentos, riscado] oitto sentos e seis faleceo hum menino por nome Felisardo(?), filho de Jozé Marques e de sua mulher Maria de São Pedro, e está sepultado nesta Igreja, de que fiz este assento dia, mez e anno ut supra.",
+    "O Cura Vicente Fr.co dos Santos"
+   ],
+   "duvidas": "O nome do menino lê-se com alguma dúvida neste assento; o batismo de 1803 escreve-o «Felizardo»."
   },
   {
    "id": "p-1806-maria",
@@ -4372,39 +4372,6 @@ window.DADOS = {
    "duvidas": "nenhuma de relevo."
   },
   {
-   "id": "m-1833-fortunato",
-   "lado": "materno",
-   "ano": 1833,
-   "tipo": "Casamento",
-   "titulo": "Casamento de Fortunato José",
-   "data": "19(?) de agosto de 1833",
-   "local": "Milharado, Mafra",
-   "cota": "PT/TT/PRQ/PMFR11/002/C4, fl. 14, imagem m0016",
-   "link": "https://digitarq.arquivos.pt/fileViewer/93dc006871d247d3851a70bb006b6a80?isRepresentation=false&selectedFile=27482692&fileType=IMAGE",
-   "imagens": [
-    {
-     "f": "fortunato1833-casamento.jpg",
-     "legenda": "Recorte do assento"
-    }
-   ],
-   "pessoas": [
-    "m124",
-    "m125"
-   ],
-   "parentes": [
-    "r-fortunato"
-   ],
-   "estado": "documentado",
-   "nota": "",
-   "transcricao": [
-    "[Margem:] Logar da Appellação — Fortunato José e Catharina da Conceição",
-    "Em os dezanove(?) dias do mes de Agosto do anno de mil oito centos trinta e tres, de tarde, nesta Parochial Igreja de São Miguel do Milharado, na minha presença e das testemunhas abaixo assignadas, se recebeerão in facie Ecclesiae por palavras de prezente por marido e mulher Fortunato José, filho legitimo de José Tiburcio, já fallecido, e Gertrudes Magna, baptizado na freguezia de Santiago de Camarate e morador na freguezia de Nossa Senhora da Encarnação do Logar da Appellação, onde tem as Denunciações do Estillo, com Catharina da Conceição, filha legitima de Manoel Martins e Maria da Conceição, já fallecidos, baptizada na freguezia de São Miguel do Milharado, aonde he moradora, e tem as Denunciações do Estillo na freguezia de Nossa Senhora da Encarnação do Logar da Appellação. Forão testemunhas, que commigo assignarão, Joaquim José, do Logar da Appellação, freguezia de Nossa Senhora da Encarnação, e Manoel Francisco, do Logar da Roçada(?), desta freguezia do Milharado; de que fiz este assento.",
-    "O Prior(?) Joaquim Franco Tenente(?) Pacheco",
-    "[Sinais:] Joaquim José (de cruz), Manoel Francisco"
-   ],
-   "duvidas": "O dia (19?), o nome do lugar das testemunhas e o nome do pároco leem-se com dúvida."
-  },
-  {
    "id": "p-1831-casamento",
    "lado": "paterno",
    "ano": 1831,
@@ -4555,6 +4522,39 @@ window.DADOS = {
     "O P.e Fr. Antonio Dias André"
    ],
    "duvidas": "O nome do sítio dos padrinhos, em Bensafrim, lê-se mal. O assento não diz «Joaquim»: o nome composto aparece só nos assentos posteriores."
+  },
+  {
+   "id": "m-1833-fortunato",
+   "lado": "materno",
+   "ano": 1833,
+   "tipo": "Casamento",
+   "titulo": "Casamento de Fortunato José",
+   "data": "19(?) de agosto de 1833",
+   "local": "Milharado, Mafra",
+   "cota": "PT/TT/PRQ/PMFR11/002/C4, fl. 14, imagem m0016",
+   "link": "https://digitarq.arquivos.pt/fileViewer/93dc006871d247d3851a70bb006b6a80?isRepresentation=false&selectedFile=27482692&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "fortunato1833-casamento.jpg",
+     "legenda": "Recorte do assento"
+    }
+   ],
+   "pessoas": [
+    "m124",
+    "m125"
+   ],
+   "parentes": [
+    "r-fortunato"
+   ],
+   "estado": "documentado",
+   "nota": "",
+   "transcricao": [
+    "[Margem:] Logar da Appellação — Fortunato José e Catharina da Conceição",
+    "Em os dezanove(?) dias do mes de Agosto do anno de mil oito centos trinta e tres, de tarde, nesta Parochial Igreja de São Miguel do Milharado, na minha presença e das testemunhas abaixo assignadas, se recebeerão in facie Ecclesiae por palavras de prezente por marido e mulher Fortunato José, filho legitimo de José Tiburcio, já fallecido, e Gertrudes Magna, baptizado na freguezia de Santiago de Camarate e morador na freguezia de Nossa Senhora da Encarnação do Logar da Appellação, onde tem as Denunciações do Estillo, com Catharina da Conceição, filha legitima de Manoel Martins e Maria da Conceição, já fallecidos, baptizada na freguezia de São Miguel do Milharado, aonde he moradora, e tem as Denunciações do Estillo na freguezia de Nossa Senhora da Encarnação do Logar da Appellação. Forão testemunhas, que commigo assignarão, Joaquim José, do Logar da Appellação, freguezia de Nossa Senhora da Encarnação, e Manoel Francisco, do Logar da Roçada(?), desta freguezia do Milharado; de que fiz este assento.",
+    "O Prior(?) Joaquim Franco Tenente(?) Pacheco",
+    "[Sinais:] Joaquim José (de cruz), Manoel Francisco"
+   ],
+   "duvidas": "O dia (19?), o nome do lugar das testemunhas e o nome do pároco leem-se com dúvida."
   },
   {
    "id": "p-1835-casamento",
