@@ -2270,12 +2270,12 @@ window.DADOS = {
    ],
    "nome": "Ventura Ferreira e Felismina do Rosário",
    "relacao": "irmãos de Victorina",
-   "texto": "Solteiros, moradores em Apelação em 1886. O batismo do Avelino chama-lhes tios maternos. Em 1899 Ventura era carroceiro e morava em Sacavém, solteiro, com Carolina da Conceição, natural de Sacavém, filha de Carlos de Campos e de Felismina da Conceição; o batismo do filho Francisco dá-lhe os mesmos pais de Victorina. De 1903 a 1905 Ventura era trabalhador (jornaleiro) e morava em Apelação, casado com Carolina; os batismos de Domingos e Ilda dizem que tinham casado em Sacavém.",
+   "texto": "Solteiros, moradores em Apelação em 1886. O batismo do Avelino chama-lhes tios maternos. Em 1899 Ventura era carroceiro e morava em Sacavém, solteiro, com Carolina da Conceição, natural de Sacavém, filha de Carlos de Campos e de Felismina da Conceição; o batismo do filho Francisco dá-lhe os mesmos pais de Victorina. De 1903 a 1905 Ventura era trabalhador (jornaleiro) e morava em Apelação, casado com Carolina; os batismos de Domingos e Ilda dizem que tinham casado em Sacavém. Em dezembro de 1908 Carolina já era viúva, por isso Ventura morreu entre julho de 1905 e dezembro de 1908; não está nos óbitos de Apelação de 1905 a 1908. Carolina teve depois uma filha de pai incógnito, Maria (n. 30-11-1907), que casou em 1933 com Raúl Fernandes e morreu em Sacavém (1965?).",
    "estado": "documentado",
    "membros": [
     {
      "nome": "Ventura Ferreira",
-     "anos": "",
+     "anos": "† 1905–1908",
      "relacao": "irmão de Victorina",
      "docs": [
       "m-1886-avelino",
@@ -2284,7 +2284,9 @@ window.DADOS = {
       "m-1899-francisco",
       "m-1903-domingos",
       "m-1904-ilda-batismo",
-      "m-1905-diogo"
+      "m-1905-diogo",
+      "m-1906-diogo",
+      "m-1908-maria"
      ]
     },
     {
@@ -2428,7 +2430,7 @@ window.DADOS = {
    ],
    "nome": "Hermínia, Francisco, Domingos, Ilda e Diogo",
    "relacao": "primos direitos de Bebiana do Rosário",
-   "texto": "Filhos de Ventura Ferreira e de Carolina da Conceição (ou da Purificação). Os dois primeiros nasceram em Sacavém com os pais solteiros, e o pai reconheceu-os nos assentos; os pais casaram depois em Sacavém e em 1903 moravam em Apelação. Hermínia nasceu a 4-11-1896 e foi batizada a 14-2-1897; a madrinha, Bibiana Ferreira, operária na fábrica de louça, pode ser a prima Bebiana do Rosário (hipótese). Francisco nasceu a 17-9-1898, foi batizado a 4-9-1899, com a irmã Hermínia por madrinha, e morreu a 23-7-1900, com 22 meses, na Rua José Luiz de Moraes, em Sacavém. Domingos nasceu a 4-3-1901 em Benfica, Lisboa, e foi batizado em Apelação a 16-8-1903; as notas à margem dizem que casou (1929?) e morreu em Lisboa. Ilda nasceu a 23-1-1903, foi batizada em Apelação a 18-2-1904 e morreu lá a 7-3-1904, com um ano. Diogo nasceu em Apelação a 20-1-1905 e foi batizado lá a 23-7-1905.",
+   "texto": "Filhos de Ventura Ferreira e de Carolina da Conceição (ou da Purificação). Os dois primeiros nasceram em Sacavém com os pais solteiros, e o pai reconheceu-os nos assentos; os pais casaram depois em Sacavém e em 1903 moravam em Apelação. Hermínia nasceu a 4-11-1896 e foi batizada a 14-2-1897; a madrinha, Bibiana Ferreira, operária na fábrica de louça, pode ser a prima Bebiana do Rosário (hipótese). Francisco nasceu a 17-9-1898, foi batizado a 4-9-1899, com a irmã Hermínia por madrinha, e morreu a 23-7-1900, com 22 meses, na Rua José Luiz de Moraes, em Sacavém. Domingos nasceu a 4-3-1901 em Benfica, Lisboa, e foi batizado em Apelação a 16-8-1903; as notas à margem dizem que casou (1929?) e morreu em Lisboa. Ilda nasceu a 23-1-1903, foi batizada em Apelação a 18-2-1904 e morreu lá a 7-3-1904, com um ano. Diogo nasceu em Apelação a 20-1-1905, foi batizado lá a 23-7-1905 e morreu lá a 24-3-1906, com um ano e dois meses, no Beco da Oliveira.",
    "estado": "documentado",
    "membros": [
     {
@@ -2468,10 +2470,11 @@ window.DADOS = {
     },
     {
      "nome": "Diogo",
-     "anos": "1905",
+     "anos": "1905 – 1906",
      "relacao": "primo direito de Bebiana do Rosário",
      "docs": [
-      "m-1905-diogo"
+      "m-1905-diogo",
+      "m-1906-diogo"
      ]
     }
    ]
@@ -6772,6 +6775,80 @@ window.DADOS = {
    "duvidas": "O livro de 1907 está em linha com pouca resolução. O mês do nascimento lê-se «fevereiro». Nas notas à margem, os anos lêem-se com dúvida: a primeira parece 1956 e a segunda 1963, mas também pode ser 1943; se for 1943, a primeira nota será de 1934. Não diz em que ano Silvestre morreu."
   },
   {
+   "id": "m-1906-diogo",
+   "lado": "materno",
+   "ano": 1906,
+   "tipo": "Óbito",
+   "titulo": "Óbito de Diogo, filho de Ventura Ferreira, com um ano",
+   "data": "24 de março de 1906, às cinco da manhã",
+   "local": "Beco da Oliveira, Apelação, Loures",
+   "cota": "PT/TT/PRQ/PLRS01/007/dO39, 1906, n.º 2, fl. 1–1v, imagens m0001–m0002",
+   "link": "https://digitarq.arquivos.pt/fileViewer/2a2071c932a74ab4b4d3bed55a1ff173?isRepresentation=false&selectedFile=26460431&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "diogo1906-obito.jpg",
+     "legenda": "Recorte do assento n.º 2: começa no fundo da folha 1 (imagem m0001) e acaba no alto da folha 1v (imagem m0002)"
+    },
+    {
+     "f": "plrs01-007-do39-m0001.jpg",
+     "legenda": "Primeira folha do livro de óbitos de 1906 (imagem m0001)"
+    },
+    {
+     "f": "plrs01-007-do39-m0002.jpg",
+     "legenda": "Folhas 1v e 2 do livro de óbitos de 1906 (imagem m0002)"
+    }
+   ],
+   "pessoas": [],
+   "parentes": [
+    "r-filhos-ventura",
+    "r-ventura"
+   ],
+   "estado": "documentado",
+   "nota": "É o Diogo batizado em julho de 1905: mesmo nome, mesmos pais e a idade certa (nasceu a 20-1-1905). Morreu com um ano e dois meses. O assento não diz se o pai ainda era vivo.",
+   "transcricao": [
+    "À margem: «N.º 2 — Diogo».",
+    "Aos vinte e quatro dias do mez de março do anno de mil novecentos e seis, ás cinco horas da manhã, no logar do Becco da Oliveira, d'esta freguezia de Nossa Senhora da Encarnação da Appellação, do concelho de Loures, Patriarchado de Lisboa, falleceu um individuo do sexo masculino por nome Diogo, de edade de um anno e dois mezes, natural e morador n'esta freguezia, filho legitimo de Ventura Ferreira, natural d'esta freguezia, e de Carolina da Purificação, natural da freguezia de Nossa Senhora da Purificação de Sacavem, d'este concelho e d'este Patriarchado, o qual foi sepultado no cemiterio publico d'esta dita da Appellação. E para constar lavrei em duplicado este assento que assigno. Era ut supra."
+   ],
+   "duvidas": "Nenhuma na leitura. O livro é o duplicado; não li o original."
+  },
+  {
+   "id": "m-1908-maria",
+   "lado": "materno",
+   "ano": 1908,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Maria, filha de Carolina da Purificação, já viúva",
+   "data": "6 de dezembro de 1908 (nasceu a 30 de novembro de 1907, às três e meia da manhã)",
+   "local": "Apelação, Loures",
+   "cota": "PT/TT/PRQ/PLRS01/005/dB42, 1908, n.º 7, fl. 4v–5, imagem m0005",
+   "link": "https://digitarq.arquivos.pt/fileViewer/93ee5d2023114acea6208a71f18d454e?isRepresentation=false&selectedFile=26460440&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "maria1908-batismo.jpg",
+     "legenda": "Recorte do assento n.º 7: começa no fundo da folha 4v e acaba no alto da folha 5, com as notas das duas margens (imagem m0005)"
+    },
+    {
+     "f": "plrs01-005-db42-m0005.jpg",
+     "legenda": "Folhas 4v e 5 do livro de batismos de 1908 (imagem m0005)"
+    }
+   ],
+   "pessoas": [],
+   "parentes": [
+    "r-ventura"
+   ],
+   "estado": "documentado",
+   "nota": "A mãe é a mulher de Ventura Ferreira: o mesmo nome, a mesma terra (Sacavém) e os mesmos pais, Carlos de Campos e Felismina da Conceição. Aqui já é viúva, por isso Ventura morreu antes de dezembro de 1908. Maria é de pai incógnito: é meia-irmã dos filhos de Ventura, mas não é parente de sangue de Bebiana do Rosário. As notas à margem dizem que casou em 1933 com Raúl Fernandes e que morreu em Sacavém.",
+   "transcricao": [
+    "À margem: «N.º 7 — Appellação — Maria».",
+    "Nota à margem esquerda: «Aver.(?) N.º 1 — Casou no Posto de Sacavém, em 10 de Dezembro de 1933, com Raúl Fernandes. Reg. 124 da Conservatória de Loures».",
+    "Notas à margem direita: «averbamentos(?)» — «Decl.(?) 4535(?), maço 3, Lisboa, 8 de Outubro de 195…(?)» [riscado] — «N.º 2 — Faleceu na freguesia de Sacavém, Loures, no dia 25 de Janeiro. Boletim 282, maço 9A(?), em 18 de Fevereiro 1965(?). [rubrica]».",
+    "Aos seis dias do mez de Dezembro do anno de mil novecentos e oito, n'esta Egreja parochial de Nossa Senhora d'Encarnação d'Appellação, concelho de Loures, Patriarchado de Lisboa, baptizei solemnemente um individuo do sexo feminino a quem dei o nome de Maria, e que nasceu n'esta freguezia d'Appellação, ás tres horas e meia da manhã do dia trinta do mez de Novembro de mil novecentos e sete, filha illegitima de pae incognito e de Carolina da Purificação, viuva, domestica, natural da freguezia de Sacavem e moradora na freguezia d'Appellação, onde é parochiana; neta paterna de avós incognitos, e materna de Carlos de Campos e de Felismina da Conceição. Foi padrinho Francisco Nunes Sequeira, viuvo, sacristão, e madrinha Eliza da Conceição Freitas, solteira, domestica, os quaes todos sei serem os proprios. E para constar lavrei em duplicado este assento, que depois de ser lido e conferido perante os padrinhos, commigo assignaram. Vae sem sello, por motivo de pobreza(?). Era ut supra.",
+    "O Padrinho — Francisco Nunes de Sequeira",
+    "A Madrinha — Eliza da Conceição Freitas",
+    "O Parocho, Joaquim Pereira d'Abreu e Silva(?)"
+   ],
+   "duvidas": "O livro de 1908 está em linha com pouca resolução. As notas da margem direita estão mal legíveis: a primeira está riscada e o ano dela não se lê; na segunda, o ano da morte parece 1965, mas pode ser o ano do boletim. O assento não diz quando nem onde Ventura morreu."
+  },
+  {
    "id": "m-1905-julia",
    "lado": "materno",
    "ano": 1905,
@@ -6923,7 +7000,8 @@ window.DADOS = {
     "Óbitos de José Mendes (n. 1874) e de Bebiana do Rosário.",
     "Batismos de Sacavém: livros de 1903 a 1905, que não têm índice, à procura de mais filhos de Bernardino e Victorina e de Amélia e João José Vaz.",
     "Batismo de Aurélio (n. 15-3-1901): não está nos batismos de Apelação de 1902 a 1907, e o livro de Apelação de 1901 não está digitalizado.",
-    "Casamento de Ventura Ferreira e Carolina da Conceição em Sacavém, entre setembro de 1899 e agosto de 1903 (até julho de 1900 não está); filhos deles depois de 1907; batismos de Ventura e de Felismina do Rosário em Apelação.",
+    "Casamento de Ventura Ferreira e Carolina da Conceição em Sacavém, entre setembro de 1899 e agosto de 1903 (até julho de 1900 não está); batismos de Ventura e de Felismina do Rosário em Apelação.",
+    "Óbito de Ventura Ferreira, entre julho de 1905 e dezembro de 1908: não está nos óbitos de Apelação de 1905 a 1908; talvez tenha morrido em Sacavém ou em Lisboa.",
     "Se Bibiana (n. 1903) sobreviveu: o batismo não tem averbamentos.",
     "Nome próprio do marido de Maria José (casamento n.º 274 de 1927, no Porto); filhos dela e de Leopoldo, já no registo civil.",
     "Se Maria Fernanda e Perfeito de Jesus Monteiro tiveram filhos, e os nomes: só a família o sabe.",
@@ -7100,8 +7178,13 @@ window.DADOS = {
     ],
     [
      "Óbito de Manuel Ferreira Aresta e mais netos dele em Apelação",
-     "Óbitos de Apelação de 1897 a 1905 (todos os assentos); batismos de Apelação de 1902 a 1907 (todos os assentos; o livro de 1901 não está digitalizado); casamentos de Apelação de 1897 a 1902 (margens)",
-     "Manuel não aparece: o Manuel de c. 80 anos que morreu em 1900 era casado com Gertrudes do Carmo, e o nosso já era viúvo em 1896. Encontrados: Domingos (n. 1901) e Ilda (1903–1904), filhos de Ventura; e Albertina (1903) e um recém-nascido (1902), filhos de Leopoldina do Rosário, que o batismo de Albertina dá como filha de Manoel Ferreira e Luiza do Rosário. Em 1905 apareceram mais dois: Jayme, filho de Leopoldina, e Diogo, filho de Ventura. Nos batismos de 1902 não há nenhum deles, nem Aurélio. Em 1906 não há nenhum. Em 1907 há Leonor, filha de Leopoldina; nenhum de Ventura."
+     "Óbitos de Apelação de 1897 a 1905 (todos os assentos); batismos de Apelação de 1902 a 1908 (todos os assentos; o livro de 1901 não está digitalizado); casamentos de Apelação de 1897 a 1902 (margens)",
+     "Manuel não aparece: o Manuel de c. 80 anos que morreu em 1900 era casado com Gertrudes do Carmo, e o nosso já era viúvo em 1896. Encontrados: Domingos (n. 1901) e Ilda (1903–1904), filhos de Ventura; e Albertina (1903) e um recém-nascido (1902), filhos de Leopoldina do Rosário, que o batismo de Albertina dá como filha de Manoel Ferreira e Luiza do Rosário. Em 1905 apareceram mais dois: Jayme, filho de Leopoldina, e Diogo, filho de Ventura. Nos batismos de 1902 não há nenhum deles, nem Aurélio. Em 1906 não há nenhum. Em 1907 há Leonor, filha de Leopoldina; nenhum de Ventura. Em 1908 há Maria, filha de Carolina, já viúva de Ventura, e de pai incógnito."
+    ],
+    [
+     "Óbito de Ventura Ferreira e dos filhos dele",
+     "Óbitos de Apelação de 1905 a 1908 (todos os assentos, livros duplicados)",
+     "Ventura não está. Encontrado o óbito do filho Diogo, a 24-3-1906. A 1-12-1908 morreu Amélia de Jesus, de 47 anos, casada com Manuel de Castro Matacães(?), filha de José dos Santos e de Cypriana Gertrudes: talvez irmã de Francisco dos Santos, marido de Leopoldina; não a acrescentei porque não é parente de sangue."
     ]
    ],
    "livros": [
