@@ -118,7 +118,8 @@ window.DADOS = {
     "[documentado] Nasceu a 1 de maio de 1857 e foi batizado a 7 de junho de 1857 em Sacavém, filho de Daniel Rasteiro e Anna de Jesus, naturais de «Tentugal» (leitura provável), Bispado de Coimbra.",
     "[documentado] Casou a 8 de junho de 1884 em Sacavém com Victorina do Rosário: 27 anos, solteiro, carroceiro. No mesmo ato legitimaram a filha Bebiana, nascida em 1881.",
     "Em 1881 era fabricante. O batismo da neta Júlia (1905) chama-lhe «Bernardino Teixeira»; lê-se Ferreira por estar em dois assentos.",
-    "[documentado] Trabalhador em 1891, 1896 e 1901 (batismos dos filhos Joaquim, Luiz e Arthur, em Sacavém)."
+    "[documentado] Trabalhador em 1891, 1896 e 1901 (batismos dos filhos Joaquim, Luiz e Arthur, em Sacavém).",
+    "[documentado] Ficou viúvo a 14 de abril de 1904 (óbito de Victorina). Era trabalhador, natural de Sacavém, em 1904 (batismo e óbito do filho Victorino)."
    ]
   },
   {
@@ -126,14 +127,15 @@ window.DADOS = {
    "lado": "materno",
    "sosa": 15,
    "nome": "Victorina do Rosário",
-   "anos": "1863",
+   "anos": "1863 – 1904",
    "estado": "documentado",
    "aka": "Victorina da Purificação (1891); Victorina Ferreira (1900); Victorina da Conceição Ferreira (1901)",
    "lugar": "Apelação; Sacavém",
    "texto": [
     "[documentado] Nasceu a 4 de maio de 1863, às sete da tarde, e foi batizada a 29 de junho de 1863 em Nossa Senhora da Encarnação de Apelação, filha legítima de Manuel Ferreira Júnior, trabalhador, e de Luiza do Rosário, doméstica. Moravam no sítio do Bico (leitura provável).",
     "[documentado] Casou a 8 de junho de 1884 em Sacavém com Bernardino Ferreira Rasteiro, com «vinte e dois anos principiados». Tinha 18 anos quando nasceu a filha Bebiana.",
-    "[documentado] Nos batismos dos filhos aparece como «Victorina do Rosário» (1886, 1896), «da Purificação» (1891) e «da Conceição Ferreira» (1901). É a mesma pessoa: cada assento dá o mesmo marido, os mesmos pais (Manoel Ferreira e Luiza do Rosário) e a mesma terra, Apelação."
+    "[documentado] Nos batismos dos filhos aparece como «Victorina do Rosário» (1886, 1896), «da Purificação» (1891) e «da Conceição Ferreira» (1901). É a mesma pessoa: cada assento dá o mesmo marido, os mesmos pais (Manoel Ferreira e Luiza do Rosário) e a mesma terra, Apelação.",
+    "[documentado] Morreu a 14 de abril de 1904 em Sacavém, sem sacramentos, casada com Bernardino Ferreira; deixou filhos e foi sepultada no cemitério de Sacavém. O assento dá-lhe 38 anos, mas tinha quase 41. Um mês antes, a 15 de março, tinha nascido o filho Victorino, que morreu a 3 de junho de 1904."
    ]
   },
   {
@@ -2212,9 +2214,9 @@ window.DADOS = {
     "m14",
     "m15"
    ],
-   "nome": "Avelino, Manoel, Joaquim, Hortência, Cezaltina, Luiz e Arthur",
+   "nome": "Avelino, Manoel, Joaquim, Hortência, Cezaltina, Luiz, Arthur e Victorino",
    "relacao": "irmãos de Bebiana do Rosário",
-   "texto": "Todos batizados em Sacavém. Avelino nasceu a 26-1-1886 e foi batizado a 18-7-1886; padrinhos Ventura Ferreira e Felismina do Rosário, «tios maternos do baptizado»; nota à margem: «fallecido» em outubro de 1903 (provável). Manoel nasceu a 6-9-1888 e foi batizado a 25-12-1888, com os tios João José Vaz e Amélia Ferreira por padrinhos; segundo as notas à margem, casou em 1914(?) em Bucelas com Al…(?) Maria, de Arranhó, e morreu na freguesia de Bucelas antes de abril de 1967(?). Joaquim nasceu a 19-11-1890 e morreu a 12-8-1894, com três anos (nota à margem). As gémeas Hortência e Cezaltina nasceram a 19-11-1893 e foram batizadas a 24-12-1893; o padrinho de Hortência foi o tio Ventura Ferreira. Hortência casou em Lisboa, em 1917(?), com Américo Soares de Albuquerque, enviuvou e morreu a 17-3-1988 em Carnaxide, Oeiras (notas à margem). Luiz nasceu a 9-9-1896; o padrinho foi o avô Manoel Ferreira, já viúvo. Arthur nasceu a 21-2-1901, quase dois anos depois da sobrinha Aurelina.",
+   "texto": "Todos batizados em Sacavém. Avelino nasceu a 26-1-1886 e foi batizado a 18-7-1886; padrinhos Ventura Ferreira e Felismina do Rosário, «tios maternos do baptizado»; nota à margem: «fallecido» em outubro de 1903 (provável). Manoel nasceu a 6-9-1888 e foi batizado a 25-12-1888, com os tios João José Vaz e Amélia Ferreira por padrinhos; segundo as notas à margem, casou em 1914(?) em Bucelas com Al…(?) Maria, de Arranhó, e morreu na freguesia de Bucelas antes de abril de 1967(?). Joaquim nasceu a 19-11-1890 e morreu a 12-8-1894, com três anos (nota à margem). As gémeas Hortência e Cezaltina nasceram a 19-11-1893 e foram batizadas a 24-12-1893; o padrinho de Hortência foi o tio Ventura Ferreira. Hortência casou em Lisboa, em 1917(?), com Américo Soares de Albuquerque, enviuvou e morreu a 17-3-1988 em Carnaxide, Oeiras (notas à margem). Luiz nasceu a 9-9-1896; o padrinho foi o avô Manoel Ferreira, já viúvo. Arthur nasceu a 21-2-1901, quase dois anos depois da sobrinha Aurelina. Victorino, o último, nasceu a 15-3-1904 e foi batizado a 24-4-1904, já órfão de mãe; morreu a 3-6-1904, com três meses.",
    "estado": "documentado",
    "membros": [
     {
@@ -2271,6 +2273,15 @@ window.DADOS = {
      "relacao": "irmão de Bebiana do Rosário",
      "docs": [
       "m-1901-arthur"
+     ]
+    },
+    {
+     "nome": "Victorino",
+     "anos": "1904 – 1904",
+     "relacao": "irmão de Bebiana do Rosário",
+     "docs": [
+      "m-1904-victorino-batismo",
+      "m-1904-victorino"
      ]
     }
    ]
@@ -6915,6 +6926,133 @@ window.DADOS = {
    "duvidas": "Lê-se bem."
   },
   {
+   "id": "m-1904-victorina",
+   "lado": "materno",
+   "ano": 1904,
+   "tipo": "Óbito",
+   "titulo": "Óbito de Victorina do Rosário",
+   "data": "14 de abril de 1904, à uma hora da noite",
+   "local": "Sacavém, Loures",
+   "cota": "PT/TT/PRQ/PLRS12/003/00028, 1904, n.º 14, fl. 4v–5, imagens m0014–m0015",
+   "link": "https://digitarq.arquivos.pt/fileViewer/69c81b38e3184ec39aeffca44f3bacba?isRepresentation=false&selectedFile=26519822&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "victorina1904-obito.jpg",
+     "legenda": "Recorte do assento n.º 14 (folhas 4v e 5, imagens m0014 e m0015)"
+    },
+    {
+     "f": "plrs12-003-00028-m0014.jpg",
+     "legenda": "Folha 4v do livro de óbitos de Sacavém de 1904 (imagem m0014)"
+    },
+    {
+     "f": "plrs12-003-00028-m0015.jpg",
+     "legenda": "Folha 5 do livro de óbitos de Sacavém de 1904 (imagem m0015)"
+    }
+   ],
+   "pessoas": [
+    "m14",
+    "m15",
+    "m30",
+    "m31"
+   ],
+   "parentes": [
+    "r-avelino"
+   ],
+   "estado": "documentado",
+   "nota": "Dá o marido, Bernardino Ferreira, a terra, Apelação, e os pais, Manoel Ferreira e Luiza do Rosario: é a mesma Victorina. Morreu um mês depois de nascer o filho Victorino. A idade está errada: o batismo de 1863 dá-lhe quase 41 anos, não 38.",
+   "transcricao": [
+    "À margem: «N.º 14 — Victorina do Rosario».",
+    "Aos quatorze dias do mez d'abril do anno de mil novecentos e quatro, pela uma hora da noite, no Largo da Saude(?), d'esta freguezia de Nossa Senhora da Purificação de Sacavem, Concelho de Loures, Patriarchado de Lisboa, falleceu, sem Sacramentos, um individuo do sexo feminino, por nome Victorina do Rosario, de trinta e oito annos d'edade, casada com Bernardino Ferreira, domestica, natural da freguezia da Appellação, d'este Concelho e Patriarchado, moradora nesta freguezia de Sacavem, filha legitima de Manoel Ferreira, trabalhador, e Luiza do Rosario, domestica, naturaes da mencionada freguezia da Appellação. Não fez testamento, deixou filhos e foi sepultada no Cemiterio d'esta freguezia. Para constar lavrei em duplicado este assento que assigno. Era ut supra.",
+    "O Parocho Silvino Henriques Simões"
+   ],
+   "duvidas": "O nome do largo lê-se «da Saude» com dúvida. A idade (38 anos) não bate com o batismo de 1863."
+  },
+  {
+   "id": "m-1904-victorino-batismo",
+   "lado": "materno",
+   "ano": 1904,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Victorino, irmão de Bebiana do Rosário",
+   "data": "24 de abril de 1904 (nasceu a 15 de março, à meia-noite)",
+   "local": "Sacavém, Loures",
+   "cota": "PT/TT/PRQ/PLRS12/001/00034, 1904, n.º 17, fl. 8v–9, imagens m0022–m0023",
+   "link": "https://digitarq.arquivos.pt/fileViewer/b2f1ae9cbddf45ddaa4adf7e29265904?isRepresentation=false&selectedFile=26522564&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "victorino1904-batismo.jpg",
+     "legenda": "Recorte do assento n.º 17, com a nota de óbito à margem (imagens m0022 e m0023)"
+    },
+    {
+     "f": "plrs12-001-00034-m0022.jpg",
+     "legenda": "Folha 8v do livro de batismos de Sacavém de 1904 (imagem m0022)"
+    },
+    {
+     "f": "plrs12-001-00034-m0023.jpg",
+     "legenda": "Folha 9 do livro de batismos de Sacavém de 1904 (imagem m0023)"
+    }
+   ],
+   "pessoas": [
+    "m14",
+    "m15",
+    "m28",
+    "m29",
+    "m30",
+    "m31"
+   ],
+   "parentes": [
+    "r-avelino"
+   ],
+   "estado": "documentado",
+   "nota": "Os quatro avós são os de Bebiana: Daniel Ferreira e Anna de Jesus, Manoel Ferreira e Luiza do Rosario. O assento já dá a mãe como falecida. O nome do menino parece tirado do dela.",
+   "transcricao": [
+    "À margem: «N.º 17 — Victorino — Falleceu - Sacavem 3-6-904 (f.º 7)».",
+    "Aos vinte e quatro dias do mez d'abril do anno de mil novecentos e quatro, nesta egreja parochial de Nossa Senhora da Purificação de Sacavem, Concelho de Loures, Patriarchado de Lisboa, baptizei solemnemente um individuo do sexo masculino, a quem dei o nome de Victorino, que nasceu nesta freguezia no dia quinze do mez de março ultimo, pelas doze horas da noite, filho legitimo de Bernardino Ferreira, trabalhador, e Victorina Ferreira, domestica, esta natural da freguezia da Appellação, d'este Concelho e Patriarchado, e já fallecida, e aquelle d'esta freguezia de Sacavem, onde se receberam, é morador e parochiano; neto paterno de Daniel Ferreira e Anna de Jesus, e materno de Manoel Ferreira e Luiza do Rosario; foram padrinhos, cuja identidade lhes reconheço, José Placido das Neves, casado, sachristão, e Magdalena da Conceição, solteira, domestica, moradores nesta freguezia. Para constar lavrei em duplicado este assento que, depois de ser lido e conferido perante os padrinhos, não assigna a madrinha, porque não sabe escrever. Era ut supra.",
+    "José Placido das Neves",
+    "O Prior, Silvino Henriques Simões"
+   ],
+   "duvidas": "«é morador» lê-se com dúvida (pode ser «são moradores»)."
+  },
+  {
+   "id": "m-1904-victorino",
+   "lado": "materno",
+   "ano": 1904,
+   "tipo": "Óbito",
+   "titulo": "Óbito de Victorino, com três meses",
+   "data": "3 de junho de 1904, às seis e meia da manhã",
+   "local": "Sacavém, Loures",
+   "cota": "PT/TT/PRQ/PLRS12/003/00028, 1904, n.º 21, fl. 7–7v, imagens m0019–m0020",
+   "link": "https://digitarq.arquivos.pt/fileViewer/69c81b38e3184ec39aeffca44f3bacba?isRepresentation=false&selectedFile=26519827&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "victorino1904-obito.jpg",
+     "legenda": "Recorte do assento n.º 21 (folhas 7 e 7v, imagens m0019 e m0020)"
+    },
+    {
+     "f": "plrs12-003-00028-m0019.jpg",
+     "legenda": "Folha 7 do livro de óbitos de Sacavém de 1904 (imagem m0019)"
+    },
+    {
+     "f": "plrs12-003-00028-m0020.jpg",
+     "legenda": "Folha 7v do livro de óbitos de Sacavém de 1904 (imagem m0020)"
+    }
+   ],
+   "pessoas": [
+    "m14",
+    "m15"
+   ],
+   "parentes": [
+    "r-avelino"
+   ],
+   "estado": "documentado",
+   "nota": "Mesma data e mesma folha da nota à margem do batismo.",
+   "transcricao": [
+    "À margem: «N.º 21 — Victorino».",
+    "Aos tres dias do mez de junho do anno de mil novecentos e quatro, pelas seis e meia horas da manhã, no Largo do Terreirinho, d'esta freguezia de Nossa Senhora da Purificação de Sacavem, Concelho de Loures, Patriarchado de Lisboa, falleceu um individuo do sexo masculino, por nome Victorino, de tres mezes d'edade, natural e morador nesta freguezia, filho legitimo de Bernardino Ferreira, trabalhador, natural d'esta freguezia, e Victorina do Rosario, domestica, natural da freguezia da Appellação, d'este Concelho. Foi sepultado no Cemiterio d'esta freguezia. Para constar lavrei em duplicado este assento que assigno. Era ut supra.",
+    "O Parocho Silvino Henriques Simões"
+   ],
+   "duvidas": "Nenhuma na leitura."
+  },
+  {
    "id": "m-1905-jayme",
    "lado": "materno",
    "ano": 1905,
@@ -7403,7 +7541,8 @@ window.DADOS = {
     "Certidões de nascimento e de óbito de Bebiana Adosinda, pedidas a uma conservatória do registo civil.",
     "Onde nasceu Adelino Queirós e quem foram os pais.",
     "Óbitos de José Mendes (n. 1874) e de Bebiana do Rosário.",
-    "Batismos de Sacavém: livros de 1903 a 1905, que não têm índice, à procura de mais filhos de Bernardino e Victorina e de Amélia e João José Vaz.",
+    "Batismos de Sacavém: resto do livro de 1904 (depois do n.º 17) e livro de 1905, que não têm índice, à procura de filhos de Amélia e João José Vaz.",
+    "Óbito de Bernardino Ferreira Rasteiro, viúvo desde 1904, e se voltou a casar.",
     "Batismo de Aurélio (n. 15-3-1901): não está nos batismos de Apelação de 1902 a 1909, e o livro de Apelação de 1901 não está digitalizado.",
     "Casamento de Ventura Ferreira e Carolina da Conceição em Sacavém, entre setembro de 1899 e agosto de 1903 (até julho de 1900 não está); batismos de Ventura e de Felismina do Rosário em Apelação.",
     "Óbito de Ventura Ferreira, entre julho de 1905 e dezembro de 1908: não está nos óbitos de Apelação de 1905 a 1909; talvez tenha morrido em Sacavém ou em Lisboa.",
@@ -7595,6 +7734,11 @@ window.DADOS = {
      "Data da morte de Maria Fernanda Mendes Queiroz Monteiro",
      "Informação da família (dezembro de 2026), sem assento lido",
      "Morreu a 14-9-2025."
+    ],
+    [
+     "Mais filhos de Bernardino e Victorina e de Amélia e João José Vaz em Sacavém, depois de 1902",
+     "Batismos de Sacavém de 1903 (todos os assentos, n.º 1 a 73) e de 1904 (n.º 1 a 17); óbitos de Sacavém de 1904 (n.º 1 a 22)",
+     "Em 1903 não há nenhum. Em 1904: Victorino, filho de Bernardino e Victorina, nascido a 15-3-1904 e batizado a 24-4-1904 (n.º 17); o óbito de Victorina a 14-4-1904 (n.º 14) e o de Victorino a 3-6-1904 (n.º 21)."
     ]
    ],
    "livros": [
