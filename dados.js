@@ -1213,7 +1213,8 @@ window.DADOS = {
     "[documentado] Em abril de 1760 nasceu a irmã Izabel, filha de Bartholomeu Dias e Maria Pacheca, no «Cotifo»(?), Marmelete.",
     "[documentado] Em março de 1762 nasceu a irmã Izidora, filha de Bartholomeu Dias e Maria Pacheca; madrinha a tia Suzana Maria, do Val da Cerva.",
     "[documentado] Em setembro de 1765 nasceu a irmã Angélica, filha de Bartholomeu Dias e Maria Pacheca; padrinhos os tios António Justo e Izidora Maria, do Val da Cerva.",
-    "[documentado] Em 1766 nasceu o primo Francisco, filho da tia Suzana Maria e de Manoel da Costa, e o tio José Justo, solteiro, aparece como padrinho."
+    "[documentado] Em 1766 nasceu o primo Francisco, filho da tia Suzana Maria e de Manoel da Costa, e o tio José Justo, solteiro, aparece como padrinho.",
+    "[documentado] Em fevereiro de 1767 nasceu o irmão João, filho de Bartholomeu Dias e Maria Pacheca, no «Cotofo»."
    ]
   },
   {
@@ -1480,7 +1481,8 @@ window.DADOS = {
     "[documentado] Em abril de 1760 batizou a filha Izabel; o assento dá-o filho de João Rodrigues e de Joanna Maria, do Val da Cerva.",
     "[documentado] Em março de 1762 batizou a filha Izidora, ainda no «Cotifo»(?).",
     "[documentado] Em setembro de 1765 batizou a filha Angélica, ainda no «Cotofo»(?).",
-    "[documentado] Vivo em abril de 1766, morador no «Cotofo»: foi padrinho de José, filho póstumo de José Vicente, de «Gueyna»."
+    "[documentado] Vivo em abril de 1766, morador no «Cotofo»: foi padrinho de José, filho póstumo de José Vicente, de «Gueyna».",
+    "[documentado] Em fevereiro de 1767 batizou o filho João, no «Cotofo»."
    ]
   },
   {
@@ -1503,7 +1505,8 @@ window.DADOS = {
     "[documentado] O irmão Simão Pacheco, casado com Guiomar da Costa, batizou o filho António em março de 1760 na Rua Nova. É o primeiro Pacheco encontrado na família.",
     "[documentado] Em março de 1762 batizou a filha Izidora.",
     "[documentado] Em setembro de 1765 batizou a filha Angélica.",
-    "[documentado] Em 1766 aparecem mais dois irmãos dela: a cunhada Suzana Maria casada com Manoel da Costa, e o irmão José Justo, solteiro, padrinho com a mãe."
+    "[documentado] Em 1766 aparecem mais dois irmãos dela: a cunhada Suzana Maria casada com Manoel da Costa, e o irmão José Justo, solteiro, padrinho com a mãe.",
+    "[documentado] Em fevereiro de 1767 batizou o filho João."
    ]
   },
   {
@@ -1884,7 +1887,8 @@ window.DADOS = {
     "[documentado] Em novembro de 1760 é avô materno de Izabel, filha da filha Anna Maria e de João Rodrigues Dias, do Monte Alegre.",
     "[documentado] Vivo em março de 1762: a 23 foi padrinho, com a filha Suzana Maria, do Val da Cerva, de Lourenço, filho de José Fernandes e Maria Rodrigues, de «Gueyna», provável irmão de Ignácia Maria (35). Na semana anterior era avô paterno de Izidora, filha de Bartholomeu Dias.",
     "[documentado] Em setembro de 1765 é avô paterno de Angélica, filha de Bartholomeu Dias e Maria Pacheca.",
-    "[documentado] Em maio de 1766 é avô materno de Francisco, filho de Manoel da Costa e da filha Suzana Maria, na Corte Cibrão."
+    "[documentado] Em maio de 1766 é avô materno de Francisco, filho de Manoel da Costa e da filha Suzana Maria, na Corte Cibrão.",
+    "[documentado] Em fevereiro de 1767 é avô paterno de João, filho de Bartholomeu Dias e Maria Pacheca."
    ]
   },
   {
@@ -1906,7 +1910,8 @@ window.DADOS = {
     "[documentado] Em novembro de 1760 é avó materna de Izabel, filha da filha Anna Maria e de João Rodrigues Dias.",
     "[documentado] Em março de 1762 é avó paterna de Izidora, filha de Bartholomeu Dias e Maria Pacheca.",
     "[documentado] Em setembro de 1765 é avó paterna de Angélica, filha de Bartholomeu Dias e Maria Pacheca.",
-    "[documentado] Em maio de 1766 é avó materna de Francisco, filho de Manoel da Costa e da filha Suzana Maria."
+    "[documentado] Em maio de 1766 é avó materna de Francisco, filho de Manoel da Costa e da filha Suzana Maria.",
+    "[documentado] Em fevereiro de 1767 é avó paterna de João, filho de Bartholomeu Dias e Maria Pacheca."
    ]
   },
   {
@@ -1928,7 +1933,8 @@ window.DADOS = {
     "[documentado] Em novembro de 1760 é avô paterno de Izabel, filha do filho João Rodrigues Dias e de Anna Maria, do Monte Alegre.",
     "[documentado] Em março de 1762 é avô materno de Izidora, filha de Bartholomeu Dias e Maria Pacheca.",
     "[documentado] Em setembro de 1765 é avô materno de Angélica, filha de Bartholomeu Dias e Maria Pacheca.",
-    "[documentado] Em junho de 1766 o filho José Justo, solteiro, foi padrinho na Rua Nova; o assento diz «filho de Manoel Dias e de Maria Rodrigues» sem «defunto»."
+    "[documentado] Em junho de 1766 o filho José Justo, solteiro, foi padrinho na Rua Nova; o assento diz «filho de Manoel Dias e de Maria Rodrigues» sem «defunto».",
+    "[documentado] Em fevereiro de 1767 é avô materno de João, filho de Bartholomeu Dias e Maria Pacheca."
    ]
   },
   {
@@ -1950,7 +1956,8 @@ window.DADOS = {
     "[documentado] Em novembro de 1760 é avó paterna de Izabel, filha do filho João Rodrigues Dias e de Anna Maria.",
     "[documentado] Em março de 1762 é avó materna de Izidora, filha de Bartholomeu Dias e Maria Pacheca.",
     "[documentado] Em setembro de 1765 é avó materna de Angélica, filha de Bartholomeu Dias e Maria Pacheca.",
-    "[documentado] Viva em junho de 1766: foi madrinha, com o filho José Justo, de Anna, filha de José António, da Rua Nova."
+    "[documentado] Viva em junho de 1766: foi madrinha, com o filho José Justo, de Anna, filha de José António, da Rua Nova.",
+    "[documentado] Em fevereiro de 1767 é avó materna de João, filho de Bartholomeu Dias e Maria Pacheca."
    ]
   },
   {
@@ -3618,9 +3625,9 @@ window.DADOS = {
     "p68",
     "p69"
    ],
-   "nome": "José, Izabel, Izidora e Angélica",
+   "nome": "José, Izabel, Izidora, Angélica e João",
    "relacao": "irmãos de Manoel Pacheco",
-   "texto": "Filhos de Bartholomeu Dias e de Maria Pacheca, moradores no «Cotifo»(?), no Marmelete. José nasceu a 27 de novembro de 1757; padrinhos João Rodrigues Dias, casado, e a tia Angélica Maria, solteira. Izabel nasceu a 24 de abril de 1760; padrinhos os tios Manoel Rodrigues Dias e Suzana Maria. Izidora nasceu a 8 de março de 1762; padrinhos Valentim Rodrigues, de Odiáxere, e a tia Suzana Maria. Angélica nasceu a 4 de setembro de 1765; padrinhos os tios António Justo e Izidora Maria, do Val da Cerva.",
+   "texto": "Filhos de Bartholomeu Dias e de Maria Pacheca, moradores no «Cotifo»(?), no Marmelete. José nasceu a 27 de novembro de 1757; padrinhos João Rodrigues Dias, casado, e a tia Angélica Maria, solteira. Izabel nasceu a 24 de abril de 1760; padrinhos os tios Manoel Rodrigues Dias e Suzana Maria. Izidora nasceu a 8 de março de 1762; padrinhos Valentim Rodrigues, de Odiáxere, e a tia Suzana Maria. Angélica nasceu a 4 de setembro de 1765; padrinhos os tios António Justo e Izidora Maria, do Val da Cerva. João nasceu a 12 de fevereiro de 1767; padrinho João Gonçalves, de Odiáxere.",
    "estado": "provável",
    "membros": [
     {
@@ -3656,6 +3663,15 @@ window.DADOS = {
      "relacao": "irmã de Manoel Pacheco",
      "docs": [
       "p-1765-angelica-dias"
+     ],
+     "mesmosPais": true
+    },
+    {
+     "nome": "João",
+     "anos": "1767",
+     "relacao": "irmão de Manoel Pacheco",
+     "docs": [
+      "p-1767-joao-dias"
      ],
      "mesmosPais": true
     }
@@ -4707,7 +4723,7 @@ window.DADOS = {
     "Izidora filha de Bartholomeu Dias e de sua legitima mulher Maria Pacheca, moradores no Cotofo(?), limite desta freguezia do Marmelete, netta pela parte paterna de João Rodrigues e de Joanna Maria de Val da Cerva, e pela materna de Manoel Dias e de Maria Rodrigues da Rua nova: nasceo aos oyto dias do mez de Março de mil sette centos e sessenta e dous annos, e foy baptizada por mim o Padre Domingos Coelho de Almeyda, Cura desta Igreja de Nossa Senhora da Encarnação Parochial de Seus Pays, e lhe puz os Santos Oleos aos quinze dias do dito mez e era assima. Forão Padrinhos Valentim Rodrigues, cazado e morador em Val da Cama(?), freguezia do Odiaxere, e Suzana Maria, solteyra, filha do referido João Rodrigues e de Joanna Maria: de que fiz este termo, que assigney dia ut supra.",
     "[assinatura:] O Cura Dom.os Coelho de Almeyda"
    ],
-   "duvidas": "Lê-se «referido» e não «defunto»: uma semana depois João Rodrigues ainda é padrinho (batismo de Lourenço, imagem 40). O sítio do padrinho («Val da Cama») e o dos pais («Cotofo» ou «Cotifo») leem-se com dúvida."
+   "duvidas": "Lê-se «referido» e não «defunto»: uma semana depois João Rodrigues ainda é padrinho (batismo de Lourenço, imagem 40). O sítio dos pais («Cotofo» ou «Cotifo») lê-se com dúvida; o do padrinho, «Val da Cama», confirma-se no batismo de João, em 1767."
   },
   {
    "id": "p-1762-lourenco-fernandes",
@@ -4951,6 +4967,42 @@ window.DADOS = {
     "[assinatura:] O Cura Dom.os Coelho de Almeyda"
    ],
    "duvidas": "«moradores na Rua nova» pode referir-se só aos dois padrinhos ou também a Manoel Dias; não se lê «defunto» em lado nenhum."
+  },
+  {
+   "id": "p-1767-joao-dias",
+   "lado": "paterno",
+   "ano": 1767,
+   "tipo": "Batismo",
+   "titulo": "Batismo de João, filho de Bartholomeu Dias e Maria Pacheca",
+   "data": "nasceu a 12 de fevereiro de 1767; santos óleos a 18",
+   "local": "Marmelete, Monchique",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B4, imagem 70, página da esquerda, terceiro assento",
+   "link": "https://digitarq.arquivos.pt/details?id=21d4b04cf3834d848bf996fc720c27e4",
+   "imagens": [
+    {
+     "f": "1767-batismo-joao-filho-de-bartholomeu-dias-marmelete-b4-img70.jpg",
+     "legenda": "Página da esquerda da imagem 70, terceiro assento. Na margem: «João»."
+    }
+   ],
+   "pessoas": [
+    "p68",
+    "p69",
+    "p136",
+    "p137",
+    "p138",
+    "p139"
+   ],
+   "parentes": [
+    "r-jose-1757"
+   ],
+   "estado": "documentado",
+   "nota": "Quinto filho encontrado de Bartholomeu Dias (68) e Maria Pacheca (69), no «Cotofo». Os quatro avós são os mesmos. O padrinho, João Gonçalves, morava no Val da Cama, freguesia de Odiáxere, o mesmo sítio do padrinho de Izidora em 1762.",
+   "transcricao": [
+    "[margem:] João",
+    "João filho de Bartholomeu Dias e de sua legitima mulher Maria Pacheca, moradores no Cotofo, limite desta freguezia do Marmelete, netto pela parte paterna de João Rodrigues e de Joanna Maria de Val da Cerva, e pela materna de Manoel Dias e de Maria Rodrigues da Rua nova, todos desta mesma freguezia: nasceo aos doze dias do mez de Fevereyro de mil sete centos e sessenta e sete annos, e foy baptizado por mim o Padre Domingos Coelho de Almeyda, Cura desta Igreja de Nossa Senhora da Encarnação Parochial de Seus Pays, e lhe puz os Santos Oleos aos dezoyto dias do dito mez e era assima. Foy Padrinho João Gonçalves, morador no sitio de Val da Cama, freguezia do lugar do Odiaxere: de que fiz este termo, que assigney dia ut supra.",
+    "[assinatura:] O Cura Dom.os Coelho de Almeyda"
+   ],
+   "duvidas": "Lê-se bem. Este assento confirma a leitura «Val da Cama» do batismo de Izidora."
   },
   {
    "id": "p-1768-manoel",
@@ -9524,8 +9576,8 @@ window.DADOS = {
     ],
     [
      "Batismos de Manoel Pacheco (34) e Ignácia Maria (35)",
-     "Marmelete B4 (1756–1778), lido assento a assento a partir da imagem 1; lidas as imagens 1–66 (maio de 1756 a julho de 1766)",
-     "Em curso. Na imagem 6 (fevereiro de 1757) está o batismo de João, filho de António Justo e Izidora Maria: primo direito de Manoel Pacheco, confirma o Val da Cerva e os quatro pais do casamento de 1754. Na imagem 7 (março de 1757) está o batismo de Maria, filha de José Fernandes e Maria Rodrigues, de «Gueyna»: provável irmã de Ignácia, com os quatro avós dela. Na imagem 12 (novembro de 1757) está José, filho de Bartholomeu Dias e Maria Pacheca: o primeiro filho do casal encontrado. Nas imagens 13 e 14 (janeiro de 1758) estão Manoel, filho de Paulo Duarte e Theodora(?) Maria, com os mesmos quatro avós da Maria de 1757, e Thereza, filha de Manoel Rodrigues Dias, irmão de Maria Pacheca. Nas imagens 19 e 20 (janeiro de 1759) estão Manoel, filho de Francisca Angélica, outra irmã de Maria Pacheca, com Manoel Dias vivo como padrinho, e Maria, segunda filha de António Justo e Izidora Maria. Na imagem 24 (dezembro de 1759) está Ignacio, filho de José Fernandes e Maria Rodrigues, de «Gueyna», com os mesmos quatro avós da Maria de 1757: provável irmão de Ignácia. Nas imagens 25 e 26 (janeiro e fevereiro de 1760) Manoel Dias, casado, é outra vez padrinho com a filha Angélica Maria, e Paulo Duarte batiza a filha Francisca, com os mesmos avós. Na imagem 27 (março de 1760) está António, filho de Simão Pacheco, outro irmão de Maria Pacheca: o primeiro Pacheco da família. Na imagem 28 (abril de 1760) está Izabel, filha de Bartholomeu Dias e Maria Pacheca, irmã de Manoel Pacheco. Na imagem 31 (novembro de 1760) está Izabel, filha de João Rodrigues Dias, irmão de Maria Pacheca, e de Anna Maria, irmã de Bartholomeu Dias. Na imagem 32 (janeiro de 1761) Margarida Vicente, «viúva de José Alves», é madrinha com o filho Lourenço Rodrigues, do Carvalhoso. Na imagem 36 (julho de 1761) estão Ignacia, filha de Paulo Duarte, já em «Gueyna», e Anna, filha de António Justo: primas, não publicadas. Na imagem 39 (março de 1762) está Izidora, filha de Bartholomeu Dias e Maria Pacheca. Na imagem 40 (março de 1762) está Lourenço, filho de José Fernandes e Maria Rodrigues, com padrinhos do Val da Cerva da família de Manoel Pacheco. Primos não publicados: Izabel, filha de Manoel Rodrigues Dias (imagem 43, novembro de 1762); Antonia (imagem 48, setembro de 1763) e Francisca (imagem 54, novembro de 1764), filhas de João Rodrigues Dias e Anna Maria; Joanna, filha de António Justo (imagem 49); Cypriana, filha de Paulo Duarte, em «Gueyna» (imagem 50, dezembro de 1763). Na imagem 56 (fevereiro de 1765) está António, filho de José Fernandes e Maria Rodrigues, com os mesmos quatro avós. Na imagem 58 (março de 1765) está Francisco, filho de Manoel Rodrigues Dias, primo não publicado. Na imagem 60 (setembro de 1765) está Angélica, filha de Bartholomeu Dias e Maria Pacheca, com os tios António Justo e Izidora Maria por padrinhos. Na imagem 64 (março de 1766) Margarida Vicente, «viúva de José Alves», é outra vez madrinha, com o filho Lourenço Alves, solteiro, do Carvalhoso. Na imagem 65 (abril a junho de 1766) Bartholomeu Dias, do «Cotofo», é padrinho; a tia Suzana Maria aparece casada com Manoel da Costa; e José Justo, irmão de Maria Pacheca, é padrinho com a mãe, Maria Rodrigues. Manoel Pacheco e Ignácia Maria ainda não aparecem."
+     "Marmelete B4 (1756–1778), lido assento a assento a partir da imagem 1; lidas as imagens 1–70 (maio de 1756 a março de 1767)",
+     "Em curso. Na imagem 6 (fevereiro de 1757) está o batismo de João, filho de António Justo e Izidora Maria: primo direito de Manoel Pacheco, confirma o Val da Cerva e os quatro pais do casamento de 1754. Na imagem 7 (março de 1757) está o batismo de Maria, filha de José Fernandes e Maria Rodrigues, de «Gueyna»: provável irmã de Ignácia, com os quatro avós dela. Na imagem 12 (novembro de 1757) está José, filho de Bartholomeu Dias e Maria Pacheca: o primeiro filho do casal encontrado. Nas imagens 13 e 14 (janeiro de 1758) estão Manoel, filho de Paulo Duarte e Theodora(?) Maria, com os mesmos quatro avós da Maria de 1757, e Thereza, filha de Manoel Rodrigues Dias, irmão de Maria Pacheca. Nas imagens 19 e 20 (janeiro de 1759) estão Manoel, filho de Francisca Angélica, outra irmã de Maria Pacheca, com Manoel Dias vivo como padrinho, e Maria, segunda filha de António Justo e Izidora Maria. Na imagem 24 (dezembro de 1759) está Ignacio, filho de José Fernandes e Maria Rodrigues, de «Gueyna», com os mesmos quatro avós da Maria de 1757: provável irmão de Ignácia. Nas imagens 25 e 26 (janeiro e fevereiro de 1760) Manoel Dias, casado, é outra vez padrinho com a filha Angélica Maria, e Paulo Duarte batiza a filha Francisca, com os mesmos avós. Na imagem 27 (março de 1760) está António, filho de Simão Pacheco, outro irmão de Maria Pacheca: o primeiro Pacheco da família. Na imagem 28 (abril de 1760) está Izabel, filha de Bartholomeu Dias e Maria Pacheca, irmã de Manoel Pacheco. Na imagem 31 (novembro de 1760) está Izabel, filha de João Rodrigues Dias, irmão de Maria Pacheca, e de Anna Maria, irmã de Bartholomeu Dias. Na imagem 32 (janeiro de 1761) Margarida Vicente, «viúva de José Alves», é madrinha com o filho Lourenço Rodrigues, do Carvalhoso. Na imagem 36 (julho de 1761) estão Ignacia, filha de Paulo Duarte, já em «Gueyna», e Anna, filha de António Justo: primas, não publicadas. Na imagem 39 (março de 1762) está Izidora, filha de Bartholomeu Dias e Maria Pacheca. Na imagem 40 (março de 1762) está Lourenço, filho de José Fernandes e Maria Rodrigues, com padrinhos do Val da Cerva da família de Manoel Pacheco. Primos não publicados: Izabel, filha de Manoel Rodrigues Dias (imagem 43, novembro de 1762); Antonia (imagem 48, setembro de 1763) e Francisca (imagem 54, novembro de 1764), filhas de João Rodrigues Dias e Anna Maria; Joanna, filha de António Justo (imagem 49); Cypriana, filha de Paulo Duarte, em «Gueyna» (imagem 50, dezembro de 1763). Na imagem 56 (fevereiro de 1765) está António, filho de José Fernandes e Maria Rodrigues, com os mesmos quatro avós. Na imagem 58 (março de 1765) está Francisco, filho de Manoel Rodrigues Dias, primo não publicado. Na imagem 60 (setembro de 1765) está Angélica, filha de Bartholomeu Dias e Maria Pacheca, com os tios António Justo e Izidora Maria por padrinhos. Na imagem 64 (março de 1766) Margarida Vicente, «viúva de José Alves», é outra vez madrinha, com o filho Lourenço Alves, solteiro, do Carvalhoso. Na imagem 65 (abril a junho de 1766) Bartholomeu Dias, do «Cotofo», é padrinho; a tia Suzana Maria aparece casada com Manoel da Costa; e José Justo, irmão de Maria Pacheca, é padrinho com a mãe, Maria Rodrigues. Primos não publicados: Ignacio, filho de António Justo (imagem 67, agosto de 1766), e Joanna, filha de Paulo Duarte, já no Carvalhoso (imagem 68, outubro de 1766). Na imagem 70 (fevereiro de 1767) está João, filho de Bartholomeu Dias e Maria Pacheca. Manoel Pacheco e Ignácia Maria ainda não aparecem."
     ]
    ],
    "armadilhas": [
