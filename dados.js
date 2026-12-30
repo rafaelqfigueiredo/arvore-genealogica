@@ -2500,7 +2500,7 @@ window.DADOS = {
    ],
    "nome": "Leopoldina do Rosário e Francisco dos Santos",
    "relacao": "provável irmã de Victorina, e o marido",
-   "texto": "Leopoldina do Rosário, doméstica, natural e moradora em Apelação, era casada com Francisco dos Santos, trabalhador (1902) e fabricante (1903), também natural de Apelação, filho de José dos Santos e de Cypriana Gertrudes. O batismo da filha Albertina (1903) dá como avós maternos Manoel Ferreira e Luiza do Rosário, os nomes dos pais de Victorina; por isso Leopoldina é provavelmente irmã de Victorina e de Ventura. Fica provável até eu ler o batismo ou o casamento dela. A 9-8-1902 morreu-lhes, na Rua da Fonte, um filho recém-nascido, batizado em casa pela parteira; Albertina nasceu a 23-4-1903 e foi batizada a 21-6-1903. Jayme nasceu a 13-10-1904 e foi batizado a 1-1-1905; a nota à margem diz que casou. Leonor nasceu a 24-2-1906 e foi batizada a 6-1-1907; casou com Silvestre Ferreira Gomes, que morreu antes dela, na freguesia dos Anjos, em Lisboa. José nasceu a 6-1-1908 e foi batizado a 11-4-1909; o pai era então fabricante(?).",
+   "texto": "Leopoldina do Rosário, doméstica, natural e moradora em Apelação, era casada com Francisco dos Santos, trabalhador (1902) e fabricante (1903), também natural de Apelação, filho de José dos Santos e de Cypriana Gertrudes. O batismo da filha Albertina (1903) dá como avós maternos Manoel Ferreira e Luiza do Rosário, os nomes dos pais de Victorina; por isso Leopoldina é provavelmente irmã de Victorina e de Ventura. Fica provável até eu ler o batismo ou o casamento dela. A 9-8-1902 morreu-lhes, na Rua da Fonte, um filho recém-nascido, batizado em casa pela parteira; Albertina nasceu a 23-4-1903 e foi batizada a 21-6-1903. Jayme nasceu a 13-10-1904 e foi batizado a 1-1-1905; a nota à margem diz que casou. Leonor nasceu a 24-2-1906 e foi batizada a 6-1-1907; casou com Silvestre Ferreira Gomes, que morreu antes dela, na freguesia dos Anjos, em Lisboa. José nasceu a 6-1-1908 e foi batizado a 11-4-1909; o pai era então fabricante(?). Justino nasceu em fevereiro de 1909, foi batizado com o irmão José e morreu a 5-6-1909, com cinco meses.",
    "estado": "provável",
    "membros": [
     {
@@ -2512,7 +2512,9 @@ window.DADOS = {
       "m-1903-albertina",
       "m-1905-jayme",
       "m-1907-leonor",
-      "m-1909-jose"
+      "m-1909-jose",
+      "m-1909-justino-batismo",
+      "m-1909-justino"
      ]
     },
     {
@@ -2524,7 +2526,9 @@ window.DADOS = {
       "m-1903-albertina",
       "m-1905-jayme",
       "m-1907-leonor",
-      "m-1909-jose"
+      "m-1909-jose",
+      "m-1909-justino-batismo",
+      "m-1909-justino"
      ]
     },
     {
@@ -2565,6 +2569,15 @@ window.DADOS = {
      "relacao": "provável primo direito de Bebiana do Rosário",
      "docs": [
       "m-1909-jose"
+     ]
+    },
+    {
+     "nome": "Justino",
+     "anos": "1909 – 1909",
+     "relacao": "provável primo direito de Bebiana do Rosário",
+     "docs": [
+      "m-1909-justino-batismo",
+      "m-1909-justino"
      ]
     }
    ]
@@ -7048,6 +7061,74 @@ window.DADOS = {
    "duvidas": "O livro de 1909 está em linha com pouca resolução. O apelido do padrinho e a profissão do pai («fabricante») lêem-se com dúvida; o ano do nascimento lê-se «mil nove centos e oito»."
   },
   {
+   "id": "m-1909-justino-batismo",
+   "lado": "materno",
+   "ano": 1909,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Justino, filho de Francisco dos Santos e Leopoldina do Rosário",
+   "data": "11 de abril de 1909 (nasceu a 12(?) de fevereiro de 1909, às dez da noite)",
+   "local": "Apelação, Loures",
+   "cota": "PT/TT/PRQ/PLRS01/005/dB43, 1909, n.º 5, fl. 3, imagem m0003",
+   "link": "https://digitarq.arquivos.pt/fileViewer/09f70d1a9d17498f81869ea691e0a0c8?isRepresentation=false&selectedFile=26460456&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "justino1909-batismo.jpg",
+     "legenda": "Recorte do assento n.º 5, com a nota de óbito à margem (folha 3, imagem m0003)"
+    },
+    {
+     "f": "plrs01-005-db43-m0003.jpg",
+     "legenda": "Folhas 2v e 3 do livro de batismos de 1909 (imagem m0003)"
+    }
+   ],
+   "pessoas": [
+    "m30",
+    "m31"
+   ],
+   "parentes": [
+    "r-leopoldina"
+   ],
+   "estado": "provável",
+   "nota": "Batizado no mesmo dia que o irmão José, com os mesmos pais e avós. A nota à margem dá a morte a 5-6-1909, que o livro de óbitos confirma. Fica provável pela mesma razão dos irmãos.",
+   "transcricao": [
+    "À margem: «N.º 5 — Appellação — Justino — Leg.(?) — † 5-6-909».",
+    "Aos onze dias do mez de Abril do anno de mil nove centos e nove, n'esta egreja parochial d'Appellação, concelho de Loures, Patriarchado de Lisboa, baptizei solemnemente um individuo do sexo masculino, a quem dei o nome de Justino, e que nasceu ás dez horas da noite do dia doze(?) do mez de Fevereiro do dito anno, filho legitimo de Francisco dos Santos, fabricante, e de Leopoldina do Rosario, domestica, naturaes e moradores n'esta freguezia, onde foram recebidos e d'ella parochianos; neto paterno de José dos Santos e de Cypriana Gertrudes, e de Manoel, digo, e materno de Manoel Ferreira e de Luiza do Rosario. Foi padrinho Manoel da Costa, viuvo, trabalhador, e madrinha Martha(?) da Conceição, solteira, domestica, os quaes todos sei serem os proprios. E para constar lavrei em duplicado este assento, que, depois de ser lido e conferido perante os padrinhos, commigo não assignaram por não saberem escrever. Declaro que leva um sello de cem reis. Era ut supra.",
+    "O Parocho, Joaquim Pereira d'Abreu e Silva(?)"
+   ],
+   "duvidas": "O dia do nascimento lê-se «doze», com dúvida; o óbito dá-lhe cinco meses em junho, o que apontaria para o princípio do ano. O nome da madrinha lê-se com dúvida."
+  },
+  {
+   "id": "m-1909-justino",
+   "lado": "materno",
+   "ano": 1909,
+   "tipo": "Óbito",
+   "titulo": "Óbito de Justino, filho de Leopoldina do Rosário, com cinco meses",
+   "data": "5 de junho de 1909, às quatro da tarde",
+   "local": "Apelação, Loures",
+   "cota": "PT/TT/PRQ/PLRS01/007/dO42, 1909, n.º 5, fl. 2, imagem m0002",
+   "link": "https://digitarq.arquivos.pt/fileViewer/93a2ebe8095b4c7590a6948b9be907fc?isRepresentation=false&selectedFile=26460492&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "justino1909-obito.jpg",
+     "legenda": "Recorte do assento n.º 5 (folha 2, imagem m0002)"
+    },
+    {
+     "f": "plrs01-007-do42-m0002.jpg",
+     "legenda": "Folhas 1v e 2 do livro de óbitos de 1909 (imagem m0002)"
+    }
+   ],
+   "pessoas": [],
+   "parentes": [
+    "r-leopoldina"
+   ],
+   "estado": "provável",
+   "nota": "Mesma data da nota à margem do batismo e os mesmos pais.",
+   "transcricao": [
+    "À margem: «N.º 5 — Justino — menor — Appellação».",
+    "Aos cinco dias do mez de junho do anno de mil novecentos e nove, pelas quatro horas da tarde, n'este logar e freguezia de Nossa Senhora da Encarnação da Appellação, concelho de Loures, diocese de Lisboa, falleceu um individuo do sexo masculino por nome Justino, de edade de cinco mezes, natural e morador n'esta freguezia; filho legitimo de Francisco dos Santos, fabricante, e Leopoldina do Rosario, domestica, naturaes d'esta freguezia; o qual foi sepultado no cemiterio publico d'esta freguezia. E para constar lavrei em duplicado este assento, que assigno. Era ut supra. O Parocho Antonio Nunes Carreira."
+   ],
+   "duvidas": "Nenhuma na leitura. O livro é o duplicado."
+  },
+  {
    "id": "m-1905-julia",
    "lado": "materno",
    "ano": 1905,
@@ -7200,7 +7281,7 @@ window.DADOS = {
     "Batismos de Sacavém: livros de 1903 a 1905, que não têm índice, à procura de mais filhos de Bernardino e Victorina e de Amélia e João José Vaz.",
     "Batismo de Aurélio (n. 15-3-1901): não está nos batismos de Apelação de 1902 a 1909, e o livro de Apelação de 1901 não está digitalizado.",
     "Casamento de Ventura Ferreira e Carolina da Conceição em Sacavém, entre setembro de 1899 e agosto de 1903 (até julho de 1900 não está); batismos de Ventura e de Felismina do Rosário em Apelação.",
-    "Óbito de Ventura Ferreira, entre julho de 1905 e dezembro de 1908: não está nos óbitos de Apelação de 1905 a 1908; talvez tenha morrido em Sacavém ou em Lisboa.",
+    "Óbito de Ventura Ferreira, entre julho de 1905 e dezembro de 1908: não está nos óbitos de Apelação de 1905 a 1909; talvez tenha morrido em Sacavém ou em Lisboa.",
     "Se Bibiana (n. 1903) sobreviveu: o batismo não tem averbamentos.",
     "Nome próprio do marido de Maria José (casamento n.º 274 de 1927, no Porto); filhos dela e de Leopoldo, já no registo civil.",
     "Se Maria Fernanda e Perfeito de Jesus Monteiro tiveram filhos, e os nomes: só a família o sabe.",
@@ -7378,12 +7459,12 @@ window.DADOS = {
     [
      "Óbito de Manuel Ferreira Aresta e mais netos dele em Apelação",
      "Óbitos de Apelação de 1897 a 1905 (todos os assentos); batismos de Apelação de 1902 a 1909 (todos os assentos; o livro de 1901 não está digitalizado); casamentos de Apelação de 1897 a 1902 (margens)",
-     "Manuel não aparece: o Manuel de c. 80 anos que morreu em 1900 era casado com Gertrudes do Carmo, e o nosso já era viúvo em 1896. Encontrados: Domingos (n. 1901) e Ilda (1903–1904), filhos de Ventura; e Albertina (1903) e um recém-nascido (1902), filhos de Leopoldina do Rosário, que o batismo de Albertina dá como filha de Manoel Ferreira e Luiza do Rosário. Em 1905 apareceram mais dois: Jayme, filho de Leopoldina, e Diogo, filho de Ventura. Nos batismos de 1902 não há nenhum deles, nem Aurélio. Em 1906 não há nenhum. Em 1907 há Leonor, filha de Leopoldina; nenhum de Ventura. Em 1908 há Maria, filha de Carolina, já viúva de Ventura, e de pai incógnito. Em 1909 há José (n. 1908), filho de Leopoldina, e Irene, outra filha de Carolina."
+     "Manuel não aparece: o Manuel de c. 80 anos que morreu em 1900 era casado com Gertrudes do Carmo, e o nosso já era viúvo em 1896. Encontrados: Domingos (n. 1901) e Ilda (1903–1904), filhos de Ventura; e Albertina (1903) e um recém-nascido (1902), filhos de Leopoldina do Rosário, que o batismo de Albertina dá como filha de Manoel Ferreira e Luiza do Rosário. Em 1905 apareceram mais dois: Jayme, filho de Leopoldina, e Diogo, filho de Ventura. Nos batismos de 1902 não há nenhum deles, nem Aurélio. Em 1906 não há nenhum. Em 1907 há Leonor, filha de Leopoldina; nenhum de Ventura. Em 1908 há Maria, filha de Carolina, já viúva de Ventura, e de pai incógnito. Em 1909 há José (n. 1908) e Justino (1909), filhos de Leopoldina, e Irene, outra filha de Carolina."
     ],
     [
      "Óbito de Ventura Ferreira e dos filhos dele",
-     "Óbitos de Apelação de 1905 a 1908 (todos os assentos, livros duplicados)",
-     "Ventura não está. Encontrado o óbito do filho Diogo, a 24-3-1906. A 1-12-1908 morreu Amélia de Jesus, de 47 anos, casada com Manuel de Castro Matacães(?), filha de José dos Santos e de Cypriana Gertrudes: talvez irmã de Francisco dos Santos, marido de Leopoldina; não a acrescentei porque não é parente de sangue."
+     "Óbitos de Apelação de 1905 a 1909 (todos os assentos, livros duplicados)",
+     "Ventura não está. Encontrados o óbito do filho Diogo, a 24-3-1906, e o de Justino, filho de Leopoldina, a 5-6-1909. A 1-12-1908 morreu Amélia de Jesus, de 47 anos, casada com Manuel de Castro Matacães(?), filha de José dos Santos e de Cypriana Gertrudes: talvez irmã de Francisco dos Santos, marido de Leopoldina; não a acrescentei porque não é parente de sangue."
     ]
    ],
    "livros": [
