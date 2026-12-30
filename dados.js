@@ -4021,7 +4021,8 @@ window.DADOS = {
     "O Cura Joachim José Cavaco(?)",
     "[margem direita:] Seg. ...(?) ; Brazão(?) enterrat."
    ],
-   "duvidas": "Lê-se com dúvida o apelido do cura. As notas da margem direita, talvez sobre o pagamento da sepultura, estão quase ilegíveis. O assento não dá a idade nem os pais do defunto."
+   "duvidas": "Lê-se com dúvida o apelido do cura. As notas da margem direita, talvez sobre o pagamento da sepultura, estão quase ilegíveis. O assento não dá a idade nem os pais do defunto.",
+   "parentes": []
   },
   {
    "id": "p-1805-casamento",
