@@ -1051,13 +1051,14 @@ window.DADOS = {
    "lado": "paterno",
    "sosa": 17,
    "nome": "Francisca Maria",
-   "anos": "",
+   "anos": "1811",
    "estado": "documentado",
    "aka": "",
-   "lugar": "Marmelete",
+   "lugar": "Marmelete (Val d'Horta)",
    "texto": [
     "[documentado] Mãe de Manuel Joaquim, do Marmelete (1855 e 1867).",
     "[documentado] Casou solteira no Marmelete a 27 de setembro de 1831 com José Joaquim. Filha de Manoel Pacheco e de Ignacia Maria, do Val d'Horta, freguesia do Marmelete.",
+    "[documentado] Nasceu a 11 de fevereiro de 1811 no Val d'Horta e foi batizada a 18 de fevereiro de 1811 no Marmelete, filha do primeiro matrimónio de Manoel Pacheco e Ignacia Maria. Os quatro avós são os do casamento de 1831. Tinha 20 anos quando casou.",
     "[documentado] Natural do Marmelete e moradora no Val d'Horta em 1832 (batismo do filho).",
     "[documentado] Teve uma irmã, Maria, nascida a 10 de abril de 1805 no Val d'Horta e batizada no Marmelete.",
     "[documentado] Teve um irmão, Joaquim, nascido a 12 de novembro de 1807 no Val d'Horta e batizado no Marmelete."
@@ -1199,7 +1200,8 @@ window.DADOS = {
     "[documentado] Filho de Bartholomeu Dias e de Maria Pacheca, do Marmelete (casamento da filha, 1831).",
     "[provável] O apelido Pacheco vem-lhe da mãe, Maria Pacheca; o pai chama-se Dias.",
     "[documentado] Casado com Ignacia Maria e morador no Val d'Horta em 1805, quando a filha Maria foi batizada no Marmelete.",
-    "[documentado] Em 1807 continua casado com Ignacia Maria e morador no Val d'Horta (batismo do filho Joaquim)."
+    "[documentado] Em 1807 continua casado com Ignacia Maria e morador no Val d'Horta (batismo do filho Joaquim).",
+    "[documentado] Em 1811 continua casado com Ignacia Maria e morador no Val d'Horta (batismo da filha Francisca)."
    ]
   },
   {
@@ -1215,7 +1217,8 @@ window.DADOS = {
     "[documentado] Avó materna de Manuel Joaquim (casamento de 1855).",
     "[documentado] Do Val d'Horta, freguesia do Marmelete (casamento da filha, 1831). Filha de José Fernandes e de Maria Ro[drigues?].",
     "[documentado] Em 1805, no batismo da filha Maria, os pais dela são José Fernandes e Maria Rodrigues, do sítio da Gurina(?), no Marmelete.",
-    "[documentado] Em 1807, no batismo do filho Joaquim, os pais dela voltam a ser José Fernandes e Maria Rodrigues, do sítio da Gurina."
+    "[documentado] Em 1807, no batismo do filho Joaquim, os pais dela voltam a ser José Fernandes e Maria Rodrigues, do sítio da Gurina.",
+    "[documentado] Em 1811, no batismo da filha Francisca, os pais dela são outra vez José Fernandes e Maria Rodrigues, do sítio da Gurina."
    ]
   },
   {
@@ -4449,6 +4452,46 @@ window.DADOS = {
    "duvidas": "Leitura segura."
   },
   {
+   "id": "p-1811-batismo-francisca-maria",
+   "lado": "paterno",
+   "ano": 1811,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Francisca Maria",
+   "data": "1811 (nasceu a 11 de fevereiro; batizada a 18 de fevereiro)",
+   "local": "Marmelete, Monchique",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B8, imagem 26 (fólio 24): fim da página da esquerda e início da página da direita",
+   "link": "https://digitarq.arquivos.pt/details?id=98af835bf35141f5a2790cded7255580",
+   "imagens": [
+    {
+     "f": "1811-batismo-francisca-maria-marmelete-b8-img26-a.jpg",
+     "legenda": "Início do assento, no fim da página da esquerda da imagem 26. Na margem: «Fran.ca»."
+    },
+    {
+     "f": "1811-batismo-francisca-maria-marmelete-b8-img26-b.jpg",
+     "legenda": "Continuação, no alto da página da direita da mesma imagem (fólio 24)."
+    }
+   ],
+   "pessoas": [
+    "p17",
+    "p34",
+    "p35",
+    "p68",
+    "p69",
+    "p70",
+    "p71"
+   ],
+   "parentes": [],
+   "estado": "documentado",
+   "nota": "Os pais (Manoel Pacheco e Ignacia Maria, do Val d'Horta) e os quatro avós (Bartolameu Dias e Maria Pacheca; José Fernandes e Maria Rodrigues) são os mesmos do casamento de Francisca Maria (17) com José Joaquim em 1831, onde ela é dada filha destes pais e natural do Marmelete. Nenhuma outra Francisca destes pais aparece nos batismos do Marmelete de 1802 a 1811. Por isso este é o batismo dela: nasceu em 1811 e casou com 20 anos.",
+   "transcricao": [
+    "[página da esquerda; margem:] Fran.ca",
+    "Francisca, filha do primeiro e legitimo Matrimonio de Manoel Pacheco e de Ignacia Maria, do sitio do Val da Horta. Neta pela parte paterna de",
+    "[página da direita, fólio 24:] Bartolameu Dias e de Maria Pacheca, do mesmo sitio; e pela materna de José Fernandes e de Maria Rodrigues, do sitio da Gurina. Nasceo aos honze dias do mes de Fevereiro da era de mil oito centos e onze; foi baptizada e postos os santos oleos por mim o Padre Joachim Palermo de Aragão, Cura nesta Parochial Igreja de Nossa Senhora da Encarnação do Marmelete, aos dezoito dias do dito mez e era assima. Forão padrinhos o Alferes Ignacio José Arraes(?) e sua irmãa Francisca Maria Varela(?), solteiros, filhos de Bibiana Marreira(?) deste Povo. De que para constar fiz este termo, que assignei dia ut supra.",
+    "O Cura Joachim Palermo de Aragão"
+   ],
+   "duvidas": "Leem-se com dúvida os apelidos dos padrinhos («Arraes», «Varela») e da mãe deles («Marreira»). O ano lê-se «mil oito centos e onze», e os assentos vizinhos são de 1810 e 1811. Na margem da direita está uma nota a lápis, mais tarde, que não li."
+  },
+  {
    "id": "p-1812-maria",
    "lado": "paterno",
    "ano": 1812,
@@ -7505,7 +7548,7 @@ window.DADOS = {
     "Batismo de José Joaquim (16), nascido entre 1801 e 1804: não está no Marmelete de novembro de 1802 a abril de 1805 (B7, imagens 3–26); talvez numa página ilegível de Odiáxere ou noutra freguesia. Segundo casamento de Francisca Maria (33), entre 1804 e 1811: não está em Odiáxere C4 de 1805 a 1812; talvez em São Sebastião de Lagos, a freguesia do noivo.",
     "Assento de nascimento de Isabel Maria Alves (1), de 28 de dezembro de 1931: registo civil com menos de 100 anos, só por certidão de uma conservatória. Confirmaria onde nasceu (Olhão?).",
     "Batismo e data de nascimento de Teresa Joaquina (3) e os pais dela. Os livros de Bensafrim de 1906 a 1911 e o Registo Civil de Lagos não aparecem no DigitArq.",
-    "Batismo de Francisca Maria (17), do Marmelete, depois de novembro de 1807 (os irmãos Maria e Joaquim nasceram em 1805 e 1807) ou antes de 1805: livros B8 (1808–1814) e B6. Pais de Ignácia Maria (70, 71), da Gurina: talvez em Bensafrim, onde fica a Terra da Gurina. Pais de 128 a 135: Marmelete e Montes Ruivos, em Odiáxere. Pais de 68 a 79: Marmelete, Bordeira, Lagos, Cercal, Odemira e Alvor.",
+    "Batismos de Manoel Pacheco (34) e Ignácia Maria (35), por volta de 1775–1785, e o casamento deles, antes de 1805: Marmelete B5, B6 e C5. Pais de Ignácia Maria (70, 71), da Gurina: talvez em Bensafrim, onde fica a Terra da Gurina. Pais de 128 a 135: Marmelete e Montes Ruivos, em Odiáxere. Pais de 68 a 79: Marmelete, Bordeira, Lagos, Cercal, Odemira e Alvor.",
     "Primeiro casamento de Jacinto d'Almeida (20). Batismos de Jacinto e de Joaquina Thereza (21). Pais de 40 a 43: livros de Aljezur, de Budens e de Bensafrim.",
     "Batismos de Domingos dos Reis (46) e Thereza de Jesus (47), por volta de 1770–1785, em Odiáxere e Lagos. Primeiro casamento de Thereza, com Ignacio Rodrigues. Pais de 184 a 187, de Odiáxere.",
     "Primeiro casamento de Joaquim José Barbudo, com Maria da Glória.",
@@ -7674,6 +7717,11 @@ window.DADOS = {
      "Batismo de Francisca Maria (17) e irmãos",
      "Marmelete B7, imagens 27–51 (abril de 1805 a 1808), as margens de todos os assentos",
      "Não encontrada Francisca Maria. Encontrado o batismo de Joaquim (1807, imagem 45), irmão dela. A Francisca da imagem 46 é filha de Francisco Gonsalves."
+    ],
+    [
+     "Batismo de Francisca Maria (17)",
+     "Marmelete B8, imagens 5–26 (1808 a fevereiro de 1811), as margens de todos os assentos",
+     "Encontrado: nasceu a 11 de fevereiro de 1811 (imagem 26). As outras Franciscas destas páginas são filhas de Manoel José, Manoel e Maria Joachina (do segundo matrimónio dele), Vicente Xavier, Ignacio, Antonio e Augusto(?)."
     ]
    ],
    "armadilhas": [
@@ -7832,6 +7880,11 @@ window.DADOS = {
      "Marmelete",
      "Batismos 1802–1808, PT/TT/PRQ/PMCQ02/001/B7",
      "d582770ab5364363bce0e4548bd9f300"
+    ],
+    [
+     "Marmelete",
+     "Batismos 1808–1814, PT/TT/PRQ/PMCQ02/001/B8",
+     "98af835bf35141f5a2790cded7255580"
     ]
    ]
   }
