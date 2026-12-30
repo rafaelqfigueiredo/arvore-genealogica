@@ -443,8 +443,8 @@ window.DADOS = {
    "aka": "José Marques",
    "lugar": "Cordinhã",
    "texto": [
-    "[documentado] Natural da freguesia de Santo André de Cordinhã, Bispado de Coimbra, hoje concelho de Cantanhede. Casou em Apelação com Maria de São Pedro antes de 1795.",
-    "[documentado] Filho de José Marques Mendes e de Leonoria da Conceição, naturais de Santo André de Cordinhã (batismos dos filhos Gertrudes, 1795, e Felisardo, 1803).",
+    "[documentado] Natural da freguesia de Santo André de Cordinhã, Bispado de Coimbra, hoje concelho de Cantanhede. Casou em Apelação com Maria de São Pedro antes de 1791.",
+    "[documentado] Filho de José Marques Mendes e de Leonoria da Conceição, naturais de Santo André de Cordinhã (batismos dos filhos Ventura, 1791, Gertrudes, 1795, e Felisardo, 1803).",
     "[documentado] Morreu em Apelação a 29 de julho de 1808, casado com Maria de São Pedro, e foi sepultado na igreja, com o hábito de São Francisco."
    ]
   },
@@ -458,9 +458,9 @@ window.DADOS = {
    "aka": "Maria de São Pedro",
    "lugar": "Apelação",
    "texto": [
-    "[documentado] Natural de Apelação, onde casou com José Marques Mendes antes de 1795. Em 1795 chama-se Maria de São Pedro; em 1827 e 1836, Maria Thereza de São Pedro.",
-    "[documentado] Filha de António Fernandes e de Thereza de Jesus, moradores em Apelação (batismos dos filhos Gertrudes, 1795, e Felisardo, 1803).",
-    "[documentado] Viúva desde 1808. Filhos conhecidos: Felisardo (1803), que morreu menino em 1806; Gertrudes Ignacia (1795); e Ventura José Marques, solteiro, assassinado em 1829. Vivia ainda em março de 1829: o assento do filho diz o pai «já defunto» e não diz o mesmo dela."
+    "[documentado] Natural de Apelação, onde casou com José Marques Mendes antes de 1791. Em 1795 chama-se Maria de São Pedro; em 1827 e 1836, Maria Thereza de São Pedro.",
+    "[documentado] Filha de António Fernandes e de Thereza de Jesus, moradores em Apelação (batismos dos filhos Ventura, 1791, Gertrudes, 1795, e Felisardo, 1803).",
+    "[documentado] Viúva desde 1808. Filhos conhecidos: Ventura José Marques (1791), solteiro, assassinado em 1829; Gertrudes Ignacia (1795); e Felisardo (1803), que morreu menino em 1806. Vivia ainda em março de 1829: o assento do filho diz o pai «já defunto» e não diz o mesmo dela."
    ]
   },
   {
@@ -526,7 +526,7 @@ window.DADOS = {
    "aka": "",
    "lugar": "Cordinhã",
    "texto": [
-    "[documentado] Avô paterno de Gertrudes Ignacia e de Felisardo: natural da freguesia de Santo André de Cordinhã, Bispado de Coimbra, com a mulher Leonoria da Conceição (batismos de 1795 e 1803)."
+    "[documentado] Avô paterno de Ventura, Gertrudes Ignacia e Felisardo: natural da freguesia de Santo André de Cordinhã, Bispado de Coimbra, com a mulher Leonoria da Conceição (batismos de 1791, 1795 e 1803)."
    ]
   },
   {
@@ -539,7 +539,7 @@ window.DADOS = {
    "aka": "Leonor da Conceição",
    "lugar": "Cordinhã",
    "texto": [
-    "[documentado] Avó paterna de Gertrudes Ignacia e de Felisardo: natural da freguesia de Santo André de Cordinhã, Bispado de Coimbra (batismos de 1795 e 1803). O batismo de 1803 escreve «Leonoria», forma antiga de Leonor."
+    "[documentado] Avó paterna de Ventura, Gertrudes Ignacia e Felisardo: natural da freguesia de Santo André de Cordinhã, Bispado de Coimbra (batismos de 1791, 1795 e 1803). O batismo de 1803 escreve «Leonoria», forma antiga de Leonor."
    ]
   },
   {
@@ -552,7 +552,7 @@ window.DADOS = {
    "aka": "",
    "lugar": "Apelação",
    "texto": [
-    "[documentado] Avô materno de Gertrudes Ignacia e de Felisardo, morador em Apelação com a mulher Tereza de Jesus (batismos de 1795 e 1803).",
+    "[documentado] Avô materno de Ventura, Gertrudes Ignacia e Felisardo, morador em Apelação com a mulher Tereza de Jesus (batismos de 1791, 1795 e 1803).",
     "Em 1803 o padre escreveu a seguir ao nome uma palavra que parece «Massianno»: pode ser alcunha ou segundo apelido."
    ]
   },
@@ -566,7 +566,7 @@ window.DADOS = {
    "aka": "Tereza de Jesus",
    "lugar": "Apelação",
    "texto": [
-    "[documentado] Avó materna de Gertrudes Ignacia e de Felisardo, moradora em Apelação com o marido António Fernandes (batismos de 1795 e 1803).",
+    "[documentado] Avó materna de Ventura, Gertrudes Ignacia e Felisardo, moradora em Apelação com o marido António Fernandes (batismos de 1791, 1795 e 1803).",
     "A filha usou mais tarde o nome Maria Thereza de São Pedro."
    ]
   },
@@ -2107,14 +2107,15 @@ window.DADOS = {
    ],
    "nome": "Ventura José Marques",
    "relacao": "irmão de Gertrudes Ignacia",
-   "texto": "Natural de Apelação e solteiro; foi assassinado na noite de 22 de março de 1829 e sepultado em Apelação a 24.",
+   "texto": "Nasceu em Apelação em fevereiro de 1791 e foi batizado a 12 de março, o filho mais velho conhecido de José Marques Mendes e Maria de São Pedro. Solteiro, foi assassinado na noite de 22 de março de 1829, com 38 anos, e sepultado em Apelação a 24.",
    "estado": "documentado",
    "membros": [
     {
      "nome": "Ventura José Marques",
-     "anos": "† 1829",
+     "anos": "1791 – 1829",
      "relacao": "irmão de Gertrudes Ignacia",
      "docs": [
+      "m-1791-ventura",
       "m-1829-ventura"
      ],
      "mesmosPais": true
@@ -3018,6 +3019,47 @@ window.DADOS = {
    "duvidas": "O nome do padrinho («Bento»?) lê-se com dúvida."
   },
   {
+   "id": "m-1791-ventura",
+   "lado": "materno",
+   "ano": 1791,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Ventura, irmão de Gertrudes Ignacia",
+   "data": "12 de março de 1791 (nasceu a 17(?) de fevereiro)",
+   "local": "Apelação, Loures",
+   "cota": "PT/TT/PRQ/PLRS01/001/B1, 1791, imagem m0069",
+   "link": "https://digitarq.arquivos.pt/fileViewer/c5af8cc656fa47c9a384d20c44f4bb31?isRepresentation=false&selectedFile=26458595&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "ventura1791-batismo.jpg",
+     "legenda": "Recorte do assento, que começa em baixo na página da esquerda e acaba no alto da página da direita"
+    },
+    {
+     "f": "plrs01-001-b1-m0069.jpg",
+     "legenda": "Páginas do livro (imagem m0069)"
+    }
+   ],
+   "pessoas": [
+    "m122",
+    "m123",
+    "m244",
+    "m245",
+    "m246",
+    "m247"
+   ],
+   "parentes": [
+    "r-ventura-jose-marques"
+   ],
+   "estado": "documentado",
+   "nota": "Ventura é o filho mais velho conhecido de José Marques Mendes e Maria de São Pedro: os mesmos pais, a mesma terra do pai e os mesmos avós que nos batismos de Gertrudes Ignacia (1795) e Felisardo (1803). É o Ventura José Marques assassinado em 1829, solteiro, com os mesmos pais. O padrinho chamava-se também Ventura José. Os pais já estavam casados em 1791.",
+   "transcricao": [
+    "[Margem:] Ventura",
+    "Aos doze dias do mez de Março de mil e settecentos e noventa e hum, eu o P.e Vicente Fr.co dos Santos, Cura nesta Igreja de N. Snr.a da Incarnação do Lugar da Appellação, termo e Patriarcado de Lx.a, baptizei e pus os santos oleos a hum menino que naceo aos dezasete(?) dias do mez de Fevereiro deste prezente anno, a quem se pos o nome de Ventura, filho de José Marques Mendes, natural da freguezia de Santo André de Cordinhã, Bispado de Coimbra, e de sua mulher Maria de S.",
+    "[página da direita:] Pedro, natural desta freguezia de N. Snr.a da Incarnação do Lugar da Appellação, onde forão recebidos; neto pella parte paterna de José Marques Mendes e Leonoria da Conceição, naturaes da freguezia de S.to André de Cordinhã, Bispado de Coimbra, e pella materna de Antonio Fernandes e de Thereza(?) de Jesus, moradores neste lugar; foi padrinho Ventura José, assistente neste mesmo lugar da Appellação; de que fiz este assento. Appellação, dia, mez e anno ut supra.",
+    "O Cura Vicente Fr.co dos Santos"
+   ],
+   "duvidas": "Leem-se com dúvida o dia do nascimento («dezasete»?, escrito abreviado) e o nome próprio da avó materna, que os batismos de 1795 e 1803 dão como Thereza (Tereza) de Jesus. O ano confirma-se pelo assento seguinte, de abril de 1791."
+  },
+  {
    "id": "m-1795-gertrudes",
    "lado": "materno",
    "ano": 1795,
@@ -3587,7 +3629,7 @@ window.DADOS = {
     "Na noute do dia vinte e dois de Março de mil outo centos e vinte e nove foi assassinado por hum homem de Unhos(?) Ventura Jozé Marques, solteiro, natural desta freguezia, filho de Jozé Marques, já defunto, e de Maria de S. Pedro, e foi enterrado nesta igreja no dia vinte e quatro do dito mez, por ordem do Juiz do Crime do bairro de Andaluz, que mandou(?) nesse dia com o seu Escrivão fazer corpo de delicto, e me deo ordem para então o enterrar. Foi amortalhado em hum lençol, de que fiz este assento no dia vinte e cinco do dito mez.",
     "O Cura João Manoel dos Santos"
    ],
-   "duvidas": "Leem-se com dúvida: a terra do agressor («Unhos»?) e a palavra «mandou». A idade de Ventura não é dita."
+   "duvidas": "Leem-se com dúvida: a terra do agressor («Unhos»?) e a palavra «mandou». A idade de Ventura não é dita; pelo batismo de 1791 tinha 38 anos."
   },
   {
    "id": "p-1831-joao",
@@ -5181,8 +5223,8 @@ window.DADOS = {
     "Óbito de Felipe João (3988), antes de novembro de 1674 (livro de óbitos de Almargem de 1637–1687 em linha).",
     "Casamento de Manuel Ferreira Sénior e Gertrudes Ignacia em Apelação (c. 1815–1826).",
     "Batismos de José Marques Mendes em Santo André de Cordinhã (Cantanhede) e de Maria de São Pedro em Apelação.",
-    "Batismo de Ventura José Marques, irmão de Gertrudes Ignacia, no livro de batismos de Apelação de 1762–1821; óbito de Maria de São Pedro depois de 1829 (livro de óbitos de 1784–1864).",
-    "Casamento de José Marques Mendes e Maria de São Pedro em Apelação, antes de 1795: não há livro de casamentos de Apelação em linha entre 1762 e 1860."
+    "Óbito de Maria de São Pedro depois de 1829 (livro de óbitos de 1784–1864).",
+    "Casamento de José Marques Mendes e Maria de São Pedro em Apelação, antes de 1791: não há livro de casamentos de Apelação em linha entre 1762 e 1860."
    ],
    "procuras": [
     [
@@ -5299,6 +5341,11 @@ window.DADOS = {
      "Batismo de Felisardo, irmão de Gertrudes Ignacia",
      "Batismos de Apelação 1762–1821 (margens de 1796 a 1806)",
      "Encontrado: 20 de maio de 1803, imagem m0097. Confirma os nomes dos quatro avós."
+    ],
+    [
+     "Batismo de Ventura José Marques, irmão de Gertrudes Ignacia",
+     "Batismos de Apelação 1762–1821 (margens de 1780 a 1815)",
+     "Encontrado: 12 de março de 1791, imagem m0069. As margens dão só o nome da criança; outros filhos do casal com outros nomes podem estar no livro."
     ]
    ],
    "livros": [
