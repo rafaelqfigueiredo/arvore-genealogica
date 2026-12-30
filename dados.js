@@ -490,14 +490,15 @@ window.DADOS = {
    "lado": "materno",
    "sosa": 111,
    "nome": "Anna Tereza",
-   "anos": "",
+   "anos": "1737",
    "estado": "provável",
    "aka": "Ana Joaquina",
    "lugar": "Unhos; Sacavém",
    "texto": [
     "[provável] Mulher de Marcos Antunes, avó materna de Maximiana, pelo batismo dela em 1813.",
     "[provável] Natural, batizada e casada em Sacavém, filha de João Marques e de Escolástica Maria. No batismo de Justina (1771) chama-se Ana Joaquina, com os mesmos pais.",
-    "[provável] Casou com Marcos Antunes em Sacavém, a 4-8(?)-1756; foi batizada em São Silvestre de Unhos e já vivia em Sacavém."
+    "[provável] Casou com Marcos Antunes em Sacavém, a 4-8(?)-1756; foi batizada em São Silvestre de Unhos e já vivia em Sacavém.",
+    "[provável] Batizada em São Silvestre de Unhos a 2(?)-6-1737, só com o nome Anna, filha de João Marques e de Escolástica Maria, moradores em Unhos."
    ]
   },
   {
@@ -709,10 +710,11 @@ window.DADOS = {
    "anos": "",
    "estado": "provável",
    "aka": "",
-   "lugar": "Unhos(?)",
+   "lugar": "Unhos",
    "texto": [
     "[provável] Pai de Anna Tereza (111), pelos batismos das netas Justina (1771) e Maria (1772), em Sacavém. Não sei mais nada.",
-    "[provável] Também nomeado no casamento da filha Anna Tereza, em Sacavém, em 1756."
+    "[provável] Também nomeado no casamento da filha Anna Tereza, em Sacavém, em 1756.",
+    "[provável] Morava no lugar de Unhos em 1737, quando a filha Anna foi batizada em São Silvestre de Unhos."
    ]
   },
   {
@@ -723,10 +725,11 @@ window.DADOS = {
    "anos": "",
    "estado": "provável",
    "aka": "",
-   "lugar": "Unhos(?)",
+   "lugar": "Unhos",
    "texto": [
     "[provável] Mulher de João Marques e mãe de Anna Tereza (111), pelos batismos das netas Justina (1771) e Maria (1772). Não sei mais nada.",
-    "[provável] Também nomeada no casamento da filha Anna Tereza, em Sacavém, em 1756."
+    "[provável] Também nomeada no casamento da filha Anna Tereza, em Sacavém, em 1756.",
+    "[provável] Morava no lugar de Unhos em 1737, quando a filha Anna foi batizada em São Silvestre de Unhos."
    ]
   },
   {
@@ -12688,6 +12691,41 @@ window.DADOS = {
    "duvidas": "O assento não diz a data de nascimento nem os avós. O índice no fim do livro dá «Marcos f.º de Joze Antunes e de Ant.ª Joachina, f. 70v»."
   },
   {
+   "id": "m-1737-anna-tereza",
+   "lado": "materno",
+   "ano": 1737,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Anna, filha de João Marques e de Escolástica Maria (Anna Tereza)",
+   "data": "2(?) de junho de 1737",
+   "local": "Igreja de São Silvestre de Unhos (hoje concelho de Loures)",
+   "cota": "PT/TT/PRQ/PLRS17/001/B3, imagem m0006",
+   "link": "https://digitarq.arquivos.pt/fileViewer/434d1980e7384b7889f078addeac4665?isRepresentation=false&selectedFile=26544182&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "batismo1737-anna-tereza.jpg",
+     "legenda": "O assento, o primeiro de junho de 1737, com o nome «Anna» à margem (imagem m0006)"
+    },
+    {
+     "f": "plrs17-001-b3-m0006.jpg",
+     "legenda": "As duas páginas do livro de batismos de Unhos de 1736–1770 (imagem m0006)"
+    }
+   ],
+   "pessoas": [
+    "m111",
+    "m222",
+    "m223"
+   ],
+   "parentes": [],
+   "estado": "provável",
+   "nota": "No casamento de 1756, em Sacavém, Anna Tereza diz-se batizada em São Silvestre de Unhos e filha de João Marques e de Escolástica Maria. Este é o batismo de uma Anna destes mesmos pais, moradores no lugar de Unhos. O assento só lhe dá o nome «Anna», sem «Tereza»; por isso fica como provável. Se for ela, tinha 19 anos quando casou, a mesma idade de Marcos Antunes, batizado em Sacavém em abril de 1737. O padrinho morava em Sacavém.",
+   "transcricao": [
+    "À margem: «Anna».",
+    "Aos dous(?) dias do mes de Junho de mil e sete centos e trinta e sete baptizei e pus os Santos oleos a Anna, filha de João Marques e de sua molher Escolastica Maria, moradores neste lugar de Unhos; foi seu padrinho Manoel Alvares(?), mor. no lugar de Sacavem; Madrinha N. S.ra do Rozario(?); em fee do que fis este assento, era ut supra.",
+    "Assinatura: o P.e Pedro da Cruz, Encommendado."
+   ],
+   "duvidas": "Leio com dúvida o dia («dous», 2; o assento seguinte é de 9 de junho), o apelido do padrinho e a madrinha, que parece ser Nossa Senhora do Rosário, como era costume quando não havia madrinha. O assento não diz quando a criança nasceu nem quem eram os avós. O livro não tem índice: li à margem os nomes dos batizados de outubro de 1736 a 1738."
+  },
+  {
    "id": "m-1756-casamento",
    "lado": "materno",
    "ano": 1756,
@@ -18150,13 +18188,14 @@ window.DADOS = {
     "Óbito de Manuel Ferreira Aresta, viúvo em 1896: não está nos óbitos de Apelação de 1897 a 1905 nem nos de Sacavém de 1897 a 1910; talvez tenha morrido noutra freguesia.",
     "Batismos dos outros filhos de Domingos Ignacio de Campos e Joanna da Encarnação Gil: depois de 1880, e os quatro menores em 1908 (não estão nos índices de batismos de Sacavém de 1889 a 1902). Já encontrados: Luiz (1868), Izabel (1869), Agostinha e Augusto (1874), as gémeas Anna Maria e Guilhermina (1875) Joaquim (1878) um rapaz que morreu em agosto de 1880 com cerca de seis meses, batizado em casa, e, só pelos óbitos, Maria da Piedade (batizada em casa, morreu em 1872) e Lucinda(?) (morreu em 1873). Nas margens dos batismos de junho de 1867 a 1873 e de 1876, 1877, 1879 e 1880 não vi mais nenhum, mas o óbito de Lucinda diz que foi batizada em Sacavém em 1873, por isso posso ter falhado algum. Nas margens de 1881 a 1884 também não vi nenhum, mas li-as à procura de Maria Adelaide; Joanna tinha então mais de 40 anos.",
     "Que foi feito de Maria (n. 1839) e de Leocadia (n. 1843); se houve filhos de Luiz Ignacio e Maximiana batizados fora de Sacavém (nas margens dos batismos de Sacavém de agosto de 1838 a 1859 só encontrei Maria, Domingos, Leocadia, José e a Maria de 1853); batismo de Luiz Ignacio em Santa Iria de Azóia (depois de 1809); o parentesco entre os dois (dispensa de consanguinidade em 1838).",
-    "Primeiro casamento de Maria da Conceição com José da Cunha (Sacavém, c. 1790–1805) e irmãos mais velhos de Maximiana (1807–1812); batismo de Anna Tereza em São Silvestre de Unhos; casamento de João da Silva e Jozefa Maria em Santo Antão do Tojal, antes de 1773 (o batismo dele pode ser o de 1733).",
+    "Primeiro casamento de Maria da Conceição com José da Cunha (Sacavém, c. 1790–1805) e irmãos mais velhos de Maximiana (1807–1812); casamento de João da Silva e Jozefa Maria em Santo Antão do Tojal, antes de 1773 (o batismo dele pode ser o de 1733).",
     "Batismo de Maria Adelaide de Campos, filha de José Ignacio e Lucia Maria. Já procurei nos índices de batismos de Sacavém de 1876, 1877, 1880, 1885 a 1887 e 1889 a 1902, e nas margens dos livros de junho de 1867 a 1876, 1878, 1879 e 1881 a 1884; antes de 1867 Lucia tinha menos de 13 anos (nasceu por volta de 1854). Falta também o batismo de Lucia Maria (c. 1853–1854; não está em Sacavém de abril de 1853 a outubro de 1854).",
     "Casamento civil de Luiz de Campos (n. 1886/87) com Mariana Fernandes em Loures (10-6-1911) e o óbito dele em Sacavém (24-8-1927, assento n.º 123).",
     "Confirmar no livro de batismos de Sacavém de 1667–1705, sem índice, que não há outra Antónia de Francisco George e Antónia Baptista entre 1700 e 1705; batismos de Francisco George (Frielas) e de Antónia Baptista (Sacavém), antes de 1685.",
     "Confirmar os pais de João da Silva Campos (108): o casamento dele com Jozefa Maria, antes de 1773, não está no índice de casamentos de Sacavém de 1701–1762 nem, que eu consiga ler, no de Santo Antão do Tojal de 1660–1813 (parte do índice está apagada); falta o livro de Sacavém depois de 1762, e a idade dele no óbito.",
     "Batismos de Francisco Antunes (Santos Reis, Campo Grande) e de Maria da Conceição (Lumiar; talvez a Marianna de 1687); primeiro casamento de Francisco Antunes, com Maria Antunes.",
-    "Casamento de João Francisco e Francisca da Costa: não está no livro de casamentos do Lumiar de 1665–1710."
+    "Casamento de João Francisco e Francisca da Costa: não está no livro de casamentos do Lumiar de 1665–1710.",
+    "Casamento de João Marques e Escolástica Maria (Unhos?, antes de 1737) e os pais deles."
    ],
    "procuras": [
     [
@@ -18588,6 +18627,11 @@ window.DADOS = {
      "Casamento de João Francisco e Francisca da Costa",
      "Índice de noivos do livro de casamentos do Lumiar de 1665–1710 (letra J)",
      "Não encontrado. Há dois casamentos de um João Francisco, com Maria Antunes (folha 2) e com Domingas João (folha 67), mas nenhum com Francisca da Costa."
+    ],
+    [
+     "Batismo de Anna Tereza, filha de João Marques e Escolástica Maria",
+     "Livro de batismos de São Silvestre de Unhos de 1736–1770, sem índice: nomes à margem de outubro de 1736 a 1738",
+     "Encontrado: Anna, batizada a 2(?)-6-1737 (imagem m0006)."
     ]
    ],
    "livros": [
