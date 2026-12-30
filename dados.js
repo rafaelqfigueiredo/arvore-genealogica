@@ -370,12 +370,13 @@ window.DADOS = {
    "lado": "materno",
    "sosa": 61,
    "nome": "Gertrudes Ignacia",
-   "anos": "",
+   "anos": "1795",
    "estado": "documentado",
    "aka": "",
    "lugar": "Apelação",
    "texto": [
-    "[documentado] Natural de Apelação, filha de José Marques, de Cordinhã (Bispado de Coimbra), e de Maria Thereza de São Pedro, de Apelação."
+    "[documentado] Nasceu a 29 de agosto de 1795 e foi batizada a 19 de setembro de 1795 em Apelação, com o nome de Gertrudes, filha de José Marques Mendes, natural de Santo André de Cordinhã (Bispado de Coimbra), e de Maria de São Pedro, natural de Apelação, que ali casaram.",
+    "Nos batismos dos filhos (1827, 1836) chama-se Gertrudes Ignacia e os pais aparecem como José Marques, de Cordinhã, e Maria Thereza de São Pedro, de Apelação: o pai, a terra dele e o nome da mãe coincidem com o batismo de 1795."
    ]
   },
   {
@@ -436,13 +437,15 @@ window.DADOS = {
    "id": "m122",
    "lado": "materno",
    "sosa": 122,
-   "nome": "José Marques",
+   "nome": "José Marques Mendes",
    "anos": "",
    "estado": "documentado",
-   "aka": "",
+   "aka": "José Marques",
    "lugar": "Cordinhã",
    "texto": [
-    "[documentado] Avô materno de Manuel Ferreira Júnior, natural de Cordinhã, Bispado de Coimbra, hoje concelho de Cantanhede (batismo de 1827)."
+    "[documentado] Natural da freguesia de Santo André de Cordinhã, Bispado de Coimbra, hoje concelho de Cantanhede. Casou em Apelação com Maria de São Pedro antes de 1795.",
+    "[documentado] Filho de José(?) Marques Mendes e de Leonor(?) da Conceição, naturais de Santo André de Cordinhã (batismo da filha Gertrudes, 1795).",
+    "[documentado] Já tinha falecido em dezembro de 1836 (batismo do neto José)."
    ]
   },
   {
@@ -452,10 +455,11 @@ window.DADOS = {
    "nome": "Maria Thereza de São Pedro",
    "anos": "",
    "estado": "documentado",
-   "aka": "",
+   "aka": "Maria de São Pedro",
    "lugar": "Apelação",
    "texto": [
-    "[documentado] Avó materna de Manuel Ferreira Júnior, natural de Apelação (batismo de 1827)."
+    "[documentado] Natural de Apelação, onde casou com José Marques Mendes antes de 1795. Em 1795 chama-se Maria de São Pedro; em 1827 e 1836, Maria Thereza de São Pedro.",
+    "[documentado] Filha de António Fernandes e de Thereza(?) de Jesus(?), moradores em Apelação em 1795 (batismo da filha Gertrudes)."
    ]
   },
   {
@@ -509,6 +513,61 @@ window.DADOS = {
    "lugar": "Milharado",
    "texto": [
     "[provável] Mãe de Maria do Rosário, do Milharado (batismo de 1836)."
+   ]
+  },
+  {
+   "id": "m244",
+   "lado": "materno",
+   "sosa": 244,
+   "nome": "José(?) Marques Mendes",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Cordinhã",
+   "texto": [
+    "[documentado] Avô paterno de Gertrudes no batismo de 1795, natural da freguesia de Santo André de Cordinhã, Bispado de Coimbra, com a mulher Leonor(?) da Conceição.",
+    "O nome próprio lê-se com dúvida: a abreviatura parece a mesma que o padre usou para José, o filho."
+   ]
+  },
+  {
+   "id": "m245",
+   "lado": "materno",
+   "sosa": 245,
+   "nome": "Leonor(?) da Conceição",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Cordinhã",
+   "texto": [
+    "[documentado] Avó paterna de Gertrudes no batismo de 1795, natural da freguesia de Santo André de Cordinhã, Bispado de Coimbra.",
+    "O nome próprio («Aleonoria»?) lê-se com dúvida."
+   ]
+  },
+  {
+   "id": "m246",
+   "lado": "materno",
+   "sosa": 246,
+   "nome": "António Fernandes",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Apelação",
+   "texto": [
+    "[documentado] Avô materno de Gertrudes no batismo de 1795, morador em Apelação com a mulher Thereza(?) de Jesus(?)."
+   ]
+  },
+  {
+   "id": "m247",
+   "lado": "materno",
+   "sosa": 247,
+   "nome": "Thereza(?) de Jesus(?)",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Apelação",
+   "texto": [
+    "[documentado] Avó materna de Gertrudes no batismo de 1795, moradora em Apelação com o marido António Fernandes.",
+    "O nome lê-se com dúvida; a filha usou mais tarde o nome Maria Thereza de São Pedro."
    ]
   },
   {
@@ -2907,6 +2966,50 @@ window.DADOS = {
    "duvidas": "O nome do padrinho («Bento»?) lê-se com dúvida."
   },
   {
+   "id": "m-1795-gertrudes",
+   "lado": "materno",
+   "ano": 1795,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Gertrudes (Gertrudes Ignacia)",
+   "data": "19 de setembro de 1795 (nasceu a 29 de agosto)",
+   "local": "Apelação, Loures",
+   "cota": "PT/TT/PRQ/PLRS01/001/B1, 1795, imagens m0078–m0079",
+   "link": "https://digitarq.arquivos.pt/fileViewer/c5af8cc656fa47c9a384d20c44f4bb31?isRepresentation=false&selectedFile=26458594&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "gertrudes1795-batismo.jpg",
+     "legenda": "Recorte do assento, que começa no fim de uma página e acaba no alto da seguinte"
+    },
+    {
+     "f": "plrs01-001-b1-m0078.jpg",
+     "legenda": "Páginas do livro (imagem m0078), com o início do assento em baixo, à direita"
+    },
+    {
+     "f": "plrs01-001-b1-m0079.jpg",
+     "legenda": "Páginas do livro (imagem m0079), com o fim do assento no alto, à esquerda"
+    }
+   ],
+   "pessoas": [
+    "m61",
+    "m122",
+    "m123",
+    "m244",
+    "m245",
+    "m246",
+    "m247"
+   ],
+   "parentes": [],
+   "estado": "documentado",
+   "nota": "Gertrudes é Gertrudes Ignacia, mãe de Manuel Ferreira Júnior: o pai (José Marques, de Cordinhã), a terra dele e o nome da mãe (Maria de São Pedro) coincidem com os batismos dos filhos dela em 1827 e 1836.",
+   "transcricao": [
+    "[Margem:] Gertrudes",
+    "Aos dezanove de Setembro de mil settecentos e noventa e cinco annos, eu o P.e Vicente Fr.co dos Santos, Cura nesta freguezia de N. Snr.a da Incarnação do Lugar da Appellação, termo da cidade de Lisboa, baptizei e puz os santos oleos a uma menina a que puz o nome Gertrudes, que tinha nascido a vinte e nove de Agosto do dito anno, filha de Jozé Marques Mendes, natural da freguezia de Santo André de Cordinhã, Bispado de Coimbra, e de sua mulher Maria de S. Pedro, natural desta",
+    "[página seguinte:] freguezia de N. Snr.a da Incarnação do Lugar da Appellação, e onde forão recebidos; netta pella parte paterna de Jozé(?) Marques Mendes e Leonoria(?) da Conceição, naturaes da freguezia de Santo André, Bispado de Coimbra, e pella materna de Antonio Fernandes e de Thereza(?) de Jezus(?), moradores neste Lugar. Foi padrinho Luiz […](?), natural de Genova(?), casado e assistente nesta mesma freguezia, solteiro(?), e Madrinha N. Snr.a da Incarnação […]; de que fiz este assento, que assignei. Era ut supra.",
+    "O Cura Vicente Fr.co dos Santos"
+   ],
+   "duvidas": "Leem-se com dúvida: o nome próprio do avô paterno («Jozé»?), o da avó paterna («Leonoria»?), o nome da avó materna («Thereza de Jezus»?), o apelido e a terra do padrinho e o fecho do assento. A data, os pais e Cordinhã leem-se bem."
+  },
+  {
    "id": "p-1805-casamento",
    "lado": "paterno",
    "ano": 1805,
@@ -4834,7 +4937,6 @@ window.DADOS = {
     "Batismo de José Mendes (pai, c. 1844) fora dos anos já lidos, ou noutra freguesia de Oleiros.",
     "Batismos de Ventura Ferreira e Felismina do Rosário em Apelação.",
     "Batismos de Daniel Rasteiro e Anna de Jesus em Tentúgal, quando o catálogo do Arquivo da Universidade de Coimbra voltar a funcionar.",
-    "Casamento de Manuel Ferreira Sénior e Gertrudes Ignacia em Apelação (c. 1815–1826) e batismo dela no livro de 1762–1821.",
     "Casamento de Joaquim José de Sequeira e Maria do Rosário, antes de 1836; batismo de Maria do Rosário no Milharado (livro de 1786–1820, sem índice).",
     "Batismo de José de Sequeira (248) e casamento dele com Elena Maria, em Apelação, antes de 1773: os livros em linha começam depois.",
     "Batismo de um Joaquim filho de José de Sequeira e Micaela Rosa em Apelação, depois de 1762, que confirmaria a hipótese do tio de José Tiburcio.",
@@ -4842,7 +4944,10 @@ window.DADOS = {
     "Leitura certa do lugar de João Dias (998), no Arcebispado de Braga, e da freguesia «Santa Maria Madalena do Parcifal(?)» de Domingos João (996).",
     "Filhos de Domingos João e Domingas João entre 1712 e 1727, e irmãos de Domingas João (997) entre 1675 e 1700.",
     "Batismos de Pedro João e Maria João (1994–1995) em Almargem do Bispo, provavelmente antes de 1655 (livro de 1637–1672 em linha).",
-    "Óbito de Felipe João (3988), antes de novembro de 1674 (livro de óbitos de Almargem de 1637–1687 em linha)."
+    "Óbito de Felipe João (3988), antes de novembro de 1674 (livro de óbitos de Almargem de 1637–1687 em linha).",
+    "Casamento de Manuel Ferreira Sénior e Gertrudes Ignacia em Apelação (c. 1815–1826).",
+    "Casamento de José Marques Mendes e Maria de São Pedro em Apelação, antes de 1795, e outros filhos deles no livro de batismos de 1762–1821.",
+    "Batismos de José Marques Mendes em Santo André de Cordinhã (Cantanhede) e de Maria de São Pedro em Apelação."
    ],
    "procuras": [
     [
@@ -4944,6 +5049,11 @@ window.DADOS = {
      "Victorina do Rosário e Adelino Queirós no índice do GeneaPT",
      "paroquiais.genea.pt",
      "Só homónimas da Madeira; Adelino não aparece."
+    ],
+    [
+     "Batismo de Gertrudes Ignacia",
+     "Batismos de Apelação 1762–1821 (margens de 1795 a 1810)",
+     "Encontrado: 19 de setembro de 1795, imagens m0078–m0079. Três outras Gertrudes de 1809 eram filhas de outros pais."
     ]
    ],
    "livros": [
@@ -4961,6 +5071,11 @@ window.DADOS = {
      "Rio de Mouro",
      "Batismos 1703–1757, PT/TT/PRQ/PSNT08/001/B1",
      "af448b204b9945d89a005c9aef92b295"
+    ],
+    [
+     "Apelação",
+     "Batismos 1762–1821, PT/TT/PRQ/PLRS01/001/B1",
+     "c5af8cc656fa47c9a384d20c44f4bb31"
     ]
    ]
   },
