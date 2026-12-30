@@ -2356,12 +2356,12 @@ window.DADOS = {
    ],
    "nome": "Ventura Ferreira e Felismina do Rosário",
    "relacao": "irmãos de Victorina",
-   "texto": "Solteiros, moradores em Apelação em 1886. O batismo do Avelino chama-lhes tios maternos. Em 1899 Ventura era carroceiro e morava em Sacavém, solteiro, com Carolina da Conceição, natural de Sacavém, filha de Carlos de Campos e de Felismina da Conceição; o batismo do filho Francisco dá-lhe os mesmos pais de Victorina. De 1903 a 1905 Ventura era trabalhador (jornaleiro) e morava em Apelação, casado com Carolina; os batismos de Domingos e Ilda dizem que tinham casado em Sacavém. Em dezembro de 1908 Carolina já era viúva, por isso Ventura morreu entre julho de 1905 e dezembro de 1908; não está nos óbitos de Apelação de 1905 a 1908. Carolina teve depois duas filhas de pai incógnito: Maria (n. 30-11-1907), que casou em 1933 com Raúl Fernandes e morreu em Sacavém (1965?), e Irene (n. 17-1-1909), que casou em 1926 com José de Oliveira.",
+   "texto": "Solteiros, moradores em Apelação em 1886. O batismo do Avelino chama-lhes tios maternos. Em 1899 Ventura era carroceiro e morava em Sacavém, solteiro, com Carolina da Conceição, natural de Sacavém, filha de Carlos de Campos e de Felismina da Conceição; o batismo do filho Francisco dá-lhe os mesmos pais de Victorina. De 1903 a 1905 Ventura era trabalhador (jornaleiro) e morava em Apelação, casado com Carolina; os batismos de Domingos e Ilda dizem que tinham casado em Sacavém. Ventura morreu de repente a 13-2-1906, com 45 anos, na fábrica de louça de Sacavém; o assento chama-lhe solteiro, mas dá-lhe os pais de Victorina e a terra, Apelação. Em dezembro de 1908 Carolina aparece viúva. Carolina teve depois duas filhas de pai incógnito: Maria (n. 30-11-1907), que casou em 1933 com Raúl Fernandes e morreu em Sacavém (1965?), e Irene (n. 17-1-1909), que casou em 1926 com José de Oliveira.",
    "estado": "documentado",
    "membros": [
     {
      "nome": "Ventura Ferreira",
-     "anos": "† 1905–1908",
+     "anos": "c. 1860 – 1906",
      "relacao": "irmão de Victorina",
      "docs": [
       "m-1886-avelino",
@@ -2371,6 +2371,7 @@ window.DADOS = {
       "m-1903-domingos",
       "m-1904-ilda-batismo",
       "m-1905-diogo",
+      "m-1906-ventura",
       "m-1906-diogo",
       "m-1908-maria",
       "m-1909-irene"
@@ -7305,6 +7306,43 @@ window.DADOS = {
    "duvidas": "O livro de 1907 está em linha com pouca resolução. O mês do nascimento lê-se «fevereiro». Nas notas à margem, os anos lêem-se com dúvida: a primeira parece 1956 e a segunda 1963, mas também pode ser 1943; se for 1943, a primeira nota será de 1934. Não diz em que ano Silvestre morreu."
   },
   {
+   "id": "m-1906-ventura",
+   "lado": "materno",
+   "ano": 1906,
+   "tipo": "Óbito",
+   "titulo": "Óbito de Ventura Ferreira, irmão de Victorina",
+   "data": "13 de fevereiro de 1906, às quatro da tarde",
+   "local": "Sacavém, Loures (fábrica de louça)",
+   "cota": "PT/TT/PRQ/PLRS12/003/00030, 1906, n.º 9, fl. 2v, imagem m0010",
+   "link": "https://digitarq.arquivos.pt/fileViewer/379d2d65ae574b02ae5896d2c064211a?isRepresentation=false&selectedFile=26519527&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "ventura1906-obito.jpg",
+     "legenda": "Recorte do assento n.º 9 (folha 2v, imagem m0010)"
+    },
+    {
+     "f": "plrs12-003-00030-m0010.jpg",
+     "legenda": "Folha 2v do livro de óbitos de Sacavém de 1906 (imagem m0010)"
+    }
+   ],
+   "pessoas": [
+    "m30",
+    "m31"
+   ],
+   "parentes": [
+    "r-ventura",
+    "r-filhos-ventura"
+   ],
+   "estado": "documentado",
+   "nota": "Os pais, Manuel Ferreira e Luiza do Rosario, são os de Victorina, e a terra e o ofício são os de Ventura em 1903–1905. O assento diz «solteiro», mas os batismos de Domingos e Ilda dizem que Ventura e Carolina tinham casado; o padre de Sacavém pode não o ter sabido. Morreu um mês antes do filho Diogo, e Carolina aparece viúva em 1908. Pela idade, Ventura nasceu por volta de 1860 ou 1861.",
+   "transcricao": [
+    "À margem: «N.º 9 — Ventura Ferreira».",
+    "Aos treze dias do mez de Fevereiro do anno mil novecentos e seis, ás quatro horas da tarde, na Fabrica de Louça d'esta freguezia de Sacavem, concelho de Loures, Patriarchado de Lisboa, falleceu repentinamente um individuo do sexo masculino de nome Ventura Ferreira, solteiro, de quarenta e cinco annos d'edade, trabalhador, natural e morador que foi na freguezia d'Appellação, d'este concelho, filho legitimo de Manuel Ferreira e Luiza do Rosario, não tendo feito testamento, e foi sepultado no cemiterio publico d'esta freguezia. E para constar lavrei em duplicado este assento que assigno. Era ut supra.",
+    "O Parocho P.e Manuel Fernandes Barros"
+   ],
+   "duvidas": "Nenhuma na leitura. A palavra «solteiro» contradiz os batismos dos filhos."
+  },
+  {
    "id": "m-1906-diogo",
    "lado": "materno",
    "ano": 1906,
@@ -7334,7 +7372,7 @@ window.DADOS = {
     "r-ventura"
    ],
    "estado": "documentado",
-   "nota": "É o Diogo batizado em julho de 1905: mesmo nome, mesmos pais e a idade certa (nasceu a 20-1-1905). Morreu com um ano e dois meses. O assento não diz se o pai ainda era vivo.",
+   "nota": "É o Diogo batizado em julho de 1905: mesmo nome, mesmos pais e a idade certa (nasceu a 20-1-1905). Morreu com um ano e dois meses. O assento não diz que o pai já tinha morrido, mas Ventura morrera um mês antes, a 13-2-1906, em Sacavém.",
    "transcricao": [
     "À margem: «N.º 2 — Diogo».",
     "Aos vinte e quatro dias do mez de março do anno de mil novecentos e seis, ás cinco horas da manhã, no logar do Becco da Oliveira, d'esta freguezia de Nossa Senhora da Encarnação da Appellação, do concelho de Loures, Patriarchado de Lisboa, falleceu um individuo do sexo masculino por nome Diogo, de edade de um anno e dois mezes, natural e morador n'esta freguezia, filho legitimo de Ventura Ferreira, natural d'esta freguezia, e de Carolina da Purificação, natural da freguezia de Nossa Senhora da Purificação de Sacavem, d'este concelho e d'este Patriarchado, o qual foi sepultado no cemiterio publico d'esta dita da Appellação. E para constar lavrei em duplicado este assento que assigno. Era ut supra."
@@ -7670,10 +7708,9 @@ window.DADOS = {
     "Onde nasceu Adelino Queirós e quem foram os pais.",
     "Óbitos de José Mendes (n. 1874) e de Bebiana do Rosário.",
     "Filhos de Amélia Ferreira e João José Vaz depois de 1890: não estão nos batismos de Sacavém de 1903 a 1905; talvez tenham ido morar para outra freguesia.",
-    "Óbito de Bernardino Ferreira Rasteiro, viúvo desde 1904 (não está nos óbitos de Sacavém de 1904), e se voltou a casar.",
+    "Óbito de Bernardino Ferreira Rasteiro, viúvo desde 1904 (não está nos óbitos de Sacavém de 1904 e 1905), e se voltou a casar.",
     "Batismo de Aurélio (n. 15-3-1901): não está nos batismos de Apelação de 1902 a 1909, e o livro de Apelação de 1901 não está digitalizado.",
-    "Casamento de Ventura Ferreira e Carolina da Conceição em Sacavém, entre setembro de 1899 e agosto de 1903 (até julho de 1900 não está); batismos de Ventura e de Felismina do Rosário em Apelação.",
-    "Óbito de Ventura Ferreira, entre julho de 1905 e dezembro de 1908: não está nos óbitos de Apelação de 1905 a 1909; talvez tenha morrido em Sacavém ou em Lisboa.",
+    "Casamento de Ventura Ferreira e Carolina da Conceição em Sacavém, entre setembro de 1899 e agosto de 1903 (até julho de 1900 não está); batismos de Ventura (c. 1860–1861, pela idade no óbito) e de Felismina do Rosário em Apelação.",
     "Se Bibiana (n. 1903) sobreviveu: o batismo não tem averbamentos.",
     "Nome próprio do marido de Maria José (casamento n.º 274 de 1927, no Porto); filhos dela e de Leopoldo, já no registo civil.",
     "Se Maria Fernanda e Perfeito de Jesus Monteiro tiveram filhos, e os nomes: só a família o sabe.",
@@ -7867,6 +7904,11 @@ window.DADOS = {
      "Mais filhos de Bernardino e Victorina e de Amélia e João José Vaz em Sacavém, depois de 1902; óbito de Bernardino",
      "Batismos de Sacavém de 1903 (todos os assentos, n.º 1 a 73), de 1904 (todos, n.º 1 a 69) e de 1905 (todos, n.º 1 a 72); óbitos de Sacavém de 1904 (todos, n.º 1 a 44)",
      "Em 1903 e em 1905 não há nenhum. Em 1904: Victorino, filho de Bernardino e Victorina, nascido a 15-3-1904 e batizado a 24-4-1904 (n.º 17); o óbito de Victorina a 14-4-1904 (n.º 14) e o de Victorino a 3-6-1904 (n.º 21). Bernardino não morreu em Sacavém em 1904. Outras famílias Ferreira destes livros têm outros avós (por exemplo, os netos de Joaquim José Ferreira e de Agostinho Ferreira, em 1905)."
+    ],
+    [
+     "Óbitos de Bernardino Ferreira Rasteiro e de Ventura Ferreira",
+     "Óbitos de Sacavém de 1905 (todos os assentos, n.º 1 a 56) e de 1906 (n.º 1 a 9)",
+     "Bernardino não está. Ventura Ferreira, filho de Manuel Ferreira e Luiza do Rosario, morreu a 13-2-1906 na fábrica de louça de Sacavém (1906, n.º 9)."
     ]
    ],
    "livros": [
