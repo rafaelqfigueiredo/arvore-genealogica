@@ -944,12 +944,14 @@ window.DADOS = {
    "lado": "paterno",
    "sosa": 10,
    "nome": "Miguel José Correia d'Almeida",
-   "anos": "c. 1831",
+   "anos": "1831",
    "estado": "documentado",
    "aka": "",
    "lugar": "Bensafrim",
    "texto": [
-    "[documentado] Casou em Bensafrim a 3 de setembro de 1867 com Theresa de Jesus: tinha 36 anos, natural de Bensafrim, viúvo de Rosa de Jesus, filho de Jacinto d'Almeida e Joaquina Theresa. Lavrador (1874)."
+    "[documentado] Nasceu a 23 de dezembro de 1831 e foi batizado a 10 de janeiro de 1832 em Bensafrim, «primeiro filho deste nome», do segundo casamento de Jacinto d'Almeida e do primeiro de Joaquina Thereza, moradores em Bensafrim.",
+    "[documentado] Casou em Bensafrim a 3 de setembro de 1867 com Theresa de Jesus: tinha 36 anos, natural de Bensafrim, viúvo de Rosa de Jesus, filho de Jacinto d'Almeida e Joaquina Theresa. Lavrador (1874).",
+    "Pelo batismo teria 35 anos em setembro de 1867, e não 36. Os pais e o lugar coincidem, por isso é o mesmo Miguel."
    ]
   },
   {
@@ -1028,7 +1030,9 @@ window.DADOS = {
    "aka": "",
    "lugar": "Alferce(?)",
    "texto": [
-    "[documentado] Pai de Miguel (casamento de 1867, batismo de 1874). Pais por procurar."
+    "[documentado] Pai de Miguel (batismo de 1832, casamento de 1867, batismo de 1874). Morador em Bensafrim em 1831.",
+    "[documentado] Filho de Estevão André Amado(?) e de Maria d'Almeida, naturais de Aljezur (batismo de Miguel, 1832). O nome do pai lê-se com dúvida.",
+    "[documentado] Em 1831 estava no segundo casamento. [não sei] Quem foi a primeira mulher."
    ]
   },
   {
@@ -1041,7 +1045,8 @@ window.DADOS = {
    "aka": "",
    "lugar": "",
    "texto": [
-    "[documentado] Mãe de Miguel (casamento de 1867, batismo de 1874). Pais por procurar."
+    "[documentado] Mãe de Miguel (batismo de 1832, casamento de 1867, batismo de 1874). Moradora em Bensafrim em 1831, no primeiro casamento.",
+    "[documentado] Filha de José Correa Gallo, natural da Figueira, freguesia de Budens, e de Maria Thereza de Santa Roza, natural de Bensafrim (batismo de Miguel, 1832). O apelido Correia de Miguel vem deste avô."
    ]
   },
   {
@@ -1175,6 +1180,58 @@ window.DADOS = {
    "lugar": "Alvor",
    "texto": [
     "[documentado] Avó materna de Victorina Maria (casamento de 1855)."
+   ]
+  },
+  {
+   "id": "p40",
+   "lado": "paterno",
+   "sosa": 40,
+   "nome": "Estevão André Amado(?)",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Aljezur",
+   "texto": [
+    "[documentado] Avô paterno de Miguel (batismo de 1832). Natural de Aljezur. O nome lê-se com dúvida: «Estevão André Amado»?"
+   ]
+  },
+  {
+   "id": "p41",
+   "lado": "paterno",
+   "sosa": 41,
+   "nome": "Maria d'Almeida",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Aljezur",
+   "texto": [
+    "[documentado] Avó paterna de Miguel (batismo de 1832). Natural de Aljezur."
+   ]
+  },
+  {
+   "id": "p42",
+   "lado": "paterno",
+   "sosa": 42,
+   "nome": "José Correia Gallo",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Figueira (Budens)",
+   "texto": [
+    "[documentado] Avô materno de Miguel (batismo de 1832). Natural da Figueira, freguesia de Budens."
+   ]
+  },
+  {
+   "id": "p43",
+   "lado": "paterno",
+   "sosa": 43,
+   "nome": "Maria Thereza de Santa Roza",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Bensafrim",
+   "texto": [
+    "[documentado] Avó materna de Miguel (batismo de 1832). Natural de Bensafrim."
    ]
   },
   {
@@ -3695,6 +3752,41 @@ window.DADOS = {
    "duvidas": "O dia (19?), o nome do lugar das testemunhas e o nome do pároco leem-se com dúvida."
   },
   {
+   "id": "p-1832-miguel",
+   "lado": "paterno",
+   "ano": 1832,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Miguel, filho de Jacinto d'Almeida e Joaquina Thereza",
+   "data": "10 de janeiro de 1832 (nasceu a 23 de dezembro de 1831)",
+   "local": "Bensafrim",
+   "cota": "PT/TT/PRQ/PLGS02/001/B2, imagem 201, página da direita",
+   "link": "https://digitarq.arquivos.pt/details?id=905d11a3a8eb4e4795e66459dc964ca7",
+   "imagens": [
+    {
+     "f": "1832-batismo-miguel-bensafrim-b2-img201.jpg",
+     "legenda": "Recorte do assento, com o nome «Miguel» na margem e a assinatura do pároco"
+    }
+   ],
+   "pessoas": [
+    "p10",
+    "p20",
+    "p21",
+    "p40",
+    "p41",
+    "p42",
+    "p43"
+   ],
+   "parentes": [],
+   "estado": "documentado",
+   "nota": "Os pais, Jacinto d'Almeida e Joaquina Thereza, de Bensafrim, são os do casamento de Miguel em 1867. Por isso é o Miguel da linha direta. O apelido Correia vem do avô materno.",
+   "transcricao": [
+    "[margem:] Miguel",
+    "Miguel, primeiro filho deste nome do segundo matrimonio de Jacinto d'Almeida, e primeiro de Joaquina Thereza, moradores neste povo de Bensafrim, neto paterno de Estevão(?) André(?) Amado(?) e Maria d'Almeida, naturaes d'Aljezur, e materno de José Correa Gallo, natural da Figueira, freguezia de Budens, e Maria Thereza de Santa Roza, natural de Bensafrim; naceu a vinte e tres de Dezembro de mil oito centos e trinta e hum, e eu Joaquim Verissimo dos Reis Almeida, Parocho desta Igreja, e baptizei, digo, concedi licença ao Reverendo Padre Definidor Fr. José de Lagos, morador no Convento de Nossa Senhora da Gloria de Lagos, para lhe administrar o sacramento do baptismo e pôr os Santos Oleos no dia dez de Janeiro de mil oito centos e trinta e dois. Foram Padrinhos o Major do Regimento d'Infantaria de Lagos Ludovico José de Brito(?), e sua mulher D. Maria do C[armo?]… nacula(?), de que fiz este termo que assignei dia, mez e anno ut supra.",
+    "O Parocho Joaquim Verissimo dos Reis Almeida"
+   ],
+   "duvidas": "O nome do avô paterno («Estevão André Amado») lê-se com dúvida. O apelido do padrinho («Brito») e o nome da madrinha também. Miguel teria 35 anos no casamento de 1867, que diz 36."
+  },
+  {
    "id": "p-1835-casamento",
    "lado": "paterno",
    "ano": 1835,
@@ -5381,7 +5473,7 @@ window.DADOS = {
     "Assento de nascimento de Isabel Maria Alves (1), de 28 de dezembro de 1931: registo civil com menos de 100 anos, só por certidão de uma conservatória. Confirmaria onde nasceu (Olhão?).",
     "Batismo e data de nascimento de Teresa Joaquina (3) e os pais dela. Os livros de Bensafrim de 1906 a 1911 e o Registo Civil de Lagos não aparecem no DigitArq.",
     "Batismos de Manuel Joaquim (8) e Victorina Maria (9); casamentos dos pais deles (16 a 19).",
-    "Pais de Jacinto d'Almeida (20) e Joaquina Theresa (21); batismo de Miguel (10).",
+    "Primeiro casamento de Jacinto d'Almeida (20). Batismos de Jacinto e de Joaquina Thereza (21). Pais de 40 a 43: livros de Aljezur, de Budens e de Bensafrim.",
     "Casamento de Domingos dos Reis (46) e Thereza de Jesus (47), antes de 1815: dele o primeiro, dela o segundo. Primeiro marido de Thereza; batismos dos dois; os avós de Ignácia (92 a 95).",
     "Primeiro casamento de Joaquim José Barbudo, com Maria da Glória.",
     "Pais de António de Barbudo e Maria Caxeda/Paxeca (176, 177) e de António de Carvalho e Maria Fernandes (178, 179): antes de 1738 Bensafrim não tem livros em linha.",
@@ -5474,6 +5566,16 @@ window.DADOS = {
      "Batismo de Ignácia (23)",
      "São Sebastião de Lagos B12, margens das imagens 30–157 (setembro de 1811 a meados de 1815)",
      "Encontrado (1815, imagem 143). Descartadas três outras Ignácias: filha de João dos Reis e Maria da Cruz (1811), uma exposta (1813), e filha de Lourenço Rodrigues e de uma «… de Jesus» (1814)."
+    ],
+    [
+     "Batismo de Miguel (10)",
+     "Bensafrim B2, margens das imagens 160–202 (1826 a janeiro de 1832)",
+     "Encontrado (1832, imagem 201). Não há outro Miguel nestes anos."
+    ],
+    [
+     "Casamento de Domingos dos Reis e Thereza de Jesus",
+     "São Sebastião de Lagos C7, margens das imagens 2–102 (1809 a 1815)",
+     "Não encontrado. Três outras Thereza de Jesus casam neste livro (ver armadilhas)."
     ]
    ],
    "armadilhas": [
@@ -5481,7 +5583,8 @@ window.DADOS = {
     "Domingos dos Reis, filho de Joaquim dos Reis e Apolonia Joaquina, casou em Odiáxere em 1836: homónimo mais novo.",
     "Em São Sebastião, a 1-8-1836, casa «Ignacia Maria viúva de Domingos dos Reis»; o Domingos da linha direta não aparece como defunto em 1837.",
     "Joaquim António Barbudo (Bensafrim, 1843) é filho de António Vicente e Maria Theresa: não é irmão de Manuel.",
-    "Ignácia, filha de Lourenço Rodrigues e de uma mãe «… de Jesus», de Lagos, nasceu a 12-4-1814 em São Sebastião: não é a da linha direta. Em 1813 há também um Domingos dos Reis casado com Luiza Maria Roza (ama de uma exposta)."
+    "Ignácia, filha de Lourenço Rodrigues e de uma mãe «… de Jesus», de Lagos, nasceu a 12-4-1814 em São Sebastião: não é a da linha direta. Em 1813 há também um Domingos dos Reis casado com Luiza Maria Roza (ama de uma exposta).",
+    "No livro C7 de São Sebastião de Lagos casam três outras Thereza de Jesus: com Manoel Moreira (6-11-1809, filha de Francisco José e Apolonia Maria); com Antonio José Amores(?) (3-9-1810, filha de José dos Reis e Isabel Angelica); e com Francisco Pires de Sequeira(?), viúvo de Maria Paula (imagem 69). Nenhuma casa com Domingos dos Reis."
    ],
    "livros": [
     [
@@ -5573,6 +5676,11 @@ window.DADOS = {
      "São Sebastião de Lagos",
      "Batismos 1811–1816, PT/TT/PRQ/PLGS06/001/B12",
      "5944edf2fb414f16aed25ab27fad34b9"
+    ],
+    [
+     "São Sebastião de Lagos",
+     "Casamentos 1809–1815, PT/TT/PRQ/PLGS06/002/C7",
+     "c87cbdde1bc64a9b830a179933cfdd58"
     ]
    ]
   }
