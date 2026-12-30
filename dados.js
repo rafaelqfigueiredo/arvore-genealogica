@@ -2082,7 +2082,8 @@ window.DADOS = {
     "[provável] Em fevereiro de 1765 é avô paterno de António, filho de José Fernandes e Maria Rodrigues, de «Gueyna».",
     "[documentado] Em fevereiro de 1768 é avô paterno de Ignácia, filha de José Fernandes e Maria Rodrigues, de «Gueyna»: muito provavelmente Ignácia Maria (35).",
     "[provável] Já tinha morrido a 25(?) de agosto de 1739, quando a filha Izabel Fernandes de Freitas casou no Marmelete; a mulher, Catherina Fella, ainda morava em Gueina.",
-    "[provável] Casou no Marmelete a 27 de julho de 1711 com Catherina Fella; o assento dá-o como filho de Phelipe Lourenço e de Margarida Lourenço, todos moradores nos Grelhos."
+    "[provável] Casou no Marmelete a 27 de julho de 1711 com Catherina Fella; o assento dá-o como filho de Phelipe Lourenço e de Margarida Lourenço, todos moradores nos Grelhos.",
+    "[provável] Tem o nome do avô materno, Domingos Fernandes, dos Grelhos, pai de Margarida Lourenço (281), que casou com Phelippe Lourenço no Marmelete a 13 de novembro de 1684."
    ]
   },
   {
@@ -2599,7 +2600,8 @@ window.DADOS = {
    "aka": "",
    "lugar": "Grelhos, Marmelete",
    "texto": [
-    "[provável] Pai de Domingos Fernandes (140). Sabe-se só pelo casamento do filho com Catherina Fella, a 27 de julho de 1711, no Marmelete, onde a família é dada como moradora nos Grelhos."
+    "[provável] Pai de Domingos Fernandes (140). Sabe-se só pelo casamento do filho com Catherina Fella, a 27 de julho de 1711, no Marmelete, onde a família é dada como moradora nos Grelhos.",
+    "[provável] Casou no Marmelete a 13 de novembro de 1684 com Margarida Lourenço, dos Grelhos; o assento dá-o como filho de Phelippe Lourenço e de Maria Alvares (560, 561), da freguesia de Odeceixe(?)."
    ]
   },
   {
@@ -2612,7 +2614,8 @@ window.DADOS = {
    "aka": "",
    "lugar": "Grelhos, Marmelete",
    "texto": [
-    "[provável] Mãe de Domingos Fernandes (140) (casamento do filho, 27 de julho de 1711). O apelido está partido entre duas linhas («Lou-renço»)."
+    "[provável] Mãe de Domingos Fernandes (140) (casamento do filho, 27 de julho de 1711). O apelido está partido entre duas linhas («Lou-renço»).",
+    "[provável] Casou no Marmelete a 13 de novembro de 1684 com Phelippe Lourenço; o assento dá-a como filha de Domingos Fernandes e de Margarida Luis (562, 563), moradores nos Grelhos."
    ]
   },
   {
@@ -2753,6 +2756,58 @@ window.DADOS = {
    "lugar": "Marmelete",
    "texto": [
     "[provável] Mãe de Beatris (Briatiz) da Costa (257), pelo casamento da filha, no Marmelete, a 30 de agosto de 1683."
+   ]
+  },
+  {
+   "id": "p560",
+   "lado": "paterno",
+   "sosa": 560,
+   "nome": "Phelippe Lourenço",
+   "anos": "",
+   "estado": "provável",
+   "aka": "",
+   "lugar": "Odeceixe(?)",
+   "texto": [
+    "[provável] Pai de Phelippe Lourenço (280), pelo casamento do filho com Margarida Lourenço, no Marmelete, a 13 de novembro de 1684. A mulher chamava-se Maria Alvares; o assento dá-os como moradores na freguesia de Odeceixe(?)."
+   ]
+  },
+  {
+   "id": "p561",
+   "lado": "paterno",
+   "sosa": 561,
+   "nome": "Maria Alvares",
+   "anos": "",
+   "estado": "provável",
+   "aka": "",
+   "lugar": "Odeceixe(?)",
+   "texto": [
+    "[provável] Mãe de Phelippe Lourenço (280), pelo casamento do filho, no Marmelete, a 13 de novembro de 1684."
+   ]
+  },
+  {
+   "id": "p562",
+   "lado": "paterno",
+   "sosa": 562,
+   "nome": "Domingos Fernandes",
+   "anos": "",
+   "estado": "provável",
+   "aka": "",
+   "lugar": "Grelhos, Marmelete",
+   "texto": [
+    "[provável] Pai de Margarida Lourenço (281), pelo casamento da filha com Phelippe Lourenço, no Marmelete, a 13 de novembro de 1684; moradores nos Grelhos. O neto Domingos Fernandes (140) tem o nome dele."
+   ]
+  },
+  {
+   "id": "p563",
+   "lado": "paterno",
+   "sosa": 563,
+   "nome": "Margarida Luis",
+   "anos": "",
+   "estado": "provável",
+   "aka": "",
+   "lugar": "Grelhos, Marmelete",
+   "texto": [
+    "[provável] Mãe de Margarida Lourenço (281), pelo casamento da filha, no Marmelete, a 13 de novembro de 1684; moradores nos Grelhos."
    ]
   },
   {
@@ -4669,6 +4724,39 @@ window.DADOS = {
     "O Cura Manoel Luis Rebello"
    ],
    "duvidas": "Leio com dúvida o apelido da primeira testemunha. O assento não diz o sítio; em 1711 a família morava nos Grelhos."
+  },
+  {
+   "id": "p-1684-casamento-phelippe-lourenco-margarida-lourenco",
+   "lado": "paterno",
+   "ano": 1684,
+   "tipo": "Casamento",
+   "titulo": "Casamento de Phelippe Lourenço e Margarida Lourenço, pais de Domingos Fernandes",
+   "data": "13 de novembro de 1684",
+   "local": "Marmelete, Monchique",
+   "cota": "PT/TT/PRQ/PMCQ02/002/C1, imagem 24, fundo da página da esquerda e alto da página da direita",
+   "link": "https://digitarq.arquivos.pt/details?id=2c38ca3acf16450181b99e38acfcf7f2",
+   "imagens": [
+    {
+     "f": "1684-casamento-phelippe-lourenco-margarida-lourenco-marmelete-c1-img24.jpg",
+     "legenda": "Imagem 24: em cima, o assento no fundo da página da esquerda, sem nota na margem; em baixo, o fim, no alto da página da direita."
+    }
+   ],
+   "pessoas": [
+    "p280",
+    "p281",
+    "p560",
+    "p561",
+    "p562",
+    "p563"
+   ],
+   "parentes": [],
+   "estado": "provável",
+   "nota": "Phelippe Lourenço, filho de Phelippe Lourenço e de Maria Alvares, moradores na freguesia de Odeceixe(?), casou com Margarida Lourenço, filha de Domingos Fernandes e de Margarida Luis, moradores nos Grelhos. São os nomes e o sítio dos pais de Domingos Fernandes (140) no casamento dele em 1711: Phelipe Lourenço e Margarida Lourenço, dos Grelhos. O filho tem o nome do avô materno. Por isso este deve ser o casamento de 280 e 281; o assento dá a geração seguinte (560 a 563).",
+   "transcricao": [
+    "Aos treze dias do mez de Novembro da era de mil e seiscentos e outenta e quatro annos, em presença de mim o Padre Manoel Luis Rebello, Cura nesta Igreja da Senhora da Encarnação, freguesia do Marmelete, e de Gregorio Lourenço, da Rua Nova, e de Estevão Roiz, de Marianes(?), testemunhas que presentes estavão, contrahirão matrimonio por palavras de presente em face da Igreja Phelippe Lourenço, filho de Phelippe Lourenço e de Maria Alvares, moradores que forão(?) na freguesia de Odeceixe(?), e Margarida Lourenço, filha de Domingos Frz e de Margarida [mudança de página] Luis, moradores no lugar dos Grelhos. E por verdade fiz este termo em que me assiney com as testemunhas acima, dia, mes e era ut supra.",
+    "O Cura Manoel Luis Rebello"
+   ],
+   "duvidas": "Leio com dúvida a freguesia dos pais do noivo (Odeceixe?), a palavra antes dela e o sítio da segunda testemunha. «Frz» é a abreviatura de Fernandes."
   },
   {
    "id": "m-1685-domingas",
@@ -11554,7 +11642,7 @@ window.DADOS = {
     [
      "Casamentos de 256 a 287 e de 360 e 361, anteriores a 1710",
      "Marmelete C1 (1679 a 1710), página a página a partir da imagem 4",
-     "Em curso (imagens 4 a 22 lidas, de 1679 a setembro de 1684). Na imagem 22 está o casamento de Domingos Alvares e Maria de Freitas (282, 283, os mesmos que 262 e 263), a 11-9-1684, com os pais de ambos (564 a 567) (documento publicado). Na imagem 17 está o casamento de Manoel Rodrigues e Beatris da Costa (256, 257), a 30-8-1683, com os pais de ambos (512 a 515) (documento publicado). Pistas sem documento próprio: em outubro de 1680 casou uma Briatis Luis, filha de António Justo e de Margarida Andrez; pode ser da família de António Justo (276), da geração anterior; em agosto de 1684 casou um Luis, filho do mesmo António Justo e de Margarida [Andrez](?). Em agosto de 1681 casou Valentim Cardozo de Souza, de Portimão, com Maria Fernandes, dos Grelhos; pode ser da família de Francisco(?) de Souza (730), dos Grelhos. Em maio de 1684 aparecem uma Catherina Fella e uma Maria Camacha, nomes da família de 141 e de 285; não sei se há ligação."
+     "Em curso (imagens 4 a 24 lidas, de 1679 a janeiro de 1685). Na imagem 24 está o casamento de Phelippe Lourenço e Margarida Lourenço (280, 281), a 13-11-1684, com os pais de ambos (560 a 563) (documento publicado). Na imagem 22 está o casamento de Domingos Alvares e Maria de Freitas (282, 283, os mesmos que 262 e 263), a 11-9-1684, com os pais de ambos (564 a 567) (documento publicado). Na imagem 17 está o casamento de Manoel Rodrigues e Beatris da Costa (256, 257), a 30-8-1683, com os pais de ambos (512 a 515) (documento publicado). Pistas sem documento próprio: em outubro de 1680 casou uma Briatis Luis, filha de António Justo e de Margarida Andrez; pode ser da família de António Justo (276), da geração anterior; em agosto de 1684 casou um Luis, filho do mesmo António Justo e de Margarida [Andrez](?). Em agosto de 1681 casou Valentim Cardozo de Souza, de Portimão, com Maria Fernandes, dos Grelhos; pode ser da família de Francisco(?) de Souza (730), dos Grelhos. Em maio de 1684 aparecem uma Catherina Fella e uma Maria Camacha, nomes da família de 141 e de 285; não sei se há ligação."
     ]
    ],
    "armadilhas": [
