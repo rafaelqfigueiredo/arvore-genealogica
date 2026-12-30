@@ -175,7 +175,8 @@ window.DADOS = {
    "lugar": "Santa Iria de Azóia; Sacavém",
    "texto": [
     "[documentado] Pedreiro, casado em 1875, morador no largo do Bispo, em Sacavém. Padrinho do neto José Mendes em 1875.",
-    "[provável] Natural de Santa Iria de Azóia, filho de Manuel Ignacio e de Rosa Rita (batismo de 1853)."
+    "[provável] Natural de Santa Iria de Azóia, filho de Manuel Ignacio e de Rosa Rita (batismo de 1853).",
+    "[documentado] Pai de Domingos (n. 1842) e de Leocadia (n. 1843), batizados em Sacavém; a nota à margem do batismo de Domingos diz também que era natural de Santa Iria de Azóia. Em 1908 o óbito do filho chama-lhe Luiz Ignacio de Campos, trabalhador."
    ]
   },
   {
@@ -185,10 +186,10 @@ window.DADOS = {
    "nome": "Maximiana Maria da Conceição",
    "anos": "",
    "estado": "documentado",
-   "aka": "Maxeminiana Maria",
+   "aka": "Maxeminiana Maria; Maximiana de Campos",
    "lugar": "Sacavém",
    "texto": [
-    "[documentado] De Sacavém. [provável] Filha de «Jozé dos Passos Campos» (leitura incerta) e de Maria da Conceição (batismo de 1853)."
+    "[documentado] De Sacavém. Mãe de Domingos (n. 1842) e de Leocadia (n. 1843). Filha de José de Campos e de Maria da Conceição: assim o dizem os batismos de 1842 e 1843; o de 1853 parece dizer «Jozé dos Passos Campos». Em 1908 o óbito do filho chama-lhe Maximiana de Campos."
    ]
   },
   {
@@ -255,11 +256,11 @@ window.DADOS = {
    "sosa": 52,
    "nome": "Manuel Ignacio",
    "anos": "",
-   "estado": "provável",
+   "estado": "documentado",
    "aka": "",
    "lugar": "",
    "texto": [
-    "[provável] Pai de Luiz Ignacio, pelo batismo de 1853."
+    "[documentado] Pai de Luiz Ignacio, avô paterno de Domingos (1842), Leocadia (1843) e Maria (1853)."
    ]
   },
   {
@@ -269,23 +270,23 @@ window.DADOS = {
    "nome": "Rosa Rita",
    "anos": "",
    "estado": "provável",
-   "aka": "",
+   "aka": "Luiza(?) Rita",
    "lugar": "",
    "texto": [
-    "[provável] Mãe de Luiz Ignacio, pelo batismo de 1853."
+    "[provável] Mãe de Luiz Ignacio. O batismo de 1853 diz «Rosa Rita»; os de 1842 e 1843 parecem dizer «Luiza Rita». Fica a dúvida sobre o primeiro nome."
    ]
   },
   {
    "id": "m54",
    "lado": "materno",
    "sosa": 54,
-   "nome": "José(?) dos Passos Campos(?)",
+   "nome": "José de Campos",
    "anos": "",
-   "estado": "provável",
-   "aka": "",
+   "estado": "documentado",
+   "aka": "Jozé dos Passos Campos(?)",
    "lugar": "",
    "texto": [
-    "[provável] Pai de Maximiana, pelo batismo de 1853; o nome lê-se com dúvida."
+    "[documentado] Pai de Maximiana, avô materno de Domingos (1842) e de Leocadia (1843): os dois batismos dizem claramente «José de Campos». No de 1853 o nome parece «José dos Passos Campos». Os netos usaram depois o apelido Campos."
    ]
   },
   {
@@ -294,11 +295,11 @@ window.DADOS = {
    "sosa": 55,
    "nome": "Maria da Conceição",
    "anos": "",
-   "estado": "provável",
+   "estado": "documentado",
    "aka": "",
    "lugar": "",
    "texto": [
-    "[provável] Mãe de Maximiana, pelo batismo de 1853."
+    "[documentado] Mulher de José de Campos e mãe de Maximiana, pelos batismos de 1842, 1843 e 1853."
    ]
   },
   {
@@ -3515,6 +3516,54 @@ window.DADOS = {
      "mesmosPais": true
     }
    ]
+  },
+  {
+   "id": "r-campos",
+   "lado": "materno",
+   "ancora": [
+    "m13",
+    "m26",
+    "m27"
+   ],
+   "nome": "Domingos Ignacio de Campos e Leocadia",
+   "relacao": "irmãos de Maria José",
+   "texto": "Filhos de Luiz Ignacio e Maximiana Maria da Conceição, com os mesmos quatro avós de Maria José. Domingos nasceu a 14-7-1842 e foi batizado a 7-8-1842 em Sacavém. Foi comerciante, morou na Rua da Palmeira, em Sacavém, casou com Dona Joanna da Conceição(?) Campos e morreu a 24-8-1908, com 65 anos, deixando quatro filhos menores; o assento dá aos pais o apelido Campos. Leocadia nasceu a 1-11-1843 e foi batizada a 10-12-1843; não sei o que foi feito dela.",
+   "estado": "documentado",
+   "membros": [
+    {
+     "nome": "Domingos Ignacio de Campos",
+     "anos": "1842 – 1908",
+     "relacao": "irmão de Maria José",
+     "docs": [
+      "m-1842-domingos",
+      "m-1908-domingos"
+     ]
+    },
+    {
+     "nome": "Joanna da Conceição(?) Campos",
+     "anos": "",
+     "relacao": "mulher de Domingos",
+     "docs": [
+      "m-1908-domingos"
+     ]
+    },
+    {
+     "nome": "Quatro filhos menores (nomes não sei)",
+     "anos": "",
+     "relacao": "primos direitos de José Mendes (n. 1874)",
+     "docs": [
+      "m-1908-domingos"
+     ]
+    },
+    {
+     "nome": "Leocadia",
+     "anos": "1843",
+     "relacao": "irmã de Maria José",
+     "docs": [
+      "m-1843-leocadia"
+     ]
+    }
+   ]
   }
  ],
  "documentos": [
@@ -5919,6 +5968,87 @@ window.DADOS = {
    "duvidas": "Leituras com dúvida: «no Cotifo» lê-se mal; os nomes leem-se bem."
   },
   {
+   "id": "m-1842-domingos",
+   "lado": "materno",
+   "ano": 1842,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Domingos, irmão de Maria José",
+   "data": "7 de agosto de 1842 (nasceu a 14 de julho)",
+   "local": "Sacavém, Loures",
+   "cota": "PT/TT/PRQ/PLRS12/001/B7, imagem m0094 (página da esquerda)",
+   "link": "https://digitarq.arquivos.pt/fileViewer/7005f5b816a446e9bd99b93b4194c70d?isRepresentation=false&selectedFile=26516802&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "domingos1842-batismo.jpg",
+     "legenda": "Recorte do assento, com a nota à margem"
+    },
+    {
+     "f": "plrs12-001-b7-m0094.jpg",
+     "legenda": "As duas páginas do livro de batismos de Sacavém de 1825–1859 (imagem m0094)"
+    }
+   ],
+   "pessoas": [
+    "m26",
+    "m27",
+    "m52",
+    "m53",
+    "m54",
+    "m55"
+   ],
+   "parentes": [
+    "r-campos"
+   ],
+   "estado": "documentado",
+   "nota": "Os pais são os de Maria José, onze anos antes dela. O avô materno lê-se claramente «José de Campos»; em 1853 o padre parece ter escrito «José dos Passos Campos». A nota à margem diz que o pai era de Santa Iria de Azóia, como diz o batismo de 1853. É o Domingos Ignacio de Campos que morreu em 1908.",
+   "transcricao": [
+    "À margem: «Domingos, f.º de Luiz Ignacio e Maxeminiana da Conc.ão».",
+    "Aos sete d'Agosto de mil oito centos e quarenta e dois baptizei solemnemente e puz os santos oleos a Domingos, que naceo a quatorze de Julho do dito anno, filho legitimo de Luiz Ignacio e Maxeminiana da Conceição [entrelinha ilegível], ambos naturaes desta freguezia; neto paterno de Manoel Ignacio e Luiza(?) Ritta, materno de José de Campos e Maria da Conceição. Foi Padrinho Domingos Ferreira, solteiro, assistente na freguezia de Santa Justa, em Lisboa, Madrinha Nossa Senhora da Victoria; de que fiz este assento que comigo assignado(?) dia, mez, era ut supra.",
+    "O Prior José António [apelido ilegível].",
+    "Nota à margem, ligada por uma cruz a «ambos naturaes»: «N.B. elle he natural da freg.ª de S.ta Iria d'Azoia(?)»."
+   ],
+   "duvidas": "O nome da avó paterna lê-se «Luiza Ritta», talvez por «Rosa Rita» (assim em 1853). Não li a entrelinha depois de «Conceição», nem o apelido do prior. A nota à margem lê-se com dúvida, mas bate com o batismo de 1853."
+  },
+  {
+   "id": "m-1843-leocadia",
+   "lado": "materno",
+   "ano": 1843,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Leocadia, irmã de Maria José",
+   "data": "10 de dezembro de 1843 (nasceu a 1 de novembro)",
+   "local": "Sacavém, Loures",
+   "cota": "PT/TT/PRQ/PLRS12/001/B7, imagem m0104 (página da esquerda)",
+   "link": "https://digitarq.arquivos.pt/fileViewer/7005f5b816a446e9bd99b93b4194c70d?isRepresentation=false&selectedFile=26516813&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "leocadia1843-batismo.jpg",
+     "legenda": "Recorte do assento"
+    },
+    {
+     "f": "plrs12-001-b7-m0104.jpg",
+     "legenda": "As duas páginas do livro de batismos de Sacavém de 1825–1859 (imagem m0104)"
+    }
+   ],
+   "pessoas": [
+    "m26",
+    "m27",
+    "m52",
+    "m53",
+    "m54",
+    "m55"
+   ],
+   "parentes": [
+    "r-campos"
+   ],
+   "estado": "documentado",
+   "nota": "Os pais e os quatro avós são os mesmos do batismo de Domingos, de 1842. O livro não tem averbamentos: não sei o que foi feito de Leocadia.",
+   "transcricao": [
+    "À margem: «Leocadia, f.ª de Luiz Ignacio e Maxeminiana da Conc.ão».",
+    "Aos dez de Dezembro de mil oito centos e quarenta e tres baptizei solemnemente e puz os santos oleos a Leocadia, que naceo no primeiro de Novembro do dito anno, filha legitima de Luiz Ignacio e Maxeminiana Maria da Conceição, ambos naturaes desta freguezia; neta paterna de Manoel Ignacio e Luiza(?) Rita, materna de José de Campos e Maria da Conceição. Foram Padrinhos Domingos Luiz Sales(?) e sua mulher Leocadia Rita de Jesus(?), assistentes nesta freguezia; de que fiz este assento que por mim assignado dia, mez, era ut supra.",
+    "O Prior José António [apelido ilegível]."
+   ],
+   "duvidas": "O nome da avó paterna («Luiza»?), o apelido do padrinho («Sales»?) e o da madrinha leem-se com dúvida."
+  },
+  {
    "id": "m-1843-maria-sao-pedro",
    "lado": "materno",
    "ano": 1843,
@@ -6089,7 +6219,7 @@ window.DADOS = {
     "Aos dez(?) d'Abril de mil oito centos e cincoenta e tres baptizei solemnemente e puz os santos oleos a Maria, que nasceo a quatro de Fevereiro do dito anno, filha legitima de Luiz Ignacio e Maxeminiana Maria da Conceição, moradores; elle da freguezia de Santa Iria d'Azoia, ella desta freguezia; neta paterna de Manoel Ignacio e Rosa Rita, e materna de José dos Passos Campos(?) e Maria da Conceição. Foi Padrinho José Maria Pereira, caseiro na Quinta d'[…] de […] (?), freguezia dos Olivaes, e Madrinha Nossa Senhora da Purificação; de que fiz este assento dia, mez, era ut supra.",
     "O Prior — […]"
    ],
-   "duvidas": "O dia (10?), o nome do avô materno e o nome da quinta leem-se com dúvida. O assento diz só «Maria»; a ligação a Maria José é provável."
+   "duvidas": "O dia (10?), o nome do avô materno e o nome da quinta leem-se com dúvida. O assento diz só «Maria»; a ligação a Maria José é provável. Os batismos dos irmãos Domingos (1842) e Leocadia (1843) dizem claramente «José de Campos»."
   },
   {
    "id": "p-1855-casamento",
@@ -7850,6 +7980,47 @@ window.DADOS = {
    "duvidas": "O livro de 1908 está em linha com pouca resolução. As notas da margem direita estão mal legíveis: a primeira está riscada e o ano dela não se lê; na segunda, o ano da morte parece 1965, mas pode ser o ano do boletim. O assento não diz quando nem onde Ventura morreu."
   },
   {
+   "id": "m-1908-domingos",
+   "lado": "materno",
+   "ano": 1908,
+   "tipo": "Óbito",
+   "titulo": "Óbito de Domingos Ignacio de Campos, irmão de Maria José",
+   "data": "24 de agosto de 1908, às cinco da manhã",
+   "local": "Sacavém, Loures (Rua da Palmeira)",
+   "cota": "PT/TT/PRQ/PLRS12/003/00032, 1908, n.º 37, fl. 10v–11, imagens m0026–m0027",
+   "link": "https://digitarq.arquivos.pt/fileViewer/ebe2703f54994a8480fbb3a147d63023?isRepresentation=false&selectedFile=26520326&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "domingos1908-obito.jpg",
+     "legenda": "Recorte do assento n.º 37, nas duas folhas (imagens m0026 e m0027)"
+    },
+    {
+     "f": "plrs12-003-00032-m0026.jpg",
+     "legenda": "Folha 10v do livro de óbitos de Sacavém de 1908 (imagem m0026)"
+    },
+    {
+     "f": "plrs12-003-00032-m0027.jpg",
+     "legenda": "Folha 11 (imagem m0027)"
+    }
+   ],
+   "pessoas": [
+    "m13",
+    "m26",
+    "m27"
+   ],
+   "parentes": [
+    "r-campos"
+   ],
+   "estado": "documentado",
+   "nota": "Os pais, Luiz Ignacio de Campos e Maximiana de Campos, são os de Maria José, aqui já com o apelido Campos. A idade, 65 anos, bate com o batismo de 1842. Deixou quatro filhos menores, primos direitos de José Mendes (n. 1874).",
+   "transcricao": [
+    "À margem: «N.º 37 — Domingos Ignacio de Campos».",
+    "Aos vinte e quatro dias do mez d'Agosto do anno de mil novecentos e oito, pelas cinco horas da manhã, na Rua da Palmeira d'esta freguezia de Nossa Senhora da Purificação de Sacavem, concelho de Loures, Patriarchado de Lisboa, falleceu, sem sacramentos, um individuo do sexo masculino por nome Domingos Ignacio de Campos, commerciante, de sessenta e cinco annos d'edade, natural d'esta freguezia, onde era morador, casado com Dona Joanna da Conceição(?) Campos, filho legitimo de Luiz Ignacio de Campos, trabalhador, e de Maximiana de Campos, naturaes d'esta freguezia, o qual não fez testamento, deixou quatro filhos menores e foi sepultado no cemiterio publico d'esta freguezia. E para constar lavrei em duplicado este assento que assigno. Era ut supra.",
+    "O Prior Francisco Marques Diniz."
+   ],
+   "duvidas": "O nome do meio da mulher («da Conceição»?) lê-se com dúvida. O assento não diz os nomes dos filhos."
+  },
+  {
    "id": "m-1909-irene",
    "lado": "materno",
    "ano": 1909,
@@ -8165,7 +8336,9 @@ window.DADOS = {
     "Casamento de Manoel (n. 1888), filho de Bernardino, em Bucelas (1914?), e o óbito dele em Bucelas, no registo civil; filhos dele.",
     "Se Cezaltina (n. 1893) sobreviveu; filhos de Hortência e Américo Soares de Albuquerque, já no registo civil de Lisboa.",
     "Batismo de Leopoldina do Rosário em Apelação, ou o casamento dela com Francisco dos Santos (não está nos casamentos de Apelação de 1897 a 1902), para confirmar que é irmã de Victorina; mais filhos dela depois de 1909.",
-    "Óbito de Manuel Ferreira Aresta, viúvo em 1896: não está nos óbitos de Apelação de 1897 a 1905; talvez tenha morrido noutra freguesia."
+    "Óbito de Manuel Ferreira Aresta, viúvo em 1896: não está nos óbitos de Apelação de 1897 a 1905; talvez tenha morrido noutra freguesia.",
+    "Casamento de Domingos Ignacio de Campos e Joanna da Conceição(?) Campos, e os batismos dos quatro filhos (menores em 1908), em Sacavém.",
+    "Que foi feito de Leocadia (n. 1843); mais filhos de Luiz Ignacio e Maximiana nos batismos de Sacavém de 1836 a 1859; casamento deles (c. 1835–1841) e batismo de Maximiana em Sacavém."
    ],
    "procuras": [
     [
@@ -8337,6 +8510,11 @@ window.DADOS = {
      "Mais filhos de Bernardino e Victorina e de Amélia e João José Vaz em Sacavém, depois de 1902; óbito de Bernardino",
      "Batismos de Sacavém de 1903 (todos os assentos, n.º 1 a 73), de 1904 (todos, n.º 1 a 69) e de 1905 (todos, n.º 1 a 72); óbitos de Sacavém de 1904 (todos, n.º 1 a 44)",
      "Em 1903 e em 1905 não há nenhum. Em 1904: Victorino, filho de Bernardino e Victorina, nascido a 15-3-1904 e batizado a 24-4-1904 (n.º 17); o óbito de Victorina a 14-4-1904 (n.º 14) e o de Victorino a 3-6-1904 (n.º 21). Bernardino não morreu em Sacavém em 1904. Outras famílias Ferreira destes livros têm outros avós (por exemplo, os netos de Joaquim José Ferreira e de Agostinho Ferreira, em 1905)."
+    ],
+    [
+     "Irmãos de Maria José (n. 1853)",
+     "Óbitos de Sacavém de 1908 (n.º 37) e batismos de Sacavém de 1842 e 1843 (livro de 1825–1859)",
+     "Encontrados Domingos (1842–1908), que deixou quatro filhos menores, e Leocadia (n. 1843). Confirmam o avô materno «José de Campos»."
     ],
     [
      "Óbitos de Bernardino Ferreira Rasteiro e de Ventura Ferreira",
