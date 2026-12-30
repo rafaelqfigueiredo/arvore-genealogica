@@ -2079,9 +2079,9 @@ window.DADOS = {
     "m14",
     "m15"
    ],
-   "nome": "Avelino, Joaquim, Luiz e Arthur",
+   "nome": "Avelino, Manoel, Joaquim, Luiz e Arthur",
    "relacao": "irmãos de Bebiana do Rosário",
-   "texto": "Todos batizados em Sacavém. Avelino nasceu a 26-1-1886 e foi batizado a 18-7-1886; padrinhos Ventura Ferreira e Felismina do Rosário, «tios maternos do baptizado»; nota à margem: «fallecido» em outubro de 1903 (provável). Joaquim nasceu a 19-11-1890 e morreu a 12-8-1894, com três anos (nota à margem). Luiz nasceu a 9-9-1896; o padrinho foi o avô Manoel Ferreira, já viúvo. Arthur nasceu a 21-2-1901, quase dois anos depois da sobrinha Aurelina.",
+   "texto": "Todos batizados em Sacavém. Avelino nasceu a 26-1-1886 e foi batizado a 18-7-1886; padrinhos Ventura Ferreira e Felismina do Rosário, «tios maternos do baptizado»; nota à margem: «fallecido» em outubro de 1903 (provável). Manoel nasceu a 6-9-1888 e foi batizado a 25-12-1888, com os tios João José Vaz e Amélia Ferreira por padrinhos; segundo as notas à margem, casou em 1914(?) em Bucelas com Al…(?) Maria, de Arranhó, e morreu na freguesia de Bucelas antes de abril de 1967(?). Joaquim nasceu a 19-11-1890 e morreu a 12-8-1894, com três anos (nota à margem). Luiz nasceu a 9-9-1896; o padrinho foi o avô Manoel Ferreira, já viúvo. Arthur nasceu a 21-2-1901, quase dois anos depois da sobrinha Aurelina.",
    "estado": "documentado",
    "membros": [
     {
@@ -2090,6 +2090,14 @@ window.DADOS = {
      "relacao": "irmão de Bebiana do Rosário",
      "docs": [
       "m-1886-avelino"
+     ]
+    },
+    {
+     "nome": "Manoel",
+     "anos": "1888",
+     "relacao": "irmão de Bebiana do Rosário",
+     "docs": [
+      "m-1888-manoel"
      ]
     },
     {
@@ -2161,7 +2169,7 @@ window.DADOS = {
    ],
    "nome": "Amélia Ferreira",
    "relacao": "irmã de Bernardino",
-   "texto": "Casou a 1 de junho de 1884 em Sacavém com João José Vaz, trabalhador (no assento do casamento o apelido lê-se «Braz»?; o batismo do filho Manoel, de 1890, escreve claramente «Vaz»). Tinha 19 anos e era filha de Daniel Ferreira Rasteiro e Anna de Jesus. Mesma testemunha do casamento do irmão, uma semana depois. Filhos conhecidos: Daniel (1885) e Manoel (1890).",
+   "texto": "Casou a 1 de junho de 1884 em Sacavém com João José Vaz, trabalhador (no assento do casamento e no batismo do sobrinho Manoel, de 1888, o apelido lê-se «Braz»; o batismo do filho Manoel, de 1890, escreve claramente «Vaz»). Tinha 19 anos e era filha de Daniel Ferreira Rasteiro e Anna de Jesus. Mesma testemunha do casamento do irmão, uma semana depois. Foram padrinhos do sobrinho Manoel, filho de Bernardino, em 1888. Filhos conhecidos: Daniel (1885) e Manoel (1890).",
    "estado": "documentado",
    "membros": [
     {
@@ -2170,6 +2178,7 @@ window.DADOS = {
      "relacao": "irmã de Bernardino",
      "docs": [
       "m-1884-amelia",
+      "m-1888-manoel",
       "m-1890-manoel-vaz"
      ]
     }
@@ -5433,6 +5442,54 @@ window.DADOS = {
    "duvidas": "O apelido «Aresta» lê-se com dúvida. O início do assento (data do batismo e nome) está na página anterior."
   },
   {
+   "id": "m-1888-manoel",
+   "lado": "materno",
+   "ano": 1888,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Manoel, irmão de Bebiana do Rosário",
+   "data": "25 de dezembro de 1888 (nasceu a 6 de setembro, às três da manhã)",
+   "local": "Sacavém, Loures",
+   "cota": "PT/TT/PRQ/PLRS12/001/00021, 1888, livro suplementar, n.º 60, fl. 1v–2, imagens m0068–m0069",
+   "link": "https://digitarq.arquivos.pt/fileViewer/db3c22ea800b4de38b27a1e39200dddb?isRepresentation=false&selectedFile=26516452&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "manoel1888-batismo.jpg",
+     "legenda": "Recorte do assento n.º 60, com as duas notas à margem: começa na folha 1v do livro suplementar (imagem m0068) e acaba na folha 2 (imagem m0069)"
+    },
+    {
+     "f": "plrs12-001-00021-m0068.jpg",
+     "legenda": "Folha 1v do livro suplementar de 1888 (imagem m0068)"
+    },
+    {
+     "f": "plrs12-001-00021-m0069.jpg",
+     "legenda": "Folha 2 do livro suplementar de 1888 (imagem m0069)"
+    }
+   ],
+   "pessoas": [
+    "m14",
+    "m15",
+    "m28",
+    "m29",
+    "m30",
+    "m31"
+   ],
+   "parentes": [
+    "r-avelino",
+    "r-amelia"
+   ],
+   "estado": "documentado",
+   "nota": "Os mesmos pais e os mesmos quatro avós dos irmãos Avelino, Joaquim, Luiz e Arthur. Os padrinhos são os tios João José Vaz (aqui escrito «Braz») e Amélia Ferreira, irmã de Bernardino. O índice de 1888 (imagem m0073) remete para este assento: «Manoel — Bernardino Ferr.ª e Victorina do Rosario — 1v. do L.º sup.to». As notas à margem dizem que Manoel casou em 1914 no posto do registo civil de Bucelas e que morreu na freguesia de Bucelas.",
+   "transcricao": [
+    "À margem: «N.º 60 — Manoel — 25 de Dezembro de 1888».",
+    "Aos vinte e cinco dias do mez de Dezembro do anno de mil e oito centos e oitenta e oito, n'esta Egreja Parochial de Nossa Senhora da Purificação de Sacavem, fora de muros, Concelho de Loures, Diocese de Lisboa, baptizei solemnemente um individuo do sexo masculino a quem dei o nome de Manoel, primeiro do nome, nascido n'esta freguezia, entre muros, no primeiro Bairro de Lisboa, pelas tres horas da manhã do dia seis do mez de Setembro proximo passado, filho legitimo de Bernardino Ferreira, trabalhador, nascido e baptizado n'esta freguezia, e de Victorina do Rosario, domestica, nascida e baptizada na freguezia de Appellação, Concelho de Loures, ambos moradores n'esta freguezia, entre muros, aonde foram recebidos; neto paterno de Daniel Ferreira e de Anna de Jesus, e materno de Manuel Ferreira Aresta e de Luiza do Rosario. Foi padrinho João José Braz, casado, trabalhador, e madrinha sua mulher Amelia Ferreira, domestica, ambos moradores n'esta freguezia, entre muros, os quaes sei serem os proprios.",
+    "[folha 2] E para constar lavrei em duplicado este assento, que, depois de lido e conferido perante o pae e os padrinhos, só eu assignei, em razão d'estes não saberem escrever. Era ut supra.",
+    "O Prior Adriano Joaquim Borges",
+    "Nota 1 à margem (registo civil): «Casou com Al…(?) Maria, de 17 anos, natural de Arranhó, Arruda dos Vinhos, filha de António Alves da Silva e de Maria Inácia, no Posto de Bucelas deste concelho, no dia 7. Assento n.º 84 do dia 7 de Fevereiro de 1914(?). Em …(?) de Dezembro de mil novecentos e sessenta e três.»",
+    "Nota 2 à margem: «Faleceu na freguesia de Bucelas, concelho de Loures, pelas 9 horas do dia 2. Assento n.º 234 do dia 26. Em vinte e seis de Abril de mil novecentos e sessenta e sete(?).» Assinatura: «Joaquim Penim(?)»."
+   ],
+   "duvidas": "A letra do assento é rápida, mas os nomes leem-se bem. As duas notas à margem estão escritas muito pequenas: o nome próprio da mulher (Alzira? Albertina?), o ano do casamento (1914?) e o ano da nota de óbito (1967?) leem-se com dúvida. A nota de óbito não escreve o mês nem o ano da morte; a data da nota (26 de abril de 1967?) só diz que Manoel já tinha morrido."
+  },
+  {
    "id": "m-1890-manoel-vaz",
    "lado": "materno",
    "ano": 1890,
@@ -6074,7 +6131,7 @@ window.DADOS = {
     "Certidões de nascimento e de óbito de Bebiana Adosinda, pedidas a uma conservatória do registo civil.",
     "Onde nasceu Adelino Queirós e quem foram os pais.",
     "Óbitos de José Mendes (n. 1874) e de Bebiana do Rosário.",
-    "Batismos de Sacavém: índices de 1888, 1893 e 1894, e os livros de 1903 a 1905, que não têm índice, à procura de mais filhos de Bernardino e Victorina e de Amélia e João José Vaz.",
+    "Batismos de Sacavém: índices de 1893 e 1894, e os livros de 1903 a 1905, que não têm índice, à procura de mais filhos de Bernardino e Victorina e de Amélia e João José Vaz.",
     "Batismo de Aurélio (n. 15-3-1901), talvez em Apelação, a terra da mãe.",
     "Se Ventura Ferreira e Carolina da Conceição casaram e tiveram mais filhos depois de 1899; batismos de Ventura e de Felismina do Rosário em Apelação.",
     "Se Bibiana (n. 1903) sobreviveu: o batismo não tem averbamentos.",
@@ -6094,7 +6151,8 @@ window.DADOS = {
     "Batismo de José Marques Mendes em Santo André de Cordinhã (Cantanhede).",
     "Leitura certa da terra de António Fernandes Mariano(?) e Ana Gomes (492–493) e da freguesia de São Tiago onde foi batizado o filho António Fernandes (246); batismo de Thereza Maria de Jesus (247), talvez em São João da Talha.",
     "Casamento de José Marques Mendes e Maria de São Pedro em Apelação, antes de 1791: não há livro de casamentos de Apelação em linha entre 1762 e 1860.",
-    "Óbito de Manuel Ferreira Sénior, entre 1836 e 1878."
+    "Óbito de Manuel Ferreira Sénior, entre 1836 e 1878.",
+    "Casamento de Manoel (n. 1888), filho de Bernardino, em Bucelas (1914?), e o óbito dele em Bucelas, no registo civil; filhos dele."
    ],
    "procuras": [
     [
@@ -6241,6 +6299,11 @@ window.DADOS = {
      "Óbito de Francisco, filho de Ventura Ferreira",
      "Óbitos de Sacavém de 1900 (folha 11v, dada à margem do batismo); casamentos de Sacavém de 1899 (margens) e 1900 (até julho)",
      "Encontrado: 23-7-1900, n.º 36. Nos casamentos não vi Ventura Ferreira."
+    ],
+    [
+     "Mais filhos de Bernardino Ferreira e Victorina do Rosário",
+     "Índices dos batismos de Sacavém de 1888 e 1889 (imagens m0072–m0073 e m0124–m0125 do livro de 1888–1889)",
+     "Encontrado em 1888: Manoel, batizado a 25-12-1888 (n.º 60, no livro suplementar). Em 1889 não há filhos de Bernardino nem de João José Vaz."
     ]
    ],
    "livros": [
