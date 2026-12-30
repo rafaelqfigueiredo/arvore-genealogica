@@ -11727,7 +11727,7 @@ window.DADOS = {
     "r-campos"
    ],
    "estado": "documentado",
-   "nota": "Elisa é a filha mais velha de José Ignacio e Lucia Maria que se conhece por documento, quatro anos mais velha do que Jesuina. Os pais ainda eram solteiros; ele era pedreiro. Os avós paternos, Luiz Ignacio de Campos e Maximiana Maria, são os pais de Maria José, por isso Elisa é prima direita de José Mendes (n. 1874). A madrinha, Lucia Monica, de Sacavém, é a mesma de Jesuina em 1887. O averbamento à margem diz que morreu a 10 de setembro de 1950 (registo n.º 341 da Conservatória de Loures).",
+   "nota": "Elisa é a filha de José Ignacio e Lucia Maria com o batismo mais antigo encontrado até agora, quatro anos mais velha do que Jesuina; não sei se Maria Adelaide é mais velha ou mais nova. Os pais ainda eram solteiros; ele era pedreiro. Os avós paternos, Luiz Ignacio de Campos e Maximiana Maria, são os pais de Maria José, por isso Elisa é prima direita de José Mendes (n. 1874). A madrinha, Lucia Monica, de Sacavém, é a mesma de Jesuina em 1887. O averbamento à margem diz que morreu a 10 de setembro de 1950 (registo n.º 341 da Conservatória de Loures).",
    "transcricao": [
     "À margem: «N.º 33 — Eliza — f.ª n.al de José Ignacio de Campos.»",
     "Averbamento à margem: «N.º 1 — Faleceu em 10 do corrente. Registo 341 da Conservatória de Loures. Doc. n.º 3857, maço 3. Lisboa, 1?(7) de Setembro de 1950.» [assinatura]",
@@ -11768,13 +11768,13 @@ window.DADOS = {
     "r-campos"
    ],
    "estado": "documentado",
-   "nota": "Jesuina foi batizada com quatro anos, no mesmo dia que o irmão Luiz. Tem o nome da avó materna. É a filha mais velha de José Ignacio e Lucia Maria que se conhece por documento. Os pais ainda eram solteiros; a nota à margem diz que foi legitimada pelo casamento dos pais. Os avós paternos, Luiz Ignacio de Campos e Maximiana Maria da Conceição, são os pais de Maria José, por isso Jesuina é prima direita de José Mendes (n. 1874). O padrinho, José Mendes, casado, trabalhador, pode ser o tio José Mendes (c. 1844), marido de Maria José, mas o assento não o diz.",
+   "nota": "Jesuina foi batizada com quatro anos, no mesmo dia que o irmão Luiz. Tem o nome da avó materna. A irmã Elisa, nascida em 1879, é mais velha. Os pais ainda eram solteiros; a nota à margem diz que foi legitimada pelo casamento dos pais. Os avós paternos, Luiz Ignacio de Campos e Maximiana Maria da Conceição, são os pais de Maria José, por isso Jesuina é prima direita de José Mendes (n. 1874). O padrinho, José Mendes, casado, trabalhador, pode ser o tio José Mendes (c. 1844), marido de Maria José, mas o assento não o diz.",
    "transcricao": [
     "À margem: «N.º 30 — Jesuina — 30 de Outubro de 1887 — legitimada por matrimonio subsequente, L.º(?) n.º 26(?) fl.»",
     "Aos trinta dias do mez de Outubro do anno de mil e oito centos e oitenta e sette, n'esta Egreja Parochial de Nossa Senhora da Purificação de Sacavem fora de muros, concelho de Loures, Diocese de Lisboa, baptizei solemnemente um individuo do sexo feminino a quem dei o nome de Jesuina, primeira do nome, nascida n'esta freguezia entre muros, no primeiro Bairro de Lisboa, pelas oito horas da manhã do dia onze do mez de Setembro do anno de mil e oito centos e oitenta e tres, filha natural de José Ignacio de Campos, solteiro, de profissão pedreiro, e de Lucia Maria, solteira, de profissão domestica, ambos nascidos, baptizados e moradores n'esta freguezia de Sacavem entre muros; neta paterna de Luiz Ignacio de Campos e de Maximiana Maria da Conceição, e materna de Jesuina Maria e de Manoel Marques Vidinhas. Foi padrinho José Mendes, casado, de profissão trabalhador, e madrinha Lucia Monice(?), solteira, de profissão domestica, ambos moradores n'esta freguezia de Sacavem entre muros, os quaes sei serem os proprios. E para constar lavrei em duplicado este assento, que depois de lido e conferido perante os padrinhos e o pae, que reconheceu na minha presença e na dos padrinhos a baptizada por sua filha, só eu assignei em razão de todos não saberem escrever. Era ut supra.",
     "O Prior Adriano Joaquim Borges."
    ],
-   "duvidas": "O apelido da madrinha («Monice») e a referência ao livro na nota de legitimação («L.º n.º 26 fl.») leem-se com dúvida. O apelido «Vidinhas» do avô materno lê-se bem nos dois assentos de 1887, mas não aparece no casamento de 1893, que diz só «Manuel Marques»."
+   "duvidas": "O apelido da madrinha («Monice») e a referência ao livro na nota de legitimação («L.º n.º 26 fl.») leem-se com dúvida. O apelido «Vidinhas» do avô materno lê-se bem nos dois assentos de 1887, mas não aparece no casamento de 1893, que diz só «Manuel Marques». No batismo de Elisa (1879) a mesma madrinha lê-se «Lucia Monica»."
   },
   {
    "id": "m-1887-luiz",
