@@ -24,9 +24,12 @@
   D.documentos.forEach(function (d) {
     d.pessoas.forEach(function (id) { (docsDe[id] = docsDe[id] || []).push(d); });
   });
-  var parentesDe = {};
+  var parentesDe = {}, parentes = {}, gruposNaArvore = {};
   D.parentes.forEach(function (r) {
+    parentes[r.id] = r;
     r.ancora.forEach(function (id) { (parentesDe[id] = parentesDe[id] || []).push(r); });
+    // Na árvore, cada grupo fica junto da primeira âncora: é a pessoa da linha direta a quem a «relacao» se refere.
+    (gruposNaArvore[r.ancora[0]] = gruposNaArvore[r.ancora[0]] || []).push(r);
   });
   var docsDeParente = {};
   D.documentos.forEach(function (d) {
@@ -76,17 +79,22 @@
     if (r !== 'doc') fecharVisor(true);
     if (r === 'arvore') {
       if (ORIENTACOES.indexOf(partes[1]) >= 0) estado.orient = partes[1];
-      estado.sel = null;
+      estado.sel = null; estado.selParente = null;
       mostrarVista('arvore'); desenharArvore(true); fecharPainel();
       vistaAnterior = location.hash;
     } else if (r === 'pessoa' && pessoas[partes[1]]) {
       var p = pessoas[partes[1]];
       var mudou = !arvoreDesenhada;
       estado.sel = p.id;
+      estado.selParente = parentes[partes[2]] && gruposNaArvore[p.id] && gruposNaArvore[p.id].indexOf(parentes[partes[2]]) >= 0 ? partes[2] : null;
       mostrarVista('arvore');
       desenharArvore(mudou);
       abrirPainel(p);
-      centrarEm(p.id);
+      centrarEm(estado.selParente || p.id);
+      if (estado.selParente) {
+        var bloco = document.getElementById('parente-' + estado.selParente);
+        if (bloco) { bloco.classList.add('destaque'); bloco.scrollIntoView({ block: 'start' }); }
+      }
       vistaAnterior = location.hash;
     } else if (r === 'documentos') {
       mostrarVista('documentos'); desenharDocs(); vistaAnterior = location.hash;
@@ -108,7 +116,7 @@
   var GEOMETRIA = { horizontal: { larg: 212, alt: 52, linha: 62 }, vertical: { larg: 156, alt: 62, linha: 168 } };
   var LARG, ALT, LINHA, FILA = 120, COL = 252, MARGEM = 40, TOPO = 40, ESPACO = 120, ESPACO_H = 90;
   var svg = $('#arvore');
-  var camada, vista = { x: 0, y: 0, k: 1 }, limites = null, posicoes = {}, arvoreDesenhada = false;
+  var camada, vista = { x: 0, y: 0, k: 1 }, limites = null, posicoes = {}, posParentes = {}, arvoreDesenhada = false;
   var TITULOS = ['avó', 'bisavós', 'trisavós', 'tetravós', 'pentavós', 'hexavós', 'heptavós', 'octavós', 'eneavós', 'decavós', 'undecavós', 'duodecavós'];
 
   function criar(tag, attrs, pai) {
@@ -141,7 +149,7 @@
   function desenharArvore(reajustar) {
     var horiz = estado.orient === 'horizontal', geo = GEOMETRIA[estado.orient];
     LARG = geo.larg; ALT = geo.alt; LINHA = geo.linha;
-    posicoes = {};
+    posicoes = {}; posParentes = {};
     var maxG = 0, blocos = [], base = TOPO;
     // Disposição compacta (Reingold–Tilford): cada geração tem a sua coluna, por isso um ramo curto pode
     // ficar à altura de um ramo comprido do vizinho. Junta-se o ramo do pai e o da mãe com o mínimo de
@@ -150,6 +158,15 @@
       var g = geracao(n); if (g > maxG) maxG = g;
       var r = { nos: [[n, 0]], cima: {}, baixo: {} };
       r.cima[g] = 0; r.baixo[g] = 0;
+      // Os grupos de irmãos e parentes ficam na geração da sua pessoa, empilhados do lado de fora do casal
+      // (antes de um pai, depois de uma mãe ou da avó), para o casal continuar junto. Contam no contorno da
+      // geração, por isso a junção dos ramos abre-lhes espaço.
+      var sinal = n % 2 ? 1 : -1;
+      (gruposNaArvore[mapa[n].id] || []).forEach(function (rp, i) {
+        var o = sinal * LINHA * (i + 1);
+        r.nos.push([n, o, rp.id]);
+        r.cima[g] = Math.min(r.cima[g], o); r.baixo[g] = Math.max(r.baixo[g], o);
+      });
       var pai = mapa[2 * n] ? ramo(2 * n, mapa) : null, mae = mapa[2 * n + 1] ? ramo(2 * n + 1, mapa) : null;
       if (pai && mae) {
         var d = LINHA;
@@ -161,7 +178,7 @@
       return r;
     }
     function juntar(r, sub, dy) {
-      sub.nos.forEach(function (x) { r.nos.push([x[0], x[1] + dy]); });
+      sub.nos.forEach(function (x) { r.nos.push([x[0], x[1] + dy, x[2]]); });
       Object.keys(sub.cima).forEach(function (k) {
         r.cima[k] = k in r.cima ? Math.min(r.cima[k], sub.cima[k] + dy) : sub.cima[k] + dy;
         r.baixo[k] = k in r.baixo ? Math.max(r.baixo[k], sub.baixo[k] + dy) : sub.baixo[k] + dy;
@@ -176,7 +193,8 @@
         var cima = Math.min.apply(null, tudo.nos.map(function (x) { return x[1]; }));
         var baixo = Math.max.apply(null, tudo.nos.map(function (x) { return x[1]; }));
         tudo.nos.forEach(function (x) {
-          posicoes[mapa[x[0]].id] = { x: MARGEM + geracao(x[0]) * COL, y: topoBloco + x[1] - cima, g: geracao(x[0]), n: x[0] };
+          var a = { x: MARGEM + geracao(x[0]) * COL, y: topoBloco + x[1] - cima, g: geracao(x[0]), n: x[0] };
+          if (x[2]) { a.ancora = mapa[x[0]].id; posParentes[x[2]] = a; } else posicoes[mapa[x[0]].id] = a;
         });
         blocos.push({ lado: lado, topo: topoBloco });
         topoBloco += baixo - cima + ALT + ESPACO_H;
@@ -191,12 +209,15 @@
       var esq = Math.min.apply(null, tudo.nos.map(function (x) { return x[1]; }));
       var dir = Math.max.apply(null, tudo.nos.map(function (x) { return x[1]; }));
       tudo.nos.forEach(function (x) {
-        posicoes[mapa[x[0]].id] = { x: desloc + x[1] - esq, g: geracao(x[0]), n: x[0] };
+        var a = { x: desloc + x[1] - esq, g: geracao(x[0]), n: x[0] };
+        if (x[2]) { a.ancora = mapa[x[0]].id; posParentes[x[2]] = a; } else posicoes[mapa[x[0]].id] = a;
       });
       blocos.push({ lado: lado, x: desloc - esq, ini: desloc });
       desloc += dir - esq + LARG + ESPACO;
     });
-    if (!horiz) Object.keys(posicoes).forEach(function (id) { posicoes[id].y = TOPO + (maxG - posicoes[id].g) * FILA; });
+    if (!horiz) [posicoes, posParentes].forEach(function (m) {
+      Object.keys(m).forEach(function (id) { m[id].y = TOPO + (maxG - m[id].g) * FILA; });
+    });
     var chao = TOPO + maxG * FILA + ALT;
     svg.innerHTML = '';
     camada = criar('g', {}, svg);
@@ -231,7 +252,43 @@
       }
       criar('path', { d: d, 'class': 'ramo' + (linhaDireta[id] && linhaDireta[mapa[Math.floor(p.sosa / 2)].id] ? ' linha' : '') }, ramos);
     });
+    // Cada grupo liga-se à sua pessoa por um traço interrompido do lado dos filhos (à esquerda na horizontal, por
+    // baixo na vertical), que não se confunde com as linhas contínuas da ascendência.
+    Object.keys(posParentes).forEach(function (rid) {
+      var a = posParentes[rid], b = posicoes[a.ancora], d;
+      if (horiz) {
+        var yb = b.y + ALT / 2 + (a.y > b.y ? 1 : -1) * (ALT / 2 - 10);
+        d = 'M' + b.x + ',' + yb + 'H' + (b.x - 9) + 'V' + (a.y + ALT / 2) + 'H' + a.x;
+      } else {
+        var xb = b.x + LARG / 2 + (a.x > b.x ? 1 : -1) * (LARG / 2 - 14);
+        d = 'M' + xb + ',' + (b.y + ALT) + 'V' + (b.y + ALT + 9) + 'H' + (a.x + LARG / 2) + 'V' + (a.y + ALT);
+      }
+      criar('path', { d: d, 'class': 'ramo-parente' }, ramos);
+    });
     var largura = 0, altura = 0;
+    Object.keys(posParentes).forEach(function (rid) {
+      var r = parentes[rid], a = posParentes[rid];
+      largura = Math.max(largura, a.x + LARG); altura = Math.max(altura, a.y + ALT);
+      var nd = (docsDeParente[rid] || []).length;
+      var g = criar('g', { 'class': 'no-parente ' + (CLASSE[r.estado] || '') + (rid === estado.selParente ? ' sel' : ''),
+        transform: 'translate(' + a.x + ',' + a.y + ')', tabindex: '0', role: 'treeitem',
+        'aria-label': r.nome + ', ' + r.relacao + ', ' + r.estado + ', ' + nd + ' documentos', 'data-ancora': a.ancora, 'data-parente': rid }, camada);
+      criar('rect', { 'class': 'caixa', width: LARG, height: ALT, rx: 7 }, g);
+      criar('rect', { x: 0, y: 0, width: 6, height: ALT, rx: 3, fill: COR[CLASSE[r.estado]] || '#999' }, g);
+      if (horiz) {
+        encaixar(criar('text', { x: 14, y: 21, 'class': 'nome' }, g), r.nome, LARG - 22);
+      } else {
+        var nome = criar('text', { x: 14, y: 20, 'class': 'nome' }, g);
+        var nome2 = criar('text', { x: 14, y: 34, 'class': 'nome' }, g);
+        quebrar(nome, nome2, r.nome, LARG - 22);
+      }
+      encaixar(criar('text', { x: 14, y: horiz ? 39 : 51, 'class': 'info' }, g), r.relacao, LARG - (nd ? 54 : 22));
+      if (nd) {
+        var dd = criar('text', { x: LARG - 8, y: horiz ? 41 : 51, 'class': 'ndocs', 'text-anchor': 'end' }, g);
+        dd.textContent = '▤ ' + nd;
+      }
+      var tt = criar('title', {}, g); tt.textContent = r.nome + ' — ' + r.relacao + ' (' + r.estado + ')';
+    });
     Object.keys(posicoes).forEach(function (id) {
       var p = pessoas[id], a = posicoes[id];
       largura = Math.max(largura, a.x + LARG); altura = Math.max(altura, a.y + ALT);
@@ -280,9 +337,10 @@
     if (!r.width || !limites) return;
     if (estado.orient === 'horizontal') {
       var y0 = Infinity, y1 = -Infinity, x1 = 0;
-      Object.keys(posicoes).forEach(function (id) {
-        var a = posicoes[id];
-        if (pessoas[id].lado !== 'materno') return;
+      var materno = [];
+      Object.keys(posicoes).forEach(function (id) { if (pessoas[id].lado === 'materno') materno.push(posicoes[id]); });
+      Object.keys(posParentes).forEach(function (id) { if (parentes[id].lado === 'materno') materno.push(posParentes[id]); });
+      materno.forEach(function (a) {
         // Deeper generations can sit above the first four, so the side title is placed from all of them.
         y0 = Math.min(y0, a.y);
         if (a.g <= 3) { y1 = Math.max(y1, a.y + ALT); x1 = Math.max(x1, a.x + LARG); }
@@ -321,7 +379,7 @@
     aplicar();
   }
   function centrarEm(id) {
-    var a = posicoes[id]; if (!a) return;
+    var a = posicoes[id] || posParentes[id]; if (!a) return;
     var r = svg.getBoundingClientRect();
     var painelAberto = !$('#painel').hidden && r.width > 640;
     var largUtil = painelAberto ? r.width - Math.min(420, r.width) : r.width;
@@ -379,10 +437,14 @@
     if (moveu) return;
     var g = e.target.closest && e.target.closest('.no');
     if (g) ir('#/pessoa/' + g.getAttribute('data-id'));
+    var gp = e.target.closest && e.target.closest('.no-parente');
+    if (gp) ir('#/pessoa/' + gp.getAttribute('data-ancora') + '/' + gp.getAttribute('data-parente'));
   });
   svg.addEventListener('keydown', function (e) {
     var g = e.target.closest && e.target.closest('.no');
     if (g && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); ir('#/pessoa/' + g.getAttribute('data-id')); }
+    var gp = e.target.closest && e.target.closest('.no-parente');
+    if (gp && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); ir('#/pessoa/' + gp.getAttribute('data-ancora') + '/' + gp.getAttribute('data-parente')); }
   });
   $$('[data-zoom]').forEach(function (b) {
     b.addEventListener('click', function () {
@@ -441,7 +503,7 @@
     if (par.length) {
       h += '<h3>Irmãos e outros parentes</h3>' + par.map(function (r) {
         var ds = docsDeParente[r.id] || [];
-        return '<div class="parente"><strong>' + esc(r.nome) + '</strong><span class="rel">' + esc(r.relacao) + '</span> ' +
+        return '<div class="parente" id="parente-' + r.id + '"><strong>' + esc(r.nome) + '</strong><span class="rel">' + esc(r.relacao) + '</span> ' +
           (r.estado !== 'documentado' ? rotulo(r.estado) : '') + '<p>' + esc(r.texto) + '</p>' +
           (ds.length ? '<p>' + ds.map(function (d) { return '<button type="button" class="ligacao" data-doc="' + d.id + '">' + esc(d.titulo) + '</button>'; }).join(' · ') + '</p>' : '') + '</div>';
       }).join('');
@@ -589,6 +651,7 @@
     el.innerHTML = h; el.dataset.feito = '1';
   }
 
-  $('#legenda-estados').innerHTML = ESTADOS.map(function (e) { return '<li><i style="background:' + COR[e[1]] + '"></i>' + e[0] + '</li>'; }).join('');
+  $('#legenda-estados').innerHTML = ESTADOS.map(function (e) { return '<li><i style="background:' + COR[e[1]] + '"></i>' + e[0] + '</li>'; }).join('') +
+    '<li><i class="parente-amostra"></i>irmãos e outros parentes</li>';
   rota();
 })();
