@@ -1042,7 +1042,8 @@ window.DADOS = {
     "[documentado] Pai de Manuel Joaquim. Do Marmelete (1855) ou de Odiáxere (1867): os assentos divergem.",
     "[documentado] Casou solteiro no Marmelete a 27 de setembro de 1831 com Francisca Maria. Filho de Joaquim Duarte, natural do Marmelete, e de Francisca Maria, de Odiáxere.",
     "[documentado] Natural de Odiáxere e lavrador, morador no Val d'Horta, no Marmelete, em 1832 (batismo do filho). Isto concorda com 1867 e não com 1855.",
-    "[provável] Nasceu depois de maio de 1801, quando os pais casaram em Odiáxere. O batismo dele não foi lido."
+    "[documentado] Teve uma meia-irmã, Maria, batizada em Odiáxere a 2 de fevereiro de 1812, filha do segundo casamento da mãe com Joaquim António de Paiva(?).",
+    "[provável] Nasceu entre 1801 e 1811, enquanto a mãe esteve casada com Joaquim Duarte. Li os batismos de Odiáxere de 1801 a fevereiro de 1812 (livro B5, imagens 3–75) e não encontrei o dele."
    ]
   },
   {
@@ -1159,7 +1160,8 @@ window.DADOS = {
     "[documentado] Avô paterno de Manuel Joaquim (casamento de 1855).",
     "[documentado] Natural do Marmelete, segundo o casamento do filho (casamento de 1831); o de 1855 dá-o de Odiáxere. Filho de Manoel Duarte e de Maria da Costa, do Marmelete.",
     "[documentado] O batismo do neto (1832) também o dá do Marmelete.",
-    "[documentado] Casou solteiro em Odiáxere a 19 de maio de 1801 com Francisca Maria. O assento dá os pais, Manoel Duarte e Maria da Costa, «naturaes de Marmelete», e os avós, João Rodrigues e Maria da Encarnação, António Pires e Isabel de Freitas, todos do Marmelete."
+    "[documentado] Casou solteiro em Odiáxere a 19 de maio de 1801 com Francisca Maria. O assento dá os pais, Manoel Duarte e Maria da Costa, «naturaes de Marmelete», e os avós, João Rodrigues e Maria da Encarnação, António Pires e Isabel de Freitas, todos do Marmelete.",
+    "[provável] Morreu antes de 1811: em fevereiro de 1812 a viúva, Francisca Maria, já tinha uma filha do segundo casamento. O óbito dele não foi lido."
    ]
   },
   {
@@ -1176,7 +1178,8 @@ window.DADOS = {
     "[documentado] De Odiáxere, segundo o casamento do filho (casamento de 1831); o de 1855 dá-a do Marmelete. Filha de Ignacio Vicente, de Odiáxere, e de Catharina Alves, da Bordeira.",
     "[documentado] O batismo do neto (1832) também a dá de Odiáxere.",
     "[documentado] Casou solteira em Odiáxere a 19 de maio de 1801 com Joaquim Duarte. Filha de Ignacio Vicente e de Catharina Alvares; os avós, Vicente Annes(?) e Maria Gonçalves, Manoel Marreiros e Marianna Dias, são dados como «naturaes dos Montes Ruivos desta freguezia» de Odiáxere.",
-    "[documentado] Tinha uma irmã, Vicencia Joaquina, casada com António Pedro, de Monchique, e moradora no Monte Ruivo, em Odiáxere; a filha delas, Ignacia, foi batizada em Odiáxere a 12 de setembro de 1802."
+    "[documentado] Tinha uma irmã, Vicencia Joaquina, casada com António Pedro, de Monchique, e moradora no Monte Ruivo, em Odiáxere; a filha delas, Ignacia, foi batizada em Odiáxere a 12 de setembro de 1802.",
+    "[documentado] Voltou a casar, com Joaquim António de Paiva(?), natural de São Sebastião de Lagos. A filha deles, Maria, nasceu a 26 de janeiro de 1812 e foi batizada em Odiáxere a 2 de fevereiro de 1812, «segunda [do matrimónio] ex parte matris». O assento dá Francisca Maria natural de Odiáxere, moradora no Monte Ruivo, filha de Ignacio Vicente, de Odiáxere, e de Catharina Alvares, da Bordeira."
    ]
   },
   {
@@ -2947,6 +2950,28 @@ window.DADOS = {
      "mesmosPais": true
     }
    ]
+  },
+  {
+   "id": "r-maria-1812",
+   "lado": "paterno",
+   "ancora": [
+    "p33",
+    "p16"
+   ],
+   "nome": "Maria",
+   "relacao": "meia-irmã de José Joaquim",
+   "texto": "Filha do segundo casamento de Francisca Maria (33) com Joaquim António de Paiva(?), natural de São Sebastião de Lagos, filho de Vicente Pereira(?), de São Sebastião, e de Anna Joaquina, de Portimão. Nasceu a 26 de janeiro de 1812 no Monte Ruivo, em Odiáxere.",
+   "estado": "documentado",
+   "membros": [
+    {
+     "nome": "Maria",
+     "anos": "1812",
+     "relacao": "meia-irmã de José Joaquim",
+     "docs": [
+      "p-1812-maria"
+     ]
+    }
+   ]
   }
  ],
  "documentos": [
@@ -4151,6 +4176,39 @@ window.DADOS = {
     "O Cura Francisco M[art]iz(?)"
    ],
    "duvidas": "Leitura segura."
+  },
+  {
+   "id": "p-1812-maria",
+   "lado": "paterno",
+   "ano": 1812,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Maria, meia-irmã de José Joaquim",
+   "data": "2 de fevereiro de 1812 (nasceu a 26 de janeiro)",
+   "local": "Odiáxere, Lagos",
+   "cota": "PT/TT/PRQ/PLGS04/001/B5, imagem 75, página da direita",
+   "link": "https://digitarq.arquivos.pt/details?id=9ca72def59124324ba075125fdfbf2fc",
+   "imagens": [
+    {
+     "f": "1812-batismo-maria-meia-irma-jose-joaquim-odiaxere-b5-img75.jpg",
+     "legenda": "Segundo assento da página da direita da imagem 75. Na margem: «Maria»."
+    }
+   ],
+   "pessoas": [
+    "p33",
+    "p66",
+    "p67"
+   ],
+   "parentes": [
+    "r-maria-1812"
+   ],
+   "estado": "documentado",
+   "nota": "A mãe é Francisca Maria (33), viúva de Joaquim Duarte: tem os mesmos pais (Ignacio Vicente, de Odiáxere, e Catharina Alvares, da Bordeira) e mora no mesmo sítio, o Monte Ruivo. O assento diz que Maria é do segundo matrimónio da mãe. Por isso Joaquim Duarte (32) já tinha morrido em 1811, e José Joaquim (16) nasceu antes disso.",
+   "transcricao": [
+    "[margem:] Maria",
+    "Aos dous de Fevereiro de mil oito centos e doze Eu o Padre Miguel Carlos de Mira Escalço, actual Paroco nesta freguezia do Diaxere, solemnemente baptizei e puz os santos oleos em Maria, primeira deste nome, tida do primeiro Matrimonio ex parte patris, segundo ex parte matris, a qual nasceo aos vinte seis de [riscado: Dezembro] Janeiro de mil oito centos e doze, filha de Joaquim Antonio de Paiva(?), natural da freguezia de São Sebastião de Lagos, e Francisca Maria, natural desta freguezia do Diaxere, e nella moradores no monte Ruivo; neta paterna de Vicente Pereira(?), da dita freguezia de São Sebastião, e de Anna Joaquina, natural de Portimão; e materna de Ignacio Vicente e Catharina Alvares, elle desta freguezia, ella da Bordeira. Forão padrinhos João Urbano, solteiro, [palavra riscada] e sua mãi Maria Ignez(?), casada com Antonio Lucio(?), moradores em a Horta do Cavaleiro de Lagos. Dia, mez, era ut supra.",
+    "O Par.co Miguel Carlos de Mira Escalço"
+   ],
+   "duvidas": "Leem-se com dúvida os apelidos «de Paiva» do pai e «Pereira» do avô, e os nomes da madrinha e do marido. O assento não diz o nome do primeiro marido de Francisca Maria; a ligação a Joaquim Duarte vem dos pais dela e do lugar, que são os mesmos do casamento de 1801 e do batismo de 1802. Não li o segundo casamento nem o óbito de Joaquim Duarte."
   },
   {
    "id": "p-1813-maria",
@@ -6624,6 +6682,7 @@ window.DADOS = {
   },
   "paterno": {
    "falta": [
+    "Batismo de José Joaquim (16), nascido entre 1801 e 1811: talvez no Marmelete (B7, B8) ou numa página ilegível de Odiáxere. Segundo casamento de Francisca Maria (33) e óbito de Joaquim Duarte (32), antes de 1811.",
     "Assento de nascimento de Isabel Maria Alves (1), de 28 de dezembro de 1931: registo civil com menos de 100 anos, só por certidão de uma conservatória. Confirmaria onde nasceu (Olhão?).",
     "Batismo e data de nascimento de Teresa Joaquina (3) e os pais dela. Os livros de Bensafrim de 1906 a 1911 e o Registo Civil de Lagos não aparecem no DigitArq.",
     "Batismo de José Joaquim (16), depois de maio de 1801, talvez em Odiáxere (B5) ou no Marmelete. Batismo de Francisca Maria (17), do Marmelete, por volta de 1805–1812. Pais de 128 a 135: Marmelete e Montes Ruivos, em Odiáxere. Pais de 68 a 79: Marmelete, Bordeira, Lagos, Cercal, Odemira e Alvor.",
@@ -6770,6 +6829,11 @@ window.DADOS = {
      "Família de Francisca Maria (33) em Odiáxere",
      "Odiáxere B5 (1801–1815), margens das imagens 3–16",
      "Encontrado o batismo de Ignacia (12-9-1802, imagem 11), filha da irmã Vicencia Joaquina."
+    ],
+    [
+     "Batismo de José Joaquim (16)",
+     "Odiáxere B5 (1801–1815), margens das imagens 3–75 (julho de 1801 a fevereiro de 1812), todos os assentos de José",
+     "Não encontrado. Encontrado o batismo de Maria (2-2-1812, imagem 75), filha do segundo casamento de Francisca Maria (33)."
     ]
    ],
    "armadilhas": [
