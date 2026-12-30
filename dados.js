@@ -1698,7 +1698,8 @@ window.DADOS = {
     "[documentado] Em 1766 aparecem mais dois irmãos dela: a cunhada Suzana Maria casada com Manoel da Costa, e o irmão José Justo, solteiro, padrinho com a mãe.",
     "[documentado] Em fevereiro de 1767 batizou o filho João.",
     "[documentado] Em setembro de 1769 batizou o filho Manoel, o futuro Manoel Pacheco (34). A madrinha também se chamava Maria Pacheca, do Val de Carros, em Bensafrim. Em outubro de 1769 aparece mais um irmão dela, José Dias, casado com Andreza Maria, nos Três Figos.",
-    "[provável] O apelido vem-lhe da avó materna, Maria Pacheca (279), da Rua Nova: os pais casaram no Marmelete a 18 de setembro de 1719, e a mãe, Maria Rodrigues, era filha de Manoel Rodrigues e de Maria Pacheca. O irmão António Justo tem o nome do avô paterno, António Justo (276)."
+    "[provável] O apelido vem-lhe da avó materna, Maria Pacheca (279), da Rua Nova: os pais casaram no Marmelete a 18 de setembro de 1719, e a mãe, Maria Rodrigues, era filha de Manoel Rodrigues e de Maria Pacheca. O irmão António Justo tem o nome do avô paterno, António Justo (276).",
+    "[provável] O irmão mais velho, Manoel, nasceu em julho de 1720 na Rua Nova."
    ]
   },
   {
@@ -2153,7 +2154,8 @@ window.DADOS = {
     "[provável] Casou no Marmelete a 18 de setembro de 1719 com Maria Rodrigues, da Rua Nova; o assento dá-o como filho de António Justo e de Izabel Fernandes, moradores no sítio da «Esmoutada»(?).",
     "[provável] Irmão de Vicente Francisco, que casou no Marmelete em outubro de 1731 com Ignes Duarte: os dois são filhos de António Justo e de Izabel Fernandes, da Esmoitada.",
     "[provável] Irmão também de Izabel, que casou no mesmo dia, 9 de outubro de 1731, com António da Costa.",
-    "[provável] Os pais, António Justo e Izabel Fernandes, casaram no Marmelete a 9 de outubro de 1696. Manoel Dias deve ter nascido depois disso."
+    "[provável] Os pais, António Justo e Izabel Fernandes, casaram no Marmelete a 9 de outubro de 1696. Manoel Dias deve ter nascido depois disso.",
+    "[provável] O primeiro filho, Manoel, nasceu em julho de 1720 na Rua Nova e foi batizado a 11 de agosto. A madrinha foi uma Pachela, solteira, filha de Francisco Rodrigues Lopes (726), também da Rua Nova."
    ]
   },
   {
@@ -2181,7 +2183,8 @@ window.DADOS = {
     "[documentado] Em outubro de 1769 o filho José Dias batizou a filha Maria, nos Três Figos.",
     "[documentado] Em 27 de novembro de 1741 o filho Manoel Rodrigues, solteiro, casou no Marmelete com Catherina Jorge. Era portanto mãe já por volta de 1720.",
     "[provável] Em 20 de setembro de 1749 o filho Simão Pacheco casou no Marmelete com Maria Duarte; o assento chama à mãe «[...] Maria Roiz», com uma palavra antes que não consigo ler.",
-    "[provável] Casou no Marmelete a 18 de setembro de 1719 com Manoel Dias; o assento dá-a como filha de Manoel Rodrigues, já defunto, e de Maria Pacheca, moradores na Rua Nova. Daí vem o apelido Pacheca da filha Maria (69) e Pacheco do filho Simão."
+    "[provável] Casou no Marmelete a 18 de setembro de 1719 com Manoel Dias; o assento dá-a como filha de Manoel Rodrigues, já defunto, e de Maria Pacheca, moradores na Rua Nova. Daí vem o apelido Pacheca da filha Maria (69) e Pacheco do filho Simão.",
+    "[provável] O primeiro filho, Manoel, nasceu em julho de 1720, dez meses depois do casamento, e foi batizado a 11 de agosto."
    ]
   },
   {
@@ -2599,7 +2602,8 @@ window.DADOS = {
    "lugar": "Pé de Frio",
    "texto": [
     "[documentado] Mãe de Francisca Duarte (casamento de 1750).",
-    "[provável] Casou no Marmelete a 11 de janeiro de 1729 com Francisco Rodrigues, viúvo, do Pé do Frio. Era solteira, filha de Francisco Rodrigues Lopes e de Maria Pacheca(?), da Rua Nova."
+    "[provável] Casou no Marmelete a 11 de janeiro de 1729 com Francisco Rodrigues, viúvo, do Pé do Frio. Era solteira, filha de Francisco Rodrigues Lopes e de Maria Pacheca(?), da Rua Nova.",
+    "[provável] Irmã provável de Ignes(?) Pachela, filha do mesmo pai, que foi madrinha no Marmelete em agosto de 1720."
    ]
   },
   {
@@ -2631,7 +2635,8 @@ window.DADOS = {
     "[provável] A irmã Anna de Souza(?), filha de Francisco de Souza e de Maria Jorge, dos Grelhos, casou no Marmelete a 11 de julho de 1702 com Vicente Duarte.",
     "[provável] Outra irmã, Maria de Jesus(?), filha de Francisco de Souza e de Maria Jor[ge](?), dos Grelhos, casou no Marmelete a 26 de agosto de 1704 com António Rodrigues, do Alferce.",
     "[provável] A irmã Anna do Corpo de Deos, viúva de Vicente Duarte, casou outra vez no Marmelete a 3 de agosto de 1706 com José Rodrigues, irmão do marido da irmã Maria.",
-    "[provável] Em fevereiro de 1720, ainda solteira, foi madrinha de Maria, filha de Pedro(?) de Souza e de Catherina da Costa, dos Grelhos; o assento dá-a como filha de Francisco de Souza e de Maria Jorge."
+    "[provável] Em fevereiro de 1720, ainda solteira, foi madrinha de Maria, filha de Pedro(?) de Souza e de Catherina da Costa, dos Grelhos; o assento dá-a como filha de Francisco de Souza e de Maria Jorge.",
+    "[provável] Em junho de 1720 a irmã provável Anna do Corpo de Deos e o marido José Rodrigues batizaram a filha Catherina no Marmelete."
    ]
   },
   {
@@ -3084,7 +3089,8 @@ window.DADOS = {
    "aka": "",
    "lugar": "Rua Nova, Marmelete",
    "texto": [
-    "[provável] Pai de Margarida Lopes (363). Sabe-se pelo casamento da filha com Francisco Rodrigues, a 11 de janeiro de 1729, no Marmelete; morava na Rua Nova. A filha usa o apelido Lopes dele."
+    "[provável] Pai de Margarida Lopes (363). Sabe-se pelo casamento da filha com Francisco Rodrigues, a 11 de janeiro de 1729, no Marmelete; morava na Rua Nova. A filha usa o apelido Lopes dele.",
+    "[provável] Em agosto de 1720 uma filha dele, Ignes(?) Pachela, solteira, foi madrinha de Manoel, filho de Manoel Dias e de Maria Rodrigues. O assento escreve «F.co Roiz Lopes, da Rua Nova»."
    ]
   },
   {
@@ -3098,7 +3104,8 @@ window.DADOS = {
    "lugar": "Rua Nova, Marmelete",
    "texto": [
     "[provável] Mãe de Margarida Lopes (363) (casamento da filha, 11 de janeiro de 1729, no Marmelete); morava na Rua Nova. O apelido lê-se com dúvida, «Pacheca» ou «Pachela».",
-    "[hipótese] Em 1719 a mãe de Maria Rodrigues (139), também da Rua Nova, chamava-se Maria Pacheca (279) e era viúva de Manoel Rodrigues. Pode ser a mesma mulher, casada outra vez, ou outra Maria Pacheca. Não sei."
+    "[hipótese] Em 1719 a mãe de Maria Rodrigues (139), também da Rua Nova, chamava-se Maria Pacheca (279) e era viúva de Manoel Rodrigues. Pode ser a mesma mulher, casada outra vez, ou outra Maria Pacheca. Não sei.",
+    "[provável] Em 1720 uma filha de Francisco Rodrigues Lopes chama-se Ignes(?) Pachela; o apelido da filha apoia a leitura «Pachela» do nome da mãe."
    ]
   },
   {
@@ -4395,7 +4402,7 @@ window.DADOS = {
    ],
    "nome": "António Justo, Manoel Rodrigues Dias, João Rodrigues Dias, Simão Pacheco, José Justo, José Dias, Francisca Angélica e Angélica Maria",
    "relacao": "irmãos de Maria Pacheca",
-   "texto": "Filhos de Manoel Dias e de Maria Rodrigues, da Rua Nova, no Marmelete. António Justo era casado com Izidora Maria, irmã de Bartholomeu Dias; moravam no Val da Cerva, onde nasceram os filhos João (10-2-1757) e Maria (16-1-1759). Em setembro de 1765 foram padrinhos da sobrinha Angélica, irmã de Manoel Pacheco. Manoel Rodrigues Dias, casado com Suzana Maria, batizou a filha Thereza em janeiro de 1758. João Rodrigues Dias, casado com Anna Maria, irmã de Bartholomeu Dias, batizou a filha Izabel no Monte Alegre em novembro de 1760. Simão Pacheco, casado com Guiomar da Costa, de Budens, batizou o filho António na Rua Nova em março de 1760. José Justo, solteiro, foi padrinho com a mãe em junho de 1766. José Dias, casado com Andreza Maria, batizou a filha Maria nos Três Figos em outubro de 1769; não sei se é o mesmo José Justo. Francisca Angélica, casada com Vicente Marreiro, de Aljezur, batizou o filho Manoel no Marmelete a 4-1-1759. Angélica Maria, solteira, foi madrinha dos sobrinhos José (1757), Manoel (1759) e António (1760). Em 27 de novembro de 1741 um Manoel Rodrigues, solteiro, filho de Manoel Dias e Maria Rodrigues, da Rua Nova, casou com Catherina Jorge, filha de Sebastião Dias e Leonor Fernandes; não sei se é o mesmo Manoel Rodrigues Dias, casado outra vez, ou outro irmão com o mesmo nome. Em 20 de setembro de 1749 um Simão Pacheco, filho de Manoel Dias e de Maria Rodrigues, casou no Marmelete com Maria Duarte, filha de Francisco Duarte e Izabel Ma[...](?); não sei se é o mesmo Simão Pacheco que em 1760 era casado com Guiomar da Costa. Os pais casaram no Marmelete a 18 de setembro de 1719; os filhos António Justo e José Justo têm o nome do avô paterno, António Justo, e Maria Pacheca e Simão Pacheco o apelido da avó materna, Maria Pacheca.",
+   "texto": "Filhos de Manoel Dias e de Maria Rodrigues, da Rua Nova, no Marmelete. António Justo era casado com Izidora Maria, irmã de Bartholomeu Dias; moravam no Val da Cerva, onde nasceram os filhos João (10-2-1757) e Maria (16-1-1759). Em setembro de 1765 foram padrinhos da sobrinha Angélica, irmã de Manoel Pacheco. Manoel Rodrigues Dias, casado com Suzana Maria, batizou a filha Thereza em janeiro de 1758. João Rodrigues Dias, casado com Anna Maria, irmã de Bartholomeu Dias, batizou a filha Izabel no Monte Alegre em novembro de 1760. Simão Pacheco, casado com Guiomar da Costa, de Budens, batizou o filho António na Rua Nova em março de 1760. José Justo, solteiro, foi padrinho com a mãe em junho de 1766. José Dias, casado com Andreza Maria, batizou a filha Maria nos Três Figos em outubro de 1769; não sei se é o mesmo José Justo. Francisca Angélica, casada com Vicente Marreiro, de Aljezur, batizou o filho Manoel no Marmelete a 4-1-1759. Angélica Maria, solteira, foi madrinha dos sobrinhos José (1757), Manoel (1759) e António (1760). Em 27 de novembro de 1741 um Manoel Rodrigues, solteiro, filho de Manoel Dias e Maria Rodrigues, da Rua Nova, casou com Catherina Jorge, filha de Sebastião Dias e Leonor Fernandes; não sei se é o mesmo Manoel Rodrigues Dias, casado outra vez, ou outro irmão com o mesmo nome. Em 20 de setembro de 1749 um Simão Pacheco, filho de Manoel Dias e de Maria Rodrigues, casou no Marmelete com Maria Duarte, filha de Francisco Duarte e Izabel Ma[...](?); não sei se é o mesmo Simão Pacheco que em 1760 era casado com Guiomar da Costa. Em julho de 1720 nasceu o primeiro filho, Manoel, batizado a 11 de agosto; deve ser o Manoel Rodrigues Dias. Os pais casaram no Marmelete a 18 de setembro de 1719; os filhos António Justo e José Justo têm o nome do avô paterno, António Justo, e Maria Pacheca e Simão Pacheco o apelido da avó materna, Maria Pacheca.",
    "estado": "documentado",
    "membros": [
     {
@@ -4412,9 +4419,10 @@ window.DADOS = {
     },
     {
      "nome": "Manoel Rodrigues Dias",
-     "anos": "",
+     "anos": "1720",
      "relacao": "irmão de Maria Pacheca",
      "docs": [
+      "p-1720-batismo-manoel-filho-de-manoel-dias-maria-rodrigues",
       "p-1741-casamento-manoel-rodrigues-catherina-jorge",
       "p-1758-thereza-rodrigues-dias",
       "p-1760-izabel-dias",
@@ -4477,6 +4485,30 @@ window.DADOS = {
       "p-1757-jose-dias",
       "p-1759-manoel-marreiro",
       "p-1760-antonio-pacheco"
+     ],
+     "mesmosPais": true
+    }
+   ]
+  },
+  {
+   "id": "r-ignes-pachela",
+   "lado": "paterno",
+   "ancora": [
+    "p363",
+    "p726",
+    "p727"
+   ],
+   "nome": "Ignes(?) Pachela",
+   "relacao": "irmã provável de Margarida Lopes",
+   "texto": "Filha de Francisco Rodrigues Lopes (726), da Rua Nova, no Marmelete. Em agosto de 1720, solteira, foi madrinha de Manoel, filho de Manoel Dias (138) e de Maria Rodrigues (139). O assento não diz o nome da mãe; o apelido Pachela é o de Maria Pacheca(?) (727), mãe de Margarida Lopes (363). O nome próprio lê-se com dúvida.",
+   "estado": "provável",
+   "membros": [
+    {
+     "nome": "Ignes(?) Pachela",
+     "anos": "",
+     "relacao": "irmã provável de Margarida Lopes",
+     "docs": [
+      "p-1720-batismo-manoel-filho-de-manoel-dias-maria-rodrigues"
      ],
      "mesmosPais": true
     }
@@ -4892,7 +4924,7 @@ window.DADOS = {
    ],
    "nome": "Anna do Corpo de Deos e Maria de Jesus(?)",
    "relacao": "irmãs prováveis de Izabel de Souza",
-   "texto": "Filhas de Francisco de Souza e de Maria Jorge, moradores nos Grelhos, os nomes e o sítio dos pais de Izabel de Souza (365). Anna do Corpo de Deos casou solteira no Marmelete a 11 de julho de 1702 com Vicente Duarte, filho de Manoel Duarte, já defunto, e de Maria Andreza; viúva, casou outra vez a 3 de agosto de 1706 com José Rodrigues, do Alferce. Maria casou a 26 de agosto de 1704 com António Rodrigues, do Alferce, irmão de José.",
+   "texto": "Filhas de Francisco de Souza e de Maria Jorge, moradores nos Grelhos, os nomes e o sítio dos pais de Izabel de Souza (365). Anna do Corpo de Deos casou solteira no Marmelete a 11 de julho de 1702 com Vicente Duarte, filho de Manoel Duarte, já defunto, e de Maria Andreza; viúva, casou outra vez a 3 de agosto de 1706 com José Rodrigues, do Alferce. Maria casou a 26 de agosto de 1704 com António Rodrigues, do Alferce, irmão de José. Em junho de 1720 José Rodrigues e Anna do Corpo de Deos batizaram a filha Catherina no Marmelete; moravam na Malhada de[...].",
    "estado": "provável",
    "membros": [
     {
@@ -4901,7 +4933,8 @@ window.DADOS = {
      "relacao": "irmã provável de Izabel de Souza",
      "docs": [
       "p-1702-casamento-vicente-duarte-anna-de-souza",
-      "p-1706-casamento-jose-rodrigues-anna-do-corpo-de-deos"
+      "p-1706-casamento-jose-rodrigues-anna-do-corpo-de-deos",
+      "p-1720-batismo-catherina-filha-de-jose-rodrigues-anna-do-corpo-de-deos"
      ],
      "mesmosPais": true
     },
@@ -6146,6 +6179,76 @@ window.DADOS = {
     "O Cura Gar. Roiz Lima."
    ],
    "duvidas": "O nome do pai da criança lê-se mal («P[e]dro»?). O assento não diz se Francisco de Souza e Maria Jorge ainda eram vivos; em 1728 já eram defuntos."
+  },
+  {
+   "id": "p-1720-batismo-catherina-filha-de-jose-rodrigues-anna-do-corpo-de-deos",
+   "lado": "paterno",
+   "ano": 1720,
+   "tipo": "Batismo",
+   "titulo": "Catherina, filha de José Rodrigues e de Anna do Corpo de Deos",
+   "data": "9 de junho de 1720 (nascimento); batismo a 16",
+   "local": "Marmelete, Monchique",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B3, imagem 7, página da esquerda, alto",
+   "link": "https://digitarq.arquivos.pt/details?id=c8d30e7165fb4115add4844098f73634",
+   "imagens": [
+    {
+     "f": "1720-batismo-catherina-filha-de-jose-rodrigues-anna-do-corpo-de-deos-marmelete-b3-img7.jpg",
+     "legenda": "O assento: «nasceo Catherina, filha de Joseph Roiz e de sua m.er Anna do Corpo de D.s, m.res na Malhada de[...]»."
+    }
+   ],
+   "pessoas": [
+    "p365",
+    "p730",
+    "p731"
+   ],
+   "parentes": [
+    "r-anna-de-souza"
+   ],
+   "estado": "provável",
+   "nota": "Batismo de Catherina, filha de José Rodrigues e de Anna do Corpo de Deos, o casal que casou no Marmelete a 3 de agosto de 1706. Anna do Corpo de Deos é a irmã provável de Izabel de Souza (365), por isso Catherina é sobrinha provável dela. Os padrinhos foram Luis Camacho e a mulher, Maria Camacha. A família morava então na Malhada de[...], na freguesia do Marmelete; o fim do nome do sítio não se lê.",
+   "transcricao": [
+    "[margem:] Catherina",
+    "Aos nove dias do mes de Junho da era de mil e sete centos e vinte annos nasceo Catherina, filha de Joseph Roiz e de sua m.er Anna do Corpo de D.s, m.res na Malhada de[...](?), freg.a deste Lugar. Eu o P.e Gar. Roiz Lima, Cura nesta Ig.a de nossa Snr.a da Encarnação do Lugar do Marmelete, a baptizei e pus os Santos Oleos aos dezaseis do ditto. Forão padrinhos Luis Camacho e sua m.er M.a Camacha, de que fiz este termo e assignei.",
+    "O Cura Gar. Roiz Lima."
+   ],
+   "duvidas": "O nome do sítio lê-se «Malhada de[...]»: a última palavra está no fim da linha e não a consigo ler. Não sei se é a mesma Anna do Corpo de Deos de 1706, mas o nome e o marido batem."
+  },
+  {
+   "id": "p-1720-batismo-manoel-filho-de-manoel-dias-maria-rodrigues",
+   "lado": "paterno",
+   "ano": 1720,
+   "tipo": "Batismo",
+   "titulo": "Manoel, primeiro filho de Manoel Dias e de Maria Rodrigues; madrinha uma Pachela da Rua Nova",
+   "data": "2(?) de julho de 1720 (nascimento); batismo a 11 de agosto",
+   "local": "Marmelete, Monchique",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B3, imagem 7, página da esquerda, meio",
+   "link": "https://digitarq.arquivos.pt/details?id=c8d30e7165fb4115add4844098f73634",
+   "imagens": [
+    {
+     "f": "1720-batismo-manoel-filho-de-manoel-dias-maria-rodrigues-marmelete-b3-img7.jpg",
+     "legenda": "O assento: «Manoel, filho de Manoel Dias e de sua m.er Maria Roiz, moradores na Rua Nova»; a madrinha, «[Ignes] Pachela, solt.a, filha de F.co Roiz Lopes, da Rua Nova»."
+    }
+   ],
+   "pessoas": [
+    "p138",
+    "p139",
+    "p69",
+    "p363",
+    "p726",
+    "p727"
+   ],
+   "parentes": [
+    "r-antonio-justo",
+    "r-ignes-pachela"
+   ],
+   "estado": "provável",
+   "nota": "Batismo de Manoel, filho de Manoel Dias (138) e de Maria Rodrigues (139), moradores na Rua Nova, dez meses depois do casamento deles (18 de setembro de 1719). Deve ser o primeiro filho e o irmão Manoel Rodrigues Dias de Maria Pacheca (69). Os padrinhos foram Manoel Rodrigues Velho(?), da quinta de Santo António, em Monchique, e uma Pachela, solteira, filha de Francisco Rodrigues Lopes (726), da Rua Nova. O nome próprio dela foi riscado e escrito na margem, onde se lê «Ignes»(?). Deve ser irmã de Margarida Lopes (363), e o apelido dela confirma a leitura «Pachela» do nome da mãe, Maria Pacheca(?) (727).",
+   "transcricao": [
+    "[margem:] Manoel",
+    "Manoel, filho de Manoel Dias e de sua m.er Maria Roiz, moradores na Rua Nova, limitte desta freg.a de N. Senhora da Encarnação do lugar do Marmelete; nasceo aos [riscado] dois(?) dias do mes de Julho de mil e sette centos e vinte annos; foi baptizado nesta Parochial [...] por mim o P.e João de S. Tiago [margem: digo Santiago] Duarte, Cura, na mesma Ig.a aos onze dias do mes de Agosto da ditta era; forão padrinhos Manoel Roiz Velho(?), m.or na quinta de S. Ant.o da freg.a de Monchique, e [margem: Ignes(?)] [riscado] Pachela, solt.a, filha de F.co Roiz Lopes, da Rua Nova desta freg.a, de que fiz este termo e assignei dia, mes, era ut supra.",
+    "O Cura João de S. Tiago Duarte."
+   ],
+   "duvidas": "O dia do nascimento foi riscado e reescrito; leio «dois». O nome próprio da madrinha está riscado no texto e escrito na margem; leio «Ignes» com dúvida. O assento não diz o nome da mãe dela. O apelido do padrinho, «Velho», também se lê com dúvida."
   },
   {
    "id": "p-1721-casamento-joao-rodrigues-duarte-maria-da-encarnacao",
@@ -13102,7 +13205,7 @@ window.DADOS = {
     [
      "Batismos de 64, 65 e 68 a 71 e dos irmãos, de 1720 a 1750",
      "Marmelete B3 (1719 a 1756), imagem a imagem",
-     "Em curso (imagens 1 a 4, de dezembro de 1719 a março de 1720). Na imagem 4 Izabel de Souza (365), solteira, é madrinha em fevereiro de 1720 (documento publicado)."
+     "Em curso (imagens 1 a 7, de dezembro de 1719 a agosto de 1720). Na imagem 4 Izabel de Souza (365), solteira, é madrinha em fevereiro de 1720 (documento publicado). Na imagem 7 estão o batismo de Catherina, filha de José Rodrigues e de Anna do Corpo de Deos (junho de 1720), e o do primeiro filho de Manoel Dias e Maria Rodrigues (138 e 139), com uma Pachela, filha de Francisco Rodrigues Lopes (726), por madrinha (documentos publicados). Pista: em maio de 1720 (imagem 6) Andreza da Graça foi madrinha duas vezes, com Manoel Luis e com Manoel Alvares (talvez 259)."
     ]
    ],
    "armadilhas": [
