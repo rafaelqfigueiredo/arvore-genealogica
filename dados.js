@@ -241,6 +241,7 @@ window.DADOS = {
    "texto": [
     "[documentado] Nasceu a 6 de fevereiro de 1827 e foi batizado a 26 de fevereiro de 1827 em Apelação, filho legítimo de Manuel Ferreira, natural de Vila Nova da Palhaça (Bispado de Aveiro), e de Gertrudes Ignacia, de Apelação.",
     "Trabalhador (1863). Aparece como Manuel Ferreira «Aresta»(?) em 1884 e 1886; em 1899 lê-se com clareza «Manoel Ferreira Aresta». Tinha 36 anos quando nasceu a filha Victorina.",
+    "[documentado] Enviuvou a 10 de janeiro de 1895, quando Luiza do Rosário morreu em Sacavém.",
     "[documentado] Viúvo e morador em Apelação a 25 de dezembro de 1896, quando foi padrinho do neto Luiz em Sacavém."
    ]
   },
@@ -249,14 +250,14 @@ window.DADOS = {
    "lado": "materno",
    "sosa": 31,
    "nome": "Luísa do Rosário",
-   "anos": "1836",
-   "estado": "provável",
+   "anos": "1836 – 1895",
+   "estado": "documentado",
    "aka": "Luiza do Rosário",
    "lugar": "Apelação",
    "texto": [
     "[documentado] Mãe de Victorina, natural de Apelação (batismo de 1863).",
-    "[provável] Batismo: a 19 de setembro de 1836, em Apelação, foi batizada uma Luiza, nascida a 3 de setembro, filha de Joaquim José, de Camarate, e de Maria do Rosário, do Milharado. Batem os pais e a freguesia; fica provável porque havia outro Joaquim José de Sequeira de Apelação na mesma época.",
-    "[documentado] Morreu antes de 25 de dezembro de 1896: nesse dia o marido aparece viúvo no batismo do neto Luiz."
+    "[documentado] Batismo: a 19 de setembro de 1836, em Apelação, foi batizada uma Luiza, nascida a 3 de setembro, filha de Joaquim José, de Camarate, e de Maria do Rosário, do Milharado. Batem os pais e a freguesia, e o óbito de 1895 dá-lhe os mesmos pais.",
+    "[documentado] Morreu a 10 de janeiro de 1895, às oito da manhã, em Sacavém, onde estava «acidentalmente», sem sacramentos. O assento diz que tinha 55 anos, que era doméstica, casada com Manuel Ferreira, filha de Joaquim José Sequeira e de Maria do Rosário, e que deixou seis filhos maiores. Foi sepultada no cemitério de Sacavém."
    ]
   },
   {
@@ -417,7 +418,8 @@ window.DADOS = {
    "texto": [
     "[documentado] Nasceu a 6 de outubro de 1808 e foi batizado a 23 de outubro em Santiago de Camarate, filho de José Tiburcio, batizado em Apelação, e de Gertrudes Magna, de Camarate.",
     "[documentado] Avô materno de Victorina (batismo de 1863). O avô dele chamava-se José de Sequeira, o que explica o apelido.",
-    "[hipótese] Havia outro Joaquim José de Sequeira de Apelação, casado com outra Gertrudes Magna, que batizou um Joaquim em Camarate em 1808. Os avós são outros: não é o mesmo casal."
+    "[hipótese] Havia outro Joaquim José de Sequeira de Apelação, casado com outra Gertrudes Magna, que batizou um Joaquim em Camarate em 1808. Os avós são outros: não é o mesmo casal.",
+    "[documentado] Pai de Luiza do Rosário segundo o óbito dela (1895), que lhe chama Joaquim José Sequeira, natural de Apelação."
    ]
   },
   {
@@ -430,7 +432,8 @@ window.DADOS = {
    "aka": "",
    "lugar": "Milharado",
    "texto": [
-    "[documentado] Avó materna de Victorina (batismo de 1863). [provável] Natural de S. Miguel do Milharado, filha de Francisco dos Reis e de Francisca do Rosário (batismo de 1836). Irmãos prováveis: José dos Reis e Luiza do Rosário, do Milharado."
+    "[documentado] Avó materna de Victorina (batismo de 1863). [provável] Natural de S. Miguel do Milharado, filha de Francisco dos Reis e de Francisca do Rosário (batismo de 1836). Irmãos prováveis: José dos Reis e Luiza do Rosário, do Milharado.",
+    "[documentado] Mãe de Luiza do Rosário segundo o óbito dela (1895), que diz que era natural do Milharado."
    ]
   },
   {
@@ -12184,8 +12187,8 @@ window.DADOS = {
     "m127"
    ],
    "parentes": [],
-   "estado": "provável",
-   "nota": "O assento diz só «Joaquim José», sem «de Sequeira»; havia outro Joaquim José de Sequeira de Apelação na mesma época.",
+   "estado": "documentado",
+   "nota": "O assento diz só «Joaquim José», sem «de Sequeira»; havia outro Joaquim José de Sequeira de Apelação na mesma época. O óbito de Luiza do Rosário (1895) dá-lhe os mesmos pais, Joaquim José Sequeira e Maria do Rosário, do Milharado; o outro Joaquim José de Sequeira era casado com uma Gertrudes Magna. Por isso este batismo é o dela.",
    "transcricao": [
     "[Margem:] Luiza",
     "Aos dezanove dias do mez de Setembro de mil oito centos e trinta e seis baptizei solemnemente a huma menina a quem puz o nome de Luiza, e tinha nascido aos tres dias do mez de Setembro do dito anno, filha legitima de Joaquim José, natural e baptizado na freguezia de Santiago de Camarate, e de Maria do Rozario, natural e baptizada na freguezia de São Miguel do Milharado, e de prezente moradores nesta freguezia. Neta paterna de José Tiburcio, já fallecido, e de Gertrudes Magna, moradora nesta freguezia; neta materna de Francisco dos Reis e de Francisca do Rozario, do lugar do Milharado. Foi padrinho José dos Reis, tio da baptizada, e madrinha Luiza do Rozario, tia da baptizada, moradores no Milharado; de que fiz este assento dia, mez e anno ut supra.",
@@ -14153,6 +14156,46 @@ window.DADOS = {
    "duvidas": "A hora do nascimento e o apelido «Vidinha» do avô materno leem-se com dúvida. Não sei se o padrinho José Mendes é o primo nascido em 1874."
   },
   {
+   "id": "m-1895-luiza-obito",
+   "lado": "materno",
+   "ano": 1895,
+   "tipo": "Óbito",
+   "titulo": "Óbito de Luiza do Rosário, mulher de Manuel Ferreira",
+   "data": "10 de janeiro de 1895, às oito da manhã (tinha 55 anos, segundo o assento)",
+   "local": "Sacavém, Loures (na Calçada(?), entre muros)",
+   "cota": "PT/TT/PRQ/PLRS12/003/00019, 1895, n.º 2, fl. 1–1v, imagens m0007–m0008",
+   "link": "https://digitarq.arquivos.pt/fileViewer/cb439d1872354e1aaedae0a554d7e5f5?isRepresentation=false&selectedFile=26518445&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "luiza1895-obito.jpg",
+     "legenda": "Recorte do assento n.º 2 (imagens m0007 e m0008)"
+    },
+    {
+     "f": "plrs12-003-00019-m0007.jpg",
+     "legenda": "Folha 1 do livro de óbitos de Sacavém de 1895, com o início do assento n.º 2 (imagem m0007)"
+    },
+    {
+     "f": "plrs12-003-00019-m0008.jpg",
+     "legenda": "Folha 1v, com o resto do assento n.º 2 (imagem m0008)"
+    }
+   ],
+   "pessoas": [
+    "m31",
+    "m30",
+    "m62",
+    "m63"
+   ],
+   "parentes": [],
+   "estado": "documentado",
+   "nota": "É a mãe de Victorina: casada com Manuel Ferreira e filha de Joaquim José Sequeira e de Maria do Rosário, do Milharado, os mesmos pais do batismo de Victorina (1863). Morreu em Sacavém, onde estava «acidentalmente», sem sacramentos, e deixou seis filhos maiores. Os pais são os mesmos do batismo de Luiza em Apelação em 1836, por isso esse batismo passa a documentado. Encontrei-a no índice do livro de óbitos de Sacavém de 1895 («Luiza do Rosario — Joaq.m José Sequeira e M.ª do Rosario — 1»).",
+   "transcricao": [
+    "À margem: «N.º 2 — Luiza do Rosario — 10 de Jan.º de 1895»(?).",
+    "Aos dez dias do mez de janeiro do anno de mil oito centos e noventa e cinco, na Calçada(?) d'esta freguezia de Nossa Senhora da Purificação de Sacavem, entre muros, no primeiro Bairro de Lisboa, pelas oito horas da manhã, falleceu sem sacramentos um individuo do sexo feminino, por nome Luiza do Rosario, de edade de cincoenta e cinco annos, domestica, casada com Manuel Ferreira, natural(?) da freguezia de Friellas d'este Patriarchado, moradora accidentalmente n'esta freguezia entre muros, filha legitima de Joaquim José Sequeira, natural da freguezia de Appellação d'este Patriarchado, e de Maria do Rosario, natural da freguezia do Milharado. Não fez testamento, deixou seis filhos maiores e foi sepultada no cemiterio d'esta freguezia. E para constar lavrei em duplicado este assento que assigno. Dia, mez e era ut supra.",
+    "O Prior Adriano Joaquim Borges."
+   ],
+   "duvidas": "O assento diz 55 anos; pelo batismo de 1836 teria 58. Diz «natural da freguezia de Friellas» (Frielas) logo a seguir ao nome do marido, e não sei se fala dele ou dela: Manuel foi batizado em Apelação (1827) e Luiza também (1836). Diz que o pai era natural de Apelação; o Joaquim José de Sequeira que temos foi batizado em Camarate, filho de um homem de Apelação. Leio com dúvida o nome da rua («Calçada»)."
+  },
+  {
    "id": "m-1896-luiz",
    "lado": "materno",
    "ano": 1896,
@@ -14180,7 +14223,7 @@ window.DADOS = {
     "r-avelino"
    ],
    "estado": "documentado",
-   "nota": "O padrinho é o avô materno, Manoel Ferreira, já viúvo: Luiza do Rosário morreu antes de 25 de dezembro de 1896.",
+   "nota": "O padrinho é o avô materno, Manoel Ferreira, já viúvo: Luiza do Rosário tinha morrido a 10 de janeiro de 1895.",
    "transcricao": [
     "À margem: «N.º 57 — Luiz — 25 de Dez.bro de 1896».",
     "Aos vinte e cinco dias do mez de Dezembro do anno de mil e oito centos e noventa e seis, n'esta Egreja parochial de Nossa Senhora da Purificação de Sacavem, Concelho de Loures, Diocese de Lisboa, baptizei solemnemente um individuo do sexo masculino a quem dei o nome de Luiz, primeiro do nome, nascido n'esta freguezia pelas cinco(?) horas da tarde do dia nove do mez de Setembro proximo passado, filho legitimo de Bernardino Ferreira, de profissão trabalhador, nascido e baptizado n'esta freguezia, e de Victorina do Rosario, de profissão domestica, nascida e baptizada na freguezia de Appellação d'este concelho, moradores n'esta freguezia, aonde foram recebidos; neto paterno de Daniel Ferreira Rasteiro e de Anna de Jesus, e materno de Manoel Ferreira Aresta(?) e de Luiza do Rosario. Foi padrinho o dito Manoel Ferreira Aresta(?), de profissão trabalhador, viuvo, avô materno do baptizado, morador na dita freguezia de Appellação, e madrinha Adelaide Maria, solteira, moradora n'esta freguezia, os quaes sei serem os proprios. E para constar lavrei em duplicado este assento, que depois de lido e conferido perante o pae e os padrinhos só eu assignei, em razão de não saberem escrever. Era ut supra.",
@@ -14827,7 +14870,7 @@ window.DADOS = {
     "r-filhos-ventura"
    ],
    "estado": "documentado",
-   "nota": "Os mesmos pais e os mesmos quatro avós de Hermínia (1897) e Francisco (1899): Domingos é irmão deles. Nasceu «acidentalmente» em Benfica, Lisboa, e só foi batizado com dois anos, em Apelação, onde os pais já moravam. O assento diz que os pais eram casados («recebidos») em Sacavém. A madrinha é uma Luiza do Rosário, solteira, de Apelação; não é a avó, que já tinha morrido em 1896, e o assento não diz o parentesco. As três notas à margem, em letra muito pequena, dizem que Domingos casou (1929?) com Efigénia(?) dos Santos, que enviuvou (1951?) e que morreu na cidade de Lisboa.",
+   "nota": "Os mesmos pais e os mesmos quatro avós de Hermínia (1897) e Francisco (1899): Domingos é irmão deles. Nasceu «acidentalmente» em Benfica, Lisboa, e só foi batizado com dois anos, em Apelação, onde os pais já moravam. O assento diz que os pais eram casados («recebidos») em Sacavém. A madrinha é uma Luiza do Rosário, solteira, de Apelação; não é a avó, que tinha morrido em 1895, e o assento não diz o parentesco. As três notas à margem, em letra muito pequena, dizem que Domingos casou (1929?) com Efigénia(?) dos Santos, que enviuvou (1951?) e que morreu na cidade de Lisboa.",
    "transcricao": [
     "À margem: «N.º 7 — Domingos».",
     "Aos dezaseis dias do mez de agosto do anno de mil novecentos e tres, n'esta parochial egreja de Nossa Senhora da Encarnação de Appellação, do Concelho de Loures, Patriarchado de Lisboa, baptizei solemnemente um individuo do sexo masculino a quem dei o nome de Domingos, que nasceu accidentalmente no logar de Carcalhota(?), da freguezia de Bemfica, do primeiro Bairro da Cidade de Lisboa, d'este Patriarchado, á uma hora da manhã do dia quatro do mez de março do anno de mil novecentos e um, filho legitimo, primeiro do nome, de Ventura Ferreira, trabalhador, natural d'esta freguezia de Appellação, e de Carolina da Conceição, de profissão domestica, natural da freguezia de Nossa Senhora da Purificação de Sacavem, recebidos na dita de Sacavem, e parochianos moradores n'esta dita de Appellação; neto paterno de Manoel Ferreira e de Luiza do Rozario, e materno de Carlos de Campos e de Felismina da Conceição. Foi padrinho Manoel Domingos da Silva, solteiro, trabalhador, morador na freguezia de Santo Quintino, do Concelho de Torres Vedras, d'este Patriarchado, e madrinha Luiza do Rozario, solteira, de profissão domestica, moradora n'esta dita de Appellação, os quaes todos sei por informação serem os proprios. E para constar lavrei em duplicado este assento, que, depois de ser lido e conferido perante os padrinhos, assignei, não assignando os ditos padrinhos por não saberem escrever. Vae collada e por mim devidamente inutilisada á margem d'este assento uma estampilha de sello fiscal do valor de cem reis. Era ut supra.",
@@ -15756,8 +15799,7 @@ window.DADOS = {
     "Que foi feito de Maria (n. 1839) e de Leocadia (n. 1843); se houve filhos de Luiz Ignacio e Maximiana batizados fora de Sacavém (nas margens dos batismos de Sacavém de agosto de 1838 a 1859 só encontrei Maria, Domingos, Leocadia, José e a Maria de 1853); batismo de Luiz Ignacio em Santa Iria de Azóia (depois de 1809); o parentesco entre os dois (dispensa de consanguinidade em 1838).",
     "Primeiro casamento de Maria da Conceição com José da Cunha (Sacavém, c. 1790–1805) e irmãos mais velhos de Maximiana (1807–1812); batismo de Marcos Antunes em Sacavém (c. 1725–1736) e de Anna Tereza em São Silvestre de Unhos; casamento de João da Silva e Jozefa Maria em Santo Antão do Tojal, antes de 1773, e o batismo dele em Sacavém.",
     "Batismo de Maria Adelaide de Campos, filha de José Ignacio e Lucia Maria. Já procurei nos índices de batismos de Sacavém de 1876, 1877, 1880, 1885 a 1887 e 1889 a 1902, e nas margens dos livros de junho de 1867 a 1876, 1878, 1879 e 1881 a 1884; antes de 1867 Lucia tinha menos de 13 anos (nasceu por volta de 1854). Falta também o batismo de Lucia Maria (c. 1853–1854; não está em Sacavém de abril de 1853 a outubro de 1854).",
-    "Casamento civil de Luiz de Campos (n. 1886/87) com Mariana Fernandes em Loures (10-6-1911) e o óbito dele em Sacavém (24-8-1927, assento n.º 123).",
-    "Óbito de Luiza do Rosário, antes de dezembro de 1896: não está nos óbitos de Apelação de 1885 a 1896; talvez tenha morrido antes de 1885 ou noutra freguesia."
+    "Casamento civil de Luiz de Campos (n. 1886/87) com Mariana Fernandes em Loures (10-6-1911) e o óbito dele em Sacavém (24-8-1927, assento n.º 123)."
    ],
    "procuras": [
     [
@@ -16084,6 +16126,16 @@ window.DADOS = {
      "Casamento de Manuel Ignacio e Luiza Rita, pais de Luiz Ignacio",
      "Margens do livro de casamentos de Santa Iria de Azóia de 1799–1834, de 1799 a fevereiro de 1824 (imagens 1 a 62)",
      "Não está. Devem ter casado antes de 1799 ou noutra freguesia."
+    ],
+    [
+     "Óbito de Luiza do Rosário, mãe de Victorina",
+     "Índices dos livros de óbitos de Sacavém de 1877 a 1884 e de 1889 a 1895",
+     "Encontrado: morreu em Sacavém a 10 de janeiro de 1895 (assento n.º 2)."
+    ],
+    [
+     "Óbitos de Luiz Ignacio e Maximiana Maria (vivos em 1875)",
+     "Índices dos livros de óbitos de Sacavém de 1881 a 1884, de 1889 a 1893 e de 1895",
+     "Não estão. A Maximiana Maria que morreu em 1889 era viúva de Agostinho Ferreira e filha de João Francisco: não é a nossa."
     ]
    ],
    "livros": [
