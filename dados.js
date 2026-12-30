@@ -1604,7 +1604,8 @@ window.DADOS = {
    "texto": [
     "[documentado] Avô paterno de José Joaquim (casamento de 1831). Da freguesia do Marmelete, com a mulher, Maria da Costa.",
     "[documentado] Filho de João Rodrigues e de Maria da Encarnação, do Marmelete (casamento de 1801).",
-    "[provável] Nasceu depois de outubro de 1721, quando os pais casaram no Marmelete. O apelido Duarte vem do pai, João Rodrigues Duarte, e o nome do avô paterno, Manoel Rodrigues."
+    "[provável] Nasceu depois de outubro de 1721, quando os pais casaram no Marmelete. O apelido Duarte vem do pai, João Rodrigues Duarte, e o nome do avô paterno, Manoel Rodrigues.",
+    "[provável] Em dezembro de 1722 os pais batizaram uma filha, Maria, no Marmelete: deve ser irmã mais velha ou mais nova dele."
    ]
   },
   {
@@ -1977,7 +1978,8 @@ window.DADOS = {
     "[documentado] Avô paterno de Joaquim Duarte (casamento de 1801). O assento escreve «João Roiz», abreviatura de Rodrigues. Da freguesia do Marmelete.",
     "[provável] Casou no Marmelete a 6 de outubro de 1721 com Maria da Encarnação Faria; o assento chama-lhe João Rodrigues Duarte e dá-o como filho de Manoel Rodrigues e de Briatiz da Costa, dos «Silos»(?). O apelido Duarte passou ao filho Manoel (64).",
     "[provável] Os pais, Manoel Rodrigues e Beatris da Costa, devem ser o casal que casou no Marmelete a 30 de agosto de 1683 (livro C1).",
-    "[provável] A irmã Maria da Costa, filha de Manoel Rodrigues e de Briatiz da Costa, dos Silos(?), casou no Marmelete a 16 de agosto de 1705 com Marcos Arnes(?), do Pé do Frio."
+    "[provável] A irmã Maria da Costa, filha de Manoel Rodrigues e de Briatiz da Costa, dos Silos(?), casou no Marmelete a 16 de agosto de 1705 com Marcos Arnes(?), do Pé do Frio.",
+    "[provável] Em dezembro de 1722 ele e Maria da Encarnação Faria batizaram a filha Maria; moravam no Espojeiro(?), no limite da freguesia."
    ]
   },
   {
@@ -1992,7 +1994,8 @@ window.DADOS = {
    "texto": [
     "[documentado] Avó paterna de Joaquim Duarte (casamento de 1801). Escrito «Maria da Incarnação». Da freguesia do Marmelete.",
     "[provável] Casou no Marmelete a 6 de outubro de 1721 com João Rodrigues Duarte; o assento chama-lhe Maria da Encarnação Faria e dá-a como filha de Lourenço(?) Martins e de Andreza da Costa(?).",
-    "[hipótese] A mãe pode chamar-se Andreza da Graça e não da Costa: a 3 de agosto de 1700 uma Andreza da Graça, filha de pais de Lagos, casou no Marmelete com Francisco Martins, viúvo, filho de Lourenço Martins. Não sei se é a mesma."
+    "[hipótese] A mãe pode chamar-se Andreza da Graça e não da Costa: a 3 de agosto de 1700 uma Andreza da Graça, filha de pais de Lagos, casou no Marmelete com Francisco Martins, viúvo, filho de Lourenço Martins. Não sei se é a mesma.",
+    "[provável] No batismo da filha Maria, em dezembro de 1722, ela é «Maria da Encarnação Faria», como no casamento. Os padrinhos eram de Lagos, como os pais de Andreza da Graça, sua mãe provável."
    ]
   },
   {
@@ -5036,6 +5039,30 @@ window.DADOS = {
    ]
   },
   {
+   "id": "r-maria-irma-de-manoel-duarte",
+   "lado": "paterno",
+   "ancora": [
+    "p64",
+    "p128",
+    "p129"
+   ],
+   "nome": "Maria",
+   "relacao": "irmã provável de Manoel Duarte (64)",
+   "texto": "Filha de João Rodrigues Duarte e de Maria da Encarnação Faria, nascida em dezembro de 1722, catorze meses depois do casamento dos pais. Deve ser a primeira filha do casal.",
+   "estado": "provável",
+   "membros": [
+    {
+     "nome": "Maria",
+     "anos": "1722",
+     "relacao": "irmã provável de Manoel Duarte",
+     "docs": [
+      "p-1722-batismo-maria-filha-de-joao-rodrigues-duarte-maria-da-encarnacao-faria"
+     ],
+     "mesmosPais": true
+    }
+   ]
+  },
+  {
    "id": "r-maria-da-costa",
    "lado": "paterno",
    "ancora": [
@@ -6513,6 +6540,39 @@ window.DADOS = {
     "O Cura João de S. Tiago Duarte."
    ],
    "duvidas": "Os nomes dos padrinhos leem-se mal. Não sei se a Malhada Velha é o sítio que em 1720 se lia «Malhada de[...]», mas é provável."
+  },
+  {
+   "id": "p-1722-batismo-maria-filha-de-joao-rodrigues-duarte-maria-da-encarnacao-faria",
+   "lado": "paterno",
+   "ano": 1722,
+   "tipo": "Batismo",
+   "titulo": "Maria, filha de João Rodrigues Duarte e de Maria da Encarnação Faria",
+   "data": "8 de dezembro de 1722 (nascimento); batismo a 15",
+   "local": "Marmelete, Monchique",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B3, imagem 23, página da direita, fundo",
+   "link": "https://digitarq.arquivos.pt/details?id=c8d30e7165fb4115add4844098f73634",
+   "imagens": [
+    {
+     "f": "1722-batismo-maria-filha-de-joao-rodrigues-duarte-maria-da-encarnacao-faria-marmelete-b3-img23.jpg",
+     "legenda": "O assento: «Maria, filha de João Roiz Duarte e de sua m.er M.a da Encarnação Faria, moradores no Espojeiro(?), limitte desta freg.a»."
+    }
+   ],
+   "pessoas": [
+    "p64",
+    "p128",
+    "p129"
+   ],
+   "parentes": [
+    "r-maria-irma-de-manoel-duarte"
+   ],
+   "estado": "provável",
+   "nota": "Batismo de Maria, filha de João Rodrigues Duarte e de Maria da Encarnação Faria, catorze meses depois do casamento deles no Marmelete, a 6 de outubro de 1721. São os nomes exatos do casal 128 e 129. Maria deve ser a filha mais velha e irmã de Manoel Duarte (64). Os padrinhos moravam na cidade de Lagos; os pais de Andreza da Graça, mãe provável de 129, eram também de Lagos.",
+   "transcricao": [
+    "[margem:] Maria",
+    "Maria, filha de João Roiz Duarte e de sua m.er M.a da Encarnação Faria, moradores no Espojeiro(?), limitte desta freg.a; nasceo aos oito dias do mes de Dezembro de mil e sette centos e vinte dois annos; foi baptizada por mim o P.e João de S. Tiago Duarte, Cura nesta Ig.a, aos quinze dias do ditto mes e era; forão padrinhos M.el V.te o Ruivo(?) e sua m.er Brittes Roiz, moradores na cid.e de Lagos, de que fiz este termo e assignei dia, mes, era ut supra.",
+    "O Cura João de S. Tiago Duarte."
+   ],
+   "duvidas": "O nome do sítio (Espojeiro ou Espigueiro) e o apelido do padrinho leem-se mal. Não sei ainda se Manoel Duarte (64) nasceu antes ou depois desta irmã; o batismo dele ainda não foi encontrado."
   },
   {
    "id": "p-1725-casamento-antonio-pires-izabel-de-freitas",
@@ -13480,7 +13540,7 @@ window.DADOS = {
     [
      "Batismos de 64, 65 e 68 a 71 e dos irmãos, de 1720 a 1750",
      "Marmelete B3 (1719 a 1756), imagem a imagem",
-     "Em curso (imagens 1 a 20, de dezembro de 1719 a outubro de 1722). Na imagem 4 Izabel de Souza (365), solteira, é madrinha em fevereiro de 1720 (documento publicado). Na imagem 7 estão o batismo de Catherina, filha de José Rodrigues e de Anna do Corpo de Deos (junho de 1720), e o do primeiro filho de Manoel Dias e Maria Rodrigues (138 e 139), com uma Pachela, filha de Francisco Rodrigues Lopes (726), por madrinha (documentos publicados). Pista: em maio de 1720 (imagem 6) Andreza da Graça foi madrinha duas vezes, com Manoel Luis e com Manoel Alvares (talvez 259). Na imagem 9 Maria Rodrigues, filha de António Justo (276), da Esmoitada, é madrinha em novembro de 1720 (documento publicado). Pista: a mãe dessa criança, Margarida Fella, de Gueina, tem o apelido de Catherina Fella (141). Na imagem 10 está o batismo provável de Bartholomeu Dias (68), gémeo de Francisco, a 7 de dezembro de 1720 (documento publicado). Na imagem 13 António Justo e Izabel Fernandes (276, 277) batizam mais um filho Manoel em abril de 1721, com Maria Pachela (727) por madrinha (documento publicado). Pista: Francisco Rodrigues Andrez, casado, da Rua Nova, é padrinho em janeiro (imagem 12) e abril de 1721. Na imagem 15 Manoel Dias e Maria Rodrigues (138, 139), da Rua Nova, são padrinhos em julho de 1721 (documento publicado). Atenção: na imagem 14 há outro António Justo, casado com uma Francisca, no Besteiro(?). Em novembro de 1721 (imagem 16) Manoel Dias e Maria Rodrigues, da Rua Nova, voltam a ser padrinhos, de uma Maria de Gueyna. Na imagem 20 está o batismo de Ignes, filha de José Rodrigues e Anna do Corpo de Deos, em agosto de 1722 (documento publicado)."
+     "Em curso (imagens 1 a 23, de dezembro de 1719 a dezembro de 1722). Na imagem 4 Izabel de Souza (365), solteira, é madrinha em fevereiro de 1720 (documento publicado). Na imagem 7 estão o batismo de Catherina, filha de José Rodrigues e de Anna do Corpo de Deos (junho de 1720), e o do primeiro filho de Manoel Dias e Maria Rodrigues (138 e 139), com uma Pachela, filha de Francisco Rodrigues Lopes (726), por madrinha (documentos publicados). Pista: em maio de 1720 (imagem 6) Andreza da Graça foi madrinha duas vezes, com Manoel Luis e com Manoel Alvares (talvez 259). Na imagem 9 Maria Rodrigues, filha de António Justo (276), da Esmoitada, é madrinha em novembro de 1720 (documento publicado). Pista: a mãe dessa criança, Margarida Fella, de Gueina, tem o apelido de Catherina Fella (141). Na imagem 10 está o batismo provável de Bartholomeu Dias (68), gémeo de Francisco, a 7 de dezembro de 1720 (documento publicado). Na imagem 13 António Justo e Izabel Fernandes (276, 277) batizam mais um filho Manoel em abril de 1721, com Maria Pachela (727) por madrinha (documento publicado). Pista: Francisco Rodrigues Andrez, casado, da Rua Nova, é padrinho em janeiro (imagem 12) e abril de 1721. Na imagem 15 Manoel Dias e Maria Rodrigues (138, 139), da Rua Nova, são padrinhos em julho de 1721 (documento publicado). Atenção: na imagem 14 há outro António Justo, casado com uma Francisca, no Besteiro(?). Em novembro de 1721 (imagem 16) Manoel Dias e Maria Rodrigues, da Rua Nova, voltam a ser padrinhos, de uma Maria de Gueyna. Na imagem 20 está o batismo de Ignes, filha de José Rodrigues e Anna do Corpo de Deos, em agosto de 1722 (documento publicado). Em novembro de 1722 (imagem 22) Manoel Dias e Maria Rodrigues, da Rua Nova, são padrinhos pela terceira vez, de Vicente, filho de António Rodrigues da Costa e de Catherina Jorge, dos Grelhos. Na imagem 23 está o batismo de Maria, filha de João Rodrigues Duarte e Maria da Encarnação Faria, em dezembro de 1722 (documento publicado)."
     ]
    ],
    "armadilhas": [
