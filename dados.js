@@ -1928,7 +1928,7 @@ window.DADOS = {
    "lugar": "Gueyna (Gurina?), Marmelete",
    "texto": [
     "[provável] Mãe de José Fernandes (70), de «Gueyna» (batismo da neta Maria, março de 1757). O apelido lê-se «Fella», com dúvida em 1757 e melhor em 1758.",
-    "[provável] Em janeiro de 1758 é avó materno de Manoel, filho de Paulo Duarte e Theodora(?) Maria, no Brandão; «Catherina Fella de Gueyna»."
+    "[provável] Em janeiro de 1758 é avó materna de Manoel, filho de Paulo Duarte e Theodora(?) Maria, no Brandão; «Catherina Fella de Gueyna»."
    ]
   },
   {
