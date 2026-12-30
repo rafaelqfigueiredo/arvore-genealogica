@@ -295,7 +295,8 @@ window.DADOS = {
    "texto": [
     "[documentado] Pai de Maximiana, avô materno de Domingos (1842) e de Leocadia (1843): os dois batismos dizem claramente «José de Campos». No de 1853 o nome parece «José dos Passos Campos». Os netos usaram depois o apelido Campos.",
     "[documentado] Já tinha morrido em março de 1838, quando a filha casou; o casamento parece chamar-lhe «Jozé do(s) S.… Campos».",
-    "[provável] No batismo da filha Maximiana (1813) chama-se João da Silva Campos, natural de Sacavém, filho de João da Silva Campos e de Jozefa Maria. Os batismos dos netos chamam-lhe José; não sei qual dos dois nomes está certo."
+    "[provável] No batismo da filha Maximiana (1813) chama-se João da Silva Campos, natural de Sacavém, filho de João da Silva Campos e de Jozefa Maria. Os batismos dos netos chamam-lhe José; não sei qual dos dois nomes está certo.",
+    "[documentado] No batismo do neto José (1849) chama-se «João de Campos», já falecido, com a mulher «Maria dos Santos». É mais um assento que lhe chama João."
    ]
   },
   {
@@ -310,7 +311,8 @@ window.DADOS = {
    "texto": [
     "[documentado] Mulher de José de Campos e mãe de Maximiana, pelos batismos de 1842, 1843 e 1853.",
     "[documentado] Já tinha morrido em março de 1838, quando a filha casou.",
-    "[provável] Natural de Sacavém, filha de Marcos Antunes e de Anna Tereza, pelo batismo da filha Maximiana (1813)."
+    "[provável] Natural de Sacavém, filha de Marcos Antunes e de Anna Tereza, pelo batismo da filha Maximiana (1813).",
+    "[provável] No batismo do neto José (1849) a avó materna chama-se «Maria dos Santos», já falecida; nos outros assentos é Maria da Conceição."
    ]
   },
   {
@@ -4323,7 +4325,7 @@ window.DADOS = {
    ],
    "nome": "Domingos Ignacio de Campos, Leocadia e José Ignacio de Campos",
    "relacao": "irmãos de Maria José",
-   "texto": "Filhos de Luiz Ignacio e Maximiana Maria da Conceição, com os mesmos quatro avós de Maria José. Domingos nasceu a 14-7-1842 e foi batizado a 7-8-1842 em Sacavém. Foi comerciante, morou na Rua da Palmeira, em Sacavém, casou com Dona Joanna da Conceição(?) Campos e morreu a 24-8-1908, com 65 anos, deixando quatro filhos menores; o assento dá aos pais o apelido Campos. Leocadia nasceu a 1-11-1843 e foi batizada a 10-12-1843; não sei o que foi feito dela. José Ignacio de Campos, pedreiro, casado com Lucia(?) Maria, natural de Sacavém, morreu na Calçada do Chafariz a 25-3-1909, com 61 anos (nasceu por volta de 1847–1848), sem filhos menores.",
+   "texto": "Filhos de Luiz Ignacio e Maximiana Maria da Conceição, com os mesmos quatro avós de Maria José. Domingos nasceu a 14-7-1842 e foi batizado a 7-8-1842 em Sacavém. Foi comerciante, morou na Rua da Palmeira, em Sacavém, casou com Dona Joanna da Conceição(?) Campos e morreu a 24-8-1908, com 65 anos, deixando quatro filhos menores; o assento dá aos pais o apelido Campos. Leocadia nasceu a 1-11-1843 e foi batizada a 10-12-1843; não sei o que foi feito dela. José nasceu a 29-4-1849 e foi batizado a 2-8-1849 em Sacavém. É muito provavelmente José Ignacio de Campos, pedreiro, que, casado com Lucia(?) Maria, natural de Sacavém, morreu na Calçada do Chafariz a 25-3-1909, com 61 anos, sem filhos menores.",
    "estado": "documentado",
    "membros": [
     {
@@ -4361,9 +4363,10 @@ window.DADOS = {
     },
     {
      "nome": "José Ignacio de Campos",
-     "anos": "c. 1847 – 1909",
+     "anos": "1849 – 1909",
      "relacao": "irmão de Maria José",
      "docs": [
+      "m-1849-jose",
       "m-1909-jose-campos"
      ]
     },
@@ -8271,6 +8274,46 @@ window.DADOS = {
    "duvidas": "«Primeira do nome e do primeiro matrimónio de ambos» é leitura provável."
   },
   {
+   "id": "m-1849-jose",
+   "lado": "materno",
+   "ano": 1849,
+   "tipo": "Batismo",
+   "titulo": "Batismo de José, irmão de Maria José",
+   "data": "2 de agosto de 1849 (nasceu a 29 de abril)",
+   "local": "Igreja de Nossa Senhora da Purificação, Sacavém, Loures",
+   "cota": "PT/TT/PRQ/PLRS12/001/B7, imagem m0139 (página da esquerda)",
+   "link": "https://digitarq.arquivos.pt/fileViewer/7005f5b816a446e9bd99b93b4194c70d?isRepresentation=false&selectedFile=26516847&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "jose1849-batismo.jpg",
+     "legenda": "Recorte do assento, com o nome à margem (imagem m0139)"
+    },
+    {
+     "f": "plrs12-001-b7-m0139.jpg",
+     "legenda": "As duas páginas do livro de batismos de Sacavém de 1825–1859 (imagem m0139)"
+    }
+   ],
+   "pessoas": [
+    "m26",
+    "m27",
+    "m52",
+    "m53",
+    "m54",
+    "m55"
+   ],
+   "parentes": [
+    "r-campos"
+   ],
+   "estado": "provável",
+   "nota": "Os pais são Luiz Ignacio, de Santa Iria de Azóia, e Maximiana Maria da Conceição, de Sacavém, e os avós paternos são os dos batismos de 1842 e 1843. É muito provavelmente o José Ignacio de Campos que morreu em Sacavém em 1909: o óbito dá-lhe 61 anos, e por este batismo teria quase 60. Li os nomes à margem do livro de dezembro de 1846 a agosto de 1849 e não há outro José destes pais. O avô materno chama-se aqui «João de Campos», como no batismo de Maximiana (1813, «João da Silva Campos»), e não «José de Campos», como em 1842 e 1843. A avó materna chama-se «Maria dos Santos», e não Maria da Conceição.",
+   "transcricao": [
+    "À margem: «Joze, f.º de Luiz Ygnacio».",
+    "Aos Dois d'Agosto de mil oito centos e quarenta e nove baptizei solemnemente, e puz os Santos Oleos a Joze, que naceu a Vinte e nove d'Abril do dito anno, filho legitimo de Luiz Ygnacio e Maximiana Maria da Conceição, elle natural da freguezia de Santa Iria d'Azoia, ella desta freguezia; neto paterno de Manoel Ygnacio e Luiza Rita, já fallecidos, materno de João de Campos e Maria dos Santos, já fallecidos. Foi Padrinho Jozé Gonçalves Aires, e tocou com procuração Antonio Rafael Machado Aires, ambos assistentes em Lisboa, freguezia de São Mamede, e Madrinha Anna Rita, assistente no Campo Grande; de que fiz este assento, dia, mez e era ut supra.",
+    "O Prior [assinatura]."
+   ],
+   "duvidas": "Lê-se bem. «Dois» e «Vinte e nove» estão por extenso. Pode haver dúvida no apelido do padrinho («Aires»). A diferença de idade em 1909 (61 anos) é pequena e comum nos óbitos."
+  },
+  {
    "id": "m-1853-maria",
    "lado": "materno",
    "ano": 1853,
@@ -10288,7 +10331,7 @@ window.DADOS = {
     "r-campos"
    ],
    "estado": "documentado",
-   "nota": "Os pais, Luiz Ignacio de Campos e Maximiana da Conceição, são os de Maria José e de Domingos, que morrera sete meses antes. Pela idade, José nasceu por volta de 1847 ou 1848; ainda não encontrei o batismo. Não deixou filhos menores.",
+   "nota": "Os pais, Luiz Ignacio de Campos e Maximiana da Conceição, são os de Maria José e de Domingos, que morrera sete meses antes. Pela idade, José teria nascido por volta de 1847 ou 1848; o batismo que encontrei é de 1849 (nasceu a 29 de abril). Não deixou filhos menores.",
    "transcricao": [
     "À margem: «N.º 16 — José Ignacio de Campos».",
     "Aos vinte e cinco dias do mez de Março do anno de mil novecentos e nove, pelas duas e meia horas da tarde, na Calçada do Chafariz d'esta freguezia de Nossa Senhora da Purificação de Sacavem, concelho de Loures, Patriarchado de Lisboa, falleceu sem sacramentos um individuo do sexo masculino por nome José Ignacio de Campos, pedreiro, de sessenta e um annos d'edade, natural d'esta freguezia, onde era morador, casado com Lucia(?) Maria, domestica, natural d'esta freguezia, filho legitimo de Luiz Ignacio de Campos, trabalhador, e Maximiana da Conceição, domestica, cujas naturalidades se ignoram, o qual não consta que fizesse testamento, nem deixou filhos menores, e foi sepultado no cemiterio publico d'esta freguezia. E para constar lavrei em duplicado este assento que assigno.",
@@ -10652,7 +10695,7 @@ window.DADOS = {
     "Casamento de Domingos Ignacio de Campos e Joanna da Conceição(?) Campos, e os batismos dos quatro filhos (menores em 1908), em Sacavém.",
     "Que foi feito de Leocadia (n. 1843); mais filhos de Luiz Ignacio e Maximiana nos batismos de Sacavém de 1838 a 1859; batismo de Luiz Ignacio em Santa Iria de Azóia (depois de 1809); o parentesco entre os dois (dispensa de consanguinidade em 1838).",
     "Casamento de João da Silva Campos (ou José de Campos) e Maria da Conceição em Sacavém (antes de 1813), e os batismos dos dois, que dariam os pais dos quatro bisavós Campos e Antunes.",
-    "Batismo de José Ignacio de Campos (c. 1847–1848) em Sacavém, e o casamento dele com Lucia(?) Maria.",
+    "Casamento de José Ignacio de Campos (n. 1849) com Lucia(?) Maria, em Sacavém.",
     "Óbito de Luiza do Rosário, antes de dezembro de 1896: não está nos óbitos de Apelação de 1885 a 1896; talvez tenha morrido antes de 1885 ou noutra freguesia."
    ],
    "procuras": [
@@ -10880,6 +10923,11 @@ window.DADOS = {
      "Vitor Manuel da Costa e Silva (n. 1938) e a mãe, Gabriela Costa e Silva",
      "DigitArq (todos os arquivos, pelos nomes, e o Arquivo Distrital de Setúbal) e pesquisa na web",
      "Não estão. O nascimento de 1938 e o óbito de cerca de 2007 ainda não são públicos. Os livros de Setúbal em linha não têm índice por nome, e sem o ano em que Gabriela nasceu nem a freguesia não é possível procurá-la. Um processo de 1965 em Almada com nome parecido é de outra pessoa (Vítor Manuel da Conceição)."
+    ],
+    [
+     "Batismo de José Ignacio de Campos (pela idade no óbito, c. 1847–1848)",
+     "Batismos de Sacavém de dezembro de 1846 a agosto de 1849 (livro de 1825–1859, nomes à margem, imagens m0120–m0139)",
+     "Encontrado em 1849: José, nascido a 29-4-1849, batizado a 2-8-1849, filho de Luiz Ygnacio e Maximiana Maria da Conceição (imagem m0139). Não há outro José destes pais em 1846–1848."
     ]
    ],
    "livros": [
