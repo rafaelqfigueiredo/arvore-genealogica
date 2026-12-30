@@ -474,14 +474,15 @@ window.DADOS = {
    "lado": "materno",
    "sosa": 110,
    "nome": "Marcos Antunes",
-   "anos": "",
+   "anos": "1737",
    "estado": "provável",
    "aka": "",
    "lugar": "Sacavém",
    "texto": [
     "[provável] Pai de Maria da Conceição, avô materno de Maximiana, pelo batismo dela em 1813.",
     "[provável] Natural, batizado e casado em Sacavém, filho de José Antunes e de Antónia Joaquina, pelos batismos das filhas Justina (1771) e Maria (1772). O índice do livro de batismos de 1765–1779 tem mais filhos dele (Jozefa, Luiza e José), que ainda não li.",
-    "[provável] Casou com Anna Tereza em Sacavém, a 4-8(?)-1756; o assento diz que foi batizado em Sacavém."
+    "[provável] Casou com Anna Tereza em Sacavém, a 4-8(?)-1756; o assento diz que foi batizado em Sacavém.",
+    "[provável] Batizado em Sacavém a 7-4-1737, filho de José Antunes, natural do Lumiar, e de Antónia Joaquina, natural de Sacavém."
    ]
   },
   {
@@ -676,7 +677,8 @@ window.DADOS = {
    "texto": [
     "[provável] Pai de Marcos Antunes (110), pelos batismos das netas Justina (1771) e Maria (1772), em Sacavém. Não sei onde nasceu nem quando morreu. Uma das testemunhas do casamento da neta Maria, em 1806, chama-se José Antunes; não sei se é ele.",
     "[provável] Também nomeado no casamento do filho Marcos, em Sacavém, em 1756.",
-    "[provável] Casou, já viúvo de Damiana da Cruz, com Antónia Joaquina em Sacavém, a 19-5-1726. O assento diz que era filho de Francisco(?) Antunes e de Maria da Conceição, que foi batizado no Lumiar e que vivia em Sacavém."
+    "[provável] Casou, já viúvo de Damiana da Cruz, com Antónia Joaquina em Sacavém, a 19-5-1726. O assento diz que era filho de Francisco(?) Antunes e de Maria da Conceição, que foi batizado no Lumiar e que vivia em Sacavém.",
+    "[provável] O batismo do filho Marcos, em Sacavém, a 7-4-1737, repete os nomes e as terras do casamento de 1726."
    ]
   },
   {
@@ -691,7 +693,8 @@ window.DADOS = {
    "texto": [
     "[provável] Mulher de José Antunes e mãe de Marcos Antunes (110), pelos batismos das netas Justina (1771) e Maria (1772). Não sei mais nada.",
     "[provável] Também nomeada no casamento do filho Marcos, em Sacavém, em 1756.",
-    "[provável] Casou com José Antunes em Sacavém, a 19-5-1726. Era natural e batizada em Sacavém, filha de Francisco George e de Antónia Baptista."
+    "[provável] Casou com José Antunes em Sacavém, a 19-5-1726. Era natural e batizada em Sacavém, filha de Francisco George e de Antónia Baptista.",
+    "[provável] O batismo do filho Marcos, em Sacavém, a 7-4-1737, repete os nomes e as terras do casamento de 1726."
    ]
   },
   {
@@ -11428,6 +11431,41 @@ window.DADOS = {
    "duvidas": "A imagem tem pouca resolução. O nome do pai do noivo está abreviado: leio «Fran.co», Francisco, mas não é certo. Leio que o noivo foi batizado no Lumiar, a terra da mãe, e que vivia em Sacavém. A terra do pai da noiva parece «Frielas», mas pode ser outra. Os nomes das testemunhas leem-se com dúvida. A folha do índice diz 52; o assento começa no verso da folha 52 e acaba na 53."
   },
   {
+   "id": "m-1737-marcos",
+   "lado": "materno",
+   "ano": 1737,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Marcos, filho de José Antunes e de Antónia Joaquina",
+   "data": "7 de abril de 1737",
+   "local": "Igreja Matriz de Nossa Senhora da Purificação, Sacavém, Loures",
+   "cota": "PT/TT/PRQ/PLRS12/001/B3, imagem m0084 (fl. 70v)",
+   "link": "https://digitarq.arquivos.pt/fileViewer/82381ddba8ed46bc9324cf50fdb32a0e?isRepresentation=false&selectedFile=26517861&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "batismo1737-marcos.jpg",
+     "legenda": "O assento, o último da página, com «Marcos» à margem (imagem m0084, página da esquerda)"
+    },
+    {
+     "f": "plrs12-001-b3-m0084.jpg",
+     "legenda": "As duas páginas do livro de batismos de Sacavém de 1729–1751 (imagem m0084)"
+    }
+   ],
+   "pessoas": [
+    "m110",
+    "m220",
+    "m221"
+   ],
+   "parentes": [],
+   "estado": "provável",
+   "nota": "Marcos, filho de José Antunes, batizado no Lumiar, e de Antónia Joaquina, batizada em Sacavém, foi batizado em Sacavém a 7 de abril de 1737. Os pais e as terras são os do casamento de 1726, e o casamento de Marcos em 1756 diz que ele foi batizado em Sacavém e era filho de José Antunes e de Antónia Joaquina; tinha 19 anos. É o único Marcos destes pais no índice do livro de 1729–1751. O mesmo índice tem uma irmã, Ignes, na folha 42v (c. 1733), que ainda não li.",
+   "transcricao": [
+    "À margem: «Marcos».",
+    "Aos sete dias do mes de Abril de mil settecentos trinta e sette, nesta Igr.ª Matriz de N. S.ra da Purificação de Sacavem, baptizei solemnem.te e puz os S.tos Oleos a Marcos, f.º de Joseph Antunes, bap.do na freg.ª do Lumiar, e de sua m.er Ant.ª Joachina, bap.da nesta freg.ª. Foi seu padrinho Diogo Luis de Oliveira; e por verdade fiz este termo que assinei, era ut supra.",
+    "O Prior Luis Joseph da Sylva."
+   ],
+   "duvidas": "O assento não diz a data de nascimento nem os avós. O índice no fim do livro dá «Marcos f.º de Joze Antunes e de Ant.ª Joachina, f. 70v»."
+  },
+  {
    "id": "m-1756-casamento",
    "lado": "materno",
    "ano": 1756,
@@ -16890,7 +16928,7 @@ window.DADOS = {
     "Óbito de Manuel Ferreira Aresta, viúvo em 1896: não está nos óbitos de Apelação de 1897 a 1905 nem nos de Sacavém de 1897 a 1910; talvez tenha morrido noutra freguesia.",
     "Batismos dos outros filhos de Domingos Ignacio de Campos e Joanna da Encarnação Gil: depois de 1880, e os quatro menores em 1908 (não estão nos índices de batismos de Sacavém de 1889 a 1902). Já encontrados: Luiz (1868), Izabel (1869), Agostinha e Augusto (1874), as gémeas Anna Maria e Guilhermina (1875) Joaquim (1878) um rapaz que morreu em agosto de 1880 com cerca de seis meses, batizado em casa, e, só pelos óbitos, Maria da Piedade (batizada em casa, morreu em 1872) e Lucinda(?) (morreu em 1873). Nas margens dos batismos de junho de 1867 a 1873 e de 1876, 1877, 1879 e 1880 não vi mais nenhum, mas o óbito de Lucinda diz que foi batizada em Sacavém em 1873, por isso posso ter falhado algum. Nas margens de 1881 a 1884 também não vi nenhum, mas li-as à procura de Maria Adelaide; Joanna tinha então mais de 40 anos.",
     "Que foi feito de Maria (n. 1839) e de Leocadia (n. 1843); se houve filhos de Luiz Ignacio e Maximiana batizados fora de Sacavém (nas margens dos batismos de Sacavém de agosto de 1838 a 1859 só encontrei Maria, Domingos, Leocadia, José e a Maria de 1853); batismo de Luiz Ignacio em Santa Iria de Azóia (depois de 1809); o parentesco entre os dois (dispensa de consanguinidade em 1838).",
-    "Primeiro casamento de Maria da Conceição com José da Cunha (Sacavém, c. 1790–1805) e irmãos mais velhos de Maximiana (1807–1812); batismo de Marcos Antunes em Sacavém (c. 1727–1736, depois do casamento dos pais em 1726) e de Anna Tereza em São Silvestre de Unhos; casamento de João da Silva e Jozefa Maria em Santo Antão do Tojal, antes de 1773 (o batismo dele pode ser o de 1733).",
+    "Primeiro casamento de Maria da Conceição com José da Cunha (Sacavém, c. 1790–1805) e irmãos mais velhos de Maximiana (1807–1812); batismo de Anna Tereza em São Silvestre de Unhos; casamento de João da Silva e Jozefa Maria em Santo Antão do Tojal, antes de 1773 (o batismo dele pode ser o de 1733).",
     "Batismo de Maria Adelaide de Campos, filha de José Ignacio e Lucia Maria. Já procurei nos índices de batismos de Sacavém de 1876, 1877, 1880, 1885 a 1887 e 1889 a 1902, e nas margens dos livros de junho de 1867 a 1876, 1878, 1879 e 1881 a 1884; antes de 1867 Lucia tinha menos de 13 anos (nasceu por volta de 1854). Falta também o batismo de Lucia Maria (c. 1853–1854; não está em Sacavém de abril de 1853 a outubro de 1854).",
     "Casamento civil de Luiz de Campos (n. 1886/87) com Mariana Fernandes em Loures (10-6-1911) e o óbito dele em Sacavém (24-8-1927, assento n.º 123).",
     "Batismos de José Antunes no Lumiar e de Antónia Joaquina em Sacavém (antes de 1710); primeiro casamento de José Antunes com Damiana da Cruz (índice de Sacavém, folha 43).",
@@ -17266,6 +17304,11 @@ window.DADOS = {
      "Casamento de José da Silva e Maria Tereza",
      "Índice de noivos do livro de casamentos de Sacavém de 1701–1762",
      "Há dois: 22 de dezembro de 1723 (imagem m0046, lido) e um com Maria Thereza de Jesus na folha 129 (1750), que não encontrei nas imagens m0129 a m0131."
+    ],
+    [
+     "Batismo de Marcos Antunes",
+     "Índice de batizados no fim do livro de batismos de Sacavém de 1729–1751 (letra M)",
+     "Encontrado: 7 de abril de 1737, imagem m0084 (folha 70v)."
     ]
    ],
    "livros": [
