@@ -9754,7 +9754,7 @@ window.DADOS = {
     "Leitura certa da terra de António Fernandes Mariano(?) e Ana Gomes (492–493) e da freguesia de São Tiago onde foi batizado o filho António Fernandes (246); batismo de Thereza Maria de Jesus (247), talvez em São João da Talha.",
     "Casamento de José Marques Mendes e Maria de São Pedro em Apelação, antes de 1791: não há livro de casamentos de Apelação em linha entre 1762 e 1860.",
     "Óbito de Manuel Ferreira Sénior, entre 1836 e 1878.",
-    "Casamento de Manoel (n. 1888), filho de Bernardino, em Bucelas (1914?), e o óbito dele em Bucelas, no registo civil; filhos dele.",
+    "Casamento de Manoel (n. 1888), filho de Bernardino, em Bucelas (1914?), e o óbito dele em Bucelas, no registo civil; filhos dele. O registo civil de Loures deste tempo não está no DigitArq; a mulher dele não está nos batismos de Arranhó de 1896 nem de janeiro de 1897.",
     "Se Cezaltina (n. 1893) sobreviveu; filhos de Hortência e Américo Soares de Albuquerque, já no registo civil de Lisboa.",
     "Batismo de Leopoldina do Rosário em Apelação, ou o casamento dela com Francisco dos Santos (não está nos casamentos de Apelação de 1897 a 1902), para confirmar que é irmã de Victorina; mais filhos dela depois de 1909.",
     "Óbito de Manuel Ferreira Aresta, viúvo em 1896: não está nos óbitos de Apelação de 1897 a 1905 nem nos de Sacavém de 1897 a 1910; talvez tenha morrido noutra freguesia.",
@@ -9958,6 +9958,11 @@ window.DADOS = {
      "Óbito de Luiza do Rosário, mãe de Victorina",
      "Óbitos de Apelação de 1885 a 1896 (nomes à margem)",
      "Não está. As Luizas que lá morreram têm outros pais ou maridos (1888, n.º 5, uma criança; 1889, n.º 8, Luiza Maria, viúva de José de Oliveira)."
+    ],
+    [
+     "Mulher de Manoel (n. 1888): «Al…(?) Maria», 17 anos em 1914, de Arranhó, filha de António Alves da Silva e Maria Inácia",
+     "Registo civil de Loures no DigitArq; batismos de Arranhó de 1896 e do começo de 1897 (nomes à margem)",
+     "Não está. O registo civil de Loures de 1914 não está em linha. Em Arranhó não há nenhuma filha de António Alves da Silva e Maria Inácia nesses anos; talvez a idade ou a terra da nota estejam erradas."
     ]
    ],
    "livros": [
