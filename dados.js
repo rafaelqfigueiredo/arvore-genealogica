@@ -2311,7 +2311,8 @@ window.DADOS = {
     "[provável] Em março de 1762 é avô materno de Lourenço, filho de José Fernandes e Maria Rodrigues, de «Gueyna».",
     "[provável] Em fevereiro de 1765 é avô materno de António, filho de José Fernandes e Maria Rodrigues, de «Gueyna».",
     "[documentado] Em fevereiro de 1768 é avô materno de Ignácia, filha de José Fernandes e Maria Rodrigues, de «Gueyna»: muito provavelmente Ignácia Maria (35).",
-    "[provável] Casou solteiro no Marmelete a 18 de abril de 1735 com Margarida Vicente. O assento dá-o filho de Manoel Luis e de Maria Camacha(?), do Carvalhoso."
+    "[provável] Casou solteiro no Marmelete a 18 de abril de 1735 com Margarida Vicente. O assento dá-o filho de Manoel Luis e de Maria Camacha(?), do Carvalhoso.",
+    "[provável] Uma irmã, Maria, nasceu no Carvalhoso a 2 de fevereiro de 1729."
    ]
   },
   {
@@ -2888,7 +2889,8 @@ window.DADOS = {
    "texto": [
     "[provável] Pai de José Alves (142), do Carvalhoso, no Marmelete. Sabe-se só pelo casamento do filho, a 18 de abril de 1735.",
     "[provável] Já tinha morrido a 6 de outubro de 1739, quando a filha Anna Camacha Duarte casou no Marmelete.",
-    "[provável] Em outubro de 1743 a filha Barbara Duarte casou no Marmelete, «filha de Manoel Luis e de Maria Camacha, já defuntos, moradores em o Carvalhozo»."
+    "[provável] Em outubro de 1743 a filha Barbara Duarte casou no Marmelete, «filha de Manoel Luis e de Maria Camacha, já defuntos, moradores em o Carvalhozo».",
+    "[provável] Em fevereiro de 1729 ele e Maria Camacha batizaram a filha Maria no Marmelete; moravam no Carvalhoso."
    ]
   },
   {
@@ -2903,7 +2905,8 @@ window.DADOS = {
    "texto": [
     "[provável] Mãe de José Alves (142), do Carvalhoso (casamento do filho, 18 de abril de 1735). O apelido lê-se com dúvida.",
     "[provável] Em outubro de 1739 a filha Anna Camacha Duarte casou no Marmelete; a nota da margem escreve claramente «Maria Camacha» e dá a família na Malhada(?) Velha.",
-    "[provável] Já tinha morrido a 1 de outubro de 1743, quando a filha Barbara Duarte casou no Marmelete; o assento dá os pais «já defuntos, moradores em o Carvalhozo»."
+    "[provável] Já tinha morrido a 1 de outubro de 1743, quando a filha Barbara Duarte casou no Marmelete; o assento dá os pais «já defuntos, moradores em o Carvalhozo».",
+    "[provável] Mãe de Maria, nascida no Carvalhoso a 2 de fevereiro de 1729; neste batismo o apelido lê-se bem, «Camacha»."
    ]
   },
   {
@@ -4881,9 +4884,9 @@ window.DADOS = {
     "p284",
     "p285"
    ],
-   "nome": "Anna Camacha Duarte e Barbara Duarte",
+   "nome": "Anna Camacha Duarte, Barbara Duarte e Maria",
    "relacao": "irmãs prováveis de José Alves",
-   "texto": "Filha de Manoel Luis, já defunto, e de Maria Camacha, da Malhada(?) Velha, no Marmelete. Casou solteira a 6 de outubro de 1739 com Joze Lourenço, filho de Felipe Lourenço e de Maria Nunes. Barbara Duarte, solteira, filha de Manoel Luis e de Maria Camacha, já defuntos, moradores no Carvalhoso, casou a 1 de outubro de 1743 com Paulo Vicente(?).",
+   "texto": "Filha de Manoel Luis, já defunto, e de Maria Camacha, da Malhada(?) Velha, no Marmelete. Casou solteira a 6 de outubro de 1739 com Joze Lourenço, filho de Felipe Lourenço e de Maria Nunes. Barbara Duarte, solteira, filha de Manoel Luis e de Maria Camacha, já defuntos, moradores no Carvalhoso, casou a 1 de outubro de 1743 com Paulo Vicente(?). Maria, filha de Manoel Luis e de Maria Camacha, moradores no Carvalhoso, nasceu a 2 de fevereiro de 1729.",
    "estado": "provável",
    "membros": [
     {
@@ -4901,6 +4904,15 @@ window.DADOS = {
      "relacao": "irmã provável de José Alves",
      "docs": [
       "p-1743-casamento-barbara-duarte"
+     ],
+     "mesmosPais": true
+    },
+    {
+     "nome": "Maria",
+     "anos": "1729",
+     "relacao": "irmã provável de José Alves",
+     "docs": [
+      "p-1729-batismo-maria-filha-de-manoel-luis-maria-camacha"
      ],
      "mesmosPais": true
     }
@@ -7630,6 +7642,39 @@ window.DADOS = {
     "O Cura José de S. Tiago Duarte"
    ],
    "duvidas": "O nome do pai está abreviado e lê-se com dúvida (João ou José); a mãe e o sítio são os de 128 e 129, e não encontrei outro casal com estes nomes."
+  },
+  {
+   "id": "p-1729-batismo-maria-filha-de-manoel-luis-maria-camacha",
+   "lado": "paterno",
+   "ano": 1729,
+   "tipo": "Batismo",
+   "titulo": "Maria, filha de Manoel Luis e Maria Camacha, do Carvalhoso",
+   "data": "2 de fevereiro de 1729 (nascimento); batismo a 10(?) de fevereiro",
+   "local": "Carvalhoso, Marmelete, Monchique",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B3, imagem 61, fundo da página da esquerda",
+   "link": "https://digitarq.arquivos.pt/details?id=c8d30e7165fb4115add4844098f73634",
+   "imagens": [
+    {
+     "f": "1729-batismo-maria-filha-de-manoel-luis-maria-camacha-marmelete-b3-img61.jpg",
+     "legenda": "O assento: «Maria, filha de Manoel Luis e de sua molher Maria Camacha, moradores no Carvalhoso»."
+    }
+   ],
+   "pessoas": [
+    "p142",
+    "p284",
+    "p285"
+   ],
+   "parentes": [
+    "r-anna-camacha"
+   ],
+   "estado": "provável",
+   "nota": "Maria, filha de Manoel Luis (284) e de Maria Camacha (285), moradores no Carvalhoso, nasceu a 2 de fevereiro de 1729. São os pais de José Alves (142) no casamento dele, em 1735, e o mesmo sítio; por isso Maria deve ser irmã dele. Aqui o apelido da mãe lê-se bem, «Camacha». A madrinha era da Malhada Velha, onde a nota do casamento de Anna Camacha Duarte, em 1739, põe a família.",
+   "transcricao": [
+    "[margem:] Maria",
+    "Maria, filha de Manoel Luis e de sua molher Maria Camacha, moradores no Carvalhoso, nasceo aos dois dias do mes de Fevereiro de mil e settecentos e vinte e nove annos; foi baptizada por mim o Reverendo José de S. Tiago Duarte, Cura nesta Igreja, e lhe pus os santos oleos aos dez(?) dias do ditto mes e era; foram padrinhos Joseph Dias(?) Marques(?), solteiro, morador nas Marias(?), e Catherina Duarte, solteira, filha de Maria Duarte, moradores na Malhada Velha, todos desta freg.a, de que fiz este termo que assignei dia, mes e era ut supra.",
+    "O Cura José de S. Tiago Duarte"
+   ],
+   "duvidas": "O dia do batismo e o nome e o sítio do padrinho leem-se com dúvida."
   },
   {
    "id": "p-1731-casamento-vicente-francisco-ignes-duarte",
@@ -14807,7 +14852,7 @@ window.DADOS = {
     [
      "Batismos de 64, 65 e 68 a 71 e dos irmãos, de 1720 a 1750",
      "Marmelete B3 (1719 a 1756), imagem a imagem",
-     "Em curso (imagens 1 a 60, de dezembro de 1719 a janeiro de 1729). Na imagem 4 Izabel de Souza (365), solteira, é madrinha em fevereiro de 1720 (documento publicado). Na imagem 7 estão o batismo de Catherina, filha de José Rodrigues e de Anna do Corpo de Deos (junho de 1720), e o do primeiro filho de Manoel Dias e Maria Rodrigues (138 e 139), com uma Pachela, filha de Francisco Rodrigues Lopes (726), por madrinha (documentos publicados). Pista: em maio de 1720 (imagem 6) Andreza da Graça foi madrinha duas vezes, com Manoel Luis e com Manoel Alvares (talvez 259). Na imagem 9 Maria Rodrigues, filha de António Justo (276), da Esmoitada, é madrinha em novembro de 1720 (documento publicado). Pista: a mãe dessa criança, Margarida Fella, de Gueina, tem o apelido de Catherina Fella (141). Na imagem 10 está o batismo provável de Bartholomeu Dias (68), gémeo de Francisco, a 7 de dezembro de 1720 (documento publicado). Na imagem 13 António Justo e Izabel Fernandes (276, 277) batizam mais um filho Manoel em abril de 1721, com Maria Pachela (727) por madrinha (documento publicado). Pista: Francisco Rodrigues Andrez, casado, da Rua Nova, é padrinho em janeiro (imagem 12) e abril de 1721. Na imagem 15 Manoel Dias e Maria Rodrigues (138, 139), da Rua Nova, são padrinhos em julho de 1721 (documento publicado). Atenção: na imagem 14 há outro António Justo, casado com uma Francisca, no Besteiro(?). Em novembro de 1721 (imagem 16) Manoel Dias e Maria Rodrigues, da Rua Nova, voltam a ser padrinhos, de uma Maria de Gueyna. Na imagem 20 está o batismo de Ignes, filha de José Rodrigues e Anna do Corpo de Deos, em agosto de 1722 (documento publicado). Em novembro de 1722 (imagem 22) Manoel Dias e Maria Rodrigues, da Rua Nova, são padrinhos pela terceira vez, de Vicente, filho de António Rodrigues da Costa e de Catherina Jorge, dos Grelhos. Na imagem 23 está o batismo de Maria, filha de João Rodrigues Duarte e Maria da Encarnação Faria, em dezembro de 1722 (documento publicado). Em janeiro de 1723 (imagem 25) a madrinha de Francisco, filho de José Vicente e Madalena Vicente, da Malhada Velha, é «Maria Andreza», solteira, filha de António Justo, da Esmoitada: não sei se é a mesma Maria Rodrigues de 1720 ou outra irmã. Na mesma imagem está o batismo de António, filho de Domingos Fernandes e Catherina Fella, dos Grelhos (documento publicado). Na imagem 26 está o batismo de Joanna, filha de João Rodrigues e Joanna Maria, do Val da Cerva, em fevereiro de 1723 (documento publicado). Na imagem 29 está o batismo de António, filho de Izabel de Freitas, solteira, dos Grelhos, em junho de 1723 (documento publicado). Em outubro de 1723 (imagem 30) Manoel Dias e Maria Rodrigues, da Rua Nova, são padrinhos pela quarta vez, de Marianna, filha de Matheus Rodrigues e Agnes Luis, de Gueina. Na mesma imagem está o batismo de Simão, filho deles, em outubro de 1723 (documento publicado), e outro filho do António Justo casado com Francisca, do Besteiro(?). Em janeiro de 1724 (imagem 31) a madrinha de Francisco, filho de António Rodrigues da Costa e Catherina Jorge, dos Grelhos, é Madalena Lopes, solteira, filha de Francisco Rodrigues Lopes (726). Em agosto de 1724 (imagem 33) a filha de António Justo, da Esmoitada, volta a ser madrinha, com o mesmo apelido abreviado de 1723; o padrinho é Manoel Rodrigues, filho de António Pires «o Velho», dos Grelhos. Em outubro e novembro de 1724 (imagem 34) uma Joanna Maria, mulher de João Rodrigues, de Gueina, e depois João Rodrigues e Joanna Maria, do Val da Cerva (136 e 137), são padrinhos. Em fevereiro de 1725 (imagem 37) o padrinho de Angélica, dos Grelhos, é um filho solteiro de António Pires «o Velho»; não sei se tem relação com António Pires da Costa (130), que casou nos Grelhos nesse ano. Na mesma imagem João Rodrigues Duarte e Andreza da Graça, do Espigueiro, são padrinhos (documento publicado). Na imagem 38 (março e abril de 1725) estão António, filho de 128 e 129, e Pedro, filho de 136 e 137 (documentos publicados). Na mesma imagem André da Costa, filho de Manoel Rodrigues, dos Silos, é padrinho outra vez, de Cecília, do Pé do Frio. Na imagem 39 António Pires da Costa (130) aparece morador nos Grelhos em junho de 1725, e António Justo (276) batiza em casa um recém-nascido de Gueina em agosto (documentos publicados). Em setembro de 1725 (imagem 40) António Justo e a mulher, Izabel Fernandes (276 e 277), são padrinhos de Francisco, filho de António Duarte e Mariana de Faria, do Brandão. Não sei se António Duarte é parente de João Rodrigues Duarte (128), nem se Mariana de Faria é parente de Maria da Encarnação Faria (129). Em outubro de 1725 (imagem 41) está José, filho de Domingos Fernandes e Catherina Fella, dos Grelhos: deve ser o batismo de José Fernandes (70) (documento publicado). Na imagem 43 (março de 1726) estão Izabel, filha de 138 e 139, e Albano, filho de 130 e 131 (documentos publicados). Na mesma imagem há uma Joanna, filha de outro António Justo e de Joanna(?) Francisca, da Botteira(?). Em novembro de 1726 (imagem 45) António Duarte e Mariana de Faria, do Brandão, batizaram outro Francisco. Em março de 1727 (imagem 48) está Manoel, filho de João Rodrigues e Maria da Encarnação Faria, do Espigueiro: deve ser o batismo de Manoel Duarte (64) (documento publicado). Na imagem 49 (abril de 1727) está Izidora, filha de João Rodrigues e Joanna Maria: deve ser Izidora Maria, irmã de Bartholomeu Dias (documento publicado). Na imagem 53 (novembro de 1727) está André, filho de António Pires da Costa e Izabel de Freitas, dos Grelhos; madrinha Mariana de Freitas, irmã provável da mãe (documento publicado). Procuro também irmãos de Margarida Vicente (143), filhos de Vicente Francisco e Maria Rodrigues, da Bottoreira. Na imagem 56 (abril de 1728) está António, filho de Vicente Francisco e Maria Rodrigues, da Bottoreira: irmão provável de Margarida Vicente (documento publicado). Na mesma página, um Joseph Alvez, solteiro, oficial de pedreiro, foi padrinho no lugar do Marmelete; o assento não diz os pais, e não sei se é José Alves (142). Na imagem 57 (junho de 1728) Vicente Francisco e Maria Rodrigues, da Bottoreira, foram padrinhos; o nome dele vem por extenso (documento publicado). Na imagem 58 (outubro de 1728) está Marianna, filha de Domingos Fernandes e Catherina Fella, dos Grelhos (documento publicado). Na mesma página, Sebastiana, filha de um António Justo e de Leonor(?), em setembro de 1728: a mulher não é Izabel Fernandes (277), por isso deve ser outro António Justo. Nas imagens 59 e 60 (dezembro de 1728 e janeiro de 1729) estão António, filho de Manoel Dias e Maria Rodrigues, da Rua Nova, que deve ser António Justo, e Belchior, filho de João Rodrigues Duarte e Maria da Encarnação Faria, do Espigueiro (documentos publicados). Na imagem 59, Joseph Alvez, solteiro, oficial de pedreiro do Marmelete, foi outra vez padrinho, de uma criança dos Grelhos."
+     "Em curso (imagens 1 a 61, de dezembro de 1719 a fevereiro de 1729). Na imagem 4 Izabel de Souza (365), solteira, é madrinha em fevereiro de 1720 (documento publicado). Na imagem 7 estão o batismo de Catherina, filha de José Rodrigues e de Anna do Corpo de Deos (junho de 1720), e o do primeiro filho de Manoel Dias e Maria Rodrigues (138 e 139), com uma Pachela, filha de Francisco Rodrigues Lopes (726), por madrinha (documentos publicados). Pista: em maio de 1720 (imagem 6) Andreza da Graça foi madrinha duas vezes, com Manoel Luis e com Manoel Alvares (talvez 259). Na imagem 9 Maria Rodrigues, filha de António Justo (276), da Esmoitada, é madrinha em novembro de 1720 (documento publicado). Pista: a mãe dessa criança, Margarida Fella, de Gueina, tem o apelido de Catherina Fella (141). Na imagem 10 está o batismo provável de Bartholomeu Dias (68), gémeo de Francisco, a 7 de dezembro de 1720 (documento publicado). Na imagem 13 António Justo e Izabel Fernandes (276, 277) batizam mais um filho Manoel em abril de 1721, com Maria Pachela (727) por madrinha (documento publicado). Pista: Francisco Rodrigues Andrez, casado, da Rua Nova, é padrinho em janeiro (imagem 12) e abril de 1721. Na imagem 15 Manoel Dias e Maria Rodrigues (138, 139), da Rua Nova, são padrinhos em julho de 1721 (documento publicado). Atenção: na imagem 14 há outro António Justo, casado com uma Francisca, no Besteiro(?). Em novembro de 1721 (imagem 16) Manoel Dias e Maria Rodrigues, da Rua Nova, voltam a ser padrinhos, de uma Maria de Gueyna. Na imagem 20 está o batismo de Ignes, filha de José Rodrigues e Anna do Corpo de Deos, em agosto de 1722 (documento publicado). Em novembro de 1722 (imagem 22) Manoel Dias e Maria Rodrigues, da Rua Nova, são padrinhos pela terceira vez, de Vicente, filho de António Rodrigues da Costa e de Catherina Jorge, dos Grelhos. Na imagem 23 está o batismo de Maria, filha de João Rodrigues Duarte e Maria da Encarnação Faria, em dezembro de 1722 (documento publicado). Em janeiro de 1723 (imagem 25) a madrinha de Francisco, filho de José Vicente e Madalena Vicente, da Malhada Velha, é «Maria Andreza», solteira, filha de António Justo, da Esmoitada: não sei se é a mesma Maria Rodrigues de 1720 ou outra irmã. Na mesma imagem está o batismo de António, filho de Domingos Fernandes e Catherina Fella, dos Grelhos (documento publicado). Na imagem 26 está o batismo de Joanna, filha de João Rodrigues e Joanna Maria, do Val da Cerva, em fevereiro de 1723 (documento publicado). Na imagem 29 está o batismo de António, filho de Izabel de Freitas, solteira, dos Grelhos, em junho de 1723 (documento publicado). Em outubro de 1723 (imagem 30) Manoel Dias e Maria Rodrigues, da Rua Nova, são padrinhos pela quarta vez, de Marianna, filha de Matheus Rodrigues e Agnes Luis, de Gueina. Na mesma imagem está o batismo de Simão, filho deles, em outubro de 1723 (documento publicado), e outro filho do António Justo casado com Francisca, do Besteiro(?). Em janeiro de 1724 (imagem 31) a madrinha de Francisco, filho de António Rodrigues da Costa e Catherina Jorge, dos Grelhos, é Madalena Lopes, solteira, filha de Francisco Rodrigues Lopes (726). Em agosto de 1724 (imagem 33) a filha de António Justo, da Esmoitada, volta a ser madrinha, com o mesmo apelido abreviado de 1723; o padrinho é Manoel Rodrigues, filho de António Pires «o Velho», dos Grelhos. Em outubro e novembro de 1724 (imagem 34) uma Joanna Maria, mulher de João Rodrigues, de Gueina, e depois João Rodrigues e Joanna Maria, do Val da Cerva (136 e 137), são padrinhos. Em fevereiro de 1725 (imagem 37) o padrinho de Angélica, dos Grelhos, é um filho solteiro de António Pires «o Velho»; não sei se tem relação com António Pires da Costa (130), que casou nos Grelhos nesse ano. Na mesma imagem João Rodrigues Duarte e Andreza da Graça, do Espigueiro, são padrinhos (documento publicado). Na imagem 38 (março e abril de 1725) estão António, filho de 128 e 129, e Pedro, filho de 136 e 137 (documentos publicados). Na mesma imagem André da Costa, filho de Manoel Rodrigues, dos Silos, é padrinho outra vez, de Cecília, do Pé do Frio. Na imagem 39 António Pires da Costa (130) aparece morador nos Grelhos em junho de 1725, e António Justo (276) batiza em casa um recém-nascido de Gueina em agosto (documentos publicados). Em setembro de 1725 (imagem 40) António Justo e a mulher, Izabel Fernandes (276 e 277), são padrinhos de Francisco, filho de António Duarte e Mariana de Faria, do Brandão. Não sei se António Duarte é parente de João Rodrigues Duarte (128), nem se Mariana de Faria é parente de Maria da Encarnação Faria (129). Em outubro de 1725 (imagem 41) está José, filho de Domingos Fernandes e Catherina Fella, dos Grelhos: deve ser o batismo de José Fernandes (70) (documento publicado). Na imagem 43 (março de 1726) estão Izabel, filha de 138 e 139, e Albano, filho de 130 e 131 (documentos publicados). Na mesma imagem há uma Joanna, filha de outro António Justo e de Joanna(?) Francisca, da Botteira(?). Em novembro de 1726 (imagem 45) António Duarte e Mariana de Faria, do Brandão, batizaram outro Francisco. Em março de 1727 (imagem 48) está Manoel, filho de João Rodrigues e Maria da Encarnação Faria, do Espigueiro: deve ser o batismo de Manoel Duarte (64) (documento publicado). Na imagem 49 (abril de 1727) está Izidora, filha de João Rodrigues e Joanna Maria: deve ser Izidora Maria, irmã de Bartholomeu Dias (documento publicado). Na imagem 53 (novembro de 1727) está André, filho de António Pires da Costa e Izabel de Freitas, dos Grelhos; madrinha Mariana de Freitas, irmã provável da mãe (documento publicado). Procuro também irmãos de Margarida Vicente (143), filhos de Vicente Francisco e Maria Rodrigues, da Bottoreira. Na imagem 56 (abril de 1728) está António, filho de Vicente Francisco e Maria Rodrigues, da Bottoreira: irmão provável de Margarida Vicente (documento publicado). Na mesma página, um Joseph Alvez, solteiro, oficial de pedreiro, foi padrinho no lugar do Marmelete; o assento não diz os pais, e não sei se é José Alves (142). Na imagem 57 (junho de 1728) Vicente Francisco e Maria Rodrigues, da Bottoreira, foram padrinhos; o nome dele vem por extenso (documento publicado). Na imagem 58 (outubro de 1728) está Marianna, filha de Domingos Fernandes e Catherina Fella, dos Grelhos (documento publicado). Na mesma página, Sebastiana, filha de um António Justo e de Leonor(?), em setembro de 1728: a mulher não é Izabel Fernandes (277), por isso deve ser outro António Justo. Nas imagens 59 e 60 (dezembro de 1728 e janeiro de 1729) estão António, filho de Manoel Dias e Maria Rodrigues, da Rua Nova, que deve ser António Justo, e Belchior, filho de João Rodrigues Duarte e Maria da Encarnação Faria, do Espigueiro (documentos publicados). Na imagem 59, Joseph Alvez, solteiro, oficial de pedreiro do Marmelete, foi outra vez padrinho, de uma criança dos Grelhos. Na imagem 61 (fevereiro de 1729) está Maria, filha de Manoel Luis e Maria Camacha, do Carvalhoso, irmã provável de José Alves (documento publicado); na mesma página, António Justo e a mulher, da Esmoitada, foram outra vez padrinhos (o nome dela está emendado)."
     ]
    ],
    "armadilhas": [
