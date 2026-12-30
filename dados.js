@@ -1239,7 +1239,8 @@ window.DADOS = {
     "[provável] Em março de 1762 nasceu o provável irmão Lourenço, filho de José Fernandes e Maria Rodrigues, de «Gueyna». Os padrinhos foram João Rodrigues e a filha Suzana Maria, do Val da Cerva: o avô e uma tia do futuro marido de Ignácia, Manoel Pacheco.",
     "[provável] Em fevereiro de 1765 nasceu o provável irmão António, filho de José Fernandes e Maria Rodrigues, de «Gueyna»; padrinhos de Aljezur.",
     "[documentado] Nasceu a 2 de fevereiro de 1768 em «Gueyna», no Marmelete, e recebeu os santos óleos a 10. O assento dá-a filha de José Fernandes e de Maria Rodrigues, neta de Domingos Fernandes e Catherina Fella, de «Gueyna», e de José Alves e Margarida Vicente, do Carvalhoso. [provável] É ela: os pais têm os mesmos nomes do casamento de 1789, e «Gueyna» deve ser a Gurina.",
-    "[documentado] O marido, Manoel Pacheco, nasceu em setembro de 1769 no «Cotofo», no Marmelete: era ano e meio mais novo."
+    "[documentado] O marido, Manoel Pacheco, nasceu em setembro de 1769 no «Cotofo», no Marmelete: era ano e meio mais novo.",
+    "[provável] Os avós maternos, José Alves e Margarida Vicente, casaram no Marmelete em abril de 1735."
    ]
   },
   {
@@ -1556,7 +1557,8 @@ window.DADOS = {
     "[provável] O irmão Lourenço Rodrigues, solteiro, foi padrinho com a mãe, já viúva, em janeiro de 1761.",
     "[provável] Em março de 1762 batizou o filho Lourenço, em «Gueyna».",
     "[provável] Em fevereiro de 1765 batizou o filho António, em «Gueyna».",
-    "[documentado] Em fevereiro de 1768 batizou a filha Ignácia, em «Gueyna»."
+    "[documentado] Em fevereiro de 1768 batizou a filha Ignácia, em «Gueyna».",
+    "[provável] Os pais, José Alves e Margarida Vicente, casaram no Marmelete a 18 de abril de 1735. A avó materna chamava-se Maria Rodrigues, como ela."
    ]
   },
   {
@@ -2028,7 +2030,8 @@ window.DADOS = {
     "[provável] Morreu antes de 12 de janeiro de 1761: nesse dia a mulher, Margarida Vicente, foi madrinha no Marmelete como «viúva de José Alves», com o filho Lourenço Rodrigues, solteiro, do Carvalhoso. O óbito ainda não foi procurado.",
     "[provável] Em março de 1762 é avô materno de Lourenço, filho de José Fernandes e Maria Rodrigues, de «Gueyna».",
     "[provável] Em fevereiro de 1765 é avô materno de António, filho de José Fernandes e Maria Rodrigues, de «Gueyna».",
-    "[documentado] Em fevereiro de 1768 é avô materno de Ignácia, filha de José Fernandes e Maria Rodrigues, de «Gueyna»: muito provavelmente Ignácia Maria (35)."
+    "[documentado] Em fevereiro de 1768 é avô materno de Ignácia, filha de José Fernandes e Maria Rodrigues, de «Gueyna»: muito provavelmente Ignácia Maria (35).",
+    "[provável] Casou solteiro no Marmelete a 18 de abril de 1735 com Margarida Vicente. O assento dá-o filho de Manoel Luis e de Maria Camacha(?), do Carvalhoso."
    ]
   },
   {
@@ -2047,7 +2050,8 @@ window.DADOS = {
     "[provável] Viúva em janeiro de 1761: foi madrinha no Marmelete, «Margarida Vicente, viúva de José Alves», com o filho Lourenço Rodrigues, solteiro, do Carvalhoso.",
     "[provável] Em março de 1762 é avó materna de Lourenço, filho de José Fernandes e Maria Rodrigues, de «Gueyna».",
     "[provável] Em fevereiro de 1765 é avó materna de António, filho de José Fernandes e Maria Rodrigues, de «Gueyna».",
-    "[documentado] Em fevereiro de 1768 é avó materna de Ignácia, filha de José Fernandes e Maria Rodrigues, de «Gueyna»: muito provavelmente Ignácia Maria (35)."
+    "[documentado] Em fevereiro de 1768 é avó materna de Ignácia, filha de José Fernandes e Maria Rodrigues, de «Gueyna»: muito provavelmente Ignácia Maria (35).",
+    "[provável] Casou solteira no Marmelete a 18 de abril de 1735 com José Alves. O assento dá-a filha de Vicente Francisco(?) e de Maria Rodrigues, da Bottoreira."
    ]
   },
   {
@@ -2309,6 +2313,58 @@ window.DADOS = {
    "lugar": "",
    "texto": [
     "[documentado] Mãe de Vicência de Jesus (casamento de 1756, batismo de 1757)."
+   ]
+  },
+  {
+   "id": "p284",
+   "lado": "paterno",
+   "sosa": 284,
+   "nome": "Manoel Luis",
+   "anos": "",
+   "estado": "provável",
+   "aka": "",
+   "lugar": "Carvalhoso, Marmelete",
+   "texto": [
+    "[provável] Pai de José Alves (142), do Carvalhoso, no Marmelete. Sabe-se só pelo casamento do filho, a 18 de abril de 1735."
+   ]
+  },
+  {
+   "id": "p285",
+   "lado": "paterno",
+   "sosa": 285,
+   "nome": "Maria Camacha(?)",
+   "anos": "",
+   "estado": "provável",
+   "aka": "",
+   "lugar": "Carvalhoso, Marmelete",
+   "texto": [
+    "[provável] Mãe de José Alves (142), do Carvalhoso (casamento do filho, 18 de abril de 1735). O apelido lê-se com dúvida."
+   ]
+  },
+  {
+   "id": "p286",
+   "lado": "paterno",
+   "sosa": 286,
+   "nome": "Vicente Francisco(?)",
+   "anos": "",
+   "estado": "provável",
+   "aka": "",
+   "lugar": "Bottoreira, Marmelete",
+   "texto": [
+    "[provável] Pai de Margarida Vicente (143), da Bottoreira, no Marmelete (casamento da filha, 18 de abril de 1735). O segundo nome está abreviado («Fr.co») e lê-se com dúvida."
+   ]
+  },
+  {
+   "id": "p287",
+   "lado": "paterno",
+   "sosa": 287,
+   "nome": "Maria Rodrigues",
+   "anos": "",
+   "estado": "provável",
+   "aka": "",
+   "lugar": "Bottoreira, Marmelete",
+   "texto": [
+    "[provável] Mãe de Margarida Vicente (143), da Bottoreira, no Marmelete (casamento da filha, 18 de abril de 1735). Tem o nome da neta, Maria Rodrigues (71)."
    ]
   }
  ],
@@ -3969,6 +4025,40 @@ window.DADOS = {
     "O Cura João de Almeida(?) […]"
    ],
    "duvidas": "O nome do lugar («Negrais»?), o dia do nascimento e o nome do cura leem-se com dúvida. A ligação a João Simões (498) é provável."
+  },
+  {
+   "id": "p-1735-casamento-alves-vicente",
+   "lado": "paterno",
+   "ano": 1735,
+   "tipo": "Casamento",
+   "titulo": "Casamento de José Alves e Margarida Vicente",
+   "data": "18 de abril de 1735",
+   "local": "Marmelete, Monchique",
+   "cota": "PT/TT/PRQ/PMCQ02/002/C3, imagem 7, página da direita, último assento, e imagem 8, página da esquerda, alto",
+   "link": "https://digitarq.arquivos.pt/details?id=332b2cf0d7d9497b9711543764c299e0",
+   "imagens": [
+    {
+     "f": "1735-casamento-jose-alves-margarida-vicente-marmelete-c3-img7-8.jpg",
+     "legenda": "Em cima, fundo da página da direita da imagem 7; em baixo, alto da página da esquerda da imagem 8, onde o assento acaba. Na margem: «Joseph Alz e Marg.da V.te»."
+    }
+   ],
+   "pessoas": [
+    "p142",
+    "p143",
+    "p284",
+    "p285",
+    "p286",
+    "p287"
+   ],
+   "parentes": [],
+   "estado": "provável",
+   "nota": "É muito provavelmente o casamento dos pais de Maria Rodrigues (71), avós de Ignácia Maria (35). Os nomes dos noivos são os dos batismos dos netos de 1757 a 1768, e o noivo é do Carvalhoso, onde o casal morava. O noivo é filho de Manoel Luis e de Maria Camacha(?), do Carvalhoso; a noiva é filha de Vicente Francisco(?) e de Maria Rodrigues, da Bottoreira, no Marmelete. Os dois casaram solteiros. A avó materna de Maria Rodrigues (71) também se chamava Maria Rodrigues, o que pode explicar o apelido da neta.",
+   "transcricao": [
+    "[margem:] Joseph Alz e Marg.da V.te",
+    "Aos dezoito dias do mes de Abril de mil e sette centos e trinta e sinco annos em presença de mim o Padre Joseph de Santhiago Duarte, Cura nesta Igreja, e das testemunhas abaixo nomeadas e assignadas se receberão por palavras de presente na forma do Sagrado Concilio Tridentino e Constituição do Bispado Joseph Alz(?), solteiro, filho de Manoel Luis e de Maria Camacha(?), moradores no Carvalhozo, limitte desta freguezia, e Margarida Vicente, solteira, filha de Vicente Francisco(?) e de Maria Rodrigues, moradores na Bottoreira, limitte desta mesma freguezia. Forão testemunhas Domingos Jorge Marreiros(?) e Joseph Vicente, ambos desta freguezia: de que fis este termo, que com elles assignei dia, mes, era ut supra.",
+    "[assinaturas:] O Cura Joseph de Santhiago Duarte — Joseph [cruz] Vicente — Domingos Jorge"
+   ],
+   "duvidas": "A letra é muito abreviada e o papel está manchado. O apelido do noivo está debaixo de uma mancha de tinta; lê-se «Alz» (Alves) na margem. O apelido da mãe do noivo («Camacha») e o nome do pai da noiva («Fr.co», Francisco) leem-se com dúvida. Este livro só tem casamentos; não li os batismos dos noivos."
   },
   {
    "id": "m-1743-casamento",
@@ -9917,6 +10007,11 @@ window.DADOS = {
      "Batismos de Manoel Pacheco (34) e Ignácia Maria (35)",
      "Marmelete B4 (1756–1778), lido assento a assento a partir da imagem 1; lidas as imagens 1–86 (maio de 1756 a outubro de 1769)",
      "Encontrados os dois. Na imagem 6 (fevereiro de 1757) está o batismo de João, filho de António Justo e Izidora Maria: primo direito de Manoel Pacheco, confirma o Val da Cerva e os quatro pais do casamento de 1754. Na imagem 7 (março de 1757) está o batismo de Maria, filha de José Fernandes e Maria Rodrigues, de «Gueyna»: provável irmã de Ignácia, com os quatro avós dela. Na imagem 12 (novembro de 1757) está José, filho de Bartholomeu Dias e Maria Pacheca: o primeiro filho do casal encontrado. Nas imagens 13 e 14 (janeiro de 1758) estão Manoel, filho de Paulo Duarte e Theodora(?) Maria, com os mesmos quatro avós da Maria de 1757, e Thereza, filha de Manoel Rodrigues Dias, irmão de Maria Pacheca. Nas imagens 19 e 20 (janeiro de 1759) estão Manoel, filho de Francisca Angélica, outra irmã de Maria Pacheca, com Manoel Dias vivo como padrinho, e Maria, segunda filha de António Justo e Izidora Maria. Na imagem 24 (dezembro de 1759) está Ignacio, filho de José Fernandes e Maria Rodrigues, de «Gueyna», com os mesmos quatro avós da Maria de 1757: provável irmão de Ignácia. Nas imagens 25 e 26 (janeiro e fevereiro de 1760) Manoel Dias, casado, é outra vez padrinho com a filha Angélica Maria, e Paulo Duarte batiza a filha Francisca, com os mesmos avós. Na imagem 27 (março de 1760) está António, filho de Simão Pacheco, outro irmão de Maria Pacheca: o primeiro Pacheco da família. Na imagem 28 (abril de 1760) está Izabel, filha de Bartholomeu Dias e Maria Pacheca, irmã de Manoel Pacheco. Na imagem 31 (novembro de 1760) está Izabel, filha de João Rodrigues Dias, irmão de Maria Pacheca, e de Anna Maria, irmã de Bartholomeu Dias. Na imagem 32 (janeiro de 1761) Margarida Vicente, «viúva de José Alves», é madrinha com o filho Lourenço Rodrigues, do Carvalhoso. Na imagem 36 (julho de 1761) estão Ignacia, filha de Paulo Duarte, já em «Gueyna», e Anna, filha de António Justo: primas, não publicadas. Na imagem 39 (março de 1762) está Izidora, filha de Bartholomeu Dias e Maria Pacheca. Na imagem 40 (março de 1762) está Lourenço, filho de José Fernandes e Maria Rodrigues, com padrinhos do Val da Cerva da família de Manoel Pacheco. Primos não publicados: Izabel, filha de Manoel Rodrigues Dias (imagem 43, novembro de 1762); Antonia (imagem 48, setembro de 1763) e Francisca (imagem 54, novembro de 1764), filhas de João Rodrigues Dias e Anna Maria; Joanna, filha de António Justo (imagem 49); Cypriana, filha de Paulo Duarte, em «Gueyna» (imagem 50, dezembro de 1763). Na imagem 56 (fevereiro de 1765) está António, filho de José Fernandes e Maria Rodrigues, com os mesmos quatro avós. Na imagem 58 (março de 1765) está Francisco, filho de Manoel Rodrigues Dias, primo não publicado. Na imagem 60 (setembro de 1765) está Angélica, filha de Bartholomeu Dias e Maria Pacheca, com os tios António Justo e Izidora Maria por padrinhos. Na imagem 64 (março de 1766) Margarida Vicente, «viúva de José Alves», é outra vez madrinha, com o filho Lourenço Alves, solteiro, do Carvalhoso. Na imagem 65 (abril a junho de 1766) Bartholomeu Dias, do «Cotofo», é padrinho; a tia Suzana Maria aparece casada com Manoel da Costa; e José Justo, irmão de Maria Pacheca, é padrinho com a mãe, Maria Rodrigues. Primos não publicados: Ignacio, filho de António Justo (imagem 67, agosto de 1766), e Joanna, filha de Paulo Duarte, já no Carvalhoso (imagem 68, outubro de 1766). Na imagem 70 (fevereiro de 1767) está João, filho de Bartholomeu Dias e Maria Pacheca. Prima não publicada: Angélica, filha de João Rodrigues Dias (imagem 71, abril de 1767). Na imagem 76 (janeiro de 1768) está António, filho de Suzana Maria, irmã de Bartholomeu Dias. Na imagem 77 (fevereiro de 1768) está Ignácia, filha de José Fernandes e Maria Rodrigues, de «Gueyna», com os mesmos quatro avós: muito provavelmente Ignácia Maria (35). Primos não publicados: Ricardo, filho de Alexandre Duarte, com os tios Manoel Marreyro da Costa e Suzana Maria por padrinhos (imagem 80, agosto de 1768), e Francisco, filho de Paulo Duarte, no Carvalhoso (imagem 81, novembro de 1768). Na imagem 86 (setembro de 1769) está Manoel, filho de Bartholomeu Dias e Maria Pacheca, com os mesmos quatro avós: Manoel Pacheco (34). Logo abaixo está Maria, filha de José Dias, outro irmão de Maria Pacheca."
+    ],
+    [
+     "Casamentos dos pais de 68 a 71 (136 a 143)",
+     "Marmelete C3, margens das imagens 2–9 (1733 a 1735)",
+     "Em curso. Encontrado o de José Alves e Margarida Vicente (142, 143): 18-4-1735, imagens 7 e 8. Nas imagens 2 a 9 há outros nomes da família sem ligação provada: um Bartholomeu Dias que casou em 1733 com uma filha de António Luis, do «Cotofio»(?); Manoel Rodrigues e Francisca Pacheca (imagem 7, 1734); Joseph Duarte Pacheco e Izabel Maria (imagem 8)."
     ]
    ],
    "armadilhas": [
