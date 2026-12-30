@@ -41,7 +41,8 @@ window.DADOS = {
    "lugar": "Massarelos, Porto",
    "texto": [
     "[documentado] Nasceu a 14 de abril de 1905 e foi batizada a 25 de dezembro de 1905 em Massarelos, Porto. Casou com Adelino Queirós em 1970. Morreu a 25 de março de 1991 em Massarelos (assento 429/1991, averbado no batismo).",
-    "Irmãos, batizados em Massarelos (índice do GeneaPT, nível registo): Aurélio, nascido a 15-3-1901 em Sacavém e reconhecido no casamento dos pais em 1903 (documentado); Bibiana (n. 4-7-1903), Leopoldo (n. 30-10-1907) e Maria José (n. 21-11-1909), prováveis."
+    "[documentado] Irmãos, todos com o assento lido: Aurelina (n. 16-6-1899) e Aurélio (n. 15-3-1901), nascidos em Sacavém antes do casamento dos pais; Bibiana (n. 4-7-1903), Leopoldo (n. 30-10-1907) e Maria José (n. 21-11-1909), batizados em Massarelos. A Júlia foi a quarta de seis filhos conhecidos.",
+    "[documentado] Os dois casamentos averbados no batismo são o civil e o católico com o mesmo marido, Adelino Queirós; fica afastada a hipótese de um primeiro marido."
    ]
   },
   {
@@ -56,6 +57,7 @@ window.DADOS = {
    "texto": [
     "[documentado] Nasceu a 3 de outubro de 1874 e foi batizado a 24 de outubro de 1875 em Nossa Senhora da Purificação de Sacavém. Padrinhos: Luiz Ignacio, pedreiro, avô materno, e Margarida Mendes, solteira.",
     "[documentado] Casou a 9 de fevereiro de 1903 em Massarelos com Bebiana do Rosário; tinha 28 anos e era trabalhador. Aparece também como «José Mendes Júnior» (1901) e «José Mendes Oliveira» (1909).",
+    "[documentado] Em 1900, ainda solteiro, reconheceu e assinou o batismo da filha Aurelina, em Sacavém. Era oleiro em 1909 e 1910 (batismos de Leopoldo e Maria José) e trabalhador em 1903 e 1905. A família mudou-se de Sacavém para Massarelos entre 1901 e 1903.",
     "[provável] Morreu antes de 1962, porque a mulher voltou a casar nesse ano. O óbito não foi lido."
    ]
   },
@@ -71,7 +73,8 @@ window.DADOS = {
    "texto": [
     "[documentado] Nasceu a 12 de novembro de 1881 e foi batizada a 23 de janeiro de 1882 em Nossa Senhora da Encarnação de Apelação, filha natural (os pais ainda não estavam casados). Padrinhos: António Maria, fundidor, e Amélia do Rosário, de Sacavém.",
     "[documentado] Foi legitimada no casamento dos pais, a 8 de junho de 1884, em Sacavém.",
-    "[documentado] Casou em 1903 com José Mendes, em Massarelos. Voltou a casar em Miragaia com António Francisco dos Santos (nota de 31 de janeiro de 1962). Morreu em Massarelos a 12 de maio de 196? — o último algarismo do ano não se lê."
+    "[documentado] Casou em 1903 com José Mendes, em Massarelos. Voltou a casar em Miragaia com António Francisco dos Santos (nota de 31 de janeiro de 1962). Morreu em Massarelos a 12 de maio de 196? — o último algarismo do ano não se lê.",
+    "[documentado] Filhos conhecidos: Aurelina (1899) e Aurélio (1901), nascidos em Sacavém antes do casamento; Bibiana (1903), Júlia (1905), Leopoldo (1907) e Maria José (1909), nascidos em Massarelos."
    ]
   },
   {
@@ -114,7 +117,8 @@ window.DADOS = {
    "texto": [
     "[documentado] Nasceu a 1 de maio de 1857 e foi batizado a 7 de junho de 1857 em Sacavém, filho de Daniel Rasteiro e Anna de Jesus, naturais de «Tentugal» (leitura provável), Bispado de Coimbra.",
     "[documentado] Casou a 8 de junho de 1884 em Sacavém com Victorina do Rosário: 27 anos, solteiro, carroceiro. No mesmo ato legitimaram a filha Bebiana, nascida em 1881.",
-    "Em 1881 era fabricante. O batismo da neta Júlia (1905) chama-lhe «Bernardino Teixeira»; lê-se Ferreira por estar em dois assentos."
+    "Em 1881 era fabricante. O batismo da neta Júlia (1905) chama-lhe «Bernardino Teixeira»; lê-se Ferreira por estar em dois assentos.",
+    "[documentado] Trabalhador em 1891, 1896 e 1901 (batismos dos filhos Joaquim, Luiz e Arthur, em Sacavém)."
    ]
   },
   {
@@ -124,11 +128,12 @@ window.DADOS = {
    "nome": "Victorina do Rosário",
    "anos": "1863",
    "estado": "documentado",
-   "aka": "",
+   "aka": "Victorina da Purificação (1891); Victorina Ferreira (1900); Victorina da Conceição Ferreira (1901)",
    "lugar": "Apelação; Sacavém",
    "texto": [
     "[documentado] Nasceu a 4 de maio de 1863, às sete da tarde, e foi batizada a 29 de junho de 1863 em Nossa Senhora da Encarnação de Apelação, filha legítima de Manuel Ferreira Júnior, trabalhador, e de Luiza do Rosário, doméstica. Moravam no sítio do Bico (leitura provável).",
-    "[documentado] Casou a 8 de junho de 1884 em Sacavém com Bernardino Ferreira Rasteiro, com «vinte e dois anos principiados». Tinha 18 anos quando nasceu a filha Bebiana."
+    "[documentado] Casou a 8 de junho de 1884 em Sacavém com Bernardino Ferreira Rasteiro, com «vinte e dois anos principiados». Tinha 18 anos quando nasceu a filha Bebiana.",
+    "[documentado] Nos batismos dos filhos aparece como «Victorina do Rosário» (1886, 1896), «da Purificação» (1891) e «da Conceição Ferreira» (1901). É a mesma pessoa: cada assento dá o mesmo marido, os mesmos pais (Manoel Ferreira e Luiza do Rosário) e a mesma terra, Apelação."
    ]
   },
   {
@@ -223,7 +228,8 @@ window.DADOS = {
    "lugar": "Apelação",
    "texto": [
     "[documentado] Nasceu a 6 de fevereiro de 1827 e foi batizado a 26 de fevereiro de 1827 em Apelação, filho legítimo de Manuel Ferreira, natural de Vila Nova da Palhaça (Bispado de Aveiro), e de Gertrudes Ignacia, de Apelação.",
-    "Trabalhador (1863). Aparece como Manuel Ferreira «Aresta»(?) em 1884 e 1886. Tinha 36 anos quando nasceu a filha Victorina."
+    "Trabalhador (1863). Aparece como Manuel Ferreira «Aresta»(?) em 1884 e 1886. Tinha 36 anos quando nasceu a filha Victorina.",
+    "[documentado] Viúvo e morador em Apelação a 25 de dezembro de 1896, quando foi padrinho do neto Luiz em Sacavém."
    ]
   },
   {
@@ -237,7 +243,8 @@ window.DADOS = {
    "lugar": "Apelação",
    "texto": [
     "[documentado] Mãe de Victorina, natural de Apelação (batismo de 1863).",
-    "[provável] Batismo: a 19 de setembro de 1836, em Apelação, foi batizada uma Luiza, nascida a 3 de setembro, filha de Joaquim José, de Camarate, e de Maria do Rosário, do Milharado. Batem os pais e a freguesia; fica provável porque havia outro Joaquim José de Sequeira de Apelação na mesma época."
+    "[provável] Batismo: a 19 de setembro de 1836, em Apelação, foi batizada uma Luiza, nascida a 3 de setembro, filha de Joaquim José, de Camarate, e de Maria do Rosário, do Milharado. Batem os pais e a freguesia; fica provável porque havia outro Joaquim José de Sequeira de Apelação na mesma época.",
+    "[documentado] Morreu antes de 25 de dezembro de 1896: nesse dia o marido aparece viúvo no batismo do neto Luiz."
    ]
   },
   {
@@ -1510,12 +1517,14 @@ window.DADOS = {
    "id": "r-aurelio",
    "lado": "materno",
    "ancora": [
-    "m3"
+    "m3",
+    "m6",
+    "m7"
    ],
-   "nome": "Aurélio, Bibiana, Leopoldo e Maria José",
+   "nome": "Aurelina, Aurélio, Bibiana, Leopoldo e Maria José",
    "relacao": "irmãos de Júlia",
-   "texto": "Aurélio (n. 1901, Sacavém, reconhecido no casamento de 1903 — documentado); Bibiana (1903), Leopoldo (1907) e Maria José (1909), batizados em Massarelos — prováveis, pelo índice do GeneaPT.",
-   "estado": "provável"
+   "texto": "Aurelina nasceu a 16-6-1899 em Sacavém e foi batizada lá a 15-4-1900; os pais reconheceram-na no batismo. Aurélio nasceu a 15-3-1901 em Sacavém e foi reconhecido no casamento dos pais, em 1903. Bibiana nasceu a 4-7-1903 e foi batizada em perigo de vida; não se sabe se sobreviveu. Leopoldo (30-10-1907 – 11-10-1990, Matosinhos) casou em 1928 com Laurinda da Silva Rodrigues, que morreu em 1970. Maria José (21-11-1909 – 6-12-1960, São Nicolau, Porto) casou em 1927 com um homem de apelido Fernandes da Costa, natural de Touguinhó, Vila do Conde. Bibiana, Leopoldo e Maria José foram batizados em Massarelos. O índice do GeneaPT não mostra outros filhos do casal em Massarelos entre 1901 e 1910.",
+   "estado": "documentado"
   },
   {
    "id": "r-margarida",
@@ -1538,9 +1547,9 @@ window.DADOS = {
     "m14",
     "m15"
    ],
-   "nome": "Avelino",
-   "relacao": "irmão de Bebiana do Rosário",
-   "texto": "Nasceu a 26 de janeiro de 1886 em Sacavém e foi batizado a 18 de julho de 1886. Padrinhos: Ventura Ferreira e Felismina do Rosário, «tios maternos do baptizado». Nota à margem: «fallecido» em outubro de 1903 (provável).",
+   "nome": "Avelino, Joaquim, Luiz e Arthur",
+   "relacao": "irmãos de Bebiana do Rosário",
+   "texto": "Todos batizados em Sacavém. Avelino nasceu a 26-1-1886 e foi batizado a 18-7-1886; padrinhos Ventura Ferreira e Felismina do Rosário, «tios maternos do baptizado»; nota à margem: «fallecido» em outubro de 1903 (provável). Joaquim nasceu a 19-11-1890 e morreu a 12-8-1894, com três anos (nota à margem). Luiz nasceu a 9-9-1896; o padrinho foi o avô Manoel Ferreira, já viúvo. Arthur nasceu a 21-2-1901, quase dois anos depois da sobrinha Aurelina.",
    "estado": "documentado"
   },
   {
@@ -1566,7 +1575,7 @@ window.DADOS = {
    ],
    "nome": "Amélia Ferreira",
    "relacao": "irmã de Bernardino",
-   "texto": "Casou a 1 de junho de 1884 em Sacavém com João José Braz(?), trabalhador. Tinha 19 anos e era filha de Daniel Ferreira Rasteiro e Anna de Jesus. Mesma testemunha do casamento do irmão, uma semana depois.",
+   "texto": "Casou a 1 de junho de 1884 em Sacavém com João José Vaz, trabalhador (no assento do casamento o apelido lê-se «Braz»?; o batismo do filho Manoel, de 1890, escreve claramente «Vaz»). Tinha 19 anos e era filha de Daniel Ferreira Rasteiro e Anna de Jesus. Mesma testemunha do casamento do irmão, uma semana depois. Filhos conhecidos: Daniel (1885) e Manoel (1890).",
    "estado": "documentado"
   },
   {
@@ -1603,8 +1612,34 @@ window.DADOS = {
    ],
    "nome": "Daniel",
    "relacao": "primo direito de Bebiana do Rosário",
-   "texto": "Filho de João José Braz(?) e de Amélia Ferreira. Nasceu a 8 de março de 1885 em Sacavém e foi batizado a 24 de maio de 1885. Casou a 7 de novembro de 1937 no Posto do Registo Civil de Sacavém com Lectónia(?) Fernandes de Oliveira, natural da freguesia da Ajuda, Lisboa (averbamento no batismo).",
+   "texto": "Filho de João José Vaz e de Amélia Ferreira. Nasceu a 8 de março de 1885 em Sacavém e foi batizado a 24 de maio de 1885. Casou a 7 de novembro de 1937 no Posto do Registo Civil de Sacavém com Lectónia(?) Fernandes de Oliveira, natural da freguesia da Ajuda, Lisboa (averbamento no batismo).",
    "estado": "documentado"
+  },
+  {
+   "id": "r-manoel-vaz",
+   "lado": "materno",
+   "ancora": [
+    "m7",
+    "m28",
+    "m29"
+   ],
+   "nome": "Manoel Vaz",
+   "relacao": "primo direito de Bebiana do Rosário",
+   "texto": "Filho de João José Vaz e de Amélia Ferreira, irmão do Daniel. Nasceu a 29 de outubro de 1890 em Sacavém e foi batizado a 25 de dezembro de 1890. Avós paternos: Manoel Simões de Loureiro e Gertrudes da Conceição.",
+   "estado": "documentado"
+  },
+  {
+   "id": "r-filhos-ventura",
+   "lado": "materno",
+   "ancora": [
+    "m7",
+    "m30",
+    "m31"
+   ],
+   "nome": "Hermínia e Francisco",
+   "relacao": "possíveis primos direitos de Bebiana do Rosário",
+   "texto": "Filhos de Ventura Ferreira e de Carolina da Conceição, batizados em Sacavém: Hermínia em 1897 e Francisco em 1899. Só se leu o índice dos livros, não os assentos; que este Ventura seja o irmão de Victorina fica por confirmar.",
+   "estado": "hipótese"
   },
   {
    "id": "r-jose-1836",
@@ -3710,7 +3745,7 @@ window.DADOS = {
     "N.º 5 — João José Braz e Amelia Ferreira — 1 de Junho de 1884",
     "No dia um do mez de Junho do anno de mil oito centos e oitenta e quatro, n'esta Igreja Parochial de Nossa Senhora da Purificação de Sacavem, Concelho dos Olivaes, Diocese de Lisboa, perante mim o Presbytero Adriano Joaquim Borges, Prior collado da sobredita Igreja, compareceram os nubentes João José Braz(?) e Amelia Ferreira, os quaes sei serem os proprios, com todos os papeis do estilo correntes, sem algum impedimento canonico ou civil para o casamento; elle de edade de vinte e seis annos, solteiro, de profissão trabalhador, nascido, baptisado e morador n'esta freguezia de Sacavem, filho legitimo de Manoel Loureiro, já fallecido, natural da freguezia de São Simão de Mamarrosa, Bispado de Coimbra, e de Gertrudes da Conceição, natural d'esta freguezia de Sacavem; e ella de edade de dezanove annos, solteira, de profissão domestica, nascida, baptisada e moradora n'esta freguezia de Sacavem, filha legitima de Daniel Ferreira Rasteiro e de Anna de Jesus, naturaes da freguezia de Santa Maria do Moirão(?), Bispado de Coimbra; os quaes nubentes se receberam por marido e mulher e os uni em matrimonio, procedendo em todo este acto conforme o rito da Santa Madre Igreja Catholica Apostolica Romana, tendo dado a mãe da nubente o seu consentimento na minha presença e na das testemunhas em seguida nomeadas, Manoel Martins, casado, de profissão vendedor de leite, e José Ferreira, solteiro, de profissão trabalhador, ambos moradores n'esta freguezia de Sacavem, os quaes sei serem os proprios. E para constar lavrei em duplicado este assento, que, depois de ser lido e conferido perante os conjuges, testemunhas e mãe da conjuge, só eu assignei em razão de todos elles não saberem escrever. O Prior Adriano [Joaquim Borges]"
    ],
-   "duvidas": "O apelido do noivo («Braz»?) e «Moirão» leem-se com dúvida."
+   "duvidas": "O apelido do noivo («Braz»?) e «Moirão» leem-se com dúvida. O batismo do filho Manoel (1890) escreve claramente «João José Vaz»: o apelido deve ser Vaz."
   },
   {
    "id": "m-1884-casamento",
@@ -3799,7 +3834,7 @@ window.DADOS = {
     "Maria de Jesus Rasteiro. O Prior Adriano Joaquim Borges.",
     "[Averbamento, margem, 1937:] Casou no Posto do Registo Civil de Sacavém, no dia 7 do corrente mês, com Lectónia(?) Fernandes de Oliveira, natural de Lisboa, freguesia da Ajuda. Registo de casamento n.º 42, a folhas 42. Emolumentos 1$50. Loures, 7 de novembro de 1937."
    ],
-   "duvidas": "O apelido do pai («Braz»?) e do avô paterno («Simão»?) leem-se com dúvida. No averbamento de 1937, o nome próprio da noiva lê-se mal («Lectónia»?); o resto lê-se bem. Os nomes dos funcionários do registo civil não foram transcritos."
+   "duvidas": "O apelido do pai («Braz»?) e do avô paterno («Simão»?) leem-se com dúvida. No averbamento de 1937, o nome próprio da noiva lê-se mal («Lectónia»?); o resto lê-se bem. Os nomes dos funcionários do registo civil não foram transcritos. O batismo do irmão Manoel (1890) escreve claramente «Vaz» e «Manoel Simões de Loureiro»."
   },
   {
    "id": "m-1886-avelino",
@@ -3843,6 +3878,112 @@ window.DADOS = {
    "duvidas": "O apelido «Aresta» lê-se com dúvida. O início do assento (data do batismo e nome) está na página anterior."
   },
   {
+   "id": "m-1890-manoel-vaz",
+   "lado": "materno",
+   "ano": 1890,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Manoel Vaz, primo de Bebiana do Rosário",
+   "data": "25 de dezembro de 1890 (nasceu a 29 de outubro)",
+   "local": "Sacavém, Loures",
+   "cota": "PT/TT/PRQ/PLRS12/001/00022, 1890, n.º 56, fl. 32v–33, imagens m0070–m0071",
+   "link": "https://digitarq.arquivos.pt/fileViewer/a2f7b8ae4afc408a9c588c7c1b4ead83?isRepresentation=false&selectedFile=26517557&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "manoel-vaz1890-batismo.jpg",
+     "legenda": "Recorte do assento n.º 56, nas duas páginas (imagens m0070 e m0071)"
+    }
+   ],
+   "pessoas": [
+    "m28",
+    "m29"
+   ],
+   "parentes": [
+    "r-manoel-vaz",
+    "r-amelia"
+   ],
+   "estado": "documentado",
+   "nota": "Irmão do Daniel (1885). Este assento escreve claramente «Vaz» e corrige a leitura «Braz(?)» do casamento da Amélia (1884) e do batismo do Daniel.",
+   "transcricao": [
+    "À margem: «N.º 56 — Manoel — 25 de Dez.bro de 1890».",
+    "Aos vinte e cinco dias do mez de Dezembro do anno de mil e oito centos e noventa, n'esta Egreja parochial de Nossa Senhora da Purificação de Sacavem fora de muros, Concelho de Loures, Diocese de Lisboa, no meu impedimento baptizou(?) solemnemente um individuo do sexo masculino a quem deu o nome de Manoel, primeiro do nome, nascido n'esta freguezia entre muros, no primeiro Bairro(?), pelas nove e meia horas da noite do dia vinte e nove do mez de Outubro proximo passado, filho legitimo de João José Vaz, trabalhador, e de Amelia Ferreira, domestica, ambos nascidos, baptizados, recebidos e moradores n'esta freguezia entre muros; neto paterno de Manoel Simões de Loureiro e de Gertrudes da Conceição, e materno de Daniel Ferreira Rasteiro e de Anna de Jesus. Foi padrinho Manoel Joaquim Neves, casado, sapateiro(?), e madrinha sua mulher legitima Maria(?) da Conceição, domestica, ambos moradores n'esta freguezia entre muros, os quaes sei serem os proprios. E para constar lavrei em duplicado este assento, que depois de lido e conferido perante o pae e os padrinhos, só commigo o padrinho assignou. Era ut supra.",
+    "Assinam: Manoel Joaquim Neves; o Prior Adriano Joaquim Borges."
+   ],
+   "duvidas": "Não se lê quem batizou «no meu impedimento». O lugar («primeiro Bairro»?), a profissão do padrinho e o nome da madrinha leem-se com dúvida."
+  },
+  {
+   "id": "m-1891-joaquim",
+   "lado": "materno",
+   "ano": 1891,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Joaquim, irmão de Bebiana do Rosário",
+   "data": "17 de maio de 1891 (nasceu a 19 de novembro de 1890)",
+   "local": "Sacavém, Loures",
+   "cota": "PT/TT/PRQ/PLRS12/001/00023, 1891, n.º 22, fl. 14, imagem m0033",
+   "link": "https://digitarq.arquivos.pt/fileViewer/621d7a96b30d4b569d79188486c8cf4f?isRepresentation=false&selectedFile=26517720&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "joaquim1891-batismo.jpg",
+     "legenda": "Recorte do assento n.º 22, com a nota do óbito à margem"
+    }
+   ],
+   "pessoas": [
+    "m14",
+    "m15",
+    "m28",
+    "m29",
+    "m30",
+    "m31"
+   ],
+   "parentes": [
+    "r-avelino"
+   ],
+   "estado": "documentado",
+   "nota": "A nota à margem diz que morreu em Sacavém a 12 de agosto de 1894, com três anos.",
+   "transcricao": [
+    "À margem: «N.º 22 — Joaquim — 17 de Maio de 1891». Por baixo: «Falleceu Sacavem 12-8-94 (F.M.v.)».",
+    "Aos dezasette dias do mez de Maio do anno de mil oito centos e noventa e um, n'esta Egreja parochial de Nossa Senhora da Purificação de Sacavem fora de muros, Concelho de Loures, Diocese de Lisboa, baptizei solemnemente um individuo do sexo masculino a quem dei o nome de Joaquim, primeiro do nome, nascido n'esta freguezia entre(?) […] pelas tres horas da manhã do dia dezanove do mez de Novembro do anno proximo passado, filho legitimo de Bernardino Ferreira, trabalhador, nascido e baptizado n'esta freguezia, e de Victorina da Purificação, domestica, nascida e baptizada na freguezia de Appellação, Concelho de Loures, recebidos n'esta freguezia, aonde são moradores; neto paterno de Daniel Ferreira e de Anna de Jesus, e materno de Manoel Aresta(?) e de Luiza do Rosario. Foi padrinho Joaquim Rodrigues, solteiro, de profissão trabalhador, e madrinha Maria Isabel, casada, domestica, ambos moradores n'esta freguezia, os quaes sei serem os proprios. E para constar lavrei em duplicado este assento, que depois de lido e conferido perante o pae e os padrinhos só eu assignei. Era ut supra.",
+    "O Prior Adriano Joaquim Borges"
+   ],
+   "duvidas": "Parte da hora do nascimento lê-se mal. O apelido do avô materno lê-se «Aresta», como em 1886, com dúvida. A mãe aparece como «Victorina da Purificação»; o marido, os pais e a terra são os mesmos dos outros assentos."
+  },
+  {
+   "id": "m-1896-luiz",
+   "lado": "materno",
+   "ano": 1896,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Luiz, irmão de Bebiana do Rosário",
+   "data": "25 de dezembro de 1896 (nasceu a 9 de setembro)",
+   "local": "Sacavém, Loures",
+   "cota": "PT/TT/PRQ/PLRS12/001/00026, 1896, n.º 57, fl. 28–28v, imagens m0061–m0062",
+   "link": "https://digitarq.arquivos.pt/fileViewer/dc1a3e62d6b349908e1cdca9f8c707a3?isRepresentation=false&selectedFile=26518111&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "luiz1896-batismo.jpg",
+     "legenda": "Recorte do assento n.º 57, nas duas páginas (imagens m0061 e m0062)"
+    }
+   ],
+   "pessoas": [
+    "m14",
+    "m15",
+    "m28",
+    "m29",
+    "m30",
+    "m31"
+   ],
+   "parentes": [
+    "r-avelino"
+   ],
+   "estado": "documentado",
+   "nota": "O padrinho é o avô materno, Manoel Ferreira, já viúvo: Luiza do Rosário morreu antes de 25 de dezembro de 1896.",
+   "transcricao": [
+    "À margem: «N.º 57 — Luiz — 25 de Dez.bro de 1896».",
+    "Aos vinte e cinco dias do mez de Dezembro do anno de mil e oito centos e noventa e seis, n'esta Egreja parochial de Nossa Senhora da Purificação de Sacavem, Concelho de Loures, Diocese de Lisboa, baptizei solemnemente um individuo do sexo masculino a quem dei o nome de Luiz, primeiro do nome, nascido n'esta freguezia pelas cinco(?) horas da tarde do dia nove do mez de Setembro proximo passado, filho legitimo de Bernardino Ferreira, de profissão trabalhador, nascido e baptizado n'esta freguezia, e de Victorina do Rosario, de profissão domestica, nascida e baptizada na freguezia de Appellação d'este concelho, moradores n'esta freguezia, aonde foram recebidos; neto paterno de Daniel Ferreira Rasteiro e de Anna de Jesus, e materno de Manoel Ferreira Aresta(?) e de Luiza do Rosario. Foi padrinho o dito Manoel Ferreira Aresta(?), de profissão trabalhador, viuvo, avô materno do baptizado, morador na dita freguezia de Appellação, e madrinha Adelaide Maria, solteira, moradora n'esta freguezia, os quaes sei serem os proprios. E para constar lavrei em duplicado este assento, que depois de lido e conferido perante o pae e os padrinhos só eu assignei, em razão de não saberem escrever. Era ut supra.",
+    "O Prior Adriano Joaquim Borges",
+    "Por baixo: «Vistos e approvados. S. Vicente de Fora, 31 de Março de 1897», com a assinatura do visitador."
+   ],
+   "duvidas": "A hora do nascimento e o apelido «Aresta» leem-se com dúvida; a página está manchada."
+  },
+  {
    "id": "p-1898-casamento",
    "lado": "paterno",
    "ano": 1898,
@@ -3878,6 +4019,78 @@ window.DADOS = {
     "Aos seis dias do mez de Septembro do anno de mil oito centos noventa e oito, n'esta Egreja parochial de São Bartholomeu de Bensafrim, concelho de Lagos, Diocese do Algarve, na minha presença compareceram os nubentes José Victorino e Maria Theresa, os quaes sei serem os proprios, com um Mandado de recebimento do Excellentissimo Governador d'este Bispado, com datta de vinte de Agosto d'este corrente anno, por terem todos os papeis do estylo correntes e sem impedimento algum canonico ou civil para o casamento: elle de edade de trinta e um annos, solteiro, trabalhador, natural, morador e baptisado na freguezia de Odeaxere, d'este concelho e diocese, filho legitimo de Manuel Joaquim, natural da freguezia de Odeaxere, e de Victorina Maria, do Marmelete, concelho de Monchique, d'esta Diocese; ella de edade de vinte tres annos, solteira, de occupação domestica, natural, moradora e baptisada n'esta freguezia, filha legitima de Miguel José Correia de Almeida e de Theresa de Jesus, naturaes d'esta mesma freguezia: os quaes nubentes se receberam por marido e mulher e os uni em matrimonio, procedendo em todo este acto conforme [o rito da Santa Madre Igreja Catholica Apostolica Romana …] [o fim do assento não está nos recortes guardados]."
    ],
    "duvidas": "Recortes até ao rito; as testemunhas e as assinaturas ficaram por transcrever. Leitura segura no resto."
+  },
+  {
+   "id": "m-1900-aurelina",
+   "lado": "materno",
+   "ano": 1900,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Aurelina, irmã de Júlia",
+   "data": "15 de abril de 1900 (nasceu a 16 de junho de 1899)",
+   "local": "Sacavém, Loures",
+   "cota": "PT/TT/PRQ/PLRS12/001/00030, 1900, n.º 10, imagens m0025–m0026",
+   "link": "https://digitarq.arquivos.pt/fileViewer/7e1b33a3527940e3b0b4c37da88088b1?isRepresentation=false&selectedFile=26518182&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "aurelina1900-batismo.jpg",
+     "legenda": "Recorte do assento n.º 10, nas duas páginas (imagens m0025 e m0026), com a assinatura de José Mendes"
+    }
+   ],
+   "pessoas": [
+    "m6",
+    "m7",
+    "m12",
+    "m13",
+    "m14",
+    "m15"
+   ],
+   "parentes": [
+    "r-aurelio"
+   ],
+   "estado": "documentado",
+   "nota": "Os pais ainda não eram casados: a Aurelina é «filha illegitima» e foi reconhecida pelos dois no próprio batismo. Os quatro avós são os mesmos da Júlia. Os pais casaram em 1903, em Massarelos.",
+   "transcricao": [
+    "À margem: «N.º 10 — Aurelina».",
+    "Aos quinze dias do mez d'Abril do anno de mil novecentos, n'esta egreja parochial de Nossa Senhora da Purificação de Sacavem, concelho de Loures, diocese de Lisboa, baptizei solemnente, digo, solemnemente, um individuo do sexo feminino a quem dei o nome de Aurelina, que nasceu n'esta freguezia no dia dezaseis de Junho do anno de mil oito centos noventa e nove, pelas nove horas da noite; filha illegitima de José Mendes, solteiro, oleiro(?), natural d'esta freguezia, e de Bibiana do Rosario, solteira, domestica, baptizada na freguezia d'Appelação, d'este concelho, parochianos e moradores n'esta freguezia; neta paterna de José Mendes e de Maria José, e materna de Bernardino Ferreira e de Victorina Ferreira. Foi padrinho José da Silva, solteiro, trabalhador, e madrinha Julia Cortez, solteira, moradores n'esta freguezia, os quaes sei serem os proprios. E para constar lavrei em duplicado este assento, que foi lido e conferido perante os paes baptizado, digo, da baptizada, que a reconheceram por sua filha para todos os effeitos legaes, e os padrinhos testemunhas d'este reconhecimento, assignando só commigo o pae da baptizada por os demais não saberem escrever. Era ut supra.",
+    "Assinam: José Mendes e o prior."
+   ],
+   "duvidas": "A profissão do pai lê-se com dúvida («oleiro»?). Não se copiou o nome do prior, como nos outros assentos do século XX."
+  },
+  {
+   "id": "m-1901-arthur",
+   "lado": "materno",
+   "ano": 1901,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Arthur, irmão de Bebiana do Rosário",
+   "data": "26 de maio de 1901 (nasceu a 21 de fevereiro)",
+   "local": "Sacavém, Loures",
+   "cota": "PT/TT/PRQ/PLRS12/001/00031, 1901, n.º 12, imagem m0020",
+   "link": "https://digitarq.arquivos.pt/fileViewer/a8ccb5f70f7e4ccab8da4e426852580a?isRepresentation=false&selectedFile=26515205&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "arthur1901-batismo.jpg",
+     "legenda": "Recorte do assento n.º 12"
+    }
+   ],
+   "pessoas": [
+    "m14",
+    "m15",
+    "m28",
+    "m29",
+    "m30",
+    "m31"
+   ],
+   "parentes": [
+    "r-avelino"
+   ],
+   "estado": "documentado",
+   "nota": "Nasceu quase dois anos depois da sobrinha Aurelina. A mãe aparece como «Victorina da Conceição Ferreira».",
+   "transcricao": [
+    "À margem: «N.º 12 — Arthur».",
+    "Aos vinte e seis dias do mez de Maio do anno de mil nove centos e um, n'esta Egreja Parochial de Nossa Senhora da Purificação de Sacavem, Concelho de Loures, Patriarchado de Lisboa, baptizei solemnemente um individuo do sexo masculino a quem dei o nome de Arthur, que nasceu n'esta freguezia no dia vinte e um de Fevereiro do corrente anno, pelas onze horas da manhã, filho legitimo de Bernardino Ferreira, trabalhador, baptizado n'esta freguezia, e de Victorina da Conceição Ferreira, domestica, baptizada na freguezia d'Appelação d'este concelho, recebidos n'esta freguezia, de que são parochianos e moradores; neto paterno de Daniel Ferreira e Anna de Jesus, e materno de Manoel Ferreira e Luiza do Rozario. Foi padrinho Francisco dos Santos, casado, trabalhador, morador na freguezia d'Appelação, e madrinha Julia Olympia Cortez, solteira, moradora n'esta freguezia, os quaes sei serem os proprios. E para constar lavrei em duplicado este assento, que foi lido e conferido perante os padrinhos, assignando só commigo o padrinho por a madrinha não saber escrever. Era ut supra.",
+    "Assinam: Francisco dos Santos e o prior."
+   ],
+   "duvidas": "Não se copiou o nome do prior, como nos outros assentos do século XX."
   },
   {
    "id": "m-1903-casamento",
@@ -4002,6 +4215,42 @@ window.DADOS = {
    "duvidas": "As datas e números dos averbamentos 2 e 3 leem-se com dúvida (a data da morte, 29-9-1980, foi lida pela pesquisa no recorte da margem). Omiti os nomes do prior e dos conservadores do século XX."
   },
   {
+   "id": "m-1903-bibiana",
+   "lado": "materno",
+   "ano": 1903,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Bibiana, irmã de Júlia",
+   "data": "7 de outubro de 1903 (nasceu a 4 de julho)",
+   "local": "Massarelos, Porto",
+   "cota": "PT/ADPRT/PRQ/PPRT07/001/0049, 1903, n.º 163, fl. 82, imagem m0085",
+   "link": "https://digitarq.arquivos.pt/fileViewer/da57a67777cc45f9a326b8374e73c835?isRepresentation=false&selectedFile=61921037&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "bibiana1903-batismo.jpg",
+     "legenda": "Recorte do assento n.º 163"
+    }
+   ],
+   "pessoas": [
+    "m6",
+    "m7",
+    "m12",
+    "m13",
+    "m14",
+    "m15"
+   ],
+   "parentes": [
+    "r-aurelio"
+   ],
+   "estado": "documentado",
+   "nota": "Batizada «em perigo de vida», três meses depois de nascer. O assento não tem averbamentos: não se sabe se sobreviveu.",
+   "transcricao": [
+    "À margem: «N.º 163 — Bibiana».",
+    "Aos sete dias do mez de outubro do anno de mil novecentos e tres, n'esta Egreja parochial de Massarellos, Bairro Occidental, cidade e diocese do Porto, baptizei solemnemente e em perigo de vida um individuo do sexo feminino a quem dei o nome de Bibiana, que nasceu n'esta freguezia ás quatro horas da tarde do dia quatro do mez de julho do anno de mil novecentos e tres, filho legitimo de José Mendes, trabalhador, e de Bibiana do Rozario, domestica, naturaes elle da freguezia de Sacavem e ella da d'Appellação, ambas do concelho de Loures, diocese de Lisboa, recebidos e parochianos d'esta de Massarellos, moradores na rua da Praia; neta paterna de José Mendes e de Maria José, e materna de Bernardino Ferreira e de Victorina do Rozario.",
+    "[O resto do assento, com os padrinhos e as assinaturas, não está no recorte.]"
+   ],
+   "duvidas": "O livro é um impresso: «filho» vem impresso e não foi corrigido para «filha». O fim do assento não foi transcrito."
+  },
+  {
    "id": "m-1905-julia",
    "lado": "materno",
    "ano": 1905,
@@ -4053,6 +4302,96 @@ window.DADOS = {
     "4 — Faleceu em 25 de Março de 1991, na freguesia de Massarelos, Porto. Assento n.º 429 do ano de 1991. Em 26 de Março de 1991."
    ],
    "duvidas": "o nome da rua dos pais e as moradas dos padrinhos; o apelido do coadjutor; parte do averbamento n.º 2 e o mês da morte do marido no n.º 3. O assento chama ao avô materno «Bernardino Teixeira»; os outros dois assentos dizem Ferreira."
+  },
+  {
+   "id": "m-1909-leopoldo",
+   "lado": "materno",
+   "ano": 1909,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Leopoldo, irmão de Júlia",
+   "data": "16 de agosto de 1909 (nasceu a 30 de outubro de 1907)",
+   "local": "Massarelos, Porto",
+   "cota": "PT/ADPRT/PRQ/PPRT07/001/0055, 1909, n.º 146, fl. 73v, imagem m0075",
+   "link": "https://digitarq.arquivos.pt/fileViewer/42f54916172e4d3cbad17559319a20ea?isRepresentation=false&selectedFile=61922427&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "leopoldo1909-batismo.jpg",
+     "legenda": "Recorte do texto do assento n.º 146"
+    },
+    {
+     "f": "leopoldo1909-nota-casamento.jpg",
+     "legenda": "Averbamento n.º 1, à margem: casamento em 1928 e morte da mulher em 1970"
+    },
+    {
+     "f": "leopoldo1909-nota-obito.jpg",
+     "legenda": "Averbamento n.º 2, à margem: óbito em 1990"
+    }
+   ],
+   "pessoas": [
+    "m6",
+    "m7",
+    "m12",
+    "m13",
+    "m14",
+    "m15"
+   ],
+   "parentes": [
+    "r-aurelio"
+   ],
+   "estado": "documentado",
+   "nota": "Batizado quase dois anos depois de nascer. Os pais, as terras e os quatro avós são os mesmos da Júlia.",
+   "transcricao": [
+    "[Início do assento fora do recorte: n.º 146, batismo de Leopoldo, a 16 de agosto de 1909, em Massarelos.]",
+    "[…] um individuo do sexo masculino a quem dei o nome de Leopoldo, que nasceu n'esta freguezia ás nove horas da noite do dia trinta do mez de outubro do anno de mil novecentos e sete, filho legitimo de José Mendes, oleiro, e de Bibiana do Rosario, domestica, naturaes elle da freguezia de Sacavem e ella da de Appellação, ambas do concelho de Loures, diocese de Lisboa, recebidos e parochianos d'esta de Massarellos, moradores na rua da Fonte; neto paterno de José Mendes e de Maria José, e materno de Bernardino Ferreira e de Victoria do Rosario.",
+    "[O resto do assento, com os padrinhos, não está no recorte.]",
+    "Averbamentos à margem (século XX; omito as assinaturas dos funcionários):",
+    "1 — Casou com Laurinda da Silva Rodrigues, nesta Conservatória, em 8 de Setembro de 1928. Assento n.º 248 daquela data. = Este casamento foi dissolvido por óbito da cônjuge mulher em 24 do mês findo. Averbamento n.º 1 ao dito casamento. Em 1 de Outubro de 1970.",
+    "2 — Faleceu em 11 de Outubro de 1990, na freguesia e concelho de Matosinhos. Assento n.º 433 de 1990 da Conservatória de Matosinhos. Boletim n.º 276(?) […]. Em 22(?) de Outubro de […]."
+   ],
+   "duvidas": "A avó materna aparece como «Victoria», por Victorina. No averbamento n.º 2, o número do boletim e a data do averbamento leem-se mal. A morte de Laurinda a 24 de setembro de 1970 tira-se do averbamento de 1 de outubro, que diz «24 do mês findo»."
+  },
+  {
+   "id": "m-1910-maria-jose",
+   "lado": "materno",
+   "ano": 1910,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Maria José, irmã de Júlia",
+   "data": "14 de agosto de 1910 (nasceu a 21 de novembro de 1909)",
+   "local": "Massarelos, Porto",
+   "cota": "PT/ADPRT/PRQ/PPRT07/001/0055, 1910, n.º 120, fl. 60v, imagem m0182",
+   "link": "https://digitarq.arquivos.pt/fileViewer/42f54916172e4d3cbad17559319a20ea?isRepresentation=false&selectedFile=61922536&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "mariajose1910-batismo.jpg",
+     "legenda": "Recorte do texto do assento n.º 120"
+    },
+    {
+     "f": "mariajose1910-notas.jpg",
+     "legenda": "Averbamentos à margem: casamento em 1927 e óbito em 1960"
+    }
+   ],
+   "pessoas": [
+    "m6",
+    "m7",
+    "m12",
+    "m13",
+    "m14",
+    "m15"
+   ],
+   "parentes": [
+    "r-aurelio"
+   ],
+   "estado": "documentado",
+   "nota": "Os pais, as terras e os quatro avós são os mesmos da Júlia.",
+   "transcricao": [
+    "[Início do assento fora do recorte: n.º 120, batismo de Maria José, a 14 de agosto de 1910, em Massarelos.]",
+    "[…] um individuo do sexo feminino a quem dei o nome de Maria José, que nasceu n'esta freguezia ás doze horas da noite do dia vinte e um do mez de novembro do anno de mil novecentos e nove, filha legitima de José Mendes, oleiro, e de Bibiana do Rosario, domestica, naturaes elle da freguezia de Sacavem e ella da de Appellação, ambas do concelho de Loures, diocese de Lisboa, recebidos e parochianos d'esta de Massarellos, moradores na rua da Fonte; neta paterna de José Mendes e de Maria José, e materna de Bernardino Ferreira e de Victoria do Rosario.",
+    "[O resto do assento não está no recorte.]",
+    "Averbamentos à margem (século XX; omito as assinaturas dos funcionários):",
+    "1 — Casou nesta Conservatória no dia vinte e cinco de Setembro de mil novecentos vinte e sete com Julterio(?) Fernandes da Costa, natural de Touguinhó, Vila do Conde. Casamento n.º 274 daquele ano. Porto, um(?) de Julho de mil novecentos cinquenta e oito.",
+    "2 — Faleceu na freguesia de São Nicolau, Porto, pelas 15 horas e 30 minutos do dia 6 de Dezembro de 1960. Boletim n.º 598 da 3.ª Conservatória do Porto. Porto, 14 de Dezembro de 1960."
+   ],
+   "duvidas": "O nome próprio do marido lê-se mal («Julterio»?). A data do primeiro averbamento lê-se com dúvida."
   }
  ],
  "pesquisa": {
@@ -4061,7 +4400,12 @@ window.DADOS = {
     "Certidões de nascimento e de óbito de Bebiana Adosinda, pedidas a uma conservatória do registo civil.",
     "Onde nasceu Adelino Queirós e quem foram os pais.",
     "Óbitos de José Mendes (n. 1874) e de Bebiana do Rosário.",
-    "Batismos de Sacavém de 1887 em diante, à procura de mais filhos de Bernardino e Victorina, de Amélia e João José, e de José Mendes e Maria José.",
+    "Batismos de Sacavém: índices de 1888, 1893 e 1894, e os livros de 1903 a 1905, que não têm índice, à procura de mais filhos de Bernardino e Victorina e de Amélia e João José Vaz.",
+    "Batismo de Aurélio (n. 15-3-1901), talvez em Apelação, a terra da mãe.",
+    "Assentos de Hermínia (1897) e Francisco (1899), filhos de Ventura Ferreira e Carolina da Conceição: só se leu o índice.",
+    "Se Bibiana (n. 1903) sobreviveu: o batismo não tem averbamentos.",
+    "Nome próprio do marido de Maria José (casamento n.º 274 de 1927, no Porto); filhos dela e de Leopoldo, já no registo civil.",
+    "Se Maria Fernanda e Perfeito de Jesus Monteiro tiveram filhos, e os nomes: só a família o sabe.",
     "Batismo de José Mendes (pai, c. 1844) fora dos anos já lidos, ou noutra freguesia de Oleiros.",
     "Batismos de Ventura Ferreira e Felismina do Rosário em Apelação.",
     "Batismos de Daniel Rasteiro e Anna de Jesus em Tentúgal, quando o catálogo do Arquivo da Universidade de Coimbra voltar a funcionar.",
@@ -4098,8 +4442,33 @@ window.DADOS = {
     ],
     [
      "Outros filhos de Bernardino e Victorina",
-     "Índices de batismos de Sacavém de 1885 e 1886",
-     "Só o Avelino (1886). 1887 em diante por ler."
+     "Índices de batismos de Sacavém de 1885 a 1887, 1889 a 1892 e 1895 a 1902",
+     "Avelino (1886), Joaquim (1890), Luiz (1896) e Arthur (1901). Faltam os índices de 1888, 1893 e 1894."
+    ],
+    [
+     "Filhos de José Mendes e Bebiana do Rosário em Sacavém",
+     "Os mesmos índices de Sacavém, até 1902",
+     "Só a Aurelina (batizada em 1900). O Aurélio (n. 1901) não está nos índices de 1900 a 1902."
+    ],
+    [
+     "Filhos de José Mendes e Bebiana do Rosário em Massarelos",
+     "Índice do GeneaPT, 1901–1910",
+     "Bibiana (1903), Júlia (1905), Leopoldo (1909) e Maria José (1910). Depois de 1911 os nascimentos estão no registo civil, que não está em linha."
+    ],
+    [
+     "Um primeiro marido de Júlia Mendes",
+     "Averbamentos do batismo dela (1905)",
+     "Descartado: o segundo casamento averbado é o católico, com o mesmo Adelino Queirós."
+    ],
+    [
+     "Bernardino e Victorina, João José Vaz e Amélia Ferreira, Leopoldo Mendes como pai",
+     "Índice do GeneaPT",
+     "Nada."
+    ],
+    [
+     "Maria Fernanda e Perfeito de Jesus Monteiro",
+     "Web, DigitArq e índice do GeneaPT",
+     "Nada: os registos são civis e não estão em linha. Uma certidão do registo civil daria os dados."
     ],
     [
      "Casamento de Manuel Ferreira Júnior e Luiza do Rosário",
