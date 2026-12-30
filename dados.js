@@ -1207,12 +1207,13 @@ window.DADOS = {
    "lado": "materno",
    "sosa": 1994,
    "nome": "Pedro João",
-   "anos": "",
+   "anos": "1647 –",
    "estado": "documentado",
    "aka": "",
    "lugar": "Negrais, Almargem do Bispo",
    "texto": [
     "[documentado] Casou a 4 de novembro de 1674 em Almargem do Bispo com Maria João; ambos batizados nessa igreja. Filho de Felipe João, já defunto, e de Isabel Simões, do lugar dos Negrais.",
+    "[provável] Batizado a 19 de abril de 1647 em Almargem do Bispo, filho de Felipe João e de Isabel Simões, do lugar dos Negrais.",
     "[hipótese] Havia outro Pedro João nos Negrais, casado em 1685 com Maria Henriques."
    ]
   },
@@ -1239,7 +1240,8 @@ window.DADOS = {
    "aka": "",
    "lugar": "Negrais",
    "texto": [
-    "[documentado] Dos Negrais; já tinha morrido em novembro de 1674."
+    "[documentado] Dos Negrais; já tinha morrido em novembro de 1674.",
+    "[provável] Batizaram o filho Pedro a 19 de abril de 1647 em Almargem do Bispo; moravam então nos Negrais."
    ]
   },
   {
@@ -1252,7 +1254,8 @@ window.DADOS = {
    "aka": "",
    "lugar": "Negrais",
    "texto": [
-    "[documentado] Dos Negrais (casamento do filho, 1674)."
+    "[documentado] Dos Negrais (casamento do filho, 1674).",
+    "[provável] Batizaram o filho Pedro a 19 de abril de 1647 em Almargem do Bispo; moravam então nos Negrais."
    ]
   },
   {
@@ -6727,6 +6730,41 @@ window.DADOS = {
   }
  ],
  "documentos": [
+  {
+   "id": "m-1647-pedro",
+   "lado": "materno",
+   "ano": 1647,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Pedro, filho de Felipe João e de Isabel Simões, dos Negrais",
+   "data": "19 de abril de 1647",
+   "local": "Almargem do Bispo, Sintra (moradores no lugar dos Negrais)",
+   "cota": "PT/TT/PRQ/PSNT03/001/0003, folha 40, imagem m0064, página da direita",
+   "link": "https://digitarq.arquivos.pt/fileViewer/cca24affeee44d659bacef8cb450d32b?isRepresentation=false&selectedFile=27826383&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "pedro1647-batismo.jpg",
+     "legenda": "Recorte do assento (imagem m0064, página da direita)"
+    },
+    {
+     "f": "psnt03-001-0003-m0064.jpg",
+     "legenda": "As duas páginas do livro de batismos de Almargem do Bispo de abril de 1647 (imagem m0064)"
+    }
+   ],
+   "pessoas": [
+    "m1994",
+    "m3988",
+    "m3989"
+   ],
+   "parentes": [],
+   "estado": "provável",
+   "nota": "Os pais e o lugar são os do casamento de Pedro João em 1674 (filho de Felipe João, já defunto, e de Isabel Simões, do lugar dos Negrais). Teria 27 anos ao casar. Os assentos seguintes da mesma página são de 23 e 27 de abril de 1647. Havia outro Pedro João nos Negrais, casado em 1685, por isso marco o batismo como provável.",
+   "transcricao": [
+    "À margem: «Pedro».",
+    "Pedro Bautizei a Pedro filho de Phelipe Joam e de Izabel Simões do lugar dos Negrais, padrinhos Pero Soares(?) e Maria Jorge(?), em 19 de Abril de 1647 annos.",
+    "Joam Simões."
+   ],
+   "duvidas": "Leio com dúvida o apelido do padrinho (Soares?) e o da madrinha (Jorge?). Antes de «Simões» há uma palavra riscada."
+  },
   {
    "id": "m-1674-casamento",
    "lado": "materno",
@@ -20072,7 +20110,7 @@ window.DADOS = {
     "Batismo de Isabel Maria em Rio de Mouro (c. 1710–1725), o primeiro casamento dela com Pedro Gonçalves, e o casamento de João Dias e Domingas Hieronyma.",
     "Leitura certa do lugar de João Dias (998), no Arcebispado de Braga, e da freguesia «Santa Maria Madalena do Parcifal(?)» de Domingos João (996).",
     "Filhos de Domingos João e Domingas João entre 1712 e 1727, e irmãos de Domingas João (997) entre 1675 e 1700.",
-    "Batismos de Pedro João e Maria João (1994–1995) em Almargem do Bispo, provavelmente antes de 1655 (livro de 1637–1672 em linha).",
+    "Batismo de Maria João (1995), filha de Pedro Simões e de Maria João, em Almargem do Bispo, provavelmente antes de 1656 (livro de 1637–1672 em linha); casamento de Felipe João e Isabel Simões (antes de 1647: os casamentos de Almargem em linha começam em 1665).",
     "Óbito de Felipe João (3988), antes de novembro de 1674 (livro de óbitos de Almargem de 1637–1687 em linha).",
     "Casamento de Manuel Ferreira Sénior e Gertrudes Ignacia em Apelação (c. 1815–1826).",
     "Batismo de José Marques Mendes em Santo André de Cordinhã (Cantanhede).",
@@ -20569,6 +20607,11 @@ window.DADOS = {
      "Óbito de Américo Soares de Albuquerque, marido de Hortência (Lisboa, 23-4-1967, freguesia de São Cristóvão e São Lourenço, pela nota à margem)",
      "Óbitos da 1.ª Conservatória de Lisboa de janeiro a junho de 1967 (PT/TT/RC/CRCLSB1/003/0285), n.º 226 a 275, do meio ao fim de abril, nomes no cimo de cada assento",
      "Não está. O n.º 240 é de 23 de abril; talvez o óbito tenha sido registado noutra conservatória. Não sei qual."
+    ],
+    [
+     "Batismo de Pedro João (1994), casado em 1674",
+     "Nomes à margem do livro de batismos de Almargem do Bispo de 1637–1672 (PT/TT/PRQ/PSNT03/001/0003), imagens m0060 a m0064 (1646–1647)",
+     "Encontrado (provável): 19-4-1647, filho de Felipe João e de Isabel Simões, dos Negrais (folha 40, imagem m0064)."
     ]
    ],
    "livros": [
