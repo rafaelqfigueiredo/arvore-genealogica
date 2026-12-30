@@ -980,7 +980,7 @@ window.DADOS = {
    "lugar": "Odiáxere (Monte Ruivo)",
    "texto": [
     "[documentado] Casou em Odiáxere a 16(?) de outubro de 1855 com Victorina Maria, ambos solteiros. Filho de José Joaquim e Francisca Maria. Trabalhador, morador no Monte Ruivo em 1867.",
-    "[não sei] As naturalidades divergem entre assentos: em 1898 ele é de Odiáxere e ela do Marmelete; em 1867 é ao contrário. Os batismos de ambos não foram lidos."
+    "[não sei] As naturalidades divergem entre assentos: em 1898 ele é de Odiáxere e ela do Marmelete; em 1867 é ao contrário. O batismo dela (Odiáxere, 1831) confirma o de 1867 para ela. O batismo dele não foi lido."
    ]
   },
   {
@@ -988,11 +988,12 @@ window.DADOS = {
    "lado": "paterno",
    "sosa": 9,
    "nome": "Victorina Maria",
-   "anos": "",
+   "anos": "1831",
    "estado": "documentado",
    "aka": "",
    "lugar": "Odiáxere",
    "texto": [
+    "[documentado] Nasceu a 22 de novembro de 1831 e foi batizada a 2 de dezembro de 1831 em Odiáxere, gémea de Thereza: «os primeiros do nome e do primeiro matrimónio» dos pais. Padrinho: António de Almeida.",
     "[documentado] Filha de José Duarte (Netto) e de Maria Victorina, de Odiáxere (casamento de 1855).",
     "[documentado] Os pais casaram em Odiáxere a 16 de novembro de 1830 e moravam no Monte Ruivo, o mesmo sítio onde ela vive em 1867.",
     "Irmã: Thereza Maria, que casou a 10-1-1860 em Odiáxere com António de Jesus, viúvo; testemunhas António Joaquim Barbudo e José Joaquim Barbudo, do Cotifo."
@@ -2580,15 +2581,17 @@ window.DADOS = {
     "p19"
    ],
    "nome": "Thereza Maria",
-   "relacao": "irmã de Victorina Maria",
-   "texto": "Casou a 10-1-1860 em Odiáxere com António de Jesus, viúvo, como filha de «José Duarte Netto» e Maria Victorina.",
+   "relacao": "irmã gémea de Victorina Maria",
+   "texto": "Nasceu a 22-11-1831 e foi batizada a 2-12-1831 em Odiáxere, gémea de Victorina; padrinho José Rodrigues e madrinha a mãe dele, Thereza Maria. Casou a 10-1-1860 em Odiáxere com António de Jesus, viúvo, como filha de «José Duarte Netto» e Maria Victorina.",
    "estado": "documentado",
    "membros": [
     {
      "nome": "Thereza Maria",
-     "anos": "",
-     "relacao": "irmã de Victorina Maria",
-     "docs": []
+     "anos": "1831",
+     "relacao": "irmã gémea de Victorina Maria",
+     "docs": [
+      "p-1831-gemeas"
+     ]
     }
    ]
   },
@@ -4100,6 +4103,44 @@ window.DADOS = {
     "[Sinais:] Joaquim José (de cruz), Manoel Francisco"
    ],
    "duvidas": "O dia (19?), o nome do lugar das testemunhas e o nome do pároco leem-se com dúvida."
+  },
+  {
+   "id": "p-1831-gemeas",
+   "lado": "paterno",
+   "ano": 1831,
+   "tipo": "Batismo",
+   "titulo": "Batismo das gémeas Thereza e Victorina",
+   "data": "2 de dezembro de 1831 (nasceram a 22 de novembro)",
+   "local": "Odiáxere, Lagos",
+   "cota": "PT/TT/PRQ/PLGS04/001/B7, imagens 81 (direita, fundo) e 82 (esquerda, topo)",
+   "link": "https://digitarq.arquivos.pt/details?id=c79667f760b64f57aa1f0aa3de76c30d",
+   "imagens": [
+    {
+     "f": "1831-batismo-thereza-victorina-gemeas-odiaxere-b7-img81-82.jpg",
+     "legenda": "O assento começa no fundo da imagem 81, com «Thereza, Victorina, gémeas» na margem, e acaba no topo da imagem 82"
+    }
+   ],
+   "pessoas": [
+    "p9",
+    "p18",
+    "p19",
+    "p36",
+    "p37",
+    "p38",
+    "p39"
+   ],
+   "parentes": [
+    "r-thereza-maria"
+   ],
+   "estado": "documentado",
+   "nota": "Victorina é a futura mulher de Manuel Joaquim (casamento de 1855). Os pais, José Duarte e Maria Victorina, casaram um ano antes (1830), e os quatro avós e as terras deles são os mesmos do casamento de 1855: José Duarte, de São Sebastião, e Catharina Maria, de Odiáxere; Manoel da Conceição, de Portimão, e Victorina, de Alvor.",
+   "transcricao": [
+    "[margem:] Thereza, Victorina, gémeas",
+    "Thereza [e] Victorina, os primeiros do nome e do primeiro matrimonio, filhos legitimos de José Duarte e de Maria Victorina, netos paternos de José Duarte, de S. Sebastião, e de Catharina Maria, desta freguezia, e maternos",
+    "[imagem 82:] de Manoel da Conceição, de Portimão, e de Victorina, de Alvor; os Pais, elle de Odeaxere e ella de Alvor. Nascerão aos vinte e dois dias do mez de Novembro e forão postos os santos oleos e forão baptizados aos dois dias do mez de Dezembro da mesma era de mil oito centos e trinta e hum annos, por mim o Parocho Delfino Joaquim Segurado, e foi padrinho Antonio de Almeida, do que fiz este termo que assignei. O Parocho Delfino Joaq.m Segurado.",
+    "N. B. E José Rodrigues foi padrinho de Thereza, e madrinha sua mãi Thereza Maria, do que faço declaração e assigno. Delfino Joaquim Segurado."
+   ],
+   "duvidas": "O assento não diz qual das gémeas teve António de Almeida por padrinho; pela nota final, deve ser Victorina. «Sua mãe», na nota, deve ser a mãe do padrinho José Rodrigues, não a das gémeas, que se chama Maria Victorina."
   },
   {
    "id": "p-1832-miguel",
@@ -5954,7 +5995,7 @@ window.DADOS = {
    "falta": [
     "Assento de nascimento de Isabel Maria Alves (1), de 28 de dezembro de 1931: registo civil com menos de 100 anos, só por certidão de uma conservatória. Confirmaria onde nasceu (Olhão?).",
     "Batismo e data de nascimento de Teresa Joaquina (3) e os pais dela. Os livros de Bensafrim de 1906 a 1911 e o Registo Civil de Lagos não aparecem no DigitArq.",
-    "Batismos de Manuel Joaquim (8) e Victorina Maria (9); a dela depois de novembro de 1830, em Odiáxere. Casamento de José Joaquim e Francisca Maria (16, 17), talvez no Marmelete. Pais de 72 a 79: Lagos, Cercal, Odemira e Alvor.",
+    "Batismo de Manuel Joaquim (8), talvez no Marmelete ou em Odiáxere, por volta de 1825–1835. Casamento de José Joaquim e Francisca Maria (16, 17), talvez no Marmelete. Pais de 72 a 79: Lagos, Cercal, Odemira e Alvor.",
     "Primeiro casamento de Jacinto d'Almeida (20). Batismos de Jacinto e de Joaquina Thereza (21). Pais de 40 a 43: livros de Aljezur, de Budens e de Bensafrim.",
     "Batismos de Domingos dos Reis (46) e Thereza de Jesus (47), por volta de 1770–1785, em Odiáxere e Lagos. Primeiro casamento de Thereza, com Ignacio Rodrigues. Pais de 184 a 187, de Odiáxere.",
     "Primeiro casamento de Joaquim José Barbudo, com Maria da Glória.",
@@ -6073,6 +6114,11 @@ window.DADOS = {
      "Casamento de José Duarte e Maria Victorina (18, 19)",
      "Odiáxere C5, margens das imagens 2–33 (1818 a novembro de 1830)",
      "Encontrado (16-11-1830, imagens 32 e 33)."
+    ],
+    [
+     "Batismo de Victorina Maria (9)",
+     "Odiáxere B7, margens das imagens 76–81 (1830 a dezembro de 1831)",
+     "Encontrado (gémeas Thereza e Victorina, 2-12-1831, imagens 81 e 82)."
     ]
    ],
    "armadilhas": [
@@ -6191,6 +6237,11 @@ window.DADOS = {
      "Santa Maria de Lagos",
      "Casamentos 1810–1817, PT/TT/PRQ/PLGS05/002/C9",
      "32f305b3533a4f658a83f4dcacde8853"
+    ],
+    [
+     "Odiáxere",
+     "Batismos 1820–1835, PT/TT/PRQ/PLGS04/001/B7",
+     "c79667f760b64f57aa1f0aa3de76c30d"
     ]
    ]
   }
