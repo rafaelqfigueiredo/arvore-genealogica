@@ -5017,7 +5017,7 @@ window.DADOS = {
    ],
    "nome": "Domingos Ignacio de Campos, Leocadia e José Ignacio de Campos",
    "relacao": "irmãos de Maria José",
-   "texto": "Filhos de Luiz Ignacio e Maximiana Maria da Conceição, com os mesmos quatro avós de Maria José. Domingos nasceu a 14-7-1842 e foi batizado a 7-8-1842 em Sacavém. Foi comerciante, morou na Rua da Palmeira, em Sacavém, casou com Dona Joanna da Conceição(?) Campos e morreu a 24-8-1908, com 65 anos, deixando quatro filhos menores; o assento dá aos pais o apelido Campos. Leocadia nasceu a 1-11-1843 e foi batizada a 10-12-1843; não sei o que foi feito dela. José nasceu a 29-4-1849 e foi batizado a 2-8-1849 em Sacavém. É muito provavelmente José Ignacio de Campos, pedreiro, que, casado com Lucia(?) Maria, natural de Sacavém, morreu na Calçada do Chafariz a 25-3-1909, com 61 anos, sem filhos menores.",
+   "texto": "Filhos de Luiz Ignacio e Maximiana Maria da Conceição, com os mesmos quatro avós de Maria José. Domingos nasceu a 14-7-1842 e foi batizado a 7-8-1842 em Sacavém. Foi comerciante, morou na Rua da Palmeira, em Sacavém, casou com Dona Joanna da Conceição(?) Campos e morreu a 24-8-1908, com 65 anos, deixando quatro filhos menores; o assento dá aos pais o apelido Campos. Leocadia nasceu a 1-11-1843 e foi batizada a 10-12-1843; não sei o que foi feito dela. José nasceu a 29-4-1849 e foi batizado a 2-8-1849 em Sacavém. É muito provavelmente José Ignacio de Campos, pedreiro, que, casado com Lucia Maria, natural de Sacavém, morreu na Calçada do Chafariz a 25-3-1909, com 61 anos, sem filhos menores. Com Lucia Maria, filha de Manuel Marques e de Jesuina Maria, José Ignacio teve pelo menos cinco filhos batizados em Sacavém: Maria Adelaide (mais velha; madrinha da irmã em 1895), Maximiana (n. 23-12-1888, morreu em 1949), Manuel (n. 16-2-1889; os dois foram batizados no mesmo dia, em 1893), Izabel (n. 10-6-1895) e Leandro (n. 26-5-1898, casou em 1935 com Maria Guilhermina dos Santos). Os quatro assentos dão os avós paternos Luiz Ignacio de Campos e Maximiana Maria, o que confirma a ligação. Em 1909 Izabel e Leandro ainda eram menores, ao contrário do que diz o óbito do pai.",
    "estado": "documentado",
    "membros": [
     {
@@ -5059,15 +5059,63 @@ window.DADOS = {
      "relacao": "irmão de Maria José",
      "docs": [
       "m-1849-jose",
+      "m-1909-jose-campos",
+      "m-1893-maximiana",
+      "m-1893-manuel",
+      "m-1895-izabel",
+      "m-1899-leandro"
+     ]
+    },
+    {
+     "nome": "Lucia Maria",
+     "anos": "",
+     "relacao": "mulher de José Ignacio",
+     "docs": [
+      "m-1893-maximiana",
+      "m-1893-manuel",
+      "m-1895-izabel",
+      "m-1899-leandro",
       "m-1909-jose-campos"
      ]
     },
     {
-     "nome": "Lucia(?) Maria",
+     "nome": "Maria Adelaide de Campos",
      "anos": "",
-     "relacao": "mulher de José Ignacio",
+     "relacao": "filha de José Ignacio",
      "docs": [
-      "m-1909-jose-campos"
+      "m-1895-izabel"
+     ]
+    },
+    {
+     "nome": "Maximiana",
+     "anos": "1888 – 1949",
+     "relacao": "filha de José Ignacio",
+     "docs": [
+      "m-1893-maximiana"
+     ]
+    },
+    {
+     "nome": "Manuel",
+     "anos": "1889",
+     "relacao": "filho de José Ignacio",
+     "docs": [
+      "m-1893-manuel"
+     ]
+    },
+    {
+     "nome": "Izabel",
+     "anos": "1895",
+     "relacao": "filha de José Ignacio",
+     "docs": [
+      "m-1895-izabel"
+     ]
+    },
+    {
+     "nome": "Leandro",
+     "anos": "1898",
+     "relacao": "filho de José Ignacio; casou em 1935 com Maria Guilhermina dos Santos",
+     "docs": [
+      "m-1899-leandro"
      ]
     }
    ]
@@ -10769,6 +10817,123 @@ window.DADOS = {
    "duvidas": "As notas à margem de Hortência estão escritas muito pequenas: o ano do casamento (1917?), o número do maço e o ano da nota 2 (1967?) leem-se com dúvida. A nota 2 não escreve o ano da morte de Américo. Não sei se Hortência e Américo tiveram filhos."
   },
   {
+   "id": "m-1893-maximiana",
+   "lado": "materno",
+   "ano": 1893,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Maximiana, filha de José Ignacio de Campos e Lucia Maria",
+   "data": "27 de fevereiro de 1893 (nasceu a 23 de dezembro de 1888)",
+   "local": "Igreja de Nossa Senhora da Purificação, Sacavém, Loures",
+   "cota": "PT/TT/PRQ/PLRS12/001/00025, 1893, n.º 9, imagem m0013",
+   "link": "https://digitarq.arquivos.pt/fileViewer/e1349614bee841038f318910d4ee4837?isRepresentation=false&selectedFile=26520067&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "maximiana1888-batismo.jpg",
+     "legenda": "Recorte do assento n.º 9, com o averbamento do óbito à margem (imagem m0013)"
+    },
+    {
+     "f": "plrs12-001-00025-m0013.jpg",
+     "legenda": "Página do livro de batismos de Sacavém de 1893 (imagem m0013)"
+    }
+   ],
+   "pessoas": [
+    "m26",
+    "m27"
+   ],
+   "parentes": [
+    "r-campos"
+   ],
+   "estado": "documentado",
+   "nota": "Maximiana foi batizada com mais de quatro anos, no mesmo dia que o irmão Manuel. Tem o nome da avó paterna. Os avós paternos, Luiz Ignacio de Campos e Maximiana Maria, são os pais de Maria José; por isso este filho de José Ignacio é primo direito de José Mendes (n. 1874). Morreu a 14-11-1949, em Lisboa (Hospital Escolar), segundo o averbamento.",
+   "transcricao": [
+    "À margem: «N.º 9 — Maximiana — 27 de Fevereiro de 1893».",
+    "Aos vinte e sette dias do mez de Fevereiro do anno de mil e oito centos e noventa e tres n'esta Egreja parochial de Nossa Senhora da Purificação de Sacavem fora de muros, concelho de Loures, Diocese de Lisboa, baptizei solemnemente um individuo do sexo feminino a quem dei o nome de Maximiana, primeiro do nome, nascido n'esta freguezia entre muros no primeiro Bairro de Lisboa pelas cinco horas da manhã do dia vinte e tres do mez de Dezembro do anno de mil e oito centos e oitenta e oito, filha legitima de José Ignacio de Campos, de profissão pedreiro, e D.(?) Lucia Maria, domestica, ambos naturaes, baptizados, moradores e recebidos n'esta freguezia; neta paterna de Luiz Ignacio de Campos e de Maximiana Maria, e materna de Manuel Marques e de Jesuina Maria. Foi padrinho Luiz Pedro de Campos, casado, de profissão gravador, e madrinha Ruth McLaren, solteira, de profissão domestica, ambos moradores n'esta freguezia entre muros, os quaes sei serem os proprios. E para constar lavrei em duplicado este assento que depois de lido e conferido perante o pae e os padrinhos com elles assignei. Era ut supra.",
+    "Assinaturas: Luiz Pedro de Campos; Ruth Carrie(?) McLaren; O Prior Adriano Joaquim Borges.",
+    "Averbamento à margem: «Faleceu no dia catorze de Novembro de mil novecentos e quarenta e nove. Registo de óbito n.º 161(?)… n.º 321, do Posto do Registo Civil do Hospital Escolar, de Lisboa… Loures, 18 de Novembro de 1949.»"
+   ],
+   "duvidas": "A data de nascimento (23-12-1888) fica a só 55 dias da do irmão Manuel (16-2-1889): uma das duas está errada no livro. O «D.» antes de Lucia lê-se com dúvida. O segundo nome da madrinha («Carrie») e o número do registo de óbito leem-se com dúvida."
+  },
+  {
+   "id": "m-1893-manuel",
+   "lado": "materno",
+   "ano": 1893,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Manuel, filho de José Ignacio de Campos e Lucia Maria",
+   "data": "27 de fevereiro de 1893 (nasceu a 16 de fevereiro de 1889)",
+   "local": "Igreja de Nossa Senhora da Purificação, Sacavém, Loures",
+   "cota": "PT/TT/PRQ/PLRS12/001/00025, 1893, n.º 10, imagens m0013–m0014",
+   "link": "https://digitarq.arquivos.pt/fileViewer/e1349614bee841038f318910d4ee4837?isRepresentation=false&selectedFile=26520067&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "manuel1889-batismo.jpg",
+     "legenda": "Recorte do assento n.º 10, nas duas páginas (imagens m0013 e m0014)"
+    },
+    {
+     "f": "plrs12-001-00025-m0013.jpg",
+     "legenda": "Página do livro de batismos de Sacavém de 1893 (imagem m0013)"
+    },
+    {
+     "f": "plrs12-001-00025-m0014.jpg",
+     "legenda": "Página seguinte (imagem m0014)"
+    }
+   ],
+   "pessoas": [
+    "m26",
+    "m27"
+   ],
+   "parentes": [
+    "r-campos"
+   ],
+   "estado": "documentado",
+   "nota": "Batizado com quatro anos, no mesmo dia que a irmã Maximiana e com o mesmo padrinho. Os avós paternos, Luiz Ignacio de Campos e Maximiana Maria, são os pais de Maria José; por isso este filho de José Ignacio é primo direito de José Mendes (n. 1874).",
+   "transcricao": [
+    "À margem: «N.º 10 — Manoel — 27 de Fevereiro de 1893».",
+    "Aos vinte e sette dias do mez de Fevereiro do anno de mil e oito centos e noventa e tres n'esta Egreja parochial de Nossa Senhora da Purificação de Sacavem fora de muros, concelho de Loures, Diocese de Lisboa, baptizei solemnemente um individuo do sexo masculino a quem dei o nome de Manuel, primeiro do nome, nascido n'esta freguezia entre muros no primeiro Bairro de Lisboa pelas dez horas da manhã do dia dezaseis(?) do mez de Fevereiro do anno de mil e oito centos e oitenta e nove, filho legitimo de José Ignacio de Campos, de profissão pedreiro, e de Lucia Maria, de profissão domestica, ambos naturaes, baptizados, moradores e recebidos n'esta freguezia; neto paterno de Luiz Ignacio de Campos e de Maximiana Maria, e materno de Manuel Marques e de Jesuina Maria. Foi padrinho Luiz Pedro de Campos, casado, de profissão gravador, e madrinha Beatriz da Purificação Gomes, solteira, domestica, ambos moradores n'esta freguezia entre muros, os quaes sei serem os proprios. E para constar lavrei em duplicado este assento que depois de lido e conferido perante o pae e os padrinhos só com o padrinho assignei. Era ut supra.",
+    "Assinaturas: Luiz Pedro de Campos; Beatriz Purificação Gomes; O Prior Adriano Joaquim Borges."
+   ],
+   "duvidas": "O dia do nascimento («dezaseis») lê-se com dúvida; fica a só 55 dias do da irmã Maximiana (23-12-1888), por isso uma das datas está errada no livro."
+  },
+  {
+   "id": "m-1895-izabel",
+   "lado": "materno",
+   "ano": 1895,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Izabel, filha de José Ignacio de Campos e Lucia Maria",
+   "data": "24 de junho de 1895 (nasceu a 10 de junho de 1895)",
+   "local": "Igreja de Nossa Senhora da Purificação, Sacavém, Loures",
+   "cota": "PT/TT/PRQ/PLRS12/001/00025, 1895, n.º 22, imagens m0179–m0180",
+   "link": "https://digitarq.arquivos.pt/fileViewer/e1349614bee841038f318910d4ee4837?isRepresentation=false&selectedFile=26520234&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "izabel1895-batismo.jpg",
+     "legenda": "Recorte do assento n.º 22, nas duas páginas (imagens m0179 e m0180)"
+    },
+    {
+     "f": "plrs12-001-00025-m0179.jpg",
+     "legenda": "Página do livro de batismos de Sacavém de 1895 (imagem m0179)"
+    },
+    {
+     "f": "plrs12-001-00025-m0180.jpg",
+     "legenda": "Página seguinte (imagem m0180)"
+    }
+   ],
+   "pessoas": [
+    "m26",
+    "m27"
+   ],
+   "parentes": [
+    "r-campos"
+   ],
+   "estado": "documentado",
+   "nota": "Aqui a avó paterna aparece com o nome inteiro, Maximiana Maria da Conceição. A madrinha, Maria Adelaide de Campos, solteira, é «irmã da baptizada»: mais uma filha do casal, mais velha. O padrinho, José Mendes, solteiro, trabalhador, pode ser o primo José Mendes (n. 1874), mas o assento não o diz.",
+   "transcricao": [
+    "À margem: «N.º 22 — Izabel — 24 de Junho de 1895».",
+    "Aos vinte e quatro dias do mez de Junho do anno de mil e oito centos e noventa e cinco n'esta Egreja parochial de Nossa Senhora da Purificação de Sacavem fora de muros, concelho de Loures, Diocese de Lisboa, baptizei solemnemente um individuo do sexo feminino a quem dei o nome de Izabel, primeiro do nome, nascido n'esta freguezia entre muros no primeiro Bairro de Lisboa pelas cinco(?) horas da manhã do dia dez d'este mez corrente, filha legitima de José Ignacio de Campos, pedreiro, e de Lucia Maria, domestica, naturaes, baptizados, recebidos e moradores n'esta freguezia na parte que fica entre muros; neta paterna de Luiz Ignacio de Campos e de Maximiana Maria da Conceição, e materna de Manuel Marques Vidinha(?) e de Jesuina Maria. Foi padrinho José Mendes, solteiro, trabalhador, e madrinha Maria Adelaide de Campos, solteira, domestica, irmã da baptizada, moradores n'esta freguezia entre muros, os quaes sei serem os proprios. E para constar lavrei em duplicado este assento que depois de lido e conferido perante o pae e os padrinhos só eu assignei. Era ut supra.",
+    "O Prior Adriano Joaquim Borges."
+   ],
+   "duvidas": "A hora do nascimento e o apelido «Vidinha» do avô materno leem-se com dúvida. Não sei se o padrinho José Mendes é o primo nascido em 1874."
+  },
+  {
    "id": "m-1896-luiz",
    "lado": "materno",
    "ano": 1896,
@@ -11035,6 +11200,47 @@ window.DADOS = {
     "O Prior Porphyrio da Cruz Quintella"
    ],
    "duvidas": "Lê-se bem. «filho il-legitimo» está partido entre duas linhas; os pais eram solteiros, por isso é «illegitimo»."
+  },
+  {
+   "id": "m-1899-leandro",
+   "lado": "materno",
+   "ano": 1899,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Leandro, filho de José Ignacio de Campos e Lucia Maria",
+   "data": "2 de abril de 1899 (nasceu a 26 de maio de 1898)",
+   "local": "Igreja de Nossa Senhora da Purificação, Sacavém, Loures",
+   "cota": "PT/TT/PRQ/PLRS12/001/00029, 1899, n.º 15, fl. 6v–7, imagens m0018–m0019",
+   "link": "https://digitarq.arquivos.pt/fileViewer/10c158deaead414da554288713f9b1d0?isRepresentation=false&selectedFile=26517117&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "leandro1898-batismo.jpg",
+     "legenda": "Recorte do assento n.º 15, com o averbamento do casamento à margem (imagens m0018 e m0019)"
+    },
+    {
+     "f": "plrs12-001-00029-m0018.jpg",
+     "legenda": "Página do livro de batismos de Sacavém de 1899 (imagem m0018)"
+    },
+    {
+     "f": "plrs12-001-00029-m0019.jpg",
+     "legenda": "Página seguinte (imagem m0019)"
+    }
+   ],
+   "pessoas": [
+    "m26",
+    "m27"
+   ],
+   "parentes": [
+    "r-campos"
+   ],
+   "estado": "documentado",
+   "nota": "Os avós paternos, Luiz Ignacio de Campos e Maximiana Maria, são os pais de Maria José; por isso este filho de José Ignacio é primo direito de José Mendes (n. 1874). Leandro casou a 26-10-1935 com Maria Guilhermina dos Santos, natural de São João da Talha, segundo o averbamento.",
+   "transcricao": [
+    "À margem: «N.º 15 — Leandro».",
+    "Aos dois dias do mez d'Abril do anno de mil oito centos noventa e nove, n'esta Egreja Parochial de Nossa Senhora da Purificação de Sacavem, concelho de Loures, Patriarchado de Lisboa, baptizei solemnemente um individuo do sexo masculino a quem dei o nome de Leandro, que nasceu n'esta freguezia no dia vinte e seis do mez de Maio de mil oito centos noventa e oito, pelas sete horas da manhã, filho legitimo de José Ignacio de Campos, pedreiro, e de Lucia(?) Maria, domestica, baptizados n'esta freguezia onde foram recebidos e de que são parochianos e moradores; neto paterno de Luiz Ignacio e de Maximiana Maria, e materno de Manuel Marques e de Jesovina Maria. Foi padrinho Leandro da Silva, casado, oleiro, e madrinha Eliza Maria, casada, moradores n'esta freguezia, os quaes por informação sei serem os proprios. E para constar lavrei em duplicado este assento que foi lido e conferido perante os padrinhos que o não assignam por não saberem escrever. Era ut supra.",
+    "O Prior Porphyrio da Cruz Lemintella(?).",
+    "Averbamento à margem: «O registado contraiu casamento no dia vinte e seis de outubro corrente com Maria Guilhermina dos Santos, natural da freguesia de São João da Talha deste concelho… Livro de casamentos do posto do registo civil de Sacavém, registo número vinte e oito do corrente ano… Loures, vinte e oito de outubro de mil novecentos trinta e cinco.»"
+   ],
+   "duvidas": "O nome da mãe lê-se «Luiza» ou «Lucia»; os outros três assentos dão Lucia. O apelido do prior lê-se com dúvida."
   },
   {
    "id": "m-1900-francisco",
@@ -12327,10 +12533,10 @@ window.DADOS = {
     "Se Cezaltina (n. 1893) sobreviveu; filhos de Hortência e Américo Soares de Albuquerque, já no registo civil de Lisboa.",
     "Batismo de Leopoldina do Rosário em Apelação, ou o casamento dela com Francisco dos Santos (não está nos casamentos de Apelação de 1897 a 1902), para confirmar que é irmã de Victorina; mais filhos dela depois de 1909.",
     "Óbito de Manuel Ferreira Aresta, viúvo em 1896: não está nos óbitos de Apelação de 1897 a 1905 nem nos de Sacavém de 1897 a 1910; talvez tenha morrido noutra freguesia.",
-    "Casamento de Domingos Ignacio de Campos e Joanna da Conceição(?) Campos, e os batismos dos quatro filhos (menores em 1908), em Sacavém.",
+    "Casamento de Domingos Ignacio de Campos e Joanna da Conceição(?) Campos, e os batismos dos quatro filhos (menores em 1908): não estão nos índices de batismos de Sacavém de 1889 a 1902; talvez tenham nascido noutra freguesia.",
     "Que foi feito de Leocadia (n. 1843); mais filhos de Luiz Ignacio e Maximiana nos batismos de Sacavém de 1838 a 1859; batismo de Luiz Ignacio em Santa Iria de Azóia (depois de 1809); o parentesco entre os dois (dispensa de consanguinidade em 1838).",
     "Primeiro casamento de Maria da Conceição com José da Cunha (Sacavém, c. 1790–1805) e irmãos mais velhos de Maximiana (1807–1812); batismo de Marcos Antunes em Sacavém (c. 1725–1736) e de Anna Tereza em São Silvestre de Unhos; casamento de João da Silva e Jozefa Maria em Santo Antão do Tojal, antes de 1773, e o batismo dele em Sacavém.",
-    "Casamento de José Ignacio de Campos (n. 1849) com Lucia(?) Maria, em Sacavém.",
+    "Casamento de José Ignacio de Campos (n. 1849) com Lucia Maria, filha de Manuel Marques e Jesuina Maria, em Sacavém (antes de 1889; livros de casamentos de 1872 a 1884), e o batismo da filha mais velha, Maria Adelaide de Campos.",
     "Óbito de Luiza do Rosário, antes de dezembro de 1896: não está nos óbitos de Apelação de 1885 a 1896; talvez tenha morrido antes de 1885 ou noutra freguesia."
    ],
    "procuras": [
@@ -12576,8 +12782,13 @@ window.DADOS = {
     ],
     [
      "Casamento de Domingos Ignacio de Campos e Joanna da Conceição(?) Campos",
-     "Casamentos de Sacavém de 1889 e 1890 (livros anuais, nomes à margem)",
+     "Casamentos de Sacavém de 1889 a 1899 (livros anuais, nomes à margem)",
      "Não está. Em 1889 há um Joaquim Agostinho de Campos, casado com Susanna Augusta de Jesus, que não é desta família."
+    ],
+    [
+     "Filhos de Domingos Ignacio de Campos e de José Ignacio de Campos",
+     "Índices dos livros de batismos de Sacavém de 1889 a 1902 (o de 1897 está em parte rasgado)",
+     "Nenhum filho de Domingos. De José Ignacio e Lucia Maria: Maximiana e Manuel (batizados em 1893, n.º 9 e 10), Izabel (1895, n.º 22) e Leandro (1899, n.º 15); a madrinha de Izabel é a irmã Maria Adelaide."
     ]
    ],
    "livros": [
