@@ -14740,7 +14740,7 @@ window.DADOS = {
     "Se Cezaltina (n. 1893) sobreviveu; filhos de Hortência e Américo Soares de Albuquerque, já no registo civil de Lisboa.",
     "Batismo de Leopoldina do Rosário em Apelação, ou o casamento dela com Francisco dos Santos (não está nos casamentos de Apelação de 1897 a 1902), para confirmar que é irmã de Victorina; mais filhos dela depois de 1909.",
     "Óbito de Manuel Ferreira Aresta, viúvo em 1896: não está nos óbitos de Apelação de 1897 a 1905 nem nos de Sacavém de 1897 a 1910; talvez tenha morrido noutra freguesia.",
-    "Batismos dos outros filhos de Domingos Ignacio de Campos e Joanna da Encarnação Gil: depois de 1878, e os quatro menores em 1908 (não estão nos índices de batismos de Sacavém de 1889 a 1902). Já encontrados: Luiz (1868), Izabel (1869), Agostinha e Augusto (1874), as gémeas Anna Maria e Guilhermina (1875) e Joaquim (1878); de junho de 1867 a 1873 e em 1876 e 1877 não há mais nenhum.",
+    "Batismos dos outros filhos de Domingos Ignacio de Campos e Joanna da Encarnação Gil: depois de 1880, e os quatro menores em 1908 (não estão nos índices de batismos de Sacavém de 1889 a 1902). Já encontrados: Luiz (1868), Izabel (1869), Agostinha e Augusto (1874), as gémeas Anna Maria e Guilhermina (1875) e Joaquim (1878); de junho de 1867 a 1873 e em 1876, 1877, 1879 e 1880 não há mais nenhum. Nas margens de 1881 a 1884 também não vi nenhum, mas li-as à procura de Maria Adelaide; Joanna tinha então mais de 40 anos.",
     "Que foi feito de Leocadia (n. 1843); mais filhos de Luiz Ignacio e Maximiana nos batismos de Sacavém de 1838 a 1859; batismo de Luiz Ignacio em Santa Iria de Azóia (depois de 1809); o parentesco entre os dois (dispensa de consanguinidade em 1838).",
     "Primeiro casamento de Maria da Conceição com José da Cunha (Sacavém, c. 1790–1805) e irmãos mais velhos de Maximiana (1807–1812); batismo de Marcos Antunes em Sacavém (c. 1725–1736) e de Anna Tereza em São Silvestre de Unhos; casamento de João da Silva e Jozefa Maria em Santo Antão do Tojal, antes de 1773, e o batismo dele em Sacavém.",
     "Batismo de Maria Adelaide de Campos, filha de José Ignacio e Lucia Maria. Já procurei nos índices de batismos de Sacavém de 1876, 1877, 1880, 1885 a 1887 e 1889 a 1902, e nas margens dos livros de junho de 1867 a 1876, 1878, 1879 e 1881 a 1884; antes de 1867 Lucia tinha menos de 13 anos (nasceu por volta de 1854). Falta também o batismo de Lucia Maria (c. 1853–1854; não está em Sacavém de abril de 1853 a outubro de 1854).",
@@ -15047,6 +15047,11 @@ window.DADOS = {
      "Filhos de Domingos Ignacio de Campos e de José Ignacio de Campos",
      "Margens do livro de batismos de Sacavém de 1859–1874, de junho de 1867 a 1869 (imagens 96 a 123)",
      "Em 1869 encontrado Luiz (n.º 13), filho de Domingos, nascido a 2-7-1868. Nenhum outro filho de Domingos. Nenhuma Maria Adelaide filha de José Ignacio."
+    ],
+    [
+     "Filhos de Domingos Ignacio de Campos",
+     "Margens e índices dos livros de batismos de Sacavém de 1879 e 1880",
+     "Nenhum filho de Domingos. Em 1879 está Elisa, filha de José Ignacio, já publicada."
     ]
    ],
    "livros": [
