@@ -260,18 +260,34 @@
       criar('path', { d: d, 'class': 'ramo' + (linhaDireta[id] && linhaDireta[mapa[Math.floor(p.sosa / 2)].id] ? ' linha' : '') }, ramos);
     });
     // Cada parente liga-se à sua pessoa por um traço interrompido do lado dos filhos (à esquerda na horizontal,
-    // por baixo na vertical), que não se confunde com as linhas contínuas da ascendência. O cônjuge de um
-    // parente («casadoCom») liga-se antes à caixa ao lado por uma linha de casal.
+    // por baixo na vertical), que não se confunde com as linhas contínuas da ascendência. Um irmão marcado com
+    // «mesmosPais» liga-se antes, por linha contínua, ao ponto onde a sua pessoa se junta aos pais. O cônjuge de
+    // um parente («casadoCom») liga-se à caixa ao lado por uma linha de casal, do lado dos filhos, para não
+    // cruzar a linha dos pais.
     Object.keys(posParentes).forEach(function (chave) {
-      var a = posParentes[chave], b = posicoes[a.ancora], d, conj = parentes[a.rid].casadoCom;
-      var c = conj && posParentes[conj + ':0'];
+      var a = posParentes[chave], b = posicoes[a.ancora], d, r = parentes[a.rid], m = r.membros[a.i];
+      var c = r.casadoCom && posParentes[r.casadoCom + ':0'];
       if (c) {
         if (horiz) {
-          d = 'M' + (a.x + LARG) + ',' + (a.y + ALT / 2) + 'H' + (a.x + LARG + 12) + 'V' + (c.y + ALT / 2) + 'H' + (c.x + LARG);
+          d = 'M' + a.x + ',' + (a.y + ALT / 2) + 'H' + (a.x - 12) + 'V' + (c.y + ALT / 2) + 'H' + c.x;
         } else {
-          d = 'M' + (a.x + LARG / 2) + ',' + a.y + 'V' + (a.y - 12) + 'H' + (c.x + LARG / 2) + 'V' + c.y;
+          d = 'M' + (a.x + LARG / 2) + ',' + (a.y + ALT) + 'V' + (a.y + ALT + 12) + 'H' + (c.x + LARG / 2) + 'V' + (c.y + ALT);
         }
         criar('path', { d: d, 'class': 'ramo-casal' }, ramos);
+        return;
+      }
+      var mapaR = porLado[r.lado], nb = pessoas[a.ancora].sosa;
+      var pais = m.mesmosPais && (posicoes[(mapaR[2 * nb] || {}).id] || posicoes[(mapaR[2 * nb + 1] || {}).id]);
+      if (pais) {
+        // Os mesmos pontos que a ligação da pessoa aos pais, no desenho da ascendência acima.
+        if (horiz) {
+          var xm = b.x + LARG + (pais.x - b.x - LARG) / 2;
+          d = 'M' + (a.x + LARG) + ',' + (a.y + ALT / 2) + 'H' + xm + 'V' + (b.y + ALT / 2);
+        } else {
+          var ym = pais.y + ALT + (b.y - pais.y - ALT) / 2;
+          d = 'M' + (a.x + LARG / 2) + ',' + a.y + 'V' + ym + 'H' + (b.x + LARG / 2);
+        }
+        criar('path', { d: d, 'class': 'ramo' }, ramos);
         return;
       }
       if (horiz) {

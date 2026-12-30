@@ -21,7 +21,8 @@ a imagem como evidência, uma legenda e a transcrição em texto. Funciona sem s
   `#/arvore/horizontal` ou `#/arvore/vertical`. Roda do rato para percorrer, Ctrl + roda ou dois dedos para o zoom,
   arrastar para mover, clicar numa pessoa para a ficha.
   Cada irmão ou outro parente tem a sua caixa tracejada na mesma geração, encostada à pessoa e ligada por um traço
-  interrompido; um casal entre parentes fica ligado por uma linha contínua ao lado das duas caixas. Clicar numa
+  interrompido; um irmão com os mesmos pais (`mesmosPais`) liga-se, por linha contínua, aos pais dessa pessoa, e um
+  casal entre parentes fica ligado por uma linha contínua ao lado das duas caixas. Clicar numa
   delas abre a ficha da pessoa nesse grupo. Os membros de cada grupo estão em `membros` no `dados.js`.
 - **Documentos**: todos os assentos lidos, filtráveis por lado, tipo e texto da transcrição.
 - **Pesquisa**: o que falta, onde já se procurou sem resultado e os livros consultados.

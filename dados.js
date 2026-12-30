@@ -1506,7 +1506,8 @@ window.DADOS = {
      "nome": "Maria Fernanda Mendes Queiroz Monteiro",
      "anos": "1944",
      "relacao": "irmã de Bebiana Adosinda",
-     "docs": []
+     "docs": [],
+     "mesmosPais": true
     }
    ]
   },
