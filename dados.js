@@ -13266,13 +13266,13 @@ window.DADOS = {
     "r-vicente-francisco"
    ],
    "estado": "provável",
-   "nota": "José Rodrigues, filho de António Justo, já tinha aparecido solteiro, como padrinho em 1736. Este é o primeiro filho dele que li: o assento dá a criança por neta paterna de «Antonio Justo e de Izabel Fernandes, da Esmoytada» (276 e 277), os pais de Manoel Dias (138). A mulher, Catherina de Jesus, é dada por filha de outro «Antonio Justo» e de Leonor Francisca, do Besteiro, onde o casal morava; não sei se é engano do cura ou outro homem com o mesmo nome. A letra é a de um cura novo, Domingos Coelho de Almeyda, e lê-se bem.",
+   "nota": "José Rodrigues, filho de António Justo, já tinha aparecido solteiro, como padrinho em 1736. Este é o primeiro filho dele que li: o assento dá a criança por neta paterna de «Antonio Justo e de Izabel Fernandes, da Esmoytada» (276 e 277), os pais de Manoel Dias (138). A mulher, Catherina de Jesus, é dada por filha de outro «Antonio Justo» e de Leonor Francisca, do Besteiro, onde o casal morava; em junho de 1750 o mesmo cura voltou a escrever «Antonio Justo e Leonor Francisca, do Besteyro» como avós maternos de Ignacio, filho de Manoel Rodrigues da Costa e de Izabel Luiz (Marmelete B3, imagem 210), por isso deve ser outro homem com o mesmo nome, e não engano. A letra é a de um cura novo, Domingos Coelho de Almeyda, e lê-se bem.",
    "transcricao": [
     "[margem:] José",
     "José, filho de José Rodrigues e de sua legitima molher Catherina de Jesus, moradores no Besteyro, limite desta freguezia do Marmelete, netto pela parte paterna de Antonio Justo e de Izabel Fernandes, da Esmoytada, e pela materna de Antonio Justo e de Leonor Francisca, do Besteyro: nasceo aos dez dias do mez de Fevereyro de mil sette centos e sincoenta annos, e foy baptizado por mim o Padre Domingos Coelho de Almeyda, Cura desta Igreja de N. Sr.a da Encarnação; lhe puz os Santos Oleos aos dezassette dias do dito mez e era assima. Forão padrinhos José Luiz e Francisca de Santo Antonio, solteyros, filhos de José Luiz e de Anna Affonço, moradores nas Boucinhas, freguezia de Monchique, de que fiz este termo, que assigney dia ut supra.",
     "O Cura Domingos Coelho de Almeyda"
    ],
-   "duvidas": "O assento lê-se bem. A única dúvida é o avô materno, que o cura escreveu também «Antonio Justo», o mesmo nome do avô paterno."
+   "duvidas": "O assento lê-se bem. O avô materno chama-se também «Antonio Justo», como o avô paterno; outro assento do mesmo cura (imagem 210) mostra um casal António Justo e Leonor Francisca, do Besteiro, diferente de António Justo e Izabel Fernandes, da Esmoitada. Não li nenhum documento que diga se os dois António Justo eram parentes."
   },
   {
    "id": "p-1750-batismo-domingos-filho-de-jose-lourenco-anna-camacha-neto-de-manoel-luis-maria-camacha",
