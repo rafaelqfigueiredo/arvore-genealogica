@@ -444,7 +444,7 @@ window.DADOS = {
    "lugar": "Cordinhã",
    "texto": [
     "[documentado] Natural da freguesia de Santo André de Cordinhã, Bispado de Coimbra, hoje concelho de Cantanhede. Casou em Apelação com Maria de São Pedro antes de 1795.",
-    "[documentado] Filho de José(?) Marques Mendes e de Leonor(?) da Conceição, naturais de Santo André de Cordinhã (batismo da filha Gertrudes, 1795).",
+    "[documentado] Filho de José Marques Mendes e de Leonoria da Conceição, naturais de Santo André de Cordinhã (batismos dos filhos Gertrudes, 1795, e Felisardo, 1803).",
     "[documentado] Morreu em Apelação a 29 de julho de 1808, casado com Maria de São Pedro, e foi sepultado na igreja, com o hábito de São Francisco."
    ]
   },
@@ -459,8 +459,8 @@ window.DADOS = {
    "lugar": "Apelação",
    "texto": [
     "[documentado] Natural de Apelação, onde casou com José Marques Mendes antes de 1795. Em 1795 chama-se Maria de São Pedro; em 1827 e 1836, Maria Thereza de São Pedro.",
-    "[documentado] Filha de António Fernandes e de Thereza(?) de Jesus(?), moradores em Apelação em 1795 (batismo da filha Gertrudes).",
-    "[documentado] Viúva desde 1808. Filhos conhecidos: Felisardo(?), que morreu menino em 1806; Gertrudes Ignacia (1795); e Ventura José Marques, solteiro, assassinado em 1829. Vivia ainda em março de 1829: o assento do filho diz o pai «já defunto» e não diz o mesmo dela."
+    "[documentado] Filha de António Fernandes e de Thereza de Jesus, moradores em Apelação (batismos dos filhos Gertrudes, 1795, e Felisardo, 1803).",
+    "[documentado] Viúva desde 1808. Filhos conhecidos: Felisardo (1803), que morreu menino em 1806; Gertrudes Ignacia (1795); e Ventura José Marques, solteiro, assassinado em 1829. Vivia ainda em março de 1829: o assento do filho diz o pai «já defunto» e não diz o mesmo dela."
    ]
   },
   {
@@ -520,28 +520,26 @@ window.DADOS = {
    "id": "m244",
    "lado": "materno",
    "sosa": 244,
-   "nome": "José(?) Marques Mendes",
+   "nome": "José Marques Mendes",
    "anos": "",
    "estado": "documentado",
    "aka": "",
    "lugar": "Cordinhã",
    "texto": [
-    "[documentado] Avô paterno de Gertrudes no batismo de 1795, natural da freguesia de Santo André de Cordinhã, Bispado de Coimbra, com a mulher Leonor(?) da Conceição.",
-    "O nome próprio lê-se com dúvida: a abreviatura parece a mesma que o padre usou para José, o filho."
+    "[documentado] Avô paterno de Gertrudes Ignacia e de Felisardo: natural da freguesia de Santo André de Cordinhã, Bispado de Coimbra, com a mulher Leonoria da Conceição (batismos de 1795 e 1803)."
    ]
   },
   {
    "id": "m245",
    "lado": "materno",
    "sosa": 245,
-   "nome": "Leonor(?) da Conceição",
+   "nome": "Leonoria da Conceição",
    "anos": "",
    "estado": "documentado",
-   "aka": "",
+   "aka": "Leonor da Conceição",
    "lugar": "Cordinhã",
    "texto": [
-    "[documentado] Avó paterna de Gertrudes no batismo de 1795, natural da freguesia de Santo André de Cordinhã, Bispado de Coimbra.",
-    "O nome próprio («Aleonoria»?) lê-se com dúvida."
+    "[documentado] Avó paterna de Gertrudes Ignacia e de Felisardo: natural da freguesia de Santo André de Cordinhã, Bispado de Coimbra (batismos de 1795 e 1803). O batismo de 1803 escreve «Leonoria», forma antiga de Leonor."
    ]
   },
   {
@@ -554,21 +552,22 @@ window.DADOS = {
    "aka": "",
    "lugar": "Apelação",
    "texto": [
-    "[documentado] Avô materno de Gertrudes no batismo de 1795, morador em Apelação com a mulher Thereza(?) de Jesus(?)."
+    "[documentado] Avô materno de Gertrudes Ignacia e de Felisardo, morador em Apelação com a mulher Tereza de Jesus (batismos de 1795 e 1803).",
+    "Em 1803 o padre escreveu a seguir ao nome uma palavra que parece «Massianno»: pode ser alcunha ou segundo apelido."
    ]
   },
   {
    "id": "m247",
    "lado": "materno",
    "sosa": 247,
-   "nome": "Thereza(?) de Jesus(?)",
+   "nome": "Thereza de Jesus",
    "anos": "",
    "estado": "documentado",
-   "aka": "",
+   "aka": "Tereza de Jesus",
    "lugar": "Apelação",
    "texto": [
-    "[documentado] Avó materna de Gertrudes no batismo de 1795, moradora em Apelação com o marido António Fernandes.",
-    "O nome lê-se com dúvida; a filha usou mais tarde o nome Maria Thereza de São Pedro."
+    "[documentado] Avó materna de Gertrudes Ignacia e de Felisardo, moradora em Apelação com o marido António Fernandes (batismos de 1795 e 1803).",
+    "A filha usou mais tarde o nome Maria Thereza de São Pedro."
    ]
   },
   {
@@ -2081,16 +2080,17 @@ window.DADOS = {
     "m122",
     "m123"
    ],
-   "nome": "Felisardo(?)",
+   "nome": "Felisardo",
    "relacao": "irmão de Gertrudes Ignacia",
-   "texto": "Morreu menino em Apelação a 22 de outubro de 1806, filho de José Marques e de Maria de São Pedro.",
+   "texto": "Nasceu em Apelação a 28 de abril de 1803 e foi batizado a 20 de maio, filho de José Marques e de Maria de São Pedro. Morreu menino a 22 de outubro de 1806.",
    "estado": "documentado",
    "membros": [
     {
-     "nome": "Felisardo(?)",
-     "anos": "† 1806",
+     "nome": "Felisardo",
+     "anos": "1803 – 1806",
      "relacao": "irmão de Gertrudes Ignacia",
      "docs": [
+      "m-1803-felisardo",
       "m-1806-felisardo"
      ],
      "mesmosPais": true
@@ -3059,14 +3059,55 @@ window.DADOS = {
     "[página seguinte:] freguezia de N. Snr.a da Incarnação do Lugar da Appellação, e onde forão recebidos; netta pella parte paterna de Jozé(?) Marques Mendes e Leonoria(?) da Conceição, naturaes da freguezia de Santo André, Bispado de Coimbra, e pella materna de Antonio Fernandes e de Thereza(?) de Jezus(?), moradores neste Lugar. Foi padrinho Luiz […](?), natural de Genova(?), casado e assistente nesta mesma freguezia, solteiro(?), e Madrinha N. Snr.a da Incarnação […]; de que fiz este assento, que assignei. Era ut supra.",
     "O Cura Vicente Fr.co dos Santos"
    ],
-   "duvidas": "Leem-se com dúvida: o nome próprio do avô paterno («Jozé»?), o da avó paterna («Leonoria»?), o nome da avó materna («Thereza de Jezus»?), o apelido e a terra do padrinho e o fecho do assento. A data, os pais e Cordinhã leem-se bem."
+   "duvidas": "Leem-se com dúvida, neste assento, os nomes próprios dos avós e o apelido e a terra do padrinho. O batismo do irmão Felisardo (1803) lê-se melhor e dá José Marques Mendes, Leonoria da Conceição, António Fernandes e Tereza de Jesus. A data, os pais e Cordinhã leem-se bem."
+  },
+  {
+   "id": "m-1803-felisardo",
+   "lado": "materno",
+   "ano": 1803,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Felisardo, irmão de Gertrudes Ignacia",
+   "data": "20 de maio de 1803 (nasceu a 28 de abril)",
+   "local": "Apelação, Loures",
+   "cota": "PT/TT/PRQ/PLRS01/001/B1, 1803, imagem m0097",
+   "link": "https://digitarq.arquivos.pt/fileViewer/c5af8cc656fa47c9a384d20c44f4bb31?isRepresentation=false&selectedFile=26458620&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "felisardo1803-batismo.jpg",
+     "legenda": "Recorte do assento, que começa em baixo na página da esquerda e acaba no alto da página da direita"
+    },
+    {
+     "f": "plrs01-001-b1-m0097.jpg",
+     "legenda": "Páginas do livro (imagem m0097)"
+    }
+   ],
+   "pessoas": [
+    "m122",
+    "m123",
+    "m244",
+    "m245",
+    "m246",
+    "m247"
+   ],
+   "parentes": [
+    "r-felisardo"
+   ],
+   "estado": "documentado",
+   "nota": "Felisardo é irmão inteiro de Gertrudes Ignacia: os mesmos pais, a mesma terra do pai e os mesmos quatro avós que no batismo dela de 1795. Morreu menino em 1806. Este assento lê-se melhor do que o de 1795 e confirma os nomes José Marques Mendes e Tereza de Jesus.",
+   "transcricao": [
+    "[Margem:] Felizardo",
+    "Aos vinte dias do mez de Maio de mil e outo sentos e tres annos, eu o P.e Vicente Fr.co dos Santos, Cura nesta freguezia de Nossa Senhora da Incarnação do Lugar da Appellação, termo e Patriarcado de Lisboa, baptizei e pus os santos oleos a hum menino que tinha nascido aos vinte e outo dias do mez de Abril deste prezente anno, filho de José Marques e de sua mulher Maria de São Pedro, e que se lhe pos o nome Felizardo, sendo o Pay natural da freguezia de Santo André de Cordinhã, Bispado de Coimbra, e a May natural desta freguezia da Appellação, donde forão recebidos; neto pella",
+    "[página da direita:] parte paterna de José Marques Mendes e de sua mulher Leonoria da Conceição, naturaes da freguezia de Santo André de Cordinhã, Bispado de Coimbra, e pella materna de Antonio Fernandes Massianno(?) e de sua mulher Tereza de Jezus, moradores nesta freguezia; foi padrinho Caetano dos Reis, cazado e morador nesta freguezia, de que fiz este assento dia, mez e anno ut supra.",
+    "O Cura Vicente Fr.co dos Santos"
+   ],
+   "duvidas": "Lê-se com dúvida a palavra depois de «Antonio Fernandes» («Massianno»?), que pode ser uma alcunha ou um segundo apelido. O ano lê-se «mil e outo sentos e tres» e as páginas vizinhas são de 1802 e 1803."
   },
   {
    "id": "m-1806-felisardo",
    "lado": "materno",
    "ano": 1806,
    "tipo": "Óbito",
-   "titulo": "Óbito de Felisardo(?), irmão de Gertrudes Ignacia",
+   "titulo": "Óbito de Felisardo, irmão de Gertrudes Ignacia",
    "data": "22 de outubro de 1806",
    "local": "Apelação, Loures",
    "cota": "PT/TT/PRQ/PLRS01/003/O2, 1806, imagem m0023",
@@ -3095,7 +3136,7 @@ window.DADOS = {
     "Aos vinte e dous dias do mez de Outubro de mil [settecentos, riscado] oitto sentos e seis faleceo hum menino por nome Felisardo(?), filho de Jozé Marques e de sua mulher Maria de São Pedro, e está sepultado nesta Igreja, de que fiz este assento dia, mez e anno ut supra.",
     "O Cura Vicente Fr.co dos Santos"
    ],
-   "duvidas": "O nome do menino («Felisardo»?) lê-se com dúvida, na margem e no texto."
+   "duvidas": "O nome do menino lê-se com alguma dúvida neste assento; o batismo de 1803 escreve-o «Felizardo»."
   },
   {
    "id": "p-1805-casamento",
@@ -5140,7 +5181,7 @@ window.DADOS = {
     "Óbito de Felipe João (3988), antes de novembro de 1674 (livro de óbitos de Almargem de 1637–1687 em linha).",
     "Casamento de Manuel Ferreira Sénior e Gertrudes Ignacia em Apelação (c. 1815–1826).",
     "Batismos de José Marques Mendes em Santo André de Cordinhã (Cantanhede) e de Maria de São Pedro em Apelação.",
-    "Batismos de Felisardo(?) e de Ventura José Marques, irmãos de Gertrudes Ignacia, no livro de batismos de Apelação de 1762–1821; óbito de Maria de São Pedro depois de 1829 (livro de óbitos de 1784–1864).",
+    "Batismo de Ventura José Marques, irmão de Gertrudes Ignacia, no livro de batismos de Apelação de 1762–1821; óbito de Maria de São Pedro depois de 1829 (livro de óbitos de 1784–1864).",
     "Casamento de José Marques Mendes e Maria de São Pedro em Apelação, antes de 1795: não há livro de casamentos de Apelação em linha entre 1762 e 1860."
    ],
    "procuras": [
@@ -5253,6 +5294,11 @@ window.DADOS = {
      "Óbito de José Marques",
      "Óbitos de Apelação 1784–1864 (margens de 1795 a 1840)",
      "Encontrado: 29 de julho de 1808. No caminho apareceram os óbitos de dois filhos dele (1806 e 1829). Uma Gertrudes Ignacia solteira morta em 1825 e outra em 1833 não são a nossa."
+    ],
+    [
+     "Batismo de Felisardo, irmão de Gertrudes Ignacia",
+     "Batismos de Apelação 1762–1821 (margens de 1796 a 1806)",
+     "Encontrado: 20 de maio de 1803, imagem m0097. Confirma os nomes dos quatro avós."
     ]
    ],
    "livros": [
