@@ -2020,6 +2020,7 @@ window.DADOS = {
      "relacao": "irmão de Victorina",
      "docs": [
       "m-1886-avelino",
+      "m-1897-herminia",
       "m-1899-francisco"
      ]
     },
@@ -2163,14 +2164,15 @@ window.DADOS = {
    ],
    "nome": "Hermínia e Francisco",
    "relacao": "primos direitos de Bebiana do Rosário",
-   "texto": "Filhos de Ventura Ferreira e de Carolina da Conceição, em Sacavém. Francisco nasceu a 17-9-1898, foi batizado a 4-9-1899 e morreu a 23-7-1900 (nota à margem); os pais, solteiros, reconheceram-no no assento. A madrinha foi a irmã, Hermínia da Conceição Ferreira, solteira; o índice de 1897 tem um batismo de Hermínia destes pais, mas a folha do índice está rasgada e o assento ainda não foi lido.",
+   "texto": "Filhos de Ventura Ferreira e de Carolina da Conceição, solteiros, em Sacavém; o pai reconheceu-os nos assentos. Hermínia nasceu a 4-11-1896 e foi batizada a 14-2-1897; a madrinha, Bibiana Ferreira, operária na fábrica de louça, pode ser a prima Bebiana do Rosário (hipótese). Francisco nasceu a 17-9-1898, foi batizado a 4-9-1899, com a irmã Hermínia por madrinha, e morreu a 23-7-1900 (nota à margem).",
    "estado": "documentado",
    "membros": [
     {
      "nome": "Hermínia da Conceição Ferreira",
-     "anos": "bat. 1897",
+     "anos": "1896",
      "relacao": "prima direita de Bebiana do Rosário",
      "docs": [
+      "m-1897-herminia",
       "m-1899-francisco"
      ]
     },
@@ -5413,6 +5415,49 @@ window.DADOS = {
    "duvidas": "A profissão do pai lê-se com dúvida («oleiro»?). Não se copiou o nome do prior, como nos outros assentos do século XX."
   },
   {
+   "id": "m-1897-herminia",
+   "lado": "materno",
+   "ano": 1897,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Hermínia, filha de Ventura Ferreira e Carolina da Conceição",
+   "data": "14 de fevereiro de 1897 (nasceu a 4 de novembro de 1896, às quatro da tarde)",
+   "local": "Sacavém, Loures",
+   "cota": "PT/TT/PRQ/PLRS12/001/00027, 1897, n.º 5, fl. 3–3v, imagens m0011–m0012",
+   "link": "https://digitarq.arquivos.pt/fileViewer/a3d8468366b247aea5e5496c266e1e24?isRepresentation=false&selectedFile=26519110&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "herminia1897-batismo.jpg",
+     "legenda": "Recorte do assento n.º 5: começa no fundo da folha 3 (imagem m0011) e continua na folha 3v (imagem m0012)"
+    },
+    {
+     "f": "plrs12-001-00027-m0011.jpg",
+     "legenda": "Folha 3 do livro (imagem m0011)"
+    },
+    {
+     "f": "plrs12-001-00027-m0012.jpg",
+     "legenda": "Folha 3v do livro (imagem m0012)"
+    }
+   ],
+   "pessoas": [
+    "m30",
+    "m31",
+    "m7"
+   ],
+   "parentes": [
+    "r-ventura",
+    "r-filhos-ventura"
+   ],
+   "estado": "documentado",
+   "nota": "Os mesmos pais e avós do Francisco de 1899: Hermínia é a irmã que foi madrinha dele. Os pais eram solteiros e o pai reconheceu a filha no assento. A madrinha chama-se Bibiana Ferreira, solteira, operária na fábrica de louça de Sacavém; pode ser a prima Bebiana do Rosário, então com 15 anos, mas o assento não diz o parentesco nem os pais dela (hipótese).",
+   "transcricao": [
+    "À margem: «N.º 5 — Herminia — 14 de Fev.ro de 1897».",
+    "Aos quatorze dias do mez de Fevereiro do anno de mil e oito centos e noventa e sete, n'esta Egreja parochial de Nossa Senhora da Purificação de Sacavem, Concelho de Loures, Diocese de Lisboa, baptizei solemnemente um individuo do sexo feminino a quem dei o nome de Herminia, primeira do nome, nascida n'esta freguezia pelas quatro horas da tarde do dia quatro do mez de Novembro do anno proximo passado, filha natural de Ventura Ferreira, de profissão carroceiro, nascido e baptizado na freguezia de Appellação d'este concelho, e de Carolina da Conceição, de profissão domestica, nascida e baptizada n'esta freguezia, aonde são moradores, e ambos solteiros; neta paterna de Manuel Ferreira e de Luiza do Rosario, e materna de Carlos de Campos e de Felismina da Conceição. Foi padrinho Innocencio da Costa Abreu, solteiro, de profissão caixeiro(?) na fabrica de tinturaria de Nova Ponte(?), e madrinha Bibiana Ferreira, solteira, de profissão operaria na fabrica de louça, moradores n'esta freguezia, os quaes sei serem os proprios. E para constar lavrei em duplicado este assento, que depois de lido e conferido perante os padrinhos e o pae, que reconheceu na minha presença e na dos padrinhos a baptizada por sua filha, só com o padrinho assignei, em razão de todos os mais não saberem escrever. Era ut supra.",
+    "Innocencio Costa Abreu",
+    "O Prior Adriano Joaquim Borges"
+   ],
+   "duvidas": "A letra é rápida. A profissão do padrinho («caixeiro»?) e o nome da fábrica («de Nova Ponte»?) leem-se com dúvida."
+  },
+  {
    "id": "m-1899-francisco",
    "lado": "materno",
    "ano": 1899,
@@ -5800,7 +5845,7 @@ window.DADOS = {
     "Óbitos de José Mendes (n. 1874) e de Bebiana do Rosário.",
     "Batismos de Sacavém: índices de 1888, 1893 e 1894, e os livros de 1903 a 1905, que não têm índice, à procura de mais filhos de Bernardino e Victorina e de Amélia e João José Vaz.",
     "Batismo de Aurélio (n. 15-3-1901), talvez em Apelação, a terra da mãe.",
-    "Batismo de Hermínia (1897), filha de Ventura Ferreira e Carolina da Conceição: a folha do índice está rasgada. Óbito de Francisco em Sacavém (23-7-1900).",
+    "Óbito de Francisco, filho de Ventura Ferreira, em Sacavém (23-7-1900); se Ventura e Carolina casaram e tiveram mais filhos depois de 1899.",
     "Se Bibiana (n. 1903) sobreviveu: o batismo não tem averbamentos.",
     "Nome próprio do marido de Maria José (casamento n.º 274 de 1927, no Porto); filhos dela e de Leopoldo, já no registo civil.",
     "Se Maria Fernanda e Perfeito de Jesus Monteiro tiveram filhos, e os nomes: só a família o sabe.",
@@ -5959,8 +6004,8 @@ window.DADOS = {
     ],
     [
      "Batismos dos filhos de Ventura Ferreira",
-     "Batismos de Sacavém de 1897 (índice) e 1899 (índice e assento n.º 50)",
-     "Encontrado: Francisco, batizado a 4-9-1899, neto paterno de Manoel Ferreira Aresta e Luiza do Rosário, o que confirma que Ventura é irmão de Victorina. O assento de Hermínia (1897) ainda não apareceu nas margens lidas."
+     "Batismos de Sacavém de 1897 (índice e margens) e 1899 (índice e assento n.º 50)",
+     "Encontrados: Hermínia, batizada a 14-2-1897 (n.º 5), e Francisco, batizado a 4-9-1899 (n.º 50), ambos netos paternos de Manuel Ferreira (Aresta) e Luiza do Rosário, o que confirma que Ventura é irmão de Victorina."
     ]
    ],
    "livros": [
