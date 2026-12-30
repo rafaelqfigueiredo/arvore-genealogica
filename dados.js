@@ -10624,8 +10624,8 @@ window.DADOS = {
     ],
     [
      "Casamento de João da Silva Campos (ou José de Campos) e Maria da Conceição, pais de Maximiana",
-     "Casamentos de Sacavém de 1808 ao começo de 1813 (livro de 1792–1871, nomes à margem)",
-     "Não está nesses anos. Talvez tenham casado antes de 1808 (Maximiana pode não ser a primeira filha) ou noutra freguesia."
+     "Casamentos de Sacavém de cerca de 1802 ao começo de 1813 (livro de 1792–1871, nomes à margem)",
+     "Não encontrei. Nesses anos há um João da S.ª, filho de Feliz de Campos e de Roza Maria, que casou por volta de 1806 com Maria do Rozario: os pais e a noiva são outros. Algumas notas à margem de 1802–1805 estão muito apagadas. Talvez tenham casado antes de 1802 ou noutra freguesia."
     ],
     [
      "Vitor Manuel da Costa e Silva (n. 1938) e a mãe, Gabriela Costa e Silva",
