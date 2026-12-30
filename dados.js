@@ -4482,7 +4482,7 @@ window.DADOS = {
    ],
    "parentes": [],
    "estado": "documentado",
-   "nota": "Os pais (Manoel Pacheco e Ignacia Maria, do Val d'Horta) e os quatro avós (Bartolameu Dias e Maria Pacheca; José Fernandes e Maria Rodrigues) são os mesmos do casamento de Francisca Maria (17) com José Joaquim em 1831, onde ela é dada filha destes pais e natural do Marmelete. Nenhuma outra Francisca destes pais aparece nos batismos do Marmelete de 1802 a 1811. Por isso este é o batismo dela: nasceu em 1811 e casou com 20 anos.",
+   "nota": "Os pais (Manoel Pacheco e Ignacia Maria, do Val d'Horta) e os quatro avós (Bartolameu Dias e Maria Pacheca; José Fernandes e Maria Rodrigues) são os mesmos do casamento de Francisca Maria (17) com José Joaquim em 1831, onde ela é dada filha destes pais e natural do Marmelete. Nenhuma outra Francisca destes pais aparece nos batismos do Marmelete de abril de 1805 a fevereiro de 1811. Por isso este é o batismo dela: nasceu em 1811 e casou com 20 anos.",
    "transcricao": [
     "[página da esquerda; margem:] Fran.ca",
     "Francisca, filha do primeiro e legitimo Matrimonio de Manoel Pacheco e de Ignacia Maria, do sitio do Val da Horta. Neta pela parte paterna de",
