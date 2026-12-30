@@ -2647,7 +2647,8 @@ window.DADOS = {
     "[provável] Outra irmã, Maria de Jesus(?), filha de Francisco de Souza e de Maria Jor[ge](?), dos Grelhos, casou no Marmelete a 26 de agosto de 1704 com António Rodrigues, do Alferce.",
     "[provável] A irmã Anna do Corpo de Deos, viúva de Vicente Duarte, casou outra vez no Marmelete a 3 de agosto de 1706 com José Rodrigues, irmão do marido da irmã Maria.",
     "[provável] Em fevereiro de 1720, ainda solteira, foi madrinha de Maria, filha de Pedro(?) de Souza e de Catherina da Costa, dos Grelhos; o assento dá-a como filha de Francisco de Souza e de Maria Jorge.",
-    "[provável] Em junho de 1720 a irmã provável Anna do Corpo de Deos e o marido José Rodrigues batizaram a filha Catherina no Marmelete."
+    "[provável] Em junho de 1720 a irmã provável Anna do Corpo de Deos e o marido José Rodrigues batizaram a filha Catherina no Marmelete.",
+    "[provável] Em agosto de 1722 a irmã provável Anna do Corpo de Deos batizou outra filha, Ignes, na Malhada Velha."
    ]
   },
   {
@@ -4984,7 +4985,7 @@ window.DADOS = {
    ],
    "nome": "Anna do Corpo de Deos e Maria de Jesus(?)",
    "relacao": "irmãs prováveis de Izabel de Souza",
-   "texto": "Filhas de Francisco de Souza e de Maria Jorge, moradores nos Grelhos, os nomes e o sítio dos pais de Izabel de Souza (365). Anna do Corpo de Deos casou solteira no Marmelete a 11 de julho de 1702 com Vicente Duarte, filho de Manoel Duarte, já defunto, e de Maria Andreza; viúva, casou outra vez a 3 de agosto de 1706 com José Rodrigues, do Alferce. Maria casou a 26 de agosto de 1704 com António Rodrigues, do Alferce, irmão de José. Em junho de 1720 José Rodrigues e Anna do Corpo de Deos batizaram a filha Catherina no Marmelete; moravam na Malhada de[...].",
+   "texto": "Filhas de Francisco de Souza e de Maria Jorge, moradores nos Grelhos, os nomes e o sítio dos pais de Izabel de Souza (365). Anna do Corpo de Deos casou solteira no Marmelete a 11 de julho de 1702 com Vicente Duarte, filho de Manoel Duarte, já defunto, e de Maria Andreza; viúva, casou outra vez a 3 de agosto de 1706 com José Rodrigues, do Alferce. Maria casou a 26 de agosto de 1704 com António Rodrigues, do Alferce, irmão de José. Em junho de 1720 José Rodrigues e Anna do Corpo de Deos batizaram a filha Catherina no Marmelete; moravam na Malhada de[...]. Em agosto de 1722 batizaram a filha Ignes; moravam na Malhada Velha.",
    "estado": "provável",
    "membros": [
     {
@@ -4994,7 +4995,8 @@ window.DADOS = {
      "docs": [
       "p-1702-casamento-vicente-duarte-anna-de-souza",
       "p-1706-casamento-jose-rodrigues-anna-do-corpo-de-deos",
-      "p-1720-batismo-catherina-filha-de-jose-rodrigues-anna-do-corpo-de-deos"
+      "p-1720-batismo-catherina-filha-de-jose-rodrigues-anna-do-corpo-de-deos",
+      "p-1722-batismo-ignes-filha-de-jose-rodrigues-anna-do-corpo-de-deos"
      ],
      "mesmosPais": true
     },
@@ -6478,6 +6480,39 @@ window.DADOS = {
     "O Cura João de S. Tiago Duarte."
    ],
    "duvidas": "O dia do nascimento lê-se mal. Manoel Dias e Maria Rodrigues são nomes comuns; só o sítio, a Rua Nova, os liga a 138 e 139."
+  },
+  {
+   "id": "p-1722-batismo-ignes-filha-de-jose-rodrigues-anna-do-corpo-de-deos",
+   "lado": "paterno",
+   "ano": 1722,
+   "tipo": "Batismo",
+   "titulo": "Ignes, filha de José Rodrigues e de Anna do Corpo de Deos, da Malhada Velha",
+   "data": "13 de agosto de 1722 (nascimento); batismo a 20",
+   "local": "Marmelete, Monchique",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B3, imagem 20, página da esquerda, meio",
+   "link": "https://digitarq.arquivos.pt/details?id=c8d30e7165fb4115add4844098f73634",
+   "imagens": [
+    {
+     "f": "1722-batismo-ignes-filha-de-jose-rodrigues-anna-do-corpo-de-deos-marmelete-b3-img20.jpg",
+     "legenda": "O assento: «Ignes, f.a de Joseph Roiz e de sua m.er Anna do Corpo de D.s, moradores na Malhada Velha desta freg.a»."
+    }
+   ],
+   "pessoas": [
+    "p365",
+    "p730",
+    "p731"
+   ],
+   "parentes": [
+    "r-anna-de-souza"
+   ],
+   "estado": "provável",
+   "nota": "Batismo de Ignes, filha de José Rodrigues e de Anna do Corpo de Deos, moradores na Malhada Velha, no Marmelete. É o casal de 1706 e dos pais de Catherina, batizada em 1720; o sítio «Malhada de[...]» de 1720 deve ser também a Malhada Velha. Anna do Corpo de Deos é irmã provável de Izabel de Souza (365). Os padrinhos foram o padre Alexandre(?), coadjutor da igreja, e Izabel da Rosa(?), moradora nas Marias(?).",
+   "transcricao": [
+    "[margem:] Ignes",
+    "Ignes, f.a de Joseph Roiz e de sua m.er Anna do Corpo de D.s, moradores na Malhada Velha desta freg.a; nasceo aos treze dias do mes de Agosto de mil e sette centos e vinte dois annos; foi baptizada por mim o P.e João de S. Tiago Duarte, Cura nesta Ig.a de N. Senhora da Encarnação do Lugar do Marmelete, aos vinte dias do ditto mes e era; forão padrinhos o R.do Alex.e R.a(?) Agoas(?), Coadjutor desta Ig.a, e Izabel da Rosa(?), V.va(?), moradora nas Marias(?) desta freg.a, de que fiz este termo e assignei dia, mes, era ut supra.",
+    "O Cura João de S. Tiago Duarte."
+   ],
+   "duvidas": "Os nomes dos padrinhos leem-se mal. Não sei se a Malhada Velha é o sítio que em 1720 se lia «Malhada de[...]», mas é provável."
   },
   {
    "id": "p-1725-casamento-antonio-pires-izabel-de-freitas",
@@ -13445,7 +13480,7 @@ window.DADOS = {
     [
      "Batismos de 64, 65 e 68 a 71 e dos irmãos, de 1720 a 1750",
      "Marmelete B3 (1719 a 1756), imagem a imagem",
-     "Em curso (imagens 1 a 15, de dezembro de 1719 a agosto de 1721). Na imagem 4 Izabel de Souza (365), solteira, é madrinha em fevereiro de 1720 (documento publicado). Na imagem 7 estão o batismo de Catherina, filha de José Rodrigues e de Anna do Corpo de Deos (junho de 1720), e o do primeiro filho de Manoel Dias e Maria Rodrigues (138 e 139), com uma Pachela, filha de Francisco Rodrigues Lopes (726), por madrinha (documentos publicados). Pista: em maio de 1720 (imagem 6) Andreza da Graça foi madrinha duas vezes, com Manoel Luis e com Manoel Alvares (talvez 259). Na imagem 9 Maria Rodrigues, filha de António Justo (276), da Esmoitada, é madrinha em novembro de 1720 (documento publicado). Pista: a mãe dessa criança, Margarida Fella, de Gueina, tem o apelido de Catherina Fella (141). Na imagem 10 está o batismo provável de Bartholomeu Dias (68), gémeo de Francisco, a 7 de dezembro de 1720 (documento publicado). Na imagem 13 António Justo e Izabel Fernandes (276, 277) batizam mais um filho Manoel em abril de 1721, com Maria Pachela (727) por madrinha (documento publicado). Pista: Francisco Rodrigues Andrez, casado, da Rua Nova, é padrinho em janeiro (imagem 12) e abril de 1721. Na imagem 15 Manoel Dias e Maria Rodrigues (138, 139), da Rua Nova, são padrinhos em julho de 1721 (documento publicado). Atenção: na imagem 14 há outro António Justo, casado com uma Francisca, no Besteiro(?)."
+     "Em curso (imagens 1 a 20, de dezembro de 1719 a outubro de 1722). Na imagem 4 Izabel de Souza (365), solteira, é madrinha em fevereiro de 1720 (documento publicado). Na imagem 7 estão o batismo de Catherina, filha de José Rodrigues e de Anna do Corpo de Deos (junho de 1720), e o do primeiro filho de Manoel Dias e Maria Rodrigues (138 e 139), com uma Pachela, filha de Francisco Rodrigues Lopes (726), por madrinha (documentos publicados). Pista: em maio de 1720 (imagem 6) Andreza da Graça foi madrinha duas vezes, com Manoel Luis e com Manoel Alvares (talvez 259). Na imagem 9 Maria Rodrigues, filha de António Justo (276), da Esmoitada, é madrinha em novembro de 1720 (documento publicado). Pista: a mãe dessa criança, Margarida Fella, de Gueina, tem o apelido de Catherina Fella (141). Na imagem 10 está o batismo provável de Bartholomeu Dias (68), gémeo de Francisco, a 7 de dezembro de 1720 (documento publicado). Na imagem 13 António Justo e Izabel Fernandes (276, 277) batizam mais um filho Manoel em abril de 1721, com Maria Pachela (727) por madrinha (documento publicado). Pista: Francisco Rodrigues Andrez, casado, da Rua Nova, é padrinho em janeiro (imagem 12) e abril de 1721. Na imagem 15 Manoel Dias e Maria Rodrigues (138, 139), da Rua Nova, são padrinhos em julho de 1721 (documento publicado). Atenção: na imagem 14 há outro António Justo, casado com uma Francisca, no Besteiro(?). Em novembro de 1721 (imagem 16) Manoel Dias e Maria Rodrigues, da Rua Nova, voltam a ser padrinhos, de uma Maria de Gueyna. Na imagem 20 está o batismo de Ignes, filha de José Rodrigues e Anna do Corpo de Deos, em agosto de 1722 (documento publicado)."
     ]
    ],
    "armadilhas": [
