@@ -18829,7 +18829,7 @@ window.DADOS = {
     "Izaura Maria Sequeira",
     "O Parocho, Diogo da Piedade Costa(?)"
    ],
-   "duvidas": "O livro de 1907 está em linha com pouca resolução. O mês do nascimento lê-se «fevereiro». Nas notas à margem, os anos lêem-se com dúvida: a primeira parece 1956 e a segunda 1963, mas também pode ser 1943; se for 1943, a primeira nota será de 1934. Não diz em que ano Silvestre morreu."
+   "duvidas": "O livro de 1907 está em linha com pouca resolução. O mês do nascimento lê-se «fevereiro». Nas notas à margem, os anos lêem-se com dúvida: a primeira parece 1956 e a segunda 1963, mas também pode ser 1943; se for 1943, a primeira nota será de 1934. Não diz em que ano Silvestre morreu. Ampliada, a primeira nota parece dar casamento a 26 de março de 1956, na 3.ª(?) Conservatória de Lisboa; não é 1934, porque nesse ano o registo n.º 118 da 3.ª Conservatória é de outros noivos."
   },
   {
    "id": "m-1906-ventura",
@@ -19848,6 +19848,11 @@ window.DADOS = {
      "Óbito de Cezaltina (n. 19-11-1893), gémea de Hortência",
      "Nomes à margem dos óbitos de Sacavém de dezembro de 1893 e de 1894 (PT/TT/PRQ/PLRS12/003/00017 e 00018) e índice do livro de 1895 (00019)",
      "Encontrada: morreu a 29-1-1895, com catorze meses (n.º 7 de 1895, imagem m0011)."
+    ],
+    [
+     "Casamento de Leonor (n. 1906) com Silvestre Ferreira Gomes (registo n.º 118, 3.ª(?) Conservatória de Lisboa)",
+     "Livro de casamentos da 3.ª Conservatória de Lisboa de janeiro a abril de 1934 (PT/TT/RC/CRCLSB3/002/0119), para o caso de a nota à margem ser de 1934",
+     "O n.º 118 de 1934 é de outros noivos. A nota lê-se 1956; os casamentos dessa conservatória depois de 1950 não estão em linha."
     ]
    ],
    "livros": [
