@@ -1498,7 +1498,8 @@ window.DADOS = {
     "[documentado] Avô materno de Francisca Maria (casamento de 1831). A terra lê-se mal; parece ser a mesma freguesia.",
     "[documentado] Em 1805, no batismo da neta Maria, ele e a mulher são dados «do sítio da Gurina(?) desta freguesia» do Marmelete.",
     "[não sei] Onde fica a Gurina. Em 1805 o assento diz «do sítio de Gurina desta freguesia» (Marmelete). Em 1807 os padrinhos do neto Joaquim são «do sítio da Terra da Gurina, freguesia de Bensafrim, termo de Lagos».",
-    "[documentado] Em 1789, no casamento da filha Ignacia Maria, ele e a mulher são dados «da Gurina desta freguesia», o Marmelete."
+    "[documentado] Em 1789, no casamento da filha Ignacia Maria, ele e a mulher são dados «da Gurina desta freguesia», o Marmelete.",
+    "[provável] Em março de 1757 um José Fernandes, casado com Maria Rodrigues e morador em «Gueyna», no Marmelete, batizou a filha Maria. O assento dá-o filho de Domingos Fernandes e de Catherina Fella(?), do mesmo sítio. «Gueyna» deve ser a Gurina dos assentos de 1789 a 1811, mas a grafia é outra."
    ]
   },
   {
@@ -1513,7 +1514,8 @@ window.DADOS = {
    "texto": [
     "[documentado] Avó materna de Francisca Maria (casamento de 1831). O apelido está partido entre duas linhas («Ro-/drigues») e lê-se com dúvida.",
     "[documentado] O batismo da neta Maria, em 1805, escreve o apelido inteiro, «Rodrigues» (partido em «Ro-/drigues»), e dá-a do sítio da Gurina(?), freguesia do Marmelete.",
-    "[documentado] O casamento da filha, em 1789, escreve «Maria Rodrigues» (partido em «Rodri-/gues») e dá-a da Gurina, freguesia do Marmelete."
+    "[documentado] O casamento da filha, em 1789, escreve «Maria Rodrigues» (partido em «Rodri-/gues») e dá-a da Gurina, freguesia do Marmelete.",
+    "[provável] Em março de 1757, no batismo da filha Maria, em «Gueyna», no Marmelete, é dada filha de José Alves e de Margarida Vicente, do Carvalhoso."
    ]
   },
   {
@@ -1887,6 +1889,58 @@ window.DADOS = {
    "texto": [
     "[provável] Mãe de Maria Pacheca (69), da Rua Nova, freguesia do Marmelete (casamento da filha, 30 de abril de 1754). O apelido está partido em «Rodri-/gues». Não se sabe de onde vem o apelido Pacheca da filha.",
     "[documentado] Em fevereiro de 1757 é avó paterna de João, filho de António Justo, «Maria Rodrigues da Rua nova»."
+   ]
+  },
+  {
+   "id": "p140",
+   "lado": "paterno",
+   "sosa": 140,
+   "nome": "Domingos Fernandes",
+   "anos": "",
+   "estado": "provável",
+   "aka": "",
+   "lugar": "Gueyna (Gurina?), Marmelete",
+   "texto": [
+    "[provável] Pai de José Fernandes (70), de «Gueyna». Sabe-se pelo batismo da neta Maria, em março de 1757, no Marmelete."
+   ]
+  },
+  {
+   "id": "p141",
+   "lado": "paterno",
+   "sosa": 141,
+   "nome": "Catherina Fella(?)",
+   "anos": "",
+   "estado": "provável",
+   "aka": "",
+   "lugar": "Gueyna (Gurina?), Marmelete",
+   "texto": [
+    "[provável] Mãe de José Fernandes (70), de «Gueyna» (batismo da neta Maria, março de 1757). O apelido lê-se «Fella», com dúvida."
+   ]
+  },
+  {
+   "id": "p142",
+   "lado": "paterno",
+   "sosa": 142,
+   "nome": "José Alves",
+   "anos": "",
+   "estado": "provável",
+   "aka": "",
+   "lugar": "Carvalhoso, Marmelete",
+   "texto": [
+    "[provável] Pai de Maria Rodrigues (71), do Carvalhoso. Sabe-se pelo batismo da neta Maria, em março de 1757, no Marmelete."
+   ]
+  },
+  {
+   "id": "p143",
+   "lado": "paterno",
+   "sosa": 143,
+   "nome": "Margarida Vicente",
+   "anos": "",
+   "estado": "provável",
+   "aka": "",
+   "lugar": "Carvalhoso, Marmelete",
+   "texto": [
+    "[provável] Mãe de Maria Rodrigues (71), do Carvalhoso (batismo da neta Maria, março de 1757)."
    ]
   },
   {
@@ -3322,6 +3376,30 @@ window.DADOS = {
      "mesmosPais": true
     }
    ]
+  },
+  {
+   "id": "r-maria-1757",
+   "lado": "paterno",
+   "ancora": [
+    "p35",
+    "p70",
+    "p71"
+   ],
+   "nome": "Maria",
+   "relacao": "irmã provável de Ignácia Maria",
+   "texto": "Filha de José Fernandes e de Maria Rodrigues, moradores em «Gueyna», no Marmelete. Nasceu a 12 de março de 1757 e foi batizada a 18. Os nomes dos pais e o sítio, que deve ser a Gurina, apontam para uma irmã mais velha de Ignácia Maria.",
+   "estado": "provável",
+   "membros": [
+    {
+     "nome": "Maria",
+     "anos": "1757",
+     "relacao": "irmã provável de Ignácia Maria",
+     "docs": [
+      "p-1757-maria-fernandes"
+     ],
+     "mesmosPais": true
+    }
+   ]
   }
  ],
  "documentos": [
@@ -3758,6 +3836,42 @@ window.DADOS = {
     "[assinatura:] O Cura Dom.os Coelho de Almeyda"
    ],
    "duvidas": "O apelido da mãe do padrinho lê-se «Fela», com dúvida. O resto lê-se bem. O assento não diz que Izidora Maria e Anna Maria são irmãs de Bartholomeu Dias: deduz-se dos pais e do sítio, iguais aos do casamento de 1754."
+  },
+  {
+   "id": "p-1757-maria-fernandes",
+   "lado": "paterno",
+   "ano": 1757,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Maria, filha de José Fernandes e Maria Rodrigues",
+   "data": "nasceu a 12 de março de 1757; batizada a 18",
+   "local": "Marmelete, Monchique",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B4, imagem 7, página da direita, último assento",
+   "link": "https://digitarq.arquivos.pt/details?id=21d4b04cf3834d848bf996fc720c27e4",
+   "imagens": [
+    {
+     "f": "1757-batismo-maria-filha-de-jose-fernandes-marmelete-b4-img07.jpg",
+     "legenda": "Página da direita da imagem 7, último assento. Na margem: «Maria». As linhas do alto são o fim do assento anterior."
+    }
+   ],
+   "pessoas": [
+    "p70",
+    "p71",
+    "p140",
+    "p141",
+    "p142",
+    "p143"
+   ],
+   "parentes": [
+    "r-maria-1757"
+   ],
+   "estado": "provável",
+   "nota": "Os pais têm os nomes dos pais de Ignácia Maria (35), José Fernandes e Maria Rodrigues. Moravam em «Gueyna», no Marmelete; os assentos de 1789 a 1811 dizem «Gurina», e outros assentos do site escrevem «Gueina» para um sítio de Bensafrim, junto ao Marmelete. Se for o mesmo casal, Maria é irmã mais velha de Ignácia e o assento dá os quatro avós de Ignácia. O casal já estava casado em 1757, mas o casamento não aparece nas margens do Marmelete de 1747 a 1774.",
+   "transcricao": [
+    "[margem:] Maria",
+    "Maria filha de José Fernandes e de sua legitima mulher Maria Rodriguez, moradores em Gueyna, limitte desta freguezia do Marmelete, netta pela parte paterna de Domingos Fernandes e de Catherina Fella(?) do mesmo sitio, e pela materna de José Alves e de Margarida Vicente do Carvalhozo: nasceo aos doze dias do mez de Março de mil sette centos e sincoenta e sette annos, e foy baptizada pelo Reverendo Padre Manoel Pereyra Tavares, Coadjutor desta Igreja de Nossa Senhora da Encarnação Parochial de Seus Pays, e lhe pos os Santos Oleos aos dezoyto dias do dito mez e era. Forão Padrinhos Manoel Furtado e sua mulher Catherina Dias, moradores em Val de Corvos(?), freguezia da Mixolheyra grande: de que fiz este termo, que assignei dia ut supra.",
+    "[assinatura:] O Cura Dom.os Coelho de Almeyda"
+   ],
+   "duvidas": "A identidade com os pais de Ignácia Maria é provável e não certa: os nomes José Fernandes e Maria Rodrigues são comuns, e o sítio está escrito «Gueyna», não «Gurina». O apelido da avó paterna lê-se «Fella», com dúvida; o sítio dos padrinhos lê-se «Val de Corvos», com dúvida. O resto lê-se bem."
   },
   {
    "id": "p-1759-casamento",
@@ -8042,7 +8156,7 @@ window.DADOS = {
     "Batismo de José Joaquim (16), nascido entre 1801 e 1804: não está no Marmelete de novembro de 1802 a abril de 1805 (B7, imagens 3–26); talvez numa página ilegível de Odiáxere ou noutra freguesia. Segundo casamento de Francisca Maria (33), entre 1804 e 1811: não está em Odiáxere C4 de 1805 a 1812; talvez em São Sebastião de Lagos, a freguesia do noivo.",
     "Assento de nascimento de Isabel Maria Alves (1), de 28 de dezembro de 1931: registo civil com menos de 100 anos, só por certidão de uma conservatória. Confirmaria onde nasceu (Olhão?).",
     "Batismo e data de nascimento de Teresa Joaquina (3) e os pais dela. Os livros de Bensafrim de 1906 a 1911 e o Registo Civil de Lagos não aparecem no DigitArq.",
-    "Batismos de Manoel Pacheco (34) e Ignácia Maria (35), antes de 1775 (casaram solteiros em 1789): Marmelete B4 (1756–1778). Batismos dos filhos André(?) e Manoel, entre 1790 e 1802: não estão em linha. Casamento dos pais de Ignácia Maria (70, 71), da Gurina, no Marmelete: não está no Marmelete de novembro de 1749 a 1770 (C3, imagens 50–97); falta o C3 antes de 1749 e Bensafrim. Batismos de Bartholomeu Dias (68) e Maria Pacheca (69), antes de 1736: Marmelete B1 a B3. Pais de 128 a 135: Marmelete e Montes Ruivos, em Odiáxere. Pais de 68 a 79: Marmelete, Bordeira, Lagos, Cercal, Odemira e Alvor.",
+    "Batismos de Manoel Pacheco (34) e Ignácia Maria (35), antes de 1775 (casaram solteiros em 1789): Marmelete B4 (1756–1778). Batismos dos filhos André(?) e Manoel, entre 1790 e 1802: não estão em linha. Casamento dos pais de Ignácia Maria (70, 71), da Gurina, no Marmelete, anterior a 1757 se a Maria batizada nesse ano for irmã de Ignácia: não está nas margens do Marmelete de 1747 a 1774 (C3); falta o C3 antes de 1747, Bensafrim e a Mexilhoeira Grande. Batismos de Bartholomeu Dias (68) e Maria Pacheca (69), antes de 1736: Marmelete B1 a B3. Pais de 128 a 135: Marmelete e Montes Ruivos, em Odiáxere. Pais de 68 a 79: Marmelete, Bordeira, Lagos, Cercal, Odemira e Alvor.",
     "Primeiro casamento de Jacinto d'Almeida (20). Batismos de Jacinto e de Joaquina Thereza (21). Pais de 40 a 43: livros de Aljezur, de Budens e de Bensafrim.",
     "Batismos de Domingos dos Reis (46) e Thereza de Jesus (47), por volta de 1770–1785, em Odiáxere e Lagos. Primeiro casamento de Thereza, com Ignacio Rodrigues. Pais de 184 a 187, de Odiáxere.",
     "Primeiro casamento de Joaquim José Barbudo, com Maria da Glória.",
@@ -8230,7 +8344,7 @@ window.DADOS = {
     [
      "Batismos de Manoel Pacheco (34) e Ignácia Maria (35)",
      "Marmelete B4 (1756–1778), lido assento a assento a partir da imagem 1",
-     "Em curso. Na imagem 6 (fevereiro de 1757) está o batismo de João, filho de António Justo e Izidora Maria: primo direito de Manoel Pacheco, confirma o Val da Cerva e os quatro pais do casamento de 1754."
+     "Em curso. Na imagem 6 (fevereiro de 1757) está o batismo de João, filho de António Justo e Izidora Maria: primo direito de Manoel Pacheco, confirma o Val da Cerva e os quatro pais do casamento de 1754. Na imagem 7 (março de 1757) está o batismo de Maria, filha de José Fernandes e Maria Rodrigues, de «Gueyna»: provável irmã de Ignácia, com os quatro avós dela."
     ]
    ],
    "armadilhas": [
