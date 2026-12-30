@@ -288,7 +288,7 @@ window.DADOS = {
    "lado": "materno",
    "sosa": 54,
    "nome": "José de Campos",
-   "anos": "",
+   "anos": "n. 1773",
    "estado": "documentado",
    "aka": "João da Silva Campos; Jozé dos Passos Campos(?)",
    "lugar": "Sacavém",
@@ -297,7 +297,8 @@ window.DADOS = {
     "[documentado] Já tinha morrido em março de 1838, quando a filha casou; o casamento parece chamar-lhe «Jozé do(s) S.… Campos».",
     "[provável] No batismo da filha Maximiana (1813) chama-se João da Silva Campos, natural de Sacavém, filho de João da Silva Campos e de Jozefa Maria. Os batismos dos netos chamam-lhe José; não sei qual dos dois nomes está certo.",
     "[documentado] No batismo do neto José (1849) chama-se «João de Campos», já falecido, com a mulher «Maria dos Santos». É mais um assento que lhe chama João.",
-    "[provável] Casou em Sacavém a 19-8-1806 com Maria da Conceição, viúva de José da Cunha, com dispensa por serem parentes em terceiro grau. O assento chama-lhe João da Silva, natural e batizado em Sacavém, filho de João da Silva e de Jozefa Maria."
+    "[provável] Casou em Sacavém a 19-8-1806 com Maria da Conceição, viúva de José da Cunha, com dispensa por serem parentes em terceiro grau. O assento chama-lhe João da Silva, natural e batizado em Sacavém, filho de João da Silva e de Jozefa Maria.",
+    "[provável] Nasceu a 5-5-1773 e foi batizado a 8-6-1773 em Sacavém, filho de João da Silva e de Jozefa Maria; neto paterno de José da Silva e Maria Tereza, materno de António Francisco e Francisca Maria."
    ]
   },
   {
@@ -305,7 +306,7 @@ window.DADOS = {
    "lado": "materno",
    "sosa": 55,
    "nome": "Maria da Conceição",
-   "anos": "",
+   "anos": "n. 1772",
    "estado": "documentado",
    "aka": "",
    "lugar": "Sacavém",
@@ -314,7 +315,8 @@ window.DADOS = {
     "[documentado] Já tinha morrido em março de 1838, quando a filha casou.",
     "[provável] Natural de Sacavém, filha de Marcos Antunes e de Anna Tereza, pelo batismo da filha Maximiana (1813).",
     "[provável] No batismo do neto José (1849) a avó materna chama-se «Maria dos Santos», já falecida; nos outros assentos é Maria da Conceição.",
-    "[provável] Era viúva de José da Cunha quando casou com João da Silva, a 19-8-1806, em Sacavém, onde tinha nascido. Os dois eram parentes em terceiro grau: tinham bisavós em comum."
+    "[provável] Era viúva de José da Cunha quando casou com João da Silva, a 19-8-1806, em Sacavém, onde tinha nascido. Os dois eram parentes em terceiro grau: tinham bisavós em comum.",
+    "[provável] Nasceu a 20-8-1772 e foi batizada a 10(?)-10-1772 em Sacavém, só com o nome Maria, filha de Marcos Antunes e de Anna Tereza; neta paterna de José Antunes e Antónia Joaquina, materna de João Marques e Escolástica Maria. A madrinha chamava-se Maria da Conceição."
    ]
   },
   {
@@ -435,10 +437,11 @@ window.DADOS = {
    "anos": "",
    "estado": "provável",
    "aka": "",
-   "lugar": "",
+   "lugar": "Sacavém",
    "texto": [
-    "[provável] Pai de João da Silva Campos (ou José de Campos), avô paterno de Maximiana, pelo batismo dela em 1813. Não sei onde nasceu nem quando morreu.",
-    "[provável] O casamento do filho, em 1806, chama-lhe João da Silva."
+    "[provável] Pai de João da Silva Campos (ou José de Campos), avô paterno de Maximiana, pelo batismo dela em 1813. Não sei quando morreu.",
+    "[provável] O casamento do filho, em 1806, chama-lhe João da Silva.",
+    "[provável] Natural e batizado em Sacavém, filho de José da Silva e de Maria Tereza. Casou com Jozefa Maria em Santo Antão do Tojal, antes de 1773 (batismo do filho João)."
    ]
   },
   {
@@ -449,10 +452,11 @@ window.DADOS = {
    "anos": "",
    "estado": "provável",
    "aka": "",
-   "lugar": "",
+   "lugar": "Santo Antão do Tojal; Sacavém",
    "texto": [
-    "[provável] Mulher de João da Silva Campos, avó paterna de Maximiana, pelo batismo dela em 1813. Não sei mais nada.",
-    "[provável] Também nomeada no casamento do filho, em 1806."
+    "[provável] Mulher de João da Silva Campos, avó paterna de Maximiana, pelo batismo dela em 1813.",
+    "[provável] Também nomeada no casamento do filho, em 1806.",
+    "[provável] Natural e batizada em Santo Antão do Tojal, filha de António Francisco e de Francisca Maria (batismo do filho João, 1773)."
    ]
   },
   {
@@ -463,9 +467,10 @@ window.DADOS = {
    "anos": "",
    "estado": "provável",
    "aka": "",
-   "lugar": "",
+   "lugar": "Sacavém",
    "texto": [
-    "[provável] Pai de Maria da Conceição, avô materno de Maximiana, pelo batismo dela em 1813. Não sei mais nada."
+    "[provável] Pai de Maria da Conceição, avô materno de Maximiana, pelo batismo dela em 1813.",
+    "[provável] Natural, batizado e casado em Sacavém, filho de José Antunes e de Antónia Joaquina, pelos batismos das filhas Justina (1771) e Maria (1772). O índice do livro de batismos de 1765–1779 tem mais filhos dele (Jozefa, Luiza e José), que ainda não li."
    ]
   },
   {
@@ -475,10 +480,11 @@ window.DADOS = {
    "nome": "Anna Tereza",
    "anos": "",
    "estado": "provável",
-   "aka": "",
-   "lugar": "",
+   "aka": "Ana Joaquina",
+   "lugar": "Sacavém",
    "texto": [
-    "[provável] Mulher de Marcos Antunes, avó materna de Maximiana, pelo batismo dela em 1813. Não sei mais nada."
+    "[provável] Mulher de Marcos Antunes, avó materna de Maximiana, pelo batismo dela em 1813.",
+    "[provável] Natural, batizada e casada em Sacavém, filha de João Marques e de Escolástica Maria. No batismo de Justina (1771) chama-se Ana Joaquina, com os mesmos pais."
    ]
   },
   {
@@ -590,6 +596,110 @@ window.DADOS = {
    "lugar": "Milharado",
    "texto": [
     "[provável] Mãe de Maria do Rosário, do Milharado (batismo de 1836)."
+   ]
+  },
+  {
+   "id": "m216",
+   "lado": "materno",
+   "sosa": 216,
+   "nome": "José da Silva",
+   "anos": "",
+   "estado": "provável",
+   "aka": "",
+   "lugar": "",
+   "texto": [
+    "[provável] Pai de João da Silva (108) e avô paterno de João da Silva (54), pelo batismo deste em Sacavém, em 1773. Não sei onde nasceu nem quando morreu."
+   ]
+  },
+  {
+   "id": "m217",
+   "lado": "materno",
+   "sosa": 217,
+   "nome": "Maria Tereza",
+   "anos": "",
+   "estado": "provável",
+   "aka": "",
+   "lugar": "",
+   "texto": [
+    "[provável] Mulher de José da Silva e mãe de João da Silva (108), pelo batismo do neto em 1773. Não sei mais nada."
+   ]
+  },
+  {
+   "id": "m218",
+   "lado": "materno",
+   "sosa": 218,
+   "nome": "António Francisco",
+   "anos": "",
+   "estado": "provável",
+   "aka": "",
+   "lugar": "",
+   "texto": [
+    "[provável] Pai de Jozefa Maria (109), natural de Santo Antão do Tojal, pelo batismo do neto João em 1773. Não sei mais nada."
+   ]
+  },
+  {
+   "id": "m219",
+   "lado": "materno",
+   "sosa": 219,
+   "nome": "Francisca Maria",
+   "anos": "",
+   "estado": "provável",
+   "aka": "",
+   "lugar": "",
+   "texto": [
+    "[provável] Mulher de António Francisco e mãe de Jozefa Maria (109), pelo batismo do neto João em 1773. Não sei mais nada."
+   ]
+  },
+  {
+   "id": "m220",
+   "lado": "materno",
+   "sosa": 220,
+   "nome": "José Antunes",
+   "anos": "",
+   "estado": "provável",
+   "aka": "",
+   "lugar": "",
+   "texto": [
+    "[provável] Pai de Marcos Antunes (110), pelos batismos das netas Justina (1771) e Maria (1772), em Sacavém. Não sei onde nasceu nem quando morreu. Uma das testemunhas do casamento da neta Maria, em 1806, chama-se José Antunes; não sei se é ele."
+   ]
+  },
+  {
+   "id": "m221",
+   "lado": "materno",
+   "sosa": 221,
+   "nome": "Antónia Joaquina",
+   "anos": "",
+   "estado": "provável",
+   "aka": "",
+   "lugar": "",
+   "texto": [
+    "[provável] Mulher de José Antunes e mãe de Marcos Antunes (110), pelos batismos das netas Justina (1771) e Maria (1772). Não sei mais nada."
+   ]
+  },
+  {
+   "id": "m222",
+   "lado": "materno",
+   "sosa": 222,
+   "nome": "João Marques",
+   "anos": "",
+   "estado": "provável",
+   "aka": "",
+   "lugar": "",
+   "texto": [
+    "[provável] Pai de Anna Tereza (111), pelos batismos das netas Justina (1771) e Maria (1772), em Sacavém. Não sei mais nada."
+   ]
+  },
+  {
+   "id": "m223",
+   "lado": "materno",
+   "sosa": 223,
+   "nome": "Escolástica Maria",
+   "anos": "",
+   "estado": "provável",
+   "aka": "",
+   "lugar": "",
+   "texto": [
+    "[provável] Mulher de João Marques e mãe de Anna Tereza (111), pelos batismos das netas Justina (1771) e Maria (1772). Não sei mais nada."
    ]
   },
   {
@@ -4647,6 +4757,29 @@ window.DADOS = {
      ]
     }
    ]
+  },
+  {
+   "id": "r-antunes",
+   "lado": "materno",
+   "ancora": [
+    "m55",
+    "m110",
+    "m111"
+   ],
+   "nome": "Justina",
+   "relacao": "irmã de Maria da Conceição",
+   "texto": "Filha de Marcos Antunes e de Anna Tereza (aqui chamada Ana Joaquina), com os mesmos quatro avós de Maria da Conceição. Nasceu a 23-2-1771 e foi batizada a 7-4-1771 em Sacavém. Não sei o que foi feito dela.",
+   "estado": "provável",
+   "membros": [
+    {
+     "nome": "Justina",
+     "anos": "1771",
+     "relacao": "irmã de Maria da Conceição",
+     "docs": [
+      "m-1771-justina"
+     ]
+    }
+   ]
   }
  ],
  "documentos": [
@@ -6867,6 +7000,124 @@ window.DADOS = {
     "O Cura Thomé de Villa Nova Rodrigues(?)"
    ],
    "duvidas": "O ano lê-se «sessenta e sete» e as páginas vizinhas são de junho, julho e dezembro de 1767. Leem-se com dúvida o dia do nascimento, o apelido «Mariano» (pode ser «Massiano»), a terra dos avós paternos e o bispado da freguesia onde o pai foi batizado, o nome «da Cunha» do avô materno e a terra «São João da Talha» dos avós maternos."
+  },
+  {
+   "id": "m-1771-justina",
+   "lado": "materno",
+   "ano": 1771,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Justina, irmã de Maria da Conceição",
+   "data": "7 de abril de 1771 (nasceu a 23 de fevereiro)",
+   "local": "Igreja de Nossa Senhora da Purificação, Sacavém, Loures",
+   "cota": "PT/TT/PRQ/PLRS12/001/B5, imagem m0078 (página da esquerda)",
+   "link": "https://digitarq.arquivos.pt/fileViewer/2bb040f39a384cb9bca713c2f696eddc?isRepresentation=false&selectedFile=26515345&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "justina1771-batismo.jpg",
+     "legenda": "Recorte do assento, com o nome à margem (imagem m0078)"
+    },
+    {
+     "f": "plrs12-001-b5-m0078.jpg",
+     "legenda": "As duas páginas do livro de batismos de Sacavém de 1765–1779 (imagem m0078)"
+    }
+   ],
+   "pessoas": [
+    "m110",
+    "m111",
+    "m220",
+    "m221",
+    "m222",
+    "m223"
+   ],
+   "parentes": [
+    "r-antunes"
+   ],
+   "estado": "provável",
+   "nota": "Justina é filha de Marcos Antunes e de uma mãe a quem este assento chama Ana Joaquina. Os quatro avós são os mesmos do batismo de Maria (1772), onde a mãe se chama Anna Tereza, por isso é quase certo que é a mesma mãe com outro nome. O índice do livro também a lista como filha de Marcos Antunes e Anna Tereza.",
+   "transcricao": [
+    "À margem: «Justina».",
+    "Em os sete dias do mes de Abril de mil sette centos e settenta e hum, neste lugar de Sacavem, freguezia de Nossa Senhora da Purificação, de minha licença o R.do Bn.do Jozé Soares Nogueira baptizou solemnemente e pôs os santos oleos a Justina, que naceo a vinte e tres do dito anno, digo de Fevereiro do dito anno, filha de Marcos Antunes e de Ana Joaquina, baptizados e recebidos nesta freguezia; o pay filho de Jozé Antunes e de Antonia Joaquina, a may filha de João Marques e de Escolastica Maria. Foi padrinho Francisco Marques, morador neste lugar. E por verdade fiz este assento de mandado do R.do Prior, que comigo assignou, dia, mes, era ut supra.",
+    "[Assinatura do beneficiado que escreveu, …Correa de M…(?)] O Prior Jorge Affonso Godinho."
+   ],
+   "duvidas": "Lê-se bem, salvo o nome de quem escreveu o assento. A mãe chama-se aqui Ana Joaquina, e não Anna Tereza."
+  },
+  {
+   "id": "m-1772-maria",
+   "lado": "materno",
+   "ano": 1772,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Maria (da Conceição), mãe de Maximiana",
+   "data": "10(?) de outubro de 1772 (nasceu a 20 de agosto)",
+   "local": "Igreja de Nossa Senhora da Purificação, Sacavém, Loures",
+   "cota": "PT/TT/PRQ/PLRS12/001/B5, imagem m0088 (página da esquerda, em baixo)",
+   "link": "https://digitarq.arquivos.pt/fileViewer/2bb040f39a384cb9bca713c2f696eddc?isRepresentation=false&selectedFile=26515355&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "maria1772-batismo.jpg",
+     "legenda": "Recorte do assento, com o nome à margem (imagem m0088)"
+    },
+    {
+     "f": "plrs12-001-b5-m0088.jpg",
+     "legenda": "As duas páginas do livro de batismos de Sacavém de 1765–1779 (imagem m0088)"
+    }
+   ],
+   "pessoas": [
+    "m55",
+    "m110",
+    "m111",
+    "m220",
+    "m221",
+    "m222",
+    "m223"
+   ],
+   "parentes": [],
+   "estado": "provável",
+   "nota": "É muito provavelmente o batismo de Maria da Conceição, mãe de Maximiana: o batismo de Maximiana (1813) diz que a mãe era natural de Sacavém e filha de Marcos Antunes e de Anna Tereza, como aqui, e o índice do livro só tem uma Maria destes pais. O assento dá os quatro avós dela: José Antunes e Antonia Joaquina, pais de Marcos, e João Marques e Escolástica Maria, pais de Anna Tereza. A madrinha também se chamava Maria da Conceição.",
+   "transcricao": [
+    "À margem: «M.ª».",
+    "Aos dez(?) dias do mez de Outubro de 1772 baptizei e puz os Santos Oleos a M.ª, que naceo a vinte de Ag.to do d.to anno, filha de Marcos Antunes e de Anna Tereza, naturaes e recebidos nesta freg.ª de Sacavem; o pai filho de Joze Antunes e de Ant.ª Joaquina, a mai filha de Escolastica M.ª e de João Marques. Foi padrinho Bento Ant.º de Souza, m.or nesta freg.ª, e madrinha M.ª da Conceição, por procuração ao P.e João da Cunha, …(?) desta freg.ª, de que fiz este termo que assignei. Sacavem, ut s.ª.",
+    "O P.e Encomendado Joze Teixeira."
+   ],
+   "duvidas": "O dia do batismo está abreviado («dz»): leio dez, mas pode ser dous. Não consigo ler a palavra a seguir a «João da Cunha». Não sei se o padre João da Cunha era parente de José da Cunha, o primeiro marido de Maria."
+  },
+  {
+   "id": "m-1773-joao",
+   "lado": "materno",
+   "ano": 1773,
+   "tipo": "Batismo",
+   "titulo": "Batismo de João (da Silva), pai de Maximiana",
+   "data": "8 de junho de 1773 (nasceu a 5 de maio)",
+   "local": "Igreja de Nossa Senhora da Purificação, Sacavém, Loures",
+   "cota": "PT/TT/PRQ/PLRS12/001/B5, imagem m0095 (página da esquerda, em cima)",
+   "link": "https://digitarq.arquivos.pt/fileViewer/2bb040f39a384cb9bca713c2f696eddc?isRepresentation=false&selectedFile=26515361&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "joao1773-batismo.jpg",
+     "legenda": "Recorte do assento, com o nome à margem (imagem m0095)"
+    },
+    {
+     "f": "plrs12-001-b5-m0095.jpg",
+     "legenda": "As duas páginas do livro de batismos de Sacavém de 1765–1779 (imagem m0095)"
+    }
+   ],
+   "pessoas": [
+    "m54",
+    "m108",
+    "m109",
+    "m216",
+    "m217",
+    "m218",
+    "m219"
+   ],
+   "parentes": [],
+   "estado": "provável",
+   "nota": "É muito provavelmente o batismo de João da Silva, pai de Maximiana: o casamento dele (1806) e o batismo de Maximiana (1813) dizem que era natural de Sacavém e filho de João da Silva e de Jozefa Maria, como aqui, e o índice do livro só tem um João destes pais. O assento dá os quatro avós dele: José da Silva e Maria Tereza, pais de João da Silva, e António Francisco e Francisca Maria, pais de Jozefa Maria. Os pais tinham casado em Santo Antão do Tojal, de onde era a mãe.",
+   "transcricao": [
+    "À margem: «João».",
+    "Aos outo dias do mes de Junho de mil e sete centos e setenta e tres annos, neste lugar de Sacavem, freg.ª de N. Sr.ª da Purificação, baptizei solemnemente e pus os santos oleos a João, que nasceu a sinco de Maio deste prezente anno, filho legitimo de João da Silva e de Jozefa Maria, recebidos na freg.ª de Santo Antonio do Tojal. Elle pay filho de Jozé da Silva e de Maria Tereza, natural e baptizado nesta freg.ª de N. Sr.ª da Purificação de Sacavem; ella may filha de Antonio Fran.co e de Fran.ca Maria, natural e baptizada na ditta freg.ª de S.to Ant.º do Tojal. Foi Padrinho João de Lemos e Madrinha Eugenia Maria, ambos moradores neste lugar de Sacavem. E por verdade fis este que assignei, dia, e era ut supra.",
+    "O Prior Antonio Jozé Roiz."
+   ],
+   "duvidas": "Lê-se bem. O assento escreve «Santo Antonio do Tojal»; a freguesia chama-se hoje Santo Antão do Tojal (Loures)."
   },
   {
    "id": "m-1773-jose",
@@ -11229,7 +11480,7 @@ window.DADOS = {
     "Óbito de Manuel Ferreira Aresta, viúvo em 1896: não está nos óbitos de Apelação de 1897 a 1905 nem nos de Sacavém de 1897 a 1910; talvez tenha morrido noutra freguesia.",
     "Casamento de Domingos Ignacio de Campos e Joanna da Conceição(?) Campos, e os batismos dos quatro filhos (menores em 1908), em Sacavém.",
     "Que foi feito de Leocadia (n. 1843); mais filhos de Luiz Ignacio e Maximiana nos batismos de Sacavém de 1838 a 1859; batismo de Luiz Ignacio em Santa Iria de Azóia (depois de 1809); o parentesco entre os dois (dispensa de consanguinidade em 1838).",
-    "Batismos de João da Silva e de Maria da Conceição em Sacavém (antes de 1780: não há livro de batismos de 1780 a 1801), o primeiro casamento dela com José da Cunha, e irmãos mais velhos de Maximiana, nascidos entre 1807 e 1812.",
+    "Primeiro casamento de Maria da Conceição com José da Cunha (Sacavém, c. 1790–1805) e irmãos mais velhos de Maximiana (1807–1812); casamento de Marcos Antunes e Anna Tereza em Sacavém, antes de 1771 (livro de casamentos de 1763–1792), e os batismos deles; casamento de João da Silva e Jozefa Maria em Santo Antão do Tojal, antes de 1773, e o batismo dele em Sacavém.",
     "Casamento de José Ignacio de Campos (n. 1849) com Lucia(?) Maria, em Sacavém.",
     "Óbito de Luiza do Rosário, antes de dezembro de 1896: não está nos óbitos de Apelação de 1885 a 1896; talvez tenha morrido antes de 1885 ou noutra freguesia."
    ],
@@ -11463,6 +11714,11 @@ window.DADOS = {
      "Batismo de José Ignacio de Campos (pela idade no óbito, c. 1847–1848)",
      "Batismos de Sacavém de dezembro de 1846 a agosto de 1849 (livro de 1825–1859, nomes à margem, imagens m0120–m0139)",
      "Encontrado em 1849: José, nascido a 29-4-1849, batizado a 2-8-1849, filho de Luiz Ygnacio e Maximiana Maria da Conceição (imagem m0139). Não há outro José destes pais em 1846–1848."
+    ],
+    [
+     "Batismos de João da Silva e de Maria da Conceição, pais de Maximiana",
+     "Índice de batizados do livro de batismos de Sacavém de 1765–1779 (imagens m0011–m0014), depois os assentos",
+     "Encontrados: Maria, nascida a 20-8-1772 (imagem m0088), e João, nascido a 5-5-1773 (imagem m0095); e Justina, irmã de Maria, nascida a 23-2-1771 (imagem m0078). O índice só tem uma Maria e um João destes pais."
     ]
    ],
    "livros": [
