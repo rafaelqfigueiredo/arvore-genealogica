@@ -2741,7 +2741,8 @@ window.DADOS = {
     "[provável] Pai de Catherina Fella (141). Sabe-se só pelo casamento da filha com Domingos Fernandes, a 27 de julho de 1711, no Marmelete; moradores nos Grelhos.",
     "[provável] Em outubro de 1719 a filha Maria de Freitas casou no Marmelete com Gregório Lourenço, viúvo de Izabel Dias. O assento não diz se os pais eram vivos.",
     "[provável] Em junho(?) de 1725 outra filha, Izabel de Freitas (131), casou no Marmelete com António Pires da Costa. Por isso aparece também como 262.",
-    "[provável] Casou no Marmelete a 11 de setembro de 1684 com Maria de Freitas; o assento dá-o como filho de Vicente Francisco e de Maria Domingues (564, 565)."
+    "[provável] Casou no Marmelete a 11 de setembro de 1684 com Maria de Freitas; o assento dá-o como filho de Vicente Francisco e de Maria Domingues (564, 565).",
+    "[provável] Em janeiro de 1690 Marcos Vicente, solteiro, filho dos mesmos Vicente Francisco e Maria Domingues, casou no Marmelete com Maria Rodrigues, da Besteira (São Teotónio); deve ser irmão dele."
    ]
   },
   {
@@ -2931,7 +2932,8 @@ window.DADOS = {
    "aka": "",
    "lugar": "Marmelete",
    "texto": [
-    "[provável] Pai de Domingos Alvares (282), pelo casamento do filho com Maria de Freitas, no Marmelete, a 11 de setembro de 1684. A mulher chamava-se Maria Domingues."
+    "[provável] Pai de Domingos Alvares (282), pelo casamento do filho com Maria de Freitas, no Marmelete, a 11 de setembro de 1684. A mulher chamava-se Maria Domingues.",
+    "[provável] Pai também de Marcos Vicente, que casou no Marmelete em janeiro de 1690 com Maria Rodrigues, da Besteira (São Teotónio)."
    ]
   },
   {
@@ -2944,7 +2946,8 @@ window.DADOS = {
    "aka": "",
    "lugar": "Marmelete",
    "texto": [
-    "[provável] Mãe de Domingos Alvares (282), pelo casamento do filho, no Marmelete, a 11 de setembro de 1684."
+    "[provável] Mãe de Domingos Alvares (282), pelo casamento do filho, no Marmelete, a 11 de setembro de 1684.",
+    "[provável] Mãe também de Marcos Vicente, que casou no Marmelete em janeiro de 1690."
    ]
   },
   {
@@ -4670,6 +4673,30 @@ window.DADOS = {
    ]
   },
   {
+   "id": "r-marcos-vicente",
+   "lado": "paterno",
+   "ancora": [
+    "p282",
+    "p564",
+    "p565"
+   ],
+   "nome": "Marcos Vicente",
+   "relacao": "irmão provável de Domingos Alvares",
+   "texto": "Filho de Vicente Francisco e de Maria Domingues, da freguesia do Marmelete. Casou solteiro em janeiro de 1690 com Maria Rodrigues, filha de Marcos Rodrigues e de Margarida Alvares, da Besteira, freguesia de São Teotónio.",
+   "estado": "provável",
+   "membros": [
+    {
+     "nome": "Marcos Vicente",
+     "anos": "",
+     "relacao": "irmão provável de Domingos Alvares",
+     "docs": [
+      "p-1690-casamento-marcos-vicente-maria-rodrigues"
+     ],
+     "mesmosPais": true
+    }
+   ]
+  },
+  {
    "id": "r-barbara-fella",
    "lado": "paterno",
    "ancora": [
@@ -4981,6 +5008,40 @@ window.DADOS = {
     "De Antonio [cruz] Duarte. De Antonio [cruz] Frz."
    ],
    "duvidas": "O ano lê-se «outenta e sinco» no fundo da imagem 27; o assento seguinte é de janeiro de 1686. Não li o batismo de Barbara nem o primeiro casamento dela, com Francisco Vicente."
+  },
+  {
+   "id": "p-1690-casamento-marcos-vicente-maria-rodrigues",
+   "lado": "paterno",
+   "ano": 1690,
+   "tipo": "Casamento",
+   "titulo": "Casamento de Marcos Vicente, filho de Vicente Francisco e Maria Domingues, com Maria Rodrigues",
+   "data": "janeiro de 1690 (dia «vinte e ...», lido com dúvida)",
+   "local": "Marmelete, Monchique",
+   "cota": "PT/TT/PRQ/PMCQ02/002/C1, imagem 39, página da direita, segundo assento",
+   "link": "https://digitarq.arquivos.pt/details?id=2c38ca3acf16450181b99e38acfcf7f2",
+   "imagens": [
+    {
+     "f": "1690-casamento-marcos-vicente-maria-rodrigues-marmelete-c1-img39.jpg",
+     "legenda": "Página da direita da imagem 39. Na margem: «Marcos V.te e Maria Roiz»."
+    }
+   ],
+   "pessoas": [
+    "p282",
+    "p564",
+    "p565"
+   ],
+   "parentes": [
+    "r-marcos-vicente"
+   ],
+   "estado": "provável",
+   "nota": "Marcos Vicente, solteiro, filho de Vicente Francisco e de Maria Domingues, da freguesia do Marmelete, casou com Maria Rodrigues, filha de Marcos Rodrigues e de Margarida Alvares, da Besteira, freguesia de São Teotónio. Os pais do noivo têm os nomes dos pais de Domingos Alvares (282) no casamento de 1684 (564, 565); Marcos deve ser irmão de Domingos.",
+   "transcricao": [
+    "[margem:] Marcos V.te e Maria Roiz",
+    "Aos vinte e [...] dias do mez de Janeiro de mil e seis centos e noventa annos nesta Igreja Parochial de N. S. da Encarnação do [lugar] do Marmelete, em presença de mim o P.e Domingos Guedelha, Cura na dita Igreja, e das testemunhas abaixo nomeadas e de muita parte da freguesia, Domingos Frz, casado com Antonia Dias, e Pedro Furtado, casado com Beatriz Domingues, ajuntei in Matrimonio in facie Ecclesiae, juxta Sacri Concilii Tridentini et Constituições do Bispado, a Marcos Vicente, solteiro, filho de Vicente Francisco e de Maria Domingues desta freguesia, e Maria Roiz, solteira, filha de Marcos Roiz e de Margarida Alvares, moradores na Besteira, freguesia de São Theotonio, termo de Odemira, [...]. E por verdade fiz este termo que assinei, dia, mes e era ut supra.",
+    "O Cura Domingos Guedelha",
+    "Domingos Frz. De testemunha Pedro [cruz] Furtado."
+   ],
+   "duvidas": "O dia lê-se mal: «vinte e» e uma palavra apagada; o assento anterior é de 16 de janeiro de 1690. Há uma frase no fim que não leio («em primeira [...]»). «Roiz» e «Frz» são abreviaturas de Rodrigues e Fernandes. Não li o batismo de Marcos."
   },
   {
    "id": "m-1711-casamento",
@@ -11958,7 +12019,7 @@ window.DADOS = {
     [
      "Casamentos de 256 a 287 e de 360 e 361, anteriores a 1710",
      "Marmelete C1 (1679 a 1710), página a página a partir da imagem 4",
-     "Em curso (imagens 4 a 28 lidas, de 1679 a janeiro de 1686). Nas imagens 27 e 28 está o casamento de Barbara Fella, irmã provável de Maria de Freitas (283), a 26-11-1685 (documento publicado). Na imagem 24 está o casamento de Phelippe Lourenço e Margarida Lourenço (280, 281), a 13-11-1684, com os pais de ambos (560 a 563) (documento publicado). Na imagem 22 está o casamento de Domingos Alvares e Maria de Freitas (282, 283, os mesmos que 262 e 263), a 11-9-1684, com os pais de ambos (564 a 567) (documento publicado). Na imagem 17 está o casamento de Manoel Rodrigues e Beatris da Costa (256, 257), a 30-8-1683, com os pais de ambos (512 a 515) (documento publicado). Pistas sem documento próprio: em outubro de 1680 casou uma Briatis Luis, filha de António Justo e de Margarida Andrez; pode ser da família de António Justo (276), da geração anterior; em agosto de 1684 casou um Luis, filho do mesmo António Justo e de Margarida [Andrez](?). Em agosto de 1681 casou Valentim Cardozo de Souza, de Portimão, com Maria Fernandes, dos Grelhos; pode ser da família de Francisco(?) de Souza (730), dos Grelhos. Em maio de 1684 aparecem uma Catherina Fella e uma Maria Camacha, nomes da família de 141 e de 285; não sei se há ligação."
+     "Em curso (imagens 4 a 39 lidas, de 1679 a janeiro de 1690). Na imagem 39 está o casamento de Marcos Vicente, irmão provável de Domingos Alvares (282), em janeiro de 1690 (documento publicado). Nas imagens 27 e 28 está o casamento de Barbara Fella, irmã provável de Maria de Freitas (283), a 26-11-1685 (documento publicado). Na imagem 24 está o casamento de Phelippe Lourenço e Margarida Lourenço (280, 281), a 13-11-1684, com os pais de ambos (560 a 563) (documento publicado). Na imagem 22 está o casamento de Domingos Alvares e Maria de Freitas (282, 283, os mesmos que 262 e 263), a 11-9-1684, com os pais de ambos (564 a 567) (documento publicado). Na imagem 17 está o casamento de Manoel Rodrigues e Beatris da Costa (256, 257), a 30-8-1683, com os pais de ambos (512 a 515) (documento publicado). Pistas sem documento próprio: em outubro de 1680 casou uma Briatis Luis, filha de António Justo e de Margarida Andrez; pode ser da família de António Justo (276), da geração anterior; em agosto de 1684 casou um Luis, filho do mesmo António Justo e de Margarida [Andrez](?). Em agosto de 1681 casou Valentim Cardozo de Souza, de Portimão, com Maria Fernandes, dos Grelhos; pode ser da família de Francisco(?) de Souza (730), dos Grelhos. Em fevereiro(?) de 1686 casou um Rodrigo, filho de António Justo e de Margarida Andrez (imagem 32). Em maio de 1687 casou uma Maria Camacha, filha de Vicente Francisco e de Leonor Rodrigues, com Gaspar de Navais, de Aljezur (imagem 32); os nomes lembram 285 e 286, mas a mãe não é a de 143 e não sei se há ligação. Em maio de 1684 aparecem uma Catherina Fella e uma Maria Camacha, nomes da família de 141 e de 285; não sei se há ligação."
     ]
    ],
    "armadilhas": [
