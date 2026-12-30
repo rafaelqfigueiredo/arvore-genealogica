@@ -2162,7 +2162,8 @@ window.DADOS = {
     "[provável] Os pais, António Justo e Izabel Fernandes, casaram no Marmelete a 9 de outubro de 1696. Manoel Dias deve ter nascido depois disso.",
     "[provável] O primeiro filho, Manoel, nasceu em julho de 1720 na Rua Nova e foi batizado a 11 de agosto. A madrinha foi uma Pachela, solteira, filha de Francisco Rodrigues Lopes (726), também da Rua Nova.",
     "[provável] Em novembro de 1720 uma irmã provável, Maria Rodrigues, filha de António Justo, da Esmoitada, foi madrinha em Gueina.",
-    "[provável] Em abril de 1721 os pais batizaram mais um filho com o nome Manoel, na Esmoitada; Manoel Dias já era casado."
+    "[provável] Em abril de 1721 os pais batizaram mais um filho com o nome Manoel, na Esmoitada; Manoel Dias já era casado.",
+    "[provável] Em julho de 1721 ele e a mulher, «moradores na Rua Nova», foram padrinhos de Marianna, filha de Maria Rodrigues, dos Grelhos."
    ]
   },
   {
@@ -2191,7 +2192,8 @@ window.DADOS = {
     "[documentado] Em 27 de novembro de 1741 o filho Manoel Rodrigues, solteiro, casou no Marmelete com Catherina Jorge. Era portanto mãe já por volta de 1720.",
     "[provável] Em 20 de setembro de 1749 o filho Simão Pacheco casou no Marmelete com Maria Duarte; o assento chama à mãe «[...] Maria Roiz», com uma palavra antes que não consigo ler.",
     "[provável] Casou no Marmelete a 18 de setembro de 1719 com Manoel Dias; o assento dá-a como filha de Manoel Rodrigues, já defunto, e de Maria Pacheca, moradores na Rua Nova. Daí vem o apelido Pacheca da filha Maria (69) e Pacheco do filho Simão.",
-    "[provável] O primeiro filho, Manoel, nasceu em julho de 1720, dez meses depois do casamento, e foi batizado a 11 de agosto."
+    "[provável] O primeiro filho, Manoel, nasceu em julho de 1720, dez meses depois do casamento, e foi batizado a 11 de agosto.",
+    "[provável] Em julho de 1721 foi madrinha, com o marido, de Marianna, filha de Maria Rodrigues, dos Grelhos; moravam na Rua Nova."
    ]
   },
   {
@@ -3111,7 +3113,7 @@ window.DADOS = {
    "id": "p727",
    "lado": "paterno",
    "sosa": 727,
-   "nome": "Maria Pacheca(?)",
+   "nome": "Maria Pachela",
    "anos": "",
    "estado": "provável",
    "aka": "",
@@ -3120,7 +3122,8 @@ window.DADOS = {
     "[provável] Mãe de Margarida Lopes (363) (casamento da filha, 11 de janeiro de 1729, no Marmelete); morava na Rua Nova. O apelido lê-se com dúvida, «Pacheca» ou «Pachela».",
     "[hipótese] Em 1719 a mãe de Maria Rodrigues (139), também da Rua Nova, chamava-se Maria Pacheca (279) e era viúva de Manoel Rodrigues. Pode ser a mesma mulher, casada outra vez, ou outra Maria Pacheca. Não sei.",
     "[provável] Em 1720 uma filha de Francisco Rodrigues Lopes chama-se Ignes(?) Pachela; o apelido da filha apoia a leitura «Pachela» do nome da mãe.",
-    "[provável] Em abril de 1721 era viva e casada com Francisco Rodrigues Lopes, na Rua Nova: foi madrinha de Manoel, filho de António Justo. O assento escreve claramente «M.a Pachela»."
+    "[provável] Em abril de 1721 era viva e casada com Francisco Rodrigues Lopes, na Rua Nova: foi madrinha de Manoel, filho de António Justo. O assento escreve claramente «M.a Pachela».",
+    "[provável] O nome da caixa passou a «Maria Pachela», a forma escrita com clareza em 1721 e usada pela filha Ignes(?) em 1720; no casamento da filha Margarida, em 1729, lê-se «Pacheca» ou «Pachela»."
    ]
   },
   {
@@ -6445,6 +6448,36 @@ window.DADOS = {
     "[margem:] Puz-lhe os S.tos Oleos aos 18 de Maio de 1721. O Cura João de S. Tiago Duarte."
    ],
    "duvidas": "Dois filhos vivos com o mesmo nome eram raros, mas acontecia. Não sei se este António Justo e esta Izabel Fernandes são o casal de 1696 ou outro com os mesmos nomes na Esmoitada; o sítio e os nomes coincidem. A palavra «Fr.z» está abreviada; leio Fernandes, como nos outros assentos."
+  },
+  {
+   "id": "p-1721-batismo-marianna-padrinhos-manoel-dias-maria-rodrigues",
+   "lado": "paterno",
+   "ano": 1721,
+   "tipo": "Batismo",
+   "titulo": "Manoel Dias e Maria Rodrigues, da Rua Nova, padrinhos de uma Marianna dos Grelhos",
+   "data": "16(?) de julho de 1721 (nascimento); batismo a 26",
+   "local": "Marmelete, Monchique",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B3, imagem 15, página da esquerda, meio",
+   "link": "https://digitarq.arquivos.pt/details?id=c8d30e7165fb4115add4844098f73634",
+   "imagens": [
+    {
+     "f": "1721-batismo-marianna-padrinhos-manoel-dias-maria-rodrigues-marmelete-b3-img15.jpg",
+     "legenda": "O assento; nas três últimas linhas, os padrinhos: «Mel Dias e sua m.er M.a Roiz, moradores na Rua Nova desta freg.a»."
+    }
+   ],
+   "pessoas": [
+    "p138",
+    "p139"
+   ],
+   "parentes": [],
+   "estado": "provável",
+   "nota": "Batismo de Marianna, filha de Maria Rodrigues, dos Grelhos, e de Marcos da Cruz, com quem a mãe já estava apregoada para casar. Os padrinhos foram Manoel Dias e a mulher, Maria Rodrigues, moradores na Rua Nova: os nomes e o sítio de Manoel Dias (138) e Maria Rodrigues (139), casados desde 1719. A mãe da criança tem o mesmo nome da madrinha, mas o assento não diz se eram parentes.",
+   "transcricao": [
+    "[margem:] Mariana",
+    "Mariana, filha de Maria Roiz, dos Gralhos, e de Marcos da Cruz, com quem a sobreditta se acha apregoada para contrahir matrimonio; nasceo aos dezaseis(?) dias do mes de Julho de mil e sette centos e vinte e hum annos; foi baptizada por mim o P.e João de S. Tiago Duarte, Cura nesta Parochial de N. Senhora da Encarnação, aos vinte seis dias do mes de Julho da sobreditta era; forão padrinhos M.el Dias e sua m.er M.a Roiz, moradores na Rua Nova desta freg.a, de que fiz este termo e assigney dia, mes, era ut supra.",
+    "O Cura João de S. Tiago Duarte."
+   ],
+   "duvidas": "O dia do nascimento lê-se mal. Manoel Dias e Maria Rodrigues são nomes comuns; só o sítio, a Rua Nova, os liga a 138 e 139."
   },
   {
    "id": "p-1725-casamento-antonio-pires-izabel-de-freitas",
@@ -13412,7 +13445,7 @@ window.DADOS = {
     [
      "Batismos de 64, 65 e 68 a 71 e dos irmãos, de 1720 a 1750",
      "Marmelete B3 (1719 a 1756), imagem a imagem",
-     "Em curso (imagens 1 a 13, de dezembro de 1719 a abril de 1721). Na imagem 4 Izabel de Souza (365), solteira, é madrinha em fevereiro de 1720 (documento publicado). Na imagem 7 estão o batismo de Catherina, filha de José Rodrigues e de Anna do Corpo de Deos (junho de 1720), e o do primeiro filho de Manoel Dias e Maria Rodrigues (138 e 139), com uma Pachela, filha de Francisco Rodrigues Lopes (726), por madrinha (documentos publicados). Pista: em maio de 1720 (imagem 6) Andreza da Graça foi madrinha duas vezes, com Manoel Luis e com Manoel Alvares (talvez 259). Na imagem 9 Maria Rodrigues, filha de António Justo (276), da Esmoitada, é madrinha em novembro de 1720 (documento publicado). Pista: a mãe dessa criança, Margarida Fella, de Gueina, tem o apelido de Catherina Fella (141). Na imagem 10 está o batismo provável de Bartholomeu Dias (68), gémeo de Francisco, a 7 de dezembro de 1720 (documento publicado). Na imagem 13 António Justo e Izabel Fernandes (276, 277) batizam mais um filho Manoel em abril de 1721, com Maria Pachela (727) por madrinha (documento publicado). Pista: Francisco Rodrigues Andrez, casado, da Rua Nova, é padrinho em janeiro (imagem 12) e abril de 1721."
+     "Em curso (imagens 1 a 15, de dezembro de 1719 a agosto de 1721). Na imagem 4 Izabel de Souza (365), solteira, é madrinha em fevereiro de 1720 (documento publicado). Na imagem 7 estão o batismo de Catherina, filha de José Rodrigues e de Anna do Corpo de Deos (junho de 1720), e o do primeiro filho de Manoel Dias e Maria Rodrigues (138 e 139), com uma Pachela, filha de Francisco Rodrigues Lopes (726), por madrinha (documentos publicados). Pista: em maio de 1720 (imagem 6) Andreza da Graça foi madrinha duas vezes, com Manoel Luis e com Manoel Alvares (talvez 259). Na imagem 9 Maria Rodrigues, filha de António Justo (276), da Esmoitada, é madrinha em novembro de 1720 (documento publicado). Pista: a mãe dessa criança, Margarida Fella, de Gueina, tem o apelido de Catherina Fella (141). Na imagem 10 está o batismo provável de Bartholomeu Dias (68), gémeo de Francisco, a 7 de dezembro de 1720 (documento publicado). Na imagem 13 António Justo e Izabel Fernandes (276, 277) batizam mais um filho Manoel em abril de 1721, com Maria Pachela (727) por madrinha (documento publicado). Pista: Francisco Rodrigues Andrez, casado, da Rua Nova, é padrinho em janeiro (imagem 12) e abril de 1721. Na imagem 15 Manoel Dias e Maria Rodrigues (138, 139), da Rua Nova, são padrinhos em julho de 1721 (documento publicado). Atenção: na imagem 14 há outro António Justo, casado com uma Francisca, no Besteiro(?)."
     ]
    ],
    "armadilhas": [
