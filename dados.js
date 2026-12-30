@@ -20300,6 +20300,11 @@ window.DADOS = {
      "Casamento de Leonor (n. 1906) com Silvestre Ferreira Gomes (registo n.º 118, 3.ª(?) Conservatória de Lisboa)",
      "Livro de casamentos da 3.ª Conservatória de Lisboa de janeiro a abril de 1934 (PT/TT/RC/CRCLSB3/002/0119), para o caso de a nota à margem ser de 1934",
      "O n.º 118 de 1934 é de outros noivos. A nota lê-se 1956; os casamentos dessa conservatória depois de 1950 não estão em linha."
+    ],
+    [
+     "Óbito de Silvestre Ferreira Gomes, marido de Leonor (nota à margem do batismo dela: morreu nos Anjos, Lisboa, a 13, boletim de 18-12-1963(?))",
+     "Óbitos de Lisboa de dezembro de 1963: 1.ª Conservatória (PT/TT/RC/CRCLSB1/003/0278, n.º 614 a 647), 2.ª (CRCLSB2/003/0236, n.º 622 a 665), 3.ª (CRCLSB3/003/0221, n.º 801 a 850), e índices anuais de 1963 da 5.ª, 6.ª e 7.ª (CRCLSB5/003/0158, CRCLSB6/003/0106, CRCLSB7/003/0107)",
+     "Não está. Falta ver a 4.ª Conservatória e as 8.ª a 10.ª; não sei qual registava a freguesia dos Anjos em 1963."
     ]
    ],
    "livros": [
