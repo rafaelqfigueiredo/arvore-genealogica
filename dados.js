@@ -994,6 +994,7 @@ window.DADOS = {
    "lugar": "Odiáxere",
    "texto": [
     "[documentado] Filha de José Duarte (Netto) e de Maria Victorina, de Odiáxere (casamento de 1855).",
+    "[documentado] Os pais casaram em Odiáxere a 16 de novembro de 1830 e moravam no Monte Ruivo, o mesmo sítio onde ela vive em 1867.",
     "Irmã: Thereza Maria, que casou a 10-1-1860 em Odiáxere com António de Jesus, viúvo; testemunhas António Joaquim Barbudo e José Joaquim Barbudo, do Cotifo."
    ]
   },
@@ -1062,7 +1063,8 @@ window.DADOS = {
    "aka": "José Duarte",
    "lugar": "Odiáxere",
    "texto": [
-    "[documentado] Pai de Victorina Maria, de Odiáxere (1855, 1860 e 1867)."
+    "[documentado] Pai de Victorina Maria, de Odiáxere (1855, 1860 e 1867). «Netto» distingue-o do pai, que tem o mesmo nome.",
+    "[documentado] Casou solteiro em Odiáxere a 16 de novembro de 1830 com Maria Victorina. Filho de José Duarte e de Catharina Maria, moradores no Monte Ruivo."
    ]
   },
   {
@@ -1075,7 +1077,8 @@ window.DADOS = {
    "aka": "",
    "lugar": "Odiáxere ou Alvor",
    "texto": [
-    "[documentado] Mãe de Victorina Maria; de Odiáxere em 1855 e de Alvor em 1867."
+    "[documentado] Mãe de Victorina Maria; de Odiáxere em 1855 e de Alvor em 1867.",
+    "[documentado] Casou solteira em Odiáxere a 16 de novembro de 1830 com José Duarte. Filha de Manoel da Conceição e de Victorina Roza; os avós maternos eram dos Montes, freguesia de Alvor."
    ]
   },
   {
@@ -1198,7 +1201,8 @@ window.DADOS = {
    "aka": "",
    "lugar": "São Sebastião de Lagos",
    "texto": [
-    "[documentado] Avô paterno de Victorina Maria (casamento de 1855)."
+    "[documentado] Avô paterno de Victorina Maria (casamento de 1855), que o dá como de São Sebastião de Lagos.",
+    "[documentado] Em 1830 morava com a mulher no Monte Ruivo, em Odiáxere. Filho de Leandro(?) Duarte e de Maria da Glória, de Lagos (casamento do filho, 1830)."
    ]
   },
   {
@@ -1211,7 +1215,8 @@ window.DADOS = {
    "aka": "",
    "lugar": "Odiáxere",
    "texto": [
-    "[documentado] Avó paterna de Victorina Maria (casamento de 1855)."
+    "[documentado] Avó paterna de Victorina Maria (casamento de 1855), de Odiáxere.",
+    "[documentado] Filha de José Maria, do Cercal, termo de Vila Nova de Milfontes, e de Custódia Maria, da freguesia de São Luís, Odemira (casamento do filho, 1830)."
    ]
   },
   {
@@ -1224,7 +1229,8 @@ window.DADOS = {
    "aka": "",
    "lugar": "Vila Nova de Portimão",
    "texto": [
-    "[documentado] Avô materno de Victorina Maria (casamento de 1855)."
+    "[documentado] Avô materno de Victorina Maria (casamento de 1855), de Vila Nova de Portimão.",
+    "[documentado] Filho de Antão(?) António e de Ignez Quitéria (casamento da filha, 1830)."
    ]
   },
   {
@@ -1237,7 +1243,8 @@ window.DADOS = {
    "aka": "",
    "lugar": "Alvor",
    "texto": [
-    "[documentado] Avó materna de Victorina Maria (casamento de 1855)."
+    "[documentado] Avó materna de Victorina Maria (casamento de 1855), de Alvor.",
+    "[documentado] Chamada Victorina Roza no casamento da filha, em 1830. Filha de Manoel dos Santos e de Ignez Maria, dos Montes, freguesia de Alvor."
    ]
   },
   {
@@ -1348,6 +1355,110 @@ window.DADOS = {
     "[documentado] De Lagos, filha de Luís António (casamento de 1804, batismo da filha em 1815 e casamento dela em 1837).",
     "[documentado] Viúva de Ignacio Rodrigues, casou a 15 de maio de 1804 em São Sebastião de Lagos com Domingos dos Reis. Por isso a filha Ignácia é do «segundo» matrimónio dela.",
     "A mãe chama-se Maria de Jesus(?) no casamento de 1804 e Maria da Conceição, da Bordeira, em 1815 e 1837."
+   ]
+  },
+  {
+   "id": "p72",
+   "lado": "paterno",
+   "sosa": 72,
+   "nome": "Leandro(?) Duarte",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Lagos",
+   "texto": [
+    "[documentado] Avô paterno de José Duarte Netto (casamento de 1830). De Lagos. O nome próprio lê-se com dúvida («Le-andro», partido entre duas linhas)."
+   ]
+  },
+  {
+   "id": "p73",
+   "lado": "paterno",
+   "sosa": 73,
+   "nome": "Maria da Glória",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Lagos",
+   "texto": [
+    "[documentado] Avó paterna de José Duarte Netto (casamento de 1830). De Lagos."
+   ]
+  },
+  {
+   "id": "p74",
+   "lado": "paterno",
+   "sosa": 74,
+   "nome": "José Maria",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Cercal (Vila Nova de Milfontes)",
+   "texto": [
+    "[documentado] Avô materno de José Duarte Netto (casamento de 1830). Do Cercal, termo de Vila Nova de Milfontes."
+   ]
+  },
+  {
+   "id": "p75",
+   "lado": "paterno",
+   "sosa": 75,
+   "nome": "Custódia Maria",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "São Luís (Odemira)",
+   "texto": [
+    "[documentado] Avó materna de José Duarte Netto (casamento de 1830). Da freguesia de São Luís, Odemira."
+   ]
+  },
+  {
+   "id": "p76",
+   "lado": "paterno",
+   "sosa": 76,
+   "nome": "Antão(?) António",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Alvor(?)",
+   "texto": [
+    "[documentado] Avô paterno de Maria Victorina (casamento de 1830). O nome próprio lê-se com dúvida. O assento diz «todos dos Montes, freguesia de Alvor», talvez também para ele."
+   ]
+  },
+  {
+   "id": "p77",
+   "lado": "paterno",
+   "sosa": 77,
+   "nome": "Ignez Quitéria",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Alvor(?)",
+   "texto": [
+    "[documentado] Avó paterna de Maria Victorina (casamento de 1830). O assento diz «todos dos Montes, freguesia de Alvor», talvez também para ela."
+   ]
+  },
+  {
+   "id": "p78",
+   "lado": "paterno",
+   "sosa": 78,
+   "nome": "Manoel dos Santos",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Montes (Alvor)",
+   "texto": [
+    "[documentado] Avô materno de Maria Victorina (casamento de 1830). Dos Montes, freguesia de Alvor."
+   ]
+  },
+  {
+   "id": "p79",
+   "lado": "paterno",
+   "sosa": 79,
+   "nome": "Ignez Maria",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Montes (Alvor)",
+   "texto": [
+    "[documentado] Avó materna de Maria Victorina (casamento de 1830). Dos Montes, freguesia de Alvor."
    ]
   },
   {
@@ -3880,6 +3991,49 @@ window.DADOS = {
    "duvidas": "Leem-se com dúvida: a terra do agressor («Unhos»?) e a palavra «mandou». A idade de Ventura não é dita; pelo batismo de 1791 tinha 38 anos."
   },
   {
+   "id": "p-1830-casamento",
+   "lado": "paterno",
+   "ano": 1830,
+   "tipo": "Casamento",
+   "titulo": "Casamento de José Duarte e Maria Victorina",
+   "data": "16 de novembro de 1830",
+   "local": "Odiáxere, Lagos",
+   "cota": "PT/TT/PRQ/PLGS04/002/C5, imagens 32 (direita, fundo) e 33 (esquerda, topo)",
+   "link": "https://digitarq.arquivos.pt/details?id=d344a115d3e34f399dc18e1aafd57175",
+   "imagens": [
+    {
+     "f": "1830-casamento-jose-duarte-maria-victorina-odiaxere-c5-img32-33.jpg",
+     "legenda": "O assento começa no fundo da imagem 32, com «José Duarte e M.ª Victorina, solteiros» na margem, e acaba no topo da imagem 33"
+    }
+   ],
+   "pessoas": [
+    "p18",
+    "p19",
+    "p36",
+    "p37",
+    "p38",
+    "p39",
+    "p72",
+    "p73",
+    "p74",
+    "p75",
+    "p76",
+    "p77",
+    "p78",
+    "p79"
+   ],
+   "parentes": [],
+   "estado": "documentado",
+   "nota": "Os noivos são os pais de Victorina Maria (9). O noivo é filho de José Duarte e Catharina Maria e a noiva de Manoel da Conceição e Victorina Roza: os mesmos nomes que o casamento de 1855 dá aos avós de Victorina Maria (com «Victorina Maria» em vez de «Victorina Roza»). Moram no Monte Ruivo, onde a família ainda vive em 1867.",
+   "transcricao": [
+    "[margem:] José Duarte e M.ª Victorina, solteiros",
+    "Aos dezaseis dias de Novembro do anno de mil oito centos e trinta, nesta Parochial Igreja de Deaxere, perante mim José Joaquim de Lima, Parocho actual da mesma, e sendo prezentes as testemunhas abaixo nomeadas e assignadas, se receberão por palavras de prezente in facie Ecclesiae, conforme despoem o Sagrado Concilio Tridentino e Constituições deste Bispado = José Duarte, solteiro, filho de outro José Duarte e de Catharina Maria, moradores e freguezes nesta freguezia de Deaxere no sitio do Monte Ruivo, neto paterno de Leandro(?) Duarte e de Maria da Gloria, de Lagos, materno de José Maria, do Cercal, termo de Villa nova de mil fontes, e de Custodia Maria, da freguezia de São Luis de Odemira = e Maria Victorina, solteira, filha de Manoel da Conceição e de Victorina Roza, neta paterna de Antão(?) Antonio e de Ignez Quiteria, materna de",
+    "[imagem 33:] Manoel dos Santos e de Ignez Maria, todos dos Montes, freguezia d'Alvor. Forão testemunhas prezentes José da Fonseca, viuvo, morador no Povo de Deaxere, e Francisco Duarte, cazado, morador no Monte Ruivo, que este comigo assignarão dia, mez e era ut supra.",
+    "O Parocho José Joachim de Lima — Testem.as José da Fonseca (de cruz), Fran.co Duarte (de cruz)"
+   ],
+   "duvidas": "Leem-se com dúvida: «Leandro», partido entre duas linhas («Le-andro»), e «Antão» («Antam»). Não se sabe se «todos dos Montes, freguesia de Alvor» vale para os quatro avós da noiva ou só para os maternos. A testemunha Francisco Duarte, do Monte Ruivo, pode ser parente do noivo; o assento não o diz."
+  },
+  {
    "id": "p-1831-joao",
    "lado": "paterno",
    "ano": 1831,
@@ -5748,7 +5902,7 @@ window.DADOS = {
    "falta": [
     "Assento de nascimento de Isabel Maria Alves (1), de 28 de dezembro de 1931: registo civil com menos de 100 anos, só por certidão de uma conservatória. Confirmaria onde nasceu (Olhão?).",
     "Batismo e data de nascimento de Teresa Joaquina (3) e os pais dela. Os livros de Bensafrim de 1906 a 1911 e o Registo Civil de Lagos não aparecem no DigitArq.",
-    "Batismos de Manuel Joaquim (8) e Victorina Maria (9); casamentos dos pais deles (16 a 19).",
+    "Batismos de Manuel Joaquim (8) e Victorina Maria (9); a dela depois de novembro de 1830, em Odiáxere. Casamento de José Joaquim e Francisca Maria (16, 17), talvez no Marmelete. Pais de 72 a 79: Lagos, Cercal, Odemira e Alvor.",
     "Primeiro casamento de Jacinto d'Almeida (20). Batismos de Jacinto e de Joaquina Thereza (21). Pais de 40 a 43: livros de Aljezur, de Budens e de Bensafrim.",
     "Batismos de Domingos dos Reis (46) e Thereza de Jesus (47), por volta de 1770–1785, em Odiáxere e Lagos. Primeiro casamento de Thereza, com Ignacio Rodrigues. Pais de 184 a 187, de Odiáxere.",
     "Primeiro casamento de Joaquim José Barbudo, com Maria da Glória.",
@@ -5862,6 +6016,11 @@ window.DADOS = {
      "Casamento de Domingos dos Reis e Thereza de Jesus",
      "São Sebastião de Lagos C6, margens das imagens 2–26 (1801 a maio de 1804)",
      "Encontrado (15-5-1804, imagem 26)."
+    ],
+    [
+     "Casamento de José Duarte e Maria Victorina (18, 19)",
+     "Odiáxere C5, margens das imagens 2–33 (1818 a novembro de 1830)",
+     "Encontrado (16-11-1830, imagens 32 e 33)."
     ]
    ],
    "armadilhas": [
@@ -5872,7 +6031,8 @@ window.DADOS = {
     "Ignácia, filha de Lourenço Rodrigues e de uma mãe «… de Jesus», de Lagos, nasceu a 12-4-1814 em São Sebastião: não é a da linha direta. Em 1813 há também um Domingos dos Reis casado com Luiza Maria Roza (ama de uma exposta).",
     "No livro C7 de São Sebastião de Lagos casam três outras Thereza de Jesus: com Manoel Moreira (6-11-1809, filha de Francisco José e Apolonia Maria); com Antonio José Amores(?) (3-9-1810, filha de José dos Reis e Isabel Angelica); e com Francisco Pires de Sequeira(?), viúvo de Maria Paula (imagem 69). Nenhuma casa com Domingos dos Reis.",
     "Em São Sebastião de Lagos casa a 14-11-1803 outro Domingos dos Reis, natural de Lagos, filho de José dos Reis e Laurencia Maria, viúvo de Rosa Angelica, com Luiza Maria (C6, imagem 12). Não é o da linha direta, que é de Odiáxere e casa solteiro em 1804.",
-    "No livro C6 de São Sebastião casam mais duas Thereza de Jesus solteiras: com Antonio Joaquim (outubro de 1802, imagem 11) e com José Manoel Pereira (imagem 23). Nenhuma é filha de Luís António."
+    "No livro C6 de São Sebastião casam mais duas Thereza de Jesus solteiras: com Antonio Joaquim (outubro de 1802, imagem 11) e com José Manoel Pereira (imagem 23). Nenhuma é filha de Luís António.",
+    "Em Odiáxere casa a 4-3-1821 um José Joaquim, solteiro, filho de José Joaquim e Angelica Maria, com Francisca de Jesus, filha de André Serenho(?) e Anna Joaquina (C5, imagem 8). Não são os pais de Manuel Joaquim (8): os avós deste são Joaquim Duarte e Francisca Maria, e Manoel Pacheco e Ignacia Maria (1855)."
    ],
    "livros": [
     [
