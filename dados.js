@@ -18230,7 +18230,7 @@ window.DADOS = {
     "Confirmar os pais de João da Silva Campos (108): o casamento dele com Jozefa Maria, antes de 1773, não está no índice de casamentos de Sacavém de 1701–1762 nem, que eu consiga ler, no de Santo Antão do Tojal de 1660–1813 (parte do índice está apagada); falta o livro de Sacavém depois de 1762, e a idade dele no óbito.",
     "Batismos de Francisco Antunes (Santos Reis, Campo Grande) e de Maria da Conceição (Lumiar; talvez a Marianna de 1687); primeiro casamento de Francisco Antunes, com Maria Antunes.",
     "Casamento de João Francisco e Francisca da Costa: não está no livro de casamentos do Lumiar de 1665–1710.",
-    "Casamento de João Marques e Escolástica Maria (Unhos?, antes de 1737) e os pais deles."
+    "Casamento de João Marques e Escolástica Maria (antes de 1737) e os pais deles. Em Unhos há um casamento de um João Marques, viúvo, a 30-11-1733, mas não consigo ler o nome da noiva."
    ],
    "procuras": [
     [
@@ -18667,6 +18667,11 @@ window.DADOS = {
      "Batismo de Anna Tereza, filha de João Marques e Escolástica Maria",
      "Livro de batismos de São Silvestre de Unhos de 1736–1770, sem índice: nomes à margem de outubro de 1736 a 1738",
      "Encontrado: Anna, batizada a 2(?)-6-1737 (imagem m0006)."
+    ],
+    [
+     "Casamento de João Marques e Escolástica Maria",
+     "Livro de casamentos de São Silvestre de Unhos de 1732–1792, sem índice: nomes à margem de 1732 a 1739",
+     "Só um João Marques: viúvo de Laura(?) Maria, natural de Unhos, casou a 30-11-1733 (imagem m0005) com uma noiva de nome «An…(?) Maria», filha de António da Loja(?) e de Maria Simões(?), batizada em Unhos e moradora em São Julião(?) de Lisboa. A tinta está gasta e não leio o nome dela com certeza; pode ser Escolástica Maria, mas não o pus na árvore."
     ]
    ],
    "livros": [
