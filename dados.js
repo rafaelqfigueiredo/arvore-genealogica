@@ -1231,7 +1231,8 @@ window.DADOS = {
     "[documentado] Em 1811, no batismo da filha Francisca, os pais dela são outra vez José Fernandes e Maria Rodrigues, do sítio da Gurina.",
     "[documentado] Em 1803, na lista de crismados da visita ao Marmelete, é mãe de André(?) e de Manoel, do Val d'Horta. O casamento com Manoel Pacheco é por isso anterior a 1803, e não está nos casamentos do Marmelete de novembro de 1802 a fevereiro de 1805.",
     "[documentado] Casou solteira no Marmelete em setembro de 1789 (dia 10?) com Manoel Pacheco. O assento dá-a filha de José Fernandes e de Maria Rodrigues, «da Gurina desta freguesia», o Marmelete.",
-    "[provável] Em março de 1762 nasceu o provável irmão Lourenço, filho de José Fernandes e Maria Rodrigues, de «Gueyna». Os padrinhos foram João Rodrigues e a filha Suzana Maria, do Val da Cerva: o avô e uma tia do futuro marido de Ignácia, Manoel Pacheco."
+    "[provável] Em março de 1762 nasceu o provável irmão Lourenço, filho de José Fernandes e Maria Rodrigues, de «Gueyna». Os padrinhos foram João Rodrigues e a filha Suzana Maria, do Val da Cerva: o avô e uma tia do futuro marido de Ignácia, Manoel Pacheco.",
+    "[provável] Em fevereiro de 1765 nasceu o provável irmão António, filho de José Fernandes e Maria Rodrigues, de «Gueyna»; padrinhos de Aljezur."
    ]
   },
   {
@@ -1516,7 +1517,8 @@ window.DADOS = {
     "[provável] Em março de 1757 um José Fernandes, casado com Maria Rodrigues e morador em «Gueyna», no Marmelete, batizou a filha Maria. O assento dá-o filho de Domingos Fernandes e de Catherina Fella(?), do mesmo sítio. «Gueyna» deve ser a Gurina dos assentos de 1789 a 1811, mas a grafia é outra.",
     "[provável] Em janeiro de 1758 a irmã Theodora(?) Maria, casada com Paulo Duarte, irmão de Maria Rodrigues, batizou o filho Manoel no Marmelete; os avós são Domingos Fernandes e Catherina Fella, de «Gueyna», e José Alves e Margarida Vicente, do Carvalhoso.",
     "[provável] Em dezembro de 1759 o mesmo casal de «Gueyna» batizou o filho Ignacio, nascido a 13; o assento repete os quatro avós do batismo de Maria (1757).",
-    "[provável] Em março de 1762 batizou o filho Lourenço; padrinhos João Rodrigues e a filha Suzana Maria, do Val da Cerva, avô e tia de Manoel Pacheco (34)."
+    "[provável] Em março de 1762 batizou o filho Lourenço; padrinhos João Rodrigues e a filha Suzana Maria, do Val da Cerva, avô e tia de Manoel Pacheco (34).",
+    "[provável] Em fevereiro de 1765 batizou o filho António, ainda em «Gueyna»."
    ]
   },
   {
@@ -1536,7 +1538,8 @@ window.DADOS = {
     "[provável] Em janeiro de 1758 o irmão Paulo Duarte, casado com Theodora(?) Maria, irmã de José Fernandes, batizou o filho Manoel no Marmelete.",
     "[provável] Em dezembro de 1759, no batismo do filho Ignacio, em «Gueyna», é outra vez dada filha de José Alves e de Margarida Vicente, do Carvalhoso.",
     "[provável] O irmão Lourenço Rodrigues, solteiro, foi padrinho com a mãe, já viúva, em janeiro de 1761.",
-    "[provável] Em março de 1762 batizou o filho Lourenço, em «Gueyna»."
+    "[provável] Em março de 1762 batizou o filho Lourenço, em «Gueyna».",
+    "[provável] Em fevereiro de 1765 batizou o filho António, em «Gueyna»."
    ]
   },
   {
@@ -1949,7 +1952,8 @@ window.DADOS = {
     "[provável] Pai de José Fernandes (70), de «Gueyna». Sabe-se pelo batismo da neta Maria, em março de 1757, no Marmelete.",
     "[provável] Em janeiro de 1758 é avô materno de Manoel, filho de Paulo Duarte e Theodora(?) Maria, no Brandão; «Catherina Fella de Gueyna».",
     "[provável] Em dezembro de 1759 é avô paterno de Ignacio, filho de José Fernandes e Maria Rodrigues, de «Gueyna».",
-    "[provável] Em março de 1762 é avô paterno de Lourenço, filho de José Fernandes e Maria Rodrigues, de «Gueyna»."
+    "[provável] Em março de 1762 é avô paterno de Lourenço, filho de José Fernandes e Maria Rodrigues, de «Gueyna».",
+    "[provável] Em fevereiro de 1765 é avô paterno de António, filho de José Fernandes e Maria Rodrigues, de «Gueyna»."
    ]
   },
   {
@@ -1965,7 +1969,8 @@ window.DADOS = {
     "[provável] Mãe de José Fernandes (70), de «Gueyna» (batismo da neta Maria, março de 1757). O apelido lê-se «Fella», com dúvida em 1757 e melhor em 1758.",
     "[provável] Em janeiro de 1758 é avó materna de Manoel, filho de Paulo Duarte e Theodora(?) Maria, no Brandão; «Catherina Fella de Gueyna».",
     "[provável] Em dezembro de 1759 é avó paterna de Ignacio, filho de José Fernandes e Maria Rodrigues, de «Gueyna».",
-    "[provável] Em março de 1762 é avó paterna de Lourenço, filho de José Fernandes e Maria Rodrigues, de «Gueyna»."
+    "[provável] Em março de 1762 é avó paterna de Lourenço, filho de José Fernandes e Maria Rodrigues, de «Gueyna».",
+    "[provável] Em fevereiro de 1765 é avó paterna de António, filho de José Fernandes e Maria Rodrigues, de «Gueyna»."
    ]
   },
   {
@@ -1982,7 +1987,8 @@ window.DADOS = {
     "[provável] Em janeiro de 1758 é avô paterno de Manoel, filho de Paulo Duarte e Theodora(?) Maria, no Brandão.",
     "[provável] Em dezembro de 1759 é avô materno de Ignacio, filho de José Fernandes e Maria Rodrigues, de «Gueyna».",
     "[provável] Morreu antes de 12 de janeiro de 1761: nesse dia a mulher, Margarida Vicente, foi madrinha no Marmelete como «viúva de José Alves», com o filho Lourenço Rodrigues, solteiro, do Carvalhoso. O óbito ainda não foi procurado.",
-    "[provável] Em março de 1762 é avô materno de Lourenço, filho de José Fernandes e Maria Rodrigues, de «Gueyna»."
+    "[provável] Em março de 1762 é avô materno de Lourenço, filho de José Fernandes e Maria Rodrigues, de «Gueyna».",
+    "[provável] Em fevereiro de 1765 é avô materno de António, filho de José Fernandes e Maria Rodrigues, de «Gueyna»."
    ]
   },
   {
@@ -1999,7 +2005,8 @@ window.DADOS = {
     "[provável] Em janeiro de 1758 é avó paterna de Manoel, filho de Paulo Duarte e Theodora(?) Maria, no Brandão.",
     "[provável] Em dezembro de 1759 é avó materna de Ignacio, filho de José Fernandes e Maria Rodrigues, de «Gueyna».",
     "[provável] Viúva em janeiro de 1761: foi madrinha no Marmelete, «Margarida Vicente, viúva de José Alves», com o filho Lourenço Rodrigues, solteiro, do Carvalhoso.",
-    "[provável] Em março de 1762 é avó materna de Lourenço, filho de José Fernandes e Maria Rodrigues, de «Gueyna»."
+    "[provável] Em março de 1762 é avó materna de Lourenço, filho de José Fernandes e Maria Rodrigues, de «Gueyna».",
+    "[provável] Em fevereiro de 1765 é avó materna de António, filho de José Fernandes e Maria Rodrigues, de «Gueyna»."
    ]
   },
   {
@@ -3534,9 +3541,9 @@ window.DADOS = {
     "p70",
     "p71"
    ],
-   "nome": "Maria, Ignacio e Lourenço",
+   "nome": "Maria, Ignacio, Lourenço e António",
    "relacao": "irmãos prováveis de Ignácia Maria",
-   "texto": "Filhos de José Fernandes e de Maria Rodrigues, moradores em «Gueyna», no Marmelete. Maria nasceu a 12 de março de 1757, Ignacio a 13 de dezembro de 1759 e Lourenço a 15 de março de 1762; os padrinhos de Lourenço foram João Rodrigues e a filha Suzana Maria, do Val da Cerva, avô e tia de Manoel Pacheco. Os nomes dos pais, os mesmos quatro avós nos três assentos e o sítio, que deve ser a Gurina, apontam para irmãos mais velhos de Ignácia Maria.",
+   "texto": "Filhos de José Fernandes e de Maria Rodrigues, moradores em «Gueyna», no Marmelete. Maria nasceu a 12 de março de 1757, Ignacio a 13 de dezembro de 1759, Lourenço a 15 de março de 1762 e António a 6 de fevereiro de 1765; os padrinhos de Lourenço foram João Rodrigues e a filha Suzana Maria, do Val da Cerva, avô e tia de Manoel Pacheco. Os nomes dos pais, os mesmos quatro avós nos quatro assentos e o sítio, que deve ser a Gurina, apontam para irmãos mais velhos de Ignácia Maria.",
    "estado": "provável",
    "membros": [
     {
@@ -3563,6 +3570,15 @@ window.DADOS = {
      "relacao": "irmão provável de Ignácia Maria",
      "docs": [
       "p-1762-lourenco-fernandes"
+     ],
+     "mesmosPais": true
+    },
+    {
+     "nome": "António",
+     "anos": "1765",
+     "relacao": "irmão provável de Ignácia Maria",
+     "docs": [
+      "p-1765-antonio-fernandes"
      ],
      "mesmosPais": true
     }
@@ -4731,6 +4747,42 @@ window.DADOS = {
     "O Cura Domingos Coelho de Almeyda"
    ],
    "duvidas": "nenhuma de relevo."
+  },
+  {
+   "id": "p-1765-antonio-fernandes",
+   "lado": "paterno",
+   "ano": 1765,
+   "tipo": "Batismo",
+   "titulo": "Batismo de António, filho de José Fernandes e Maria Rodrigues",
+   "data": "nasceu a 6 de fevereiro de 1765; santos óleos a 13",
+   "local": "Marmelete, Monchique",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B4, imagem 56, página da esquerda, segundo assento",
+   "link": "https://digitarq.arquivos.pt/details?id=21d4b04cf3834d848bf996fc720c27e4",
+   "imagens": [
+    {
+     "f": "1765-batismo-antonio-filho-de-jose-fernandes-marmelete-b4-img56.jpg",
+     "legenda": "Página da esquerda da imagem 56, segundo assento. Na margem: «Antonio». A linha do alto é a assinatura do assento anterior."
+    }
+   ],
+   "pessoas": [
+    "p70",
+    "p71",
+    "p140",
+    "p141",
+    "p142",
+    "p143"
+   ],
+   "parentes": [
+    "r-maria-1757"
+   ],
+   "estado": "provável",
+   "nota": "Quarto filho encontrado de José Fernandes e Maria Rodrigues, de «Gueyna», depois de Maria (1757), Ignacio (1759) e Lourenço (1762). Os quatro avós são os mesmos. Os padrinhos, António de Freitas e a mulher Catharina Vicente, moravam no Barranco da Vaca(?), freguesia de Aljezur.",
+   "transcricao": [
+    "[margem:] Antonio",
+    "Antonio filho de José Fernandes e de sua legitima mulher Maria Rodrigues, moradores em Gueyna, limite desta freguezia do Marmelete, netto pela parte paterna de Domingos Fernandes e de Catherina Fella do mesmo sitio, e pela materna de José Alves e de Margarida Vicente do Carvalhozo: nasceo aos seis dias do mez de Fevereyro de mil sete centos e sessenta e cinco annos, e foy baptizado por mim o Padre Domingos Coelho de Almeyda, Cura desta Igreja de Nossa Senhora da Encarnação Parochial de Seus Pays, e lhe puz os Santos Oleos aos treze dias do dito mez e era assima. Forão Padrinhos Antonio de Freytas e sua mulher Catherina Vicente, moradores no Barranco da Vaca(?), freguezia da Villa de Aljezur: de que fiz este termo, que assigney dia ut supra.",
+    "[assinatura:] O Cura Dom.os Coelho de Almeyda"
+   ],
+   "duvidas": "A identidade com os pais de Ignácia Maria continua provável e não certa. O sítio dos padrinhos lê-se com dúvida. O assento nomeia José Alves sem «defunto», embora a mulher já fosse dada viúva em janeiro de 1761."
   },
   {
    "id": "p-1768-manoel",
@@ -9304,8 +9356,8 @@ window.DADOS = {
     ],
     [
      "Batismos de Manoel Pacheco (34) e Ignácia Maria (35)",
-     "Marmelete B4 (1756–1778), lido assento a assento a partir da imagem 1; lidas as imagens 1–40 (maio de 1756 a maio de 1762)",
-     "Em curso. Na imagem 6 (fevereiro de 1757) está o batismo de João, filho de António Justo e Izidora Maria: primo direito de Manoel Pacheco, confirma o Val da Cerva e os quatro pais do casamento de 1754. Na imagem 7 (março de 1757) está o batismo de Maria, filha de José Fernandes e Maria Rodrigues, de «Gueyna»: provável irmã de Ignácia, com os quatro avós dela. Na imagem 12 (novembro de 1757) está José, filho de Bartholomeu Dias e Maria Pacheca: o primeiro filho do casal encontrado. Nas imagens 13 e 14 (janeiro de 1758) estão Manoel, filho de Paulo Duarte e Theodora(?) Maria, com os mesmos quatro avós da Maria de 1757, e Thereza, filha de Manoel Rodrigues Dias, irmão de Maria Pacheca. Nas imagens 19 e 20 (janeiro de 1759) estão Manoel, filho de Francisca Angélica, outra irmã de Maria Pacheca, com Manoel Dias vivo como padrinho, e Maria, segunda filha de António Justo e Izidora Maria. Na imagem 24 (dezembro de 1759) está Ignacio, filho de José Fernandes e Maria Rodrigues, de «Gueyna», com os mesmos quatro avós da Maria de 1757: provável irmão de Ignácia. Nas imagens 25 e 26 (janeiro e fevereiro de 1760) Manoel Dias, casado, é outra vez padrinho com a filha Angélica Maria, e Paulo Duarte batiza a filha Francisca, com os mesmos avós. Na imagem 27 (março de 1760) está António, filho de Simão Pacheco, outro irmão de Maria Pacheca: o primeiro Pacheco da família. Na imagem 28 (abril de 1760) está Izabel, filha de Bartholomeu Dias e Maria Pacheca, irmã de Manoel Pacheco. Na imagem 31 (novembro de 1760) está Izabel, filha de João Rodrigues Dias, irmão de Maria Pacheca, e de Anna Maria, irmã de Bartholomeu Dias. Na imagem 32 (janeiro de 1761) Margarida Vicente, «viúva de José Alves», é madrinha com o filho Lourenço Rodrigues, do Carvalhoso. Na imagem 36 (julho de 1761) estão Ignacia, filha de Paulo Duarte, já em «Gueyna», e Anna, filha de António Justo: primas, não publicadas. Na imagem 39 (março de 1762) está Izidora, filha de Bartholomeu Dias e Maria Pacheca. Na imagem 40 (março de 1762) está Lourenço, filho de José Fernandes e Maria Rodrigues, com padrinhos do Val da Cerva da família de Manoel Pacheco. Manoel Pacheco e Ignácia Maria ainda não aparecem."
+     "Marmelete B4 (1756–1778), lido assento a assento a partir da imagem 1; lidas as imagens 1–56 (maio de 1756 a março de 1765)",
+     "Em curso. Na imagem 6 (fevereiro de 1757) está o batismo de João, filho de António Justo e Izidora Maria: primo direito de Manoel Pacheco, confirma o Val da Cerva e os quatro pais do casamento de 1754. Na imagem 7 (março de 1757) está o batismo de Maria, filha de José Fernandes e Maria Rodrigues, de «Gueyna»: provável irmã de Ignácia, com os quatro avós dela. Na imagem 12 (novembro de 1757) está José, filho de Bartholomeu Dias e Maria Pacheca: o primeiro filho do casal encontrado. Nas imagens 13 e 14 (janeiro de 1758) estão Manoel, filho de Paulo Duarte e Theodora(?) Maria, com os mesmos quatro avós da Maria de 1757, e Thereza, filha de Manoel Rodrigues Dias, irmão de Maria Pacheca. Nas imagens 19 e 20 (janeiro de 1759) estão Manoel, filho de Francisca Angélica, outra irmã de Maria Pacheca, com Manoel Dias vivo como padrinho, e Maria, segunda filha de António Justo e Izidora Maria. Na imagem 24 (dezembro de 1759) está Ignacio, filho de José Fernandes e Maria Rodrigues, de «Gueyna», com os mesmos quatro avós da Maria de 1757: provável irmão de Ignácia. Nas imagens 25 e 26 (janeiro e fevereiro de 1760) Manoel Dias, casado, é outra vez padrinho com a filha Angélica Maria, e Paulo Duarte batiza a filha Francisca, com os mesmos avós. Na imagem 27 (março de 1760) está António, filho de Simão Pacheco, outro irmão de Maria Pacheca: o primeiro Pacheco da família. Na imagem 28 (abril de 1760) está Izabel, filha de Bartholomeu Dias e Maria Pacheca, irmã de Manoel Pacheco. Na imagem 31 (novembro de 1760) está Izabel, filha de João Rodrigues Dias, irmão de Maria Pacheca, e de Anna Maria, irmã de Bartholomeu Dias. Na imagem 32 (janeiro de 1761) Margarida Vicente, «viúva de José Alves», é madrinha com o filho Lourenço Rodrigues, do Carvalhoso. Na imagem 36 (julho de 1761) estão Ignacia, filha de Paulo Duarte, já em «Gueyna», e Anna, filha de António Justo: primas, não publicadas. Na imagem 39 (março de 1762) está Izidora, filha de Bartholomeu Dias e Maria Pacheca. Na imagem 40 (março de 1762) está Lourenço, filho de José Fernandes e Maria Rodrigues, com padrinhos do Val da Cerva da família de Manoel Pacheco. Primos não publicados: Izabel, filha de Manoel Rodrigues Dias (imagem 43, novembro de 1762); Antonia (imagem 48, setembro de 1763) e Francisca (imagem 54, novembro de 1764), filhas de João Rodrigues Dias e Anna Maria; Joanna, filha de António Justo (imagem 49); Cypriana, filha de Paulo Duarte, em «Gueyna» (imagem 50, dezembro de 1763). Na imagem 56 (fevereiro de 1765) está António, filho de José Fernandes e Maria Rodrigues, com os mesmos quatro avós. Manoel Pacheco e Ignácia Maria ainda não aparecem."
     ]
    ],
    "armadilhas": [
