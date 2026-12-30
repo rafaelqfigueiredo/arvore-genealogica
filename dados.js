@@ -1962,7 +1962,8 @@ window.DADOS = {
     "[documentado] Em maio de 1766 é avô materno de Francisco, filho de Manoel da Costa e da filha Suzana Maria, na Corte Cibrão.",
     "[documentado] Em fevereiro de 1767 é avô paterno de João, filho de Bartholomeu Dias e Maria Pacheca.",
     "[documentado] Em janeiro de 1768 é avô materno de António, filho da filha Suzana Maria, na Corte Cibrão.",
-    "[documentado] Em setembro de 1769 é avô paterno de Manoel, filho de Bartholomeu Dias e Maria Pacheca: Manoel Pacheco (34)."
+    "[documentado] Em setembro de 1769 é avô paterno de Manoel, filho de Bartholomeu Dias e Maria Pacheca: Manoel Pacheco (34).",
+    "[hipótese] A 25 de julho de 1719 um João Rodrigues, filho de Francisco Luiz e de Izabel Rodrigues, de São Teotónio, casou no Marmelete com Joanna Maria, viúva de Manoel Luiz. Pode ser este casal, mas o assento não diz o sítio e os nomes são comuns."
    ]
   },
   {
@@ -1987,7 +1988,8 @@ window.DADOS = {
     "[documentado] Em maio de 1766 é avó materna de Francisco, filho de Manoel da Costa e da filha Suzana Maria.",
     "[documentado] Em fevereiro de 1767 é avó paterna de João, filho de Bartholomeu Dias e Maria Pacheca.",
     "[documentado] Em janeiro de 1768 é avó materna de António, filho da filha Suzana Maria, na Corte Cibrão.",
-    "[documentado] Em setembro de 1769 é avó paterna de Manoel, filho de Bartholomeu Dias e Maria Pacheca: Manoel Pacheco (34)."
+    "[documentado] Em setembro de 1769 é avó paterna de Manoel, filho de Bartholomeu Dias e Maria Pacheca: Manoel Pacheco (34).",
+    "[hipótese] Pode ser a Joanna Maria, viúva de Manoel Luiz, que casou no Marmelete a 25 de julho de 1719 com um João Rodrigues, de São Teotónio. Não está provado."
    ]
   },
   {
@@ -2228,7 +2230,8 @@ window.DADOS = {
    "aka": "Vicência Maria; Vicência de Jesus Maria",
    "lugar": "Marmelete",
    "texto": [
-    "[documentado] Segunda mulher de José Rodrigues Andrez (1756), filha de Domingos Pires e Francisca de Jesus."
+    "[documentado] Segunda mulher de José Rodrigues Andrez (1756), filha de Domingos Pires e Francisca de Jesus.",
+    "[provável] Nasceu depois de 5 de setembro de 1718, data do casamento dos pais no Marmelete."
    ]
   },
   {
@@ -2373,7 +2376,8 @@ window.DADOS = {
    "aka": "",
    "lugar": "",
    "texto": [
-    "[documentado] Pai de Vicência de Jesus (casamento de 1756, batismo de 1757)."
+    "[documentado] Pai de Vicência de Jesus (casamento de 1756, batismo de 1757).",
+    "[provável] Casou no Marmelete a 5 de setembro de 1718 com Francisca de Jesus; o assento dá-o como filho de Bartolameu Viana e de Phelipa Martins."
    ]
   },
   {
@@ -2386,7 +2390,8 @@ window.DADOS = {
    "aka": "",
    "lugar": "",
    "texto": [
-    "[documentado] Mãe de Vicência de Jesus (casamento de 1756, batismo de 1757)."
+    "[documentado] Mãe de Vicência de Jesus (casamento de 1756, batismo de 1757).",
+    "[provável] Casou no Marmelete a 5 de setembro de 1718 com Domingos Pires; o assento dá-a como filha de Vicente de Seixas(?) e de Izabel Luiz, já defunta, e diz «naturais de Monchique»."
    ]
   },
   {
@@ -2495,6 +2500,58 @@ window.DADOS = {
    "lugar": "Bottoreira, Marmelete",
    "texto": [
     "[provável] Mãe de Margarida Vicente (143), da Bottoreira, no Marmelete (casamento da filha, 18 de abril de 1735). Tem o nome da neta, Maria Rodrigues (71)."
+   ]
+  },
+  {
+   "id": "p732",
+   "lado": "paterno",
+   "sosa": 732,
+   "nome": "Bartolameu Viana",
+   "anos": "",
+   "estado": "provável",
+   "aka": "",
+   "lugar": "",
+   "texto": [
+    "[provável] Pai de Domingos Pires (366). Sabe-se só pelo casamento do filho com Francisca de Jesus, a 5 de setembro de 1718, no Marmelete."
+   ]
+  },
+  {
+   "id": "p733",
+   "lado": "paterno",
+   "sosa": 733,
+   "nome": "Phelipa Martins",
+   "anos": "",
+   "estado": "provável",
+   "aka": "",
+   "lugar": "",
+   "texto": [
+    "[provável] Mãe de Domingos Pires (366) (casamento do filho, 5 de setembro de 1718, no Marmelete)."
+   ]
+  },
+  {
+   "id": "p734",
+   "lado": "paterno",
+   "sosa": 734,
+   "nome": "Vicente de Seixas(?)",
+   "anos": "",
+   "estado": "provável",
+   "aka": "",
+   "lugar": "Monchique(?)",
+   "texto": [
+    "[provável] Pai de Francisca de Jesus (367) (casamento da filha, 5 de setembro de 1718, no Marmelete). O apelido lê-se «de Seixas» ou «de Sousa»."
+   ]
+  },
+  {
+   "id": "p735",
+   "lado": "paterno",
+   "sosa": 735,
+   "nome": "Izabel Luiz",
+   "anos": "",
+   "estado": "provável",
+   "aka": "",
+   "lugar": "Monchique(?)",
+   "texto": [
+    "[provável] Mãe de Francisca de Jesus (367). Já tinha morrido a 5 de setembro de 1718, quando a filha casou no Marmelete."
    ]
   }
  ],
@@ -4229,6 +4286,71 @@ window.DADOS = {
     "[assinaturas das testemunhas:] V.te [...] — Sebastião Martins(?)"
    ],
    "duvidas": "Não consigo ler o nome da primeira testemunha («Lau[...] Padre»?). O apelido da mãe do noivo está partido entre duas linhas («Lou-renço»). O livro C2 tem folhas fora de ordem: esta página é de 1711, a anterior de 1733."
+  },
+  {
+   "id": "p-1718-casamento-domingos-pires-francisca-de-jesus",
+   "lado": "paterno",
+   "ano": 1718,
+   "tipo": "Casamento",
+   "titulo": "Casamento de Domingos Pires e Francisca de Jesus, pais de Vicência de Jesus",
+   "data": "5 de setembro de 1718",
+   "local": "Marmelete, Monchique",
+   "cota": "PT/TT/PRQ/PMCQ02/002/C2, imagem 17, fim da página da esquerda e início da página da direita",
+   "link": "https://digitarq.arquivos.pt/details?id=06a440034d1d4281963725c4891ec0e6",
+   "imagens": [
+    {
+     "f": "1718-casamento-domingos-pires-francisca-de-jesus-marmelete-c2-img17.jpg",
+     "legenda": "Imagem 17: em cima, o início do assento no fundo da página da esquerda, com a margem «D.os Pires e Fr.ca de Jesus»; em baixo, a continuação no alto da página da direita."
+    }
+   ],
+   "pessoas": [
+    "p366",
+    "p367",
+    "p732",
+    "p733",
+    "p734",
+    "p735"
+   ],
+   "parentes": [],
+   "estado": "provável",
+   "nota": "Domingos Pires, filho de Bartolameu Viana e de Phelipa Martins, casou com Francisca de Jesus, filha de Vicente de Seixas(?) e de Izabel Luiz, já defunta. São os nomes dos pais de Vicência de Jesus (183), segunda mulher de José Rodrigues Andrez em 1756, e é o único casal com estes nomes encontrado no livro de 1710 a 1733 até à imagem 20. Por isso deve ser o casamento de 366 e 367; o assento dá a geração seguinte (732 a 735). Vicência nasceu depois de 1718.",
+   "transcricao": [
+    "[margem:] D.os Pires e Fr.ca de Jesus",
+    "Aos cinco dias do mes de setembro de mil e sette centos e dezoito annos em prezença de mim o Padre Antonio da Costa, Coadjutor nesta Parochial [mudança de página] Igreja de Nossa Senhora da Encarnaçam do Lugar do Marmelete, e das testemunhas que prezentes estavam, o Capitam Francisco Vicente e Simam Guerreiro, todos desta Freguesia, se cazaram por palavras de prezente em face de Igreja Domingos Pires, filho de Bartolameu Viana e de Phelipa Martins, e Francisca de Jesus, filha de Vicente de Seixas(?) e de Izabel Luiz, já defunta, naturaes do lugar(?) de Monchique(?), de que fiz este termo que assignei dia, mes e era ut supra.",
+    "O Coadjutor Antonio da Costa"
+   ],
+   "duvidas": "O apelido do pai da noiva lê-se «de Seixas» ou «de Sousa». Não sei se «naturais de Monchique» vale para os noivos ou só para os pais da noiva. O assento não diz o sítio de morada."
+  },
+  {
+   "id": "p-1719-casamento-joao-rodrigues-joanna-maria",
+   "lado": "paterno",
+   "ano": 1719,
+   "tipo": "Casamento",
+   "titulo": "Casamento de um João Rodrigues com Joanna Maria, viúva (hipótese: 136 e 137)",
+   "data": "25 de julho de 1719",
+   "local": "Marmelete, Monchique",
+   "cota": "PT/TT/PRQ/PMCQ02/002/C2, imagem 19, fundo da página da direita, e imagem 20, alto da página da esquerda",
+   "link": "https://digitarq.arquivos.pt/details?id=06a440034d1d4281963725c4891ec0e6",
+   "imagens": [
+    {
+     "f": "1719-casamento-joao-rodrigues-joanna-maria-marmelete-c2-img19.jpg",
+     "legenda": "Em cima, imagem 19, página da direita, com a margem «João Roiz e Joanna M.ª»; em baixo, o fim do assento no alto da imagem 20."
+    }
+   ],
+   "pessoas": [
+    "p136",
+    "p137"
+   ],
+   "parentes": [],
+   "estado": "hipótese",
+   "nota": "João Rodrigues, filho de Francisco Luiz e de Izabel Rodrigues, já defuntos, da freguesia de São Teotónio, arcebispado de Évora, casou com Joanna Maria, viúva de Manoel Luiz, moradores no Marmelete. Os nomes são os dos pais de Bartholomeu Dias (68), do Val da Cerva, mas são nomes comuns e o assento não diz o sítio. Se for o mesmo casal, Joanna Maria teria tido os filhos entre 1720 e cerca de 1740; a filha Suzana Maria ainda era solteira em 1762, o que torna a ligação duvidosa. Por isso fica como hipótese, sem acrescentar os pais à árvore.",
+   "transcricao": [
+    "[margem:] João Roiz e Joanna M.ª",
+    "Aos vinte e cinco de Julho de mil e sette centos e dezanove annos em prezença de mim o Padre Antonio da Costa Antunes, Ajudador desta parochial Igreja de Nossa Senhora da Encarnaçam do Lugar do Marmelete, e das testemunhas que prezentes estavam, Manoel Roiz e Antonio Duarte, desta Freguesia, se cazaram por palavras de prezente em face de Igreja Joam Rodrigues, filho de Francisco Luiz e de Izabel Rodrigues, defuntos, da freguesia de São Theotonio, Arcebispado de Evora, e Joanna Maria, viuva de Manoel Luiz, moradores nesta freguesia, de que fiz este termo que assignei. Die, mense, era ut supra.",
+    "O Ajudador Antonio da Costa Antunes",
+    "[sinais das testemunhas:] Ant.º + Duarte — Manoel + Roiz"
+   ],
+   "duvidas": "O assento não diz o sítio de morada nem se Joanna Maria tinha filhos do primeiro casamento. Falta um documento que ligue este casal ao Val da Cerva (por exemplo, o batismo de Bartholomeu Dias, no Marmelete B1 a B3)."
   },
   {
    "id": "m-1720-joao",
@@ -10381,7 +10503,7 @@ window.DADOS = {
     "Batismo de José Joaquim (16), nascido entre 1801 e 1804: não está no Marmelete de novembro de 1802 a abril de 1805 (B7, imagens 3–26); talvez numa página ilegível de Odiáxere ou noutra freguesia. Segundo casamento de Francisca Maria (33), entre 1804 e 1811: não está em Odiáxere C4 de 1805 a 1812; talvez em São Sebastião de Lagos, a freguesia do noivo.",
     "Assento de nascimento de Isabel Maria Alves (1), de 28 de dezembro de 1931: registo civil com menos de 100 anos, só por certidão de uma conservatória. Confirmaria onde nasceu (Olhão?).",
     "Batismo e data de nascimento de Teresa Joaquina (3) e os pais dela. Os livros de Bensafrim de 1906 a 1911 e o Registo Civil de Lagos não aparecem no DigitArq.",
-    "Batismos dos filhos André(?) e Manoel, entre 1790 e 1802: não estão em linha. Casamento dos pais de Ignácia Maria (70, 71), da Gurina, no Marmelete, anterior a 1757 se a Maria batizada nesse ano for irmã de Ignácia: não está nas margens do Marmelete de 1733 a 1774 (C3); falta Bensafrim e a Mexilhoeira Grande. Casamentos dos pais de 68 e 69 (136 a 139): antes de 1733, no Marmelete C2 (em curso). Batismos de Bartholomeu Dias (68) e Maria Pacheca (69), antes de 1736: Marmelete B1 a B3. Pais de 128 a 135: Marmelete e Montes Ruivos, em Odiáxere. Pais de 68 a 79: Marmelete, Bordeira, Lagos, Cercal, Odemira e Alvor.",
+    "Batismos dos filhos André(?) e Manoel, entre 1790 e 1802: não estão em linha. Casamento dos pais de Ignácia Maria (70, 71), da Gurina, no Marmelete, anterior a 1757 se a Maria batizada nesse ano for irmã de Ignácia: não está nas margens do Marmelete de 1733 a 1774 (C3); falta Bensafrim e a Mexilhoeira Grande. Casamentos dos pais de 68 e 69 (136 a 139): antes de 1733, no Marmelete C2 (em curso; um João Rodrigues casou com Joanna Maria em 1719, sem prova de que sejam 136 e 137). Batismos de Bartholomeu Dias (68) e Maria Pacheca (69), antes de 1736: Marmelete B1 a B3. Pais de 128 a 135: Marmelete e Montes Ruivos, em Odiáxere. Pais de 68 a 79: Marmelete, Bordeira, Lagos, Cercal, Odemira e Alvor.",
     "Primeiro casamento de Jacinto d'Almeida (20). Batismos de Jacinto e de Joaquina Thereza (21). Pais de 40 a 43: livros de Aljezur, de Budens e de Bensafrim.",
     "Batismos de Domingos dos Reis (46) e Thereza de Jesus (47), por volta de 1770–1785, em Odiáxere e Lagos. Primeiro casamento de Thereza, com Ignacio Rodrigues. Pais de 184 a 187, de Odiáxere.",
     "Primeiro casamento de Joaquim José Barbudo, com Maria da Glória.",
@@ -10579,7 +10701,7 @@ window.DADOS = {
     [
      "Casamentos de 136 a 141 e de 360 a 367, anteriores a 1733",
      "Marmelete C2 (1710 a 1733), margens a partir da imagem 3",
-     "Em curso. Na imagem 4 está o casamento de Domingos Fernandes e Catherina Fella (140, 141), a 27-7-1711, com os pais de ambos (280 a 283) (documento publicado)."
+     "Em curso (imagens 3 a 20 lidas). Na imagem 4 está o casamento de Domingos Fernandes e Catherina Fella (140, 141), a 27-7-1711, com os pais de ambos (280 a 283); na imagem 17, o de Domingos Pires e Francisca de Jesus (366, 367), a 5-9-1718, com os pais de ambos (732 a 735); na imagem 19, a 25-7-1719, o de um João Rodrigues, de São Teotónio, com Joanna Maria, viúva de Manoel Luiz (hipótese para 136 e 137) (documentos publicados). Menções sem documento próprio: a 30-7-1714 Lourenço Rodrigues Andrez (364?) foi testemunha e assinou no casamento de João Andrez, da Rua Nova; a 17-10-1718 uma Margarida Fella, filha de Domingos e de Catherina Fella, já defuntos, casou com Manoel Vicente; não pode ser filha de 140 e 141, que casaram em 1711."
     ]
    ],
    "armadilhas": [
