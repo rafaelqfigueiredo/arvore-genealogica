@@ -4013,7 +4013,7 @@ window.DADOS = {
    ],
    "nome": "Avelino, Manoel, Joaquim, Hortência, Cezaltina, Luiz, um menino (1899), Arthur e Victorino",
    "relacao": "irmãos de Bebiana do Rosário",
-   "texto": "Todos batizados em Sacavém. Avelino nasceu a 26-1-1886 e foi batizado a 18-7-1886; padrinhos Ventura Ferreira e Felismina do Rosário, «tios maternos do baptizado»; morreu solteiro, trabalhador, a 7-10-1903, com 17 anos, no Largo do Terreirinho, em Sacavém. Manoel nasceu a 6-9-1888 e foi batizado a 25-12-1888, com os tios João José Vaz e Amélia Ferreira por padrinhos; segundo as notas à margem, casou em 1914(?) em Bucelas com Al…(?) Maria, de Arranhó, e morreu na freguesia de Bucelas antes de abril de 1967(?). Joaquim nasceu a 19-11-1890 e morreu a 12-8-1894, com três anos (nota à margem). As gémeas Hortência e Cezaltina nasceram a 19-11-1893 e foram batizadas a 24-12-1893; o padrinho de Hortência foi o tio Ventura Ferreira. Hortência casou em Lisboa, a 18-2-1957(?), já com 63 anos, com Américo Soares de Albuquerque; ele morreu a 23-4-1967 em Lisboa; ela morreu a 17-3-1988 em Carnaxide, Oeiras (notas à margem). Luiz nasceu a 9-9-1896; o padrinho foi o avô Manoel Ferreira, já viúvo. Um menino sem nome, batizado em casa em perigo de vida, nasceu por volta de março de 1899 e morreu a 19-7-1899, com quatro meses, na Rua da Oliveirinha. Arthur nasceu a 21-2-1901, quase dois anos depois da sobrinha Aurelina. Victorino, o último, nasceu a 15-3-1904 e foi batizado a 24-4-1904, já órfão de mãe; morreu a 3-6-1904, com três meses.",
+   "texto": "Todos batizados em Sacavém. Avelino nasceu a 26-1-1886 e foi batizado a 18-7-1886; padrinhos Ventura Ferreira e Felismina do Rosário, «tios maternos do baptizado»; morreu solteiro, trabalhador, a 7-10-1903, com 17 anos, no Largo do Terreirinho, em Sacavém. Manoel nasceu a 6-9-1888 e foi batizado a 25-12-1888, com os tios João José Vaz e Amélia Ferreira por padrinhos; segundo as notas à margem, casou em 1914(?) em Bucelas com Al…(?) Maria, de Arranhó, e morreu na freguesia de Bucelas antes de abril de 1967(?). Joaquim nasceu a 19-11-1890 e morreu a 12-8-1894, com três anos (nota à margem). As gémeas Hortência e Cezaltina nasceram a 19-11-1893 e foram batizadas a 24-12-1893; o padrinho de Hortência foi o tio Ventura Ferreira. Cezaltina morreu a 29-1-1895, com catorze meses. Hortência casou em Lisboa, a 18-2-1957(?), já com 63 anos, com Américo Soares de Albuquerque; ele morreu a 23-4-1967 em Lisboa; ela morreu a 17-3-1988 em Carnaxide, Oeiras (notas à margem). Luiz nasceu a 9-9-1896; o padrinho foi o avô Manoel Ferreira, já viúvo. Um menino sem nome, batizado em casa em perigo de vida, nasceu por volta de março de 1899 e morreu a 19-7-1899, com quatro meses, na Rua da Oliveirinha. Arthur nasceu a 21-2-1901, quase dois anos depois da sobrinha Aurelina. Victorino, o último, nasceu a 15-3-1904 e foi batizado a 24-4-1904, já órfão de mãe; morreu a 3-6-1904, com três meses.",
    "estado": "documentado",
    "membros": [
     {
@@ -4051,10 +4051,11 @@ window.DADOS = {
     },
     {
      "nome": "Cezaltina",
-     "anos": "1893",
+     "anos": "1893 – 1895",
      "relacao": "irmã de Bebiana do Rosário (gémea de Hortência)",
      "docs": [
-      "m-1893-gemeas"
+      "m-1893-gemeas",
+      "m-1895-cezaltina-obito"
      ]
     },
     {
@@ -17540,6 +17541,42 @@ window.DADOS = {
    "duvidas": "A hora do nascimento e o apelido «Vidinha» do avô materno leem-se com dúvida. Não sei se o padrinho José Mendes é o primo nascido em 1874."
   },
   {
+   "id": "m-1895-cezaltina-obito",
+   "lado": "materno",
+   "ano": 1895,
+   "tipo": "Óbito",
+   "titulo": "Óbito de Cezaltina, a gémea de Hortência, irmã de Bebiana do Rosário",
+   "data": "29 de janeiro de 1895, às quatro da manhã (tinha catorze meses)",
+   "local": "Sacavém, Loures (na Calçada(?), entre muros)",
+   "cota": "PT/TT/PRQ/PLRS12/003/00019, 1895, n.º 7, imagem m0011",
+   "link": "https://digitarq.arquivos.pt/fileViewer/cb439d1872354e1aaedae0a554d7e5f5?isRepresentation=false&selectedFile=26518442&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "cezaltina1895-obito.jpg",
+     "legenda": "Recorte do assento n.º 7 (imagem m0011)"
+    },
+    {
+     "f": "plrs12-003-00019-m0011.jpg",
+     "legenda": "A página do livro de óbitos de Sacavém de 1895 com o assento n.º 7 (imagem m0011)"
+    }
+   ],
+   "pessoas": [
+    "m14",
+    "m15"
+   ],
+   "parentes": [
+    "r-avelino"
+   ],
+   "estado": "documentado",
+   "nota": "É a gémea Cezaltina, batizada a 24-12-1893: os mesmos pais, a mesma freguesia e a idade certa (nasceu a 19-11-1893). Encontrei-a no índice do livro de óbitos de Sacavém de 1895 («Cezaltina — Bernardino Fer.ra e Victorina do Rosario — 3»). Não está nos óbitos de Sacavém de dezembro de 1893 nem de 1894.",
+   "transcricao": [
+    "À margem: «N.º 7 — Cezaltina — 29 de Jan.ro de 1895».",
+    "Aos vinte e nove dias do mez de Janeiro do anno de mil oito centos e noventa e cinco, na Calçada(?) d'esta freguezia de Nossa Senhora da Purificação de Sacavem, entre muros, no primeiro Bairro de Lisboa, pelas quatro horas da manhã falleceu um individuo do sexo feminino, por nome Cezaltina, de idade de quatorze mezes, nascida, baptizada e moradora n'esta freguezia, entre muros, filha legitima de Bernardino Ferreira, trabalhador, natural d'esta freguezia, e de Victorina do Rosario, domestica, natural da freguezia de Appellação, concelho de Loures. Foi sepultada no cemiterio d'esta freguezia. E para constar lavrei em duplicado este assento que assigno. Dia, mez e era ut supra.",
+    "O Prior Adriano Joaquim Borges."
+   ],
+   "duvidas": "Leio com dúvida o nome do sítio onde morreu («na Calçada»)."
+  },
+  {
    "id": "m-1896-izabel-obito",
    "lado": "materno",
    "ano": 1896,
@@ -19216,7 +19253,7 @@ window.DADOS = {
     "Casamento de José Marques Mendes e Maria de São Pedro em Apelação, antes de 1791: não há livro de casamentos de Apelação em linha entre 1762 e 1860.",
     "Óbito de Manuel Ferreira Sénior, entre 1836 e 1878.",
     "Casamento de Manoel (n. 1888), filho de Bernardino, em Bucelas (1914?), e o óbito dele em Bucelas, no registo civil; filhos dele. O registo civil de Loures deste tempo não está no DigitArq; a mulher dele não está nos batismos de Arranhó de 1896 nem de janeiro de 1897.",
-    "Se Cezaltina (n. 1893) sobreviveu; se Hortência teve filhos (casou só em 1957(?), com 63 anos; o assento desse casamento, n.º 68 da 3.ª Conservatória de Lisboa, não está em linha); óbito de Américo Soares de Albuquerque (Lisboa, 23-4-1967), que diria se deixou filhos.",
+    "Se Hortência teve filhos (casou só em 1957(?), com 63 anos; o assento desse casamento, n.º 68 da 3.ª Conservatória de Lisboa, não está em linha); óbito de Américo Soares de Albuquerque (Lisboa, 23-4-1967), que diria se deixou filhos.",
     "Batismo de Leopoldina do Rosário em Apelação, ou o casamento dela com Francisco dos Santos (não está nos casamentos de Apelação de 1897 a 1902), para confirmar que é irmã de Victorina; mais filhos dela depois de 1909.",
     "Óbito de Manuel Ferreira Aresta, viúvo em 1896: não está nos óbitos de Apelação de 1897 a 1905 nem nos de Sacavém de 1897 a 1910; talvez tenha morrido noutra freguesia.",
     "Batismos dos outros filhos de Domingos Ignacio de Campos e Joanna da Encarnação Gil: depois de 1880, e os quatro menores em 1908 (não estão nos índices de batismos de Sacavém de 1889 a 1902). Já encontrados: Luiz (1868), Izabel (1869), Agostinha e Augusto (1874), as gémeas Anna Maria e Guilhermina (1875) Joaquim (1878) um rapaz que morreu em agosto de 1880 com cerca de seis meses, batizado em casa, e, só pelos óbitos, Maria da Piedade (batizada em casa, morreu em 1872) e Lucinda(?) (morreu em 1873). Nas margens dos batismos de junho de 1867 a 1873 e de 1876, 1877, 1879 e 1880 não vi mais nenhum, mas o óbito de Lucinda diz que foi batizada em Sacavém em 1873, por isso posso ter falhado algum. Nas margens de 1881 a 1884 também não vi nenhum, mas li-as à procura de Maria Adelaide; Joanna tinha então mais de 40 anos.",
@@ -19685,6 +19722,11 @@ window.DADOS = {
      "Óbito de Bibiana (n. 4-7-1903, batizada em perigo de vida)",
      "Óbitos de Massarelos, Porto: de 1903 (livro PT/ADPRT/PRQ/PPRT07/003/0034, assentos n.º 125 a 167), de 1904 e 1905 (0035), de 1906 e 1907 (0036), de 1908 e 1909 (0037) e de janeiro de 1910 a março de 1911 (0038), todos os nomes à margem",
      "Não está. Não morreu em Massarelos enquanto houve registo paroquial; uma menina Balbina, morta em janeiro de 1911, é filha de outros pais."
+    ],
+    [
+     "Óbito de Cezaltina (n. 19-11-1893), gémea de Hortência",
+     "Nomes à margem dos óbitos de Sacavém de dezembro de 1893 e de 1894 (PT/TT/PRQ/PLRS12/003/00017 e 00018) e índice do livro de 1895 (00019)",
+     "Encontrada: morreu a 29-1-1895, com catorze meses (n.º 7 de 1895, imagem m0011)."
     ]
    ],
    "livros": [
