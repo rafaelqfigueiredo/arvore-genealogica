@@ -176,7 +176,7 @@ window.DADOS = {
    "texto": [
     "[documentado] Pedreiro, casado em 1875, morador no largo do Bispo, em Sacavém. Padrinho do neto José Mendes em 1875.",
     "[provável] Natural de Santa Iria de Azóia, filho de Manuel Ignacio e de Rosa Rita (batismo de 1853).",
-    "[documentado] Pai de Domingos (n. 1842) e de Leocadia (n. 1843), batizados em Sacavém; a nota à margem do batismo de Domingos diz também que era natural de Santa Iria de Azóia. Em 1908 o óbito do filho chama-lhe Luiz Ignacio de Campos, trabalhador."
+    "[documentado] Pai de Domingos (n. 1842) e de Leocadia (n. 1843), batizados em Sacavém; a nota à margem do batismo de Domingos diz também que era natural de Santa Iria de Azóia. Em 1908 o óbito do filho chama-lhe Luiz Ignacio de Campos, trabalhador. O óbito do filho José (1909) chama-lhe o mesmo."
    ]
   },
   {
@@ -3541,9 +3541,9 @@ window.DADOS = {
     "m26",
     "m27"
    ],
-   "nome": "Domingos Ignacio de Campos e Leocadia",
+   "nome": "Domingos Ignacio de Campos, Leocadia e José Ignacio de Campos",
    "relacao": "irmãos de Maria José",
-   "texto": "Filhos de Luiz Ignacio e Maximiana Maria da Conceição, com os mesmos quatro avós de Maria José. Domingos nasceu a 14-7-1842 e foi batizado a 7-8-1842 em Sacavém. Foi comerciante, morou na Rua da Palmeira, em Sacavém, casou com Dona Joanna da Conceição(?) Campos e morreu a 24-8-1908, com 65 anos, deixando quatro filhos menores; o assento dá aos pais o apelido Campos. Leocadia nasceu a 1-11-1843 e foi batizada a 10-12-1843; não sei o que foi feito dela.",
+   "texto": "Filhos de Luiz Ignacio e Maximiana Maria da Conceição, com os mesmos quatro avós de Maria José. Domingos nasceu a 14-7-1842 e foi batizado a 7-8-1842 em Sacavém. Foi comerciante, morou na Rua da Palmeira, em Sacavém, casou com Dona Joanna da Conceição(?) Campos e morreu a 24-8-1908, com 65 anos, deixando quatro filhos menores; o assento dá aos pais o apelido Campos. Leocadia nasceu a 1-11-1843 e foi batizada a 10-12-1843; não sei o que foi feito dela. José Ignacio de Campos, pedreiro, casado com Lucia(?) Maria, natural de Sacavém, morreu na Calçada do Chafariz a 25-3-1909, com 61 anos (nasceu por volta de 1847–1848), sem filhos menores.",
    "estado": "documentado",
    "membros": [
     {
@@ -3577,6 +3577,22 @@ window.DADOS = {
      "relacao": "irmã de Maria José",
      "docs": [
       "m-1843-leocadia"
+     ]
+    },
+    {
+     "nome": "José Ignacio de Campos",
+     "anos": "c. 1847 – 1909",
+     "relacao": "irmão de Maria José",
+     "docs": [
+      "m-1909-jose-campos"
+     ]
+    },
+    {
+     "nome": "Lucia(?) Maria",
+     "anos": "",
+     "relacao": "mulher de José Ignacio",
+     "docs": [
+      "m-1909-jose-campos"
      ]
     }
    ]
@@ -8109,6 +8125,47 @@ window.DADOS = {
    "duvidas": "O nome do meio da mulher («da Conceição»?) lê-se com dúvida. O assento não diz os nomes dos filhos."
   },
   {
+   "id": "m-1909-jose-campos",
+   "lado": "materno",
+   "ano": 1909,
+   "tipo": "Óbito",
+   "titulo": "Óbito de José Ignacio de Campos, irmão de Maria José",
+   "data": "25 de março de 1909, às duas e meia da tarde",
+   "local": "Sacavém, Loures (Calçada do Chafariz)",
+   "cota": "PT/TT/PRQ/PLRS12/003/00033, 1909, n.º 16, imagens m0015–m0016",
+   "link": "https://digitarq.arquivos.pt/fileViewer/fc57fac67c154bbbafaa65344a629049?isRepresentation=false&selectedFile=26522975&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "jose-campos1909-obito.jpg",
+     "legenda": "Recorte do assento n.º 16, nas duas páginas (imagens m0015 e m0016)"
+    },
+    {
+     "f": "plrs12-003-00033-m0015.jpg",
+     "legenda": "Página do livro de óbitos de Sacavém de 1909 (imagem m0015)"
+    },
+    {
+     "f": "plrs12-003-00033-m0016.jpg",
+     "legenda": "Página seguinte (imagem m0016)"
+    }
+   ],
+   "pessoas": [
+    "m13",
+    "m26",
+    "m27"
+   ],
+   "parentes": [
+    "r-campos"
+   ],
+   "estado": "documentado",
+   "nota": "Os pais, Luiz Ignacio de Campos e Maximiana da Conceição, são os de Maria José e de Domingos, que morrera sete meses antes. Pela idade, José nasceu por volta de 1847 ou 1848; ainda não encontrei o batismo. Não deixou filhos menores.",
+   "transcricao": [
+    "À margem: «N.º 16 — José Ignacio de Campos».",
+    "Aos vinte e cinco dias do mez de Março do anno de mil novecentos e nove, pelas duas e meia horas da tarde, na Calçada do Chafariz d'esta freguezia de Nossa Senhora da Purificação de Sacavem, concelho de Loures, Patriarchado de Lisboa, falleceu sem sacramentos um individuo do sexo masculino por nome José Ignacio de Campos, pedreiro, de sessenta e um annos d'edade, natural d'esta freguezia, onde era morador, casado com Lucia(?) Maria, domestica, natural d'esta freguezia, filho legitimo de Luiz Ignacio de Campos, trabalhador, e Maximiana da Conceição, domestica, cujas naturalidades se ignoram, o qual não consta que fizesse testamento, nem deixou filhos menores, e foi sepultado no cemiterio publico d'esta freguezia. E para constar lavrei em duplicado este assento que assigno.",
+    "Era ut supra. O Prior Francisco Marques Diniz."
+   ],
+   "duvidas": "O nome da mulher («Lucia»?) lê-se com dúvida."
+  },
+  {
    "id": "m-1909-irene",
    "lado": "materno",
    "ano": 1909,
@@ -8400,7 +8457,7 @@ window.DADOS = {
     "Onde nasceu Adelino Queirós e quem foram os pais.",
     "Óbitos de José Mendes (n. 1874) e de Bebiana do Rosário.",
     "Filhos de Amélia Ferreira e João José Vaz depois de 1890: não estão nos batismos de Sacavém de 1903 a 1905; talvez tenham ido morar para outra freguesia.",
-    "Óbito de Bernardino Ferreira Rasteiro, viúvo desde 1904 (não está nos óbitos de Sacavém de 1904 e 1905), e se voltou a casar.",
+    "Óbito de Bernardino Ferreira Rasteiro, viúvo desde 1904 (não está nos óbitos de Sacavém de 1904 a 1908), e se voltou a casar.",
     "Batismo de Aurélio (n. 15-3-1901): não está nos batismos de Apelação de 1902 a 1909, e o livro de Apelação de 1901 não está digitalizado.",
     "Casamento de Ventura Ferreira e Carolina da Conceição em Sacavém, entre setembro de 1899 e agosto de 1903 (até julho de 1900 não está); batismos de Ventura (c. 1860–1861, pela idade no óbito) e de Felismina do Rosário em Apelação.",
     "Se Bibiana (n. 1903) sobreviveu: o batismo não tem averbamentos.",
@@ -8426,7 +8483,8 @@ window.DADOS = {
     "Batismo de Leopoldina do Rosário em Apelação, ou o casamento dela com Francisco dos Santos (não está nos casamentos de Apelação de 1897 a 1902), para confirmar que é irmã de Victorina; mais filhos dela depois de 1909.",
     "Óbito de Manuel Ferreira Aresta, viúvo em 1896: não está nos óbitos de Apelação de 1897 a 1905; talvez tenha morrido noutra freguesia.",
     "Casamento de Domingos Ignacio de Campos e Joanna da Conceição(?) Campos, e os batismos dos quatro filhos (menores em 1908), em Sacavém.",
-    "Que foi feito de Leocadia (n. 1843); mais filhos de Luiz Ignacio e Maximiana nos batismos de Sacavém de 1836 a 1859; casamento deles (c. 1835–1841) e batismo de Maximiana em Sacavém."
+    "Que foi feito de Leocadia (n. 1843); mais filhos de Luiz Ignacio e Maximiana nos batismos de Sacavém de 1836 a 1859; casamento deles (c. 1835–1841) e batismo de Maximiana em Sacavém.",
+    "Batismo de José Ignacio de Campos (c. 1847–1848) em Sacavém, e o casamento dele com Lucia(?) Maria."
    ],
    "procuras": [
     [
@@ -8601,12 +8659,12 @@ window.DADOS = {
     ],
     [
      "Irmãos de Maria José (n. 1853)",
-     "Óbitos de Sacavém de 1908 (n.º 37) e batismos de Sacavém de 1842 e 1843 (livro de 1825–1859)",
-     "Encontrados Domingos (1842–1908), que deixou quatro filhos menores, e Leocadia (n. 1843). Confirmam o avô materno «José de Campos»."
+     "Óbitos de Sacavém de 1908 (n.º 37) e de 1909 (n.º 16); batismos de Sacavém de 1842 e 1843 (livro de 1825–1859)",
+     "Encontrados Domingos (1842–1908), que deixou quatro filhos menores, Leocadia (n. 1843) e José Ignacio (c. 1847–1909). Confirmam o avô materno «José de Campos»."
     ],
     [
      "Óbitos de Bernardino Ferreira Rasteiro e de Ventura Ferreira",
-     "Óbitos de Sacavém de 1905 (todos os assentos, n.º 1 a 56) e de 1906 (n.º 1 a 9)",
+     "Óbitos de Sacavém de 1905 a 1908 (todos os assentos) e de 1909 até ao n.º 33",
      "Bernardino não está. Ventura Ferreira, filho de Manuel Ferreira e Luiza do Rosario, morreu a 13-2-1906 na fábrica de louça de Sacavém (1906, n.º 9)."
     ]
    ],
