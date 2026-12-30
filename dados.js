@@ -2332,7 +2332,8 @@ window.DADOS = {
    "lugar": "Carvalhoso, Marmelete",
    "texto": [
     "[provável] Pai de José Alves (142), do Carvalhoso, no Marmelete. Sabe-se só pelo casamento do filho, a 18 de abril de 1735.",
-    "[provável] Já tinha morrido a 6 de outubro de 1739, quando a filha Anna Camacha Duarte casou no Marmelete."
+    "[provável] Já tinha morrido a 6 de outubro de 1739, quando a filha Anna Camacha Duarte casou no Marmelete.",
+    "[provável] Em outubro de 1743 a filha Barbara Duarte casou no Marmelete, «filha de Manoel Luis e de Maria Camacha, já defuntos, moradores em o Carvalhozo»."
    ]
   },
   {
@@ -2346,7 +2347,8 @@ window.DADOS = {
    "lugar": "Carvalhoso, Marmelete",
    "texto": [
     "[provável] Mãe de José Alves (142), do Carvalhoso (casamento do filho, 18 de abril de 1735). O apelido lê-se com dúvida.",
-    "[provável] Em outubro de 1739 a filha Anna Camacha Duarte casou no Marmelete; a nota da margem escreve claramente «Maria Camacha» e dá a família na Malhada(?) Velha."
+    "[provável] Em outubro de 1739 a filha Anna Camacha Duarte casou no Marmelete; a nota da margem escreve claramente «Maria Camacha» e dá a família na Malhada(?) Velha.",
+    "[provável] Já tinha morrido a 1 de outubro de 1743, quando a filha Barbara Duarte casou no Marmelete; o assento dá os pais «já defuntos, moradores em o Carvalhozo»."
    ]
   },
   {
@@ -3824,9 +3826,9 @@ window.DADOS = {
     "p284",
     "p285"
    ],
-   "nome": "Anna Camacha Duarte",
-   "relacao": "irmã provável de José Alves",
-   "texto": "Filha de Manoel Luis, já defunto, e de Maria Camacha, da Malhada(?) Velha, no Marmelete. Casou solteira a 6 de outubro de 1739 com Joze Lourenço, filho de Felipe Lourenço e de Maria Nunes.",
+   "nome": "Anna Camacha Duarte e Barbara Duarte",
+   "relacao": "irmãs prováveis de José Alves",
+   "texto": "Filha de Manoel Luis, já defunto, e de Maria Camacha, da Malhada(?) Velha, no Marmelete. Casou solteira a 6 de outubro de 1739 com Joze Lourenço, filho de Felipe Lourenço e de Maria Nunes. Barbara Duarte, solteira, filha de Manoel Luis e de Maria Camacha, já defuntos, moradores no Carvalhoso, casou a 1 de outubro de 1743 com Paulo Vicente(?).",
    "estado": "provável",
    "membros": [
     {
@@ -3835,6 +3837,15 @@ window.DADOS = {
      "relacao": "irmã provável de José Alves",
      "docs": [
       "p-1739-casamento-anna-camacha"
+     ],
+     "mesmosPais": true
+    },
+    {
+     "nome": "Barbara Duarte",
+     "anos": "",
+     "relacao": "irmã provável de José Alves",
+     "docs": [
+      "p-1743-casamento-barbara-duarte"
      ],
      "mesmosPais": true
     }
@@ -4262,6 +4273,38 @@ window.DADOS = {
     "O Padre Leandro Coelho [e assinaturas das testemunhas]"
    ],
    "duvidas": "A hora, a data da morte do primeiro marido (29 de março?), os lugares e os nomes das testemunhas leem-se mal."
+  },
+  {
+   "id": "p-1743-casamento-barbara-duarte",
+   "lado": "paterno",
+   "ano": 1743,
+   "tipo": "Casamento",
+   "titulo": "Casamento de Barbara Duarte, filha de Manoel Luis e Maria Camacha, do Carvalhoso",
+   "data": "1 de outubro de 1743",
+   "local": "Marmelete, Monchique",
+   "cota": "PT/TT/PRQ/PMCQ02/002/C3, imagem 34, página da esquerda, primeiro assento",
+   "link": "https://digitarq.arquivos.pt/details?id=332b2cf0d7d9497b9711543764c299e0",
+   "imagens": [
+    {
+     "f": "1743-casamento-barbara-duarte-marmelete-c3-img34.jpg",
+     "legenda": "Página da esquerda da imagem 34. Na margem: «Paulo V.te(?), Barbora Du.te»."
+    }
+   ],
+   "pessoas": [
+    "p284",
+    "p285"
+   ],
+   "parentes": [
+    "r-anna-camacha"
+   ],
+   "estado": "provável",
+   "nota": "A noiva, Barbara Duarte, solteira, é filha de Manoel Luis e de Maria Camacha, já defuntos, moradores no Carvalhoso: os mesmos pais e o mesmo sítio de José Alves (142) no casamento de 1735. É muito provavelmente irmã dele, como Anna Camacha Duarte (1739). O assento mostra que Maria Camacha (285) também já tinha morrido em outubro de 1743.",
+   "transcricao": [
+    "[margem:] Paulo V.te(?), Barbora Du.te",
+    "Em o primeiro do mes de outubro de mil e settecentos e quarenta e tres annos em presença de mim o Padre Alexandre Pereira Aguas, Cura em esta Parochial do Marmelete, se celebrarão por palavras de presente conforme o Sagrado Concilio Tridentino e Constituições deste Bispado Paulo V.te(?), solteiro, filho de Fr.co(?) [...] e de Maria Alvez(?), moradores em a Bot[toreira](?), com Barbara Duarte, solteira, filha de Manoel Luis e de Maria Camacha, já defuntos, moradores em o Carvalhozo, todos desta freguezia. Forão testemunhas Domingos Jorge Marreiros(?) e Manoel Jorge dos [...], que commigo assignarão dia, mes e era ut supra.",
+    "[assinatura:] O Cura Alexandre Pereira Aguas"
+   ],
+   "duvidas": "Letra muito corrida. O nome do noivo e os dos pais dele leem-se com dúvida, tal como o sítio onde moravam. Os nomes da noiva, dos pais dela e do Carvalhoso leem-se bem."
   },
   {
    "id": "m-1747-helena",
@@ -10190,8 +10233,8 @@ window.DADOS = {
     ],
     [
      "Casamentos dos pais de 68 a 71 (136 a 143)",
-     "Marmelete C3, margens das imagens 2–28 (1733 a novembro de 1741)",
-     "Em curso. Encontrado o de José Alves e Margarida Vicente (142, 143): 18-4-1735, imagens 7 e 8. Nas imagens 2 a 9 há outros nomes da família, sem ligação provada: a 13-10-1733 (imagem 3) casou um Bartholomeu Dias, filho de Domingos António(?) e de Helena(?) Dias, do Casal de Cima, com Maria Maria(?), filha de António Luis e de Maria Luis, do «Cotofio»; a 16-3-1735 (imagem 7) Francisca Pacheca(?), da Rua Nova, filha de Maria Pacheca(?), já defunta, casou com Manoel Rodrigues, viúvo, da Torre de Gueina, e Manoel Dias, da Rua Nova, foi testemunha (documento publicado); a 18-4-1735 (imagem 8) casou Joseph Duarte Pacheco, filho de Manoel Pacheco(?), já defunto, e de Margarida Duarte, de Monchique, com Izabel Maria, filha de António Luis e de Maria Pacheca, já defuntos, dos Cazais, em Monchique. Nas imagens 10 a 24 não estão os casamentos de 136 a 141, mas estão duas irmãs prováveis: Izabel Fernandes de Freitas, filha de Domingos Fernandes (já defunto) e Catherina Fella (agosto de 1739), e Anna Camacha Duarte, filha de Manoel Luis (já defunto) e Maria Camacha (outubro de 1739). Na imagem 28 está o casamento de Manoel Rodrigues, filho de Manoel Dias e Maria Rodrigues, da Rua Nova (27-11-1741): os pais de Maria Pacheca (69) já tinham um filho casadoiro em 1741, por isso o casamento deles deve ser anterior a 1733 (livro C2)."
+     "Marmelete C3, margens das imagens 2–36 (1733 a 1744)",
+     "Em curso. Encontrado o de José Alves e Margarida Vicente (142, 143): 18-4-1735, imagens 7 e 8. Nas imagens 2 a 9 há outros nomes da família, sem ligação provada: a 13-10-1733 (imagem 3) casou um Bartholomeu Dias, filho de Domingos António(?) e de Helena(?) Dias, do Casal de Cima, com Maria Maria(?), filha de António Luis e de Maria Luis, do «Cotofio»; a 16-3-1735 (imagem 7) Francisca Pacheca(?), da Rua Nova, filha de Maria Pacheca(?), já defunta, casou com Manoel Rodrigues, viúvo, da Torre de Gueina, e Manoel Dias, da Rua Nova, foi testemunha (documento publicado); a 18-4-1735 (imagem 8) casou Joseph Duarte Pacheco, filho de Manoel Pacheco(?), já defunto, e de Margarida Duarte, de Monchique, com Izabel Maria, filha de António Luis e de Maria Pacheca, já defuntos, dos Cazais, em Monchique. Nas imagens 10 a 24 não estão os casamentos de 136 a 141, mas estão duas irmãs prováveis: Izabel Fernandes de Freitas, filha de Domingos Fernandes (já defunto) e Catherina Fella (agosto de 1739), e Anna Camacha Duarte, filha de Manoel Luis (já defunto) e Maria Camacha (outubro de 1739). Na imagem 28 está o casamento de Manoel Rodrigues, filho de Manoel Dias e Maria Rodrigues, da Rua Nova (27-11-1741): os pais de Maria Pacheca (69) já tinham um filho casadoiro em 1741, por isso o casamento deles deve ser anterior a 1733 (livro C2). Na imagem 34 está Barbara Duarte, outra irmã provável de José Alves (1-10-1743). Em fevereiro de 1743 (imagem 32) um João Rodrigues, «morador em a aldeia do Val da Cerva», foi testemunha de um casamento: talvez João Rodrigues (136)."
     ]
    ],
    "armadilhas": [
