@@ -7,12 +7,12 @@ window.DADOS = {
    "lado": "materno",
    "sosa": 1,
    "nome": "Bebiana Adosinda Mendes Queiroz",
-   "anos": "1931/32 – c. 2022",
+   "anos": "1936 – c. 2022",
    "estado": "informação",
    "aka": "",
    "lugar": "Almada",
    "texto": [
-    "[informação] Nasceu em 1931 ou 1932, mudou-se para Almada e morreu lá, por volta de 2022. Filha de Adelino Queirós e de Júlia Mendes. Fonte: memória da família, que confirmou os pais.",
+    "[informação] Nasceu em 1936 (informação da família, não um registo lido), mudou-se para Almada e morreu lá, por volta de 2022. Filha de Adelino Queirós e de Júlia Mendes. Fonte: memória da família, que confirmou os pais.",
     "[bloqueado] O assento de nascimento e o de óbito não estão em linha: o registo civil do Porto em linha acaba em 1911. Para os confirmar é preciso pedir uma certidão a uma conservatória do registo civil (em pessoa ou pelo portal Civil Online)."
    ]
   },
