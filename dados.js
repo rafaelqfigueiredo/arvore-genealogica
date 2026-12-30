@@ -186,11 +186,12 @@ window.DADOS = {
    "lado": "materno",
    "sosa": 27,
    "nome": "Maximiana Maria da Conceição",
-   "anos": "",
+   "anos": "n. 1813",
    "estado": "documentado",
    "aka": "Maxeminiana Maria; Maximiana de Campos",
    "lugar": "Sacavém",
    "texto": [
+    "[provável] Nasceu a 23-2-1813 e foi batizada em Sacavém a 9-3-1813, filha de João da Silva Campos e de Maria da Conceição, naturais de Sacavém. O padrinho, Dionizio Antonio, de Vialonga, foi testemunha do casamento dela em 1838.",
     "[documentado] Casou em Sacavém a 26-3-1838 com Luiz Ignacio. Batizada em Sacavém. Os pais, José de Campos e Maria da Conceição, já tinham morrido.",
     "[documentado] De Sacavém. Mãe de Domingos (n. 1842) e de Leocadia (n. 1843). Filha de José de Campos e de Maria da Conceição: assim o dizem os batismos de 1842 e 1843; o de 1853 parece dizer «Jozé dos Passos Campos». Em 1908 o óbito do filho chama-lhe Maximiana de Campos."
    ]
@@ -289,11 +290,12 @@ window.DADOS = {
    "nome": "José de Campos",
    "anos": "",
    "estado": "documentado",
-   "aka": "Jozé dos Passos Campos(?)",
-   "lugar": "",
+   "aka": "João da Silva Campos; Jozé dos Passos Campos(?)",
+   "lugar": "Sacavém",
    "texto": [
     "[documentado] Pai de Maximiana, avô materno de Domingos (1842) e de Leocadia (1843): os dois batismos dizem claramente «José de Campos». No de 1853 o nome parece «José dos Passos Campos». Os netos usaram depois o apelido Campos.",
-    "[documentado] Já tinha morrido em março de 1838, quando a filha casou; o casamento parece chamar-lhe «Jozé do(s) S.… Campos»."
+    "[documentado] Já tinha morrido em março de 1838, quando a filha casou; o casamento parece chamar-lhe «Jozé do(s) S.… Campos».",
+    "[provável] No batismo da filha Maximiana (1813) chama-se João da Silva Campos, natural de Sacavém, filho de João da Silva Campos e de Jozefa Maria. Os batismos dos netos chamam-lhe José; não sei qual dos dois nomes está certo."
    ]
   },
   {
@@ -304,10 +306,11 @@ window.DADOS = {
    "anos": "",
    "estado": "documentado",
    "aka": "",
-   "lugar": "",
+   "lugar": "Sacavém",
    "texto": [
     "[documentado] Mulher de José de Campos e mãe de Maximiana, pelos batismos de 1842, 1843 e 1853.",
-    "[documentado] Já tinha morrido em março de 1838, quando a filha casou."
+    "[documentado] Já tinha morrido em março de 1838, quando a filha casou.",
+    "[provável] Natural de Sacavém, filha de Marcos Antunes e de Anna Tereza, pelo batismo da filha Maximiana (1813)."
    ]
   },
   {
@@ -418,6 +421,58 @@ window.DADOS = {
    "lugar": "Milharado",
    "texto": [
     "[documentado] Avó materna de Victorina (batismo de 1863). [provável] Natural de S. Miguel do Milharado, filha de Francisco dos Reis e de Francisca do Rosário (batismo de 1836). Irmãos prováveis: José dos Reis e Luiza do Rosário, do Milharado."
+   ]
+  },
+  {
+   "id": "m108",
+   "lado": "materno",
+   "sosa": 108,
+   "nome": "João da Silva Campos",
+   "anos": "",
+   "estado": "provável",
+   "aka": "",
+   "lugar": "",
+   "texto": [
+    "[provável] Pai de João da Silva Campos (ou José de Campos), avô paterno de Maximiana, pelo batismo dela em 1813. Não sei onde nasceu nem quando morreu."
+   ]
+  },
+  {
+   "id": "m109",
+   "lado": "materno",
+   "sosa": 109,
+   "nome": "Jozefa Maria",
+   "anos": "",
+   "estado": "provável",
+   "aka": "",
+   "lugar": "",
+   "texto": [
+    "[provável] Mulher de João da Silva Campos, avó paterna de Maximiana, pelo batismo dela em 1813. Não sei mais nada."
+   ]
+  },
+  {
+   "id": "m110",
+   "lado": "materno",
+   "sosa": 110,
+   "nome": "Marcos Antunes",
+   "anos": "",
+   "estado": "provável",
+   "aka": "",
+   "lugar": "",
+   "texto": [
+    "[provável] Pai de Maria da Conceição, avô materno de Maximiana, pelo batismo dela em 1813. Não sei mais nada."
+   ]
+  },
+  {
+   "id": "m111",
+   "lado": "materno",
+   "sosa": 111,
+   "nome": "Anna Tereza",
+   "anos": "",
+   "estado": "provável",
+   "aka": "",
+   "lugar": "",
+   "texto": [
+    "[provável] Mulher de Marcos Antunes, avó materna de Maximiana, pelo batismo dela em 1813. Não sei mais nada."
    ]
   },
   {
@@ -6791,6 +6846,44 @@ window.DADOS = {
    "duvidas": "O segundo nome da madrinha lê-se com dúvida."
   },
   {
+   "id": "m-1813-maximiana",
+   "lado": "materno",
+   "ano": 1813,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Maximiana, mãe de Maria José",
+   "data": "9 de março de 1813 (nasceu a 23 de fevereiro de 1813)",
+   "local": "Igreja de Nossa Senhora da Purificação, Sacavém, Loures",
+   "cota": "PT/TT/PRQ/PLRS12/001/B6, imagem m0096 (página da direita)",
+   "link": "https://digitarq.arquivos.pt/fileViewer/c711c0eed79b45e68c0dbaf8c3492fbb?isRepresentation=false&selectedFile=26515548&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "maximiana1813-batismo.jpg",
+     "legenda": "Recorte do assento, com o nome à margem (imagem m0096)"
+    },
+    {
+     "f": "plrs12-001-b6-m0096.jpg",
+     "legenda": "As duas páginas do livro de batismos de Sacavém de 1802–1825 (imagem m0096)"
+    }
+   ],
+   "pessoas": [
+    "m27",
+    "m54",
+    "m55",
+    "m108",
+    "m109",
+    "m110",
+    "m111"
+   ],
+   "parentes": [],
+   "estado": "provável",
+   "nota": "É muito provavelmente o batismo de Maximiana, a mãe de Maria José: a mãe chama-se Maria da Conceição, ambos os pais são de Sacavém, e o padrinho, Dionizio Antonio, é o nome de uma das testemunhas do casamento de Maximiana em 1838. A idade bate: tinha 25 anos quando casou. A diferença está no nome do pai: aqui é «João da Silva Campos», duas vezes (pai e avô), e nos batismos dos netos (1842, 1843) é «José de Campos». Este assento dá mais uma geração: os avós paternos João da Silva Campos e Jozefa Maria, e os avós maternos Marcos Antunes e Anna Tereza. Encontrei-o pelos nomes à margem do livro, que não tem índice.",
+   "transcricao": [
+    "À margem: «Maximian[a]».",
+    "Aos nove de Março de mil oito centos e treze baptizei solemnemente e puz os Santos Oleos a Maximiana, que nasceo a vinte e tres de Fevereiro do dito anno, filha de João da Silva Campos e de Maria da Conceição, ambos naturaes desta Freguezia: elle Paj filho de João da Silva Campos e de Jozefa Maria, e ella Maj de Marcos Antunes e de Anna Tereza. Foi Padrinho Dionizio Antonio, assistente em Via Longa, e tocou por procuração Manoel Fernandes, assistente nesta Freguezia; e Madrinha Nossa Senhora da Conceição; de que se fez este assento por mim assignado dia era ut supra."
+   ],
+   "duvidas": "Lê-se bem. A dúvida é se é a mesma Maximiana: o pai chama-se aqui João da Silva Campos, e não José de Campos como nos batismos dos netos. No casamento de 1838 a palavra que li «Jozé» também pode ser «João», e o «S.» do meio pode ser «Silva». Há em Sacavém outra Maximiana, nascida a 21-2-1811, mas os pais são José Maria e Maria de Jesus, o que não bate com a mãe Maria da Conceição."
+  },
+  {
    "id": "m-1827-manuel",
    "lado": "materno",
    "ano": 1827,
@@ -7436,7 +7529,7 @@ window.DADOS = {
     "Aos vinte e seis de Março de mil oitocentos e trinta e oito, de manhã, nesta Ermida de N.ª Senhora da Saude(?), servindo de Parochial de Nossa Senhora da Purificação deste Lugar de Sacavem, […] pelo Em.mo Cardeal Patriarcha […] dispensados do Parentesco de 3.º e 4.º(?) grau de consanguinidade, […] conforme determina o Sagrado Concilio Tridentino e Constituições deste Patriarchado, na minha presença e das testemunhas abaixo nomeadas, se receberão por marido e mulher Luiz Ignacio, solteiro, filho de Manoel Ignacio e de Luiza Ritta, já defunta, baptizado no Lugar(?) de S.ta Iria e assistente nesta de Sacavem, e Maximiana M.ª da Conceição, filha de Jozé do(s) S.(?) Campos e M.ª da Conceição, já defuntos, baptizada nesta freguezia. Forão testemunhas Manoel Ignacio e Dionisio Ant.º, assistentes nesta freguezia, de que fiz este termo dia, mez, era ut supra.",
     "O Prior Encomendado José Ant.º […]. Assinaturas das testemunhas."
    ],
-   "duvidas": "A folha está manchada e a tinta passou para o outro lado. Leem-se bem a data, os nomes dos noivos, dos pais e das testemunhas. Leio com dúvida o nome da ermida, a terra de batismo do noivo (Santa Iria) e o meio do nome do pai da noiva (José do(s) S.… Campos; em 1853 «José dos Passos Campos»). A frase da dispensa de parentesco está quase toda apagada: leio «Parentesco» e «consanguinidade», mas não o grau."
+   "duvidas": "A folha está manchada e a tinta passou para o outro lado. Leem-se bem a data, os nomes dos noivos, dos pais e das testemunhas. Leio com dúvida o nome da ermida, a terra de batismo do noivo (Santa Iria) e o meio do nome do pai da noiva (José do(s) S.… Campos; em 1853 «José dos Passos Campos»). A frase da dispensa de parentesco está quase toda apagada: leio «Parentesco» e «consanguinidade», mas não o grau. O nome do pai da noiva também pode ler-se «João da S.ª Campos», como no batismo dela (1813)."
   },
   {
    "id": "m-1842-domingos",
@@ -10033,7 +10126,8 @@ window.DADOS = {
     "Batismo de Leopoldina do Rosário em Apelação, ou o casamento dela com Francisco dos Santos (não está nos casamentos de Apelação de 1897 a 1902), para confirmar que é irmã de Victorina; mais filhos dela depois de 1909.",
     "Óbito de Manuel Ferreira Aresta, viúvo em 1896: não está nos óbitos de Apelação de 1897 a 1905 nem nos de Sacavém de 1897 a 1910; talvez tenha morrido noutra freguesia.",
     "Casamento de Domingos Ignacio de Campos e Joanna da Conceição(?) Campos, e os batismos dos quatro filhos (menores em 1908), em Sacavém.",
-    "Que foi feito de Leocadia (n. 1843); mais filhos de Luiz Ignacio e Maximiana nos batismos de Sacavém de 1838 a 1859; batismo de Maximiana em Sacavém e de Luiz Ignacio em Santa Iria de Azóia; o parentesco entre os dois (dispensa de consanguinidade em 1838).",
+    "Que foi feito de Leocadia (n. 1843); mais filhos de Luiz Ignacio e Maximiana nos batismos de Sacavém de 1838 a 1859; batismo de Luiz Ignacio em Santa Iria de Azóia (depois de 1809); o parentesco entre os dois (dispensa de consanguinidade em 1838).",
+    "Casamento de João da Silva Campos (ou José de Campos) e Maria da Conceição em Sacavém (antes de 1813), e os batismos dos dois, que dariam os pais dos quatro bisavós Campos e Antunes.",
     "Batismo de José Ignacio de Campos (c. 1847–1848) em Sacavém, e o casamento dele com Lucia(?) Maria.",
     "Óbito de Luiza do Rosário, antes de dezembro de 1896: não está nos óbitos de Apelação de 1885 a 1896; talvez tenha morrido antes de 1885 ou noutra freguesia."
    ],
@@ -10242,6 +10336,16 @@ window.DADOS = {
      "Casamento de Luiz Ignacio e Maximiana Maria da Conceição",
      "Casamentos de Sacavém de 1835 a 1838 (livro de 1792–1871, nomes à margem)",
      "Encontrado: casaram a 26-3-1838 (imagem m0180). Os quatro avós de Maria José batem com os batismos; a mãe de Luiz chamava-se Luiza Rita."
+    ],
+    [
+     "Batismo de Maximiana, mãe de Maria José",
+     "Batismos de Sacavém de 1810 a 1813 (livro de 1802–1825, nomes à margem)",
+     "Provável: 9-3-1813, imagem m0096, filha de João da Silva Campos e Maria da Conceição; o padrinho foi testemunha do casamento de 1838. Outra Maximiana (1811) tem outros pais."
+    ],
+    [
+     "Batismo de Luiz Ignacio, filho de Manuel Ignacio e Luiza Rita",
+     "Batismos de Santa Iria de Azóia de 1803 a 1809 (nomes à margem)",
+     "Não está. Nas imagens seguintes do livro (1809–1821) a margem não aparece na fotografia, por isso não as pude ler pelos nomes."
     ]
    ],
    "livros": [
