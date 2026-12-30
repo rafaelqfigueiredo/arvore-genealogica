@@ -3847,7 +3847,7 @@ window.DADOS = {
    ],
    "nome": "Theodora(?) Maria e Izabel Fernandes de Freitas",
    "relacao": "irmãs prováveis de José Fernandes",
-   "texto": "Filha de Domingos Fernandes e de Catherina Fella, de «Gueyna». Casada com Paulo Duarte, irmão de Maria Rodrigues; moravam no Brandão, no Marmelete, onde o filho Manoel nasceu a 9 de janeiro de 1758. O nome lê-se com dúvida. Izabel Fernandes de Freitas, solteira, filha de Domingos Fernandes, já defunto, e de Catherina Fella, moradora em Gueina, casou no Marmelete a 25(?) de agosto de 1739 com Fernando(?) Vicente Duarte, da Rua Nova.",
+   "texto": "Filha de Domingos Fernandes e de Catherina Fella, de «Gueyna». Casada com Paulo Duarte, irmão de Maria Rodrigues; moravam no Brandão, no Marmelete, onde o filho Manoel nasceu a 9 de janeiro de 1758. O nome lê-se com dúvida. Izabel Fernandes de Freitas, solteira, filha de Domingos Fernandes, já defunto, e de Catherina Fella, moradora em Gueina, casou no Marmelete a 25(?) de agosto de 1739 com Francisco(?) Vicente Duarte, da Rua Nova. Deve ser o Francisco Vicente Duarte, da Mexilhoeira Grande, padrinho do sobrinho Ignacio em 1759.",
    "estado": "provável",
    "membros": [
     {
@@ -4142,7 +4142,7 @@ window.DADOS = {
    "imagens": [
     {
      "f": "1739-casamento-izabel-fernandes-de-freitas-marmelete-c3-img24.jpg",
-     "legenda": "Página da esquerda da imagem 24. Na margem: «Fern.do(?) V.te Duarte, Izabel Frz de Freitas»."
+     "legenda": "Página da esquerda da imagem 24. Na margem: «Fran.co(?) V.te Duarte, Izabel Frz de Freitas»."
     }
    ],
    "pessoas": [
@@ -4153,13 +4153,13 @@ window.DADOS = {
     "r-theodora"
    ],
    "estado": "provável",
-   "nota": "A noiva, Izabel Fernandes de Freitas, solteira, é filha de Domingos Fernandes, já defunto, e de Catherina Fella, moradora em Gueina: os mesmos nomes e o mesmo sítio dos pais de José Fernandes (70). É muito provavelmente irmã dele. O assento confirma o apelido «Fella», que nos batismos se lia com dúvida, e mostra que Domingos Fernandes (140) já tinha morrido em agosto de 1739. Logo José Fernandes (70) nasceu, o mais tardar, em 1740.",
+   "nota": "A noiva, Izabel Fernandes de Freitas, solteira, é filha de Domingos Fernandes, já defunto, e de Catherina Fella, moradora em Gueina: os mesmos nomes e o mesmo sítio dos pais de José Fernandes (70). É muito provavelmente irmã dele. O assento confirma o apelido «Fella», que nos batismos se lia com dúvida, e mostra que Domingos Fernandes (140) já tinha morrido em agosto de 1739. Logo José Fernandes (70) nasceu, o mais tardar, em 1740. O noivo deve ser o Francisco Vicente Duarte, casado, da Mexilhoeira Grande, que foi padrinho de Ignacio, filho de José Fernandes, em dezembro de 1759: seria cunhado de José Fernandes.",
    "transcricao": [
-    "[margem:] Fern.do(?) V.te Duarte, Izabel Frz de Freitas",
-    "Aos vinte e sinco(?) do mes de Agosto de mil e sette centos e trinta e nove annos em presença de mim o Padre Alexandre Pereira Aguas, Cura nesta Parochial do Marmelete, e das testemunhas abaixo assignadas se celebrarão por palavras de presente conforme o Sagrado Concilio Tridentino e Constituições deste Bispado Fern.do(?) Vicente Duarte, filho de Paulo Duarte e de Marg.da(?) Vicente, morador em a Rua Nova, com Izabel Frz de Freitas, filha de Domingos Frz já defunto e de Catherina Fella, moradora em Gueina, todos desta freguezia, ambos solteiros. Testemunhas Vicente Duarte, morador [...], e Sebastião [...], morador em [...] limite desta freguezia: de que fis este termo, que com as testemunhas assignei dia, mes e era ut supra.",
+    "[margem:] Fran.co(?) V.te Duarte, Izabel Frz de Freitas",
+    "Aos vinte e sinco(?) do mes de Agosto de mil e sette centos e trinta e nove annos em presença de mim o Padre Alexandre Pereira Aguas, Cura nesta Parochial do Marmelete, e das testemunhas abaixo assignadas se celebrarão por palavras de presente conforme o Sagrado Concilio Tridentino e Constituições deste Bispado Fran.co(?) Vicente Duarte, filho de Paulo Duarte e de Marg.da(?) Vicente, morador em a Rua Nova, com Izabel Frz de Freitas, filha de Domingos Frz já defunto e de Catherina Fella, moradora em Gueina, todos desta freguezia, ambos solteiros. Testemunhas Vicente Duarte, morador [...], e Sebastião [...], morador em [...] limite desta freguezia: de que fis este termo, que com as testemunhas assignei dia, mes e era ut supra.",
     "[assinaturas:] O Cura Alexandre Pereira Aguas — Sebastião [cruz] do Rio(?) — [outra assinatura]"
    ],
-   "duvidas": "Letra muito corrida. O dia («vinte e sinco») e o nome do noivo («Fern.do», talvez Fernando) leem-se com dúvida, tal como o nome da mãe do noivo. As moradas das testemunhas não estão lidas. O pai do noivo, Paulo Duarte, não deve ser o Paulo Duarte casado com Theodora(?) Maria, que era filho de José Alves e Margarida Vicente, casados só em 1735."
+   "duvidas": "Letra muito corrida. O dia («vinte e sinco») e o nome do noivo (abreviado, talvez «Fran.co», Francisco) leem-se com dúvida, tal como o nome da mãe do noivo. As moradas das testemunhas não estão lidas. O pai do noivo, Paulo Duarte, não deve ser o Paulo Duarte casado com Theodora(?) Maria, que era filho de José Alves e Margarida Vicente, casados só em 1735."
   },
   {
    "id": "p-1739-casamento-anna-camacha",
