@@ -460,7 +460,7 @@ window.DADOS = {
    "texto": [
     "[documentado] Natural de Apelação, onde casou com José Marques Mendes antes de 1795. Em 1795 chama-se Maria de São Pedro; em 1827 e 1836, Maria Thereza de São Pedro.",
     "[documentado] Filha de António Fernandes e de Thereza(?) de Jesus(?), moradores em Apelação em 1795 (batismo da filha Gertrudes).",
-    "[documentado] Viúva desde 1808. Filhos conhecidos: Felisardo(?), que morreu menino em 1806; Gertrudes Ignacia (1795); e Ventura José Marques, solteiro, assassinado em 1829. Ainda vivia em 1836?: o batismo do neto José nomeia o avô «já falecido» e não diz nada dela."
+    "[documentado] Viúva desde 1808. Filhos conhecidos: Felisardo(?), que morreu menino em 1806; Gertrudes Ignacia (1795); e Ventura José Marques, solteiro, assassinado em 1829. Vivia ainda em março de 1829: o assento do filho diz o pai «já defunto» e não diz o mesmo dela."
    ]
   },
   {
