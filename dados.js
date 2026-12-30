@@ -450,7 +450,8 @@ window.DADOS = {
    "texto": [
     "[provável] Pai de João da Silva Campos (ou José de Campos), avô paterno de Maximiana, pelo batismo dela em 1813. Não sei quando morreu.",
     "[provável] O casamento do filho, em 1806, chama-lhe João da Silva.",
-    "[provável] Natural e batizado em Sacavém, filho de José da Silva e de Maria Tereza. Casou com Jozefa Maria em Santo Antão do Tojal, antes de 1773 (batismo do filho João)."
+    "[provável] Natural e batizado em Sacavém, filho de José da Silva e de Maria Tereza. Casou com Jozefa Maria em Santo Antão do Tojal, antes de 1773 (batismo do filho João).",
+    "[hipótese] Pode ser o João, filho de José da Silva e de Maria Tereza, batizado em Sacavém a 19-4-1733; se for, nasceu em 1733."
    ]
   },
   {
@@ -619,7 +620,8 @@ window.DADOS = {
    "aka": "",
    "lugar": "",
    "texto": [
-    "[provável] Pai de João da Silva (108) e avô paterno de João da Silva (54), pelo batismo deste em Sacavém, em 1773. Não sei onde nasceu nem quando morreu."
+    "[provável] Pai de João da Silva (108) e avô paterno de João da Silva (54), pelo batismo deste em Sacavém, em 1773. Não sei onde nasceu nem quando morreu.",
+    "[hipótese] Pode ser o José da Silva que casou com Maria Thereza em Sacavém, a 22-12-1723. Esse era filho de José Luis e de Thereza Maria, e foi batizado em Sacavém. O casal batizou um filho João em 1733."
    ]
   },
   {
@@ -632,7 +634,8 @@ window.DADOS = {
    "aka": "",
    "lugar": "",
    "texto": [
-    "[provável] Mulher de José da Silva e mãe de João da Silva (108), pelo batismo do neto em 1773. Não sei mais nada."
+    "[provável] Mulher de José da Silva e mãe de João da Silva (108), pelo batismo do neto em 1773. Não sei mais nada.",
+    "[hipótese] Pode ser a Maria Thereza que casou com José da Silva em Sacavém, a 22-12-1723. Essa era filha de Simão Marques(?) e de Anna Maria da Silva, foi batizada em Sacavém e era parente do noivo."
    ]
   },
   {
@@ -11238,6 +11241,75 @@ window.DADOS = {
    "duvidas": "Leituras com dúvida: o apelido do avô paterno, coberto por uma mancha de tinta; «Pacheca»; «Travassos»; «Fernandes»; o lugar «Corte»; o nome da madrinha, abreviado; o apelido do cura."
   },
   {
+   "id": "m-1723-casamento-silva",
+   "lado": "materno",
+   "ano": 1723,
+   "tipo": "Casamento",
+   "titulo": "Casamento de José da Silva com Maria Thereza, que podem ser os pais de João da Silva Campos",
+   "data": "22 de dezembro de 1723",
+   "local": "Igreja Matriz de Nossa Senhora da Purificação, Sacavém, Loures",
+   "cota": "PT/TT/PRQ/PLRS12/002/C2, imagem m0046 (fl. 45v–46)",
+   "link": "https://digitarq.arquivos.pt/fileViewer/bd15d45641d14810a1e76b6b68457cb8?isRepresentation=false&selectedFile=26518771&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "casamento1723-jose-silva.jpg",
+     "legenda": "O assento: começa a meio da página da esquerda, com os nomes à margem, e acaba no alto da página da direita (imagem m0046)"
+    },
+    {
+     "f": "plrs12-002-c2-m0046.jpg",
+     "legenda": "As duas páginas do livro de casamentos de Sacavém de 1701–1762 (imagem m0046)"
+    }
+   ],
+   "pessoas": [
+    "m216",
+    "m217"
+   ],
+   "parentes": [],
+   "estado": "hipótese",
+   "nota": "José da Silva, filho de José Luis e de Thereza Maria, já defunta, casou com Maria Thereza, filha de Simão Marques(?) e de Anna Maria da Silva, já defunta; os dois foram batizados em Sacavém e eram parentes em segundo e terceiro grau, com dispensa do Papa. Em 1733 este casal batizou um filho João em Sacavém (assento ao lado). Os nomes são os dos pais de João da Silva Campos (108), mas o índice do mesmo livro tem outro José da Silva casado com uma Maria Thereza de Jesus em 1750, cujo assento ainda não encontrei. Por isso a ligação fica como hipótese, e não junto à árvore os pais destes noivos.",
+   "transcricao": [
+    "À margem: «Joseph da Sylva com M.ª Thereza».",
+    "Aos vinte e dous dias do mes de Dezembro de mil settecentos vinte e tres, eu Prior abaixo assinado, nesta Igr.ª Matriz de N. Sr.ª da Purificação de Sacavem, termo de Lx.ª Or.al, por alvará do R.do D.or Manoel de Freitas …(?), Juiz dos Casam.tos, recebi á porta da d.ª Igr.ª em Matrimonio de prez.te na forma do Sagrado Conc. Trid. e Const. deste Arcebispado a Joseph da Sylva com M.ª Thereza; elle filho de Joseph Luis e de Thereza M.ª, já defunta, e o contrahente bap.do nesta Matriz de Sacavem, onde se desobrigou a quaresma passada; ella filha de Simão Marques(?) e de Anna M.ª da Sylva, já defunta, e a contrahente bap.da nesta Igr.ª Matriz de Sacavem, onde é m.ra e se desobrigou a quaresma passada, e outras muitas. O qual recebim.to fiz perante as testemunhas seg.tes: João Fran.co(?), Bento da Cunha, o Ben.do Phelippe Freire de Moura e outras m.tas pessoas. Os quais contrahentes forão dispensados por Sua Santidade no segundo e terceiro grao de consanguinidade, como me constou pella Bulla […(?)] e Sentença do Ill.mo Arcebispo de …(?), Juiz da dita Bulla, a qual Sentença ficou na mão e poder dos contrahentes; e por verdade fiz este termo que assinei no mesmo dia, mes e anno.",
+    "O Prior Luis Joseph da Sylva. O Ben.do Phelippe de Moura. Bento da Cunha."
+   ],
+   "duvidas": "O apelido do pai da noiva lê-se «Marques» com dúvida. Não leio o apelido do juiz dos casamentos nem o título do arcebispo que deu a sentença da dispensa. O índice do livro dá a folha 46; o assento começa no verso da folha 45."
+  },
+  {
+   "id": "m-1733-joao-silva",
+   "lado": "materno",
+   "ano": 1733,
+   "tipo": "Batismo",
+   "titulo": "Batismo de João, filho de José da Silva e de Maria Tereza, que pode ser João da Silva Campos",
+   "data": "19 de abril de 1733",
+   "local": "Igreja Matriz de Nossa Senhora da Purificação, Sacavém, Loures",
+   "cota": "PT/TT/PRQ/PLRS12/001/B3, imagem m0044 (fl. 33)",
+   "link": "https://digitarq.arquivos.pt/fileViewer/82381ddba8ed46bc9324cf50fdb32a0e?isRepresentation=false&selectedFile=26517820&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "batismo1733-joao-silva.jpg",
+     "legenda": "O assento, o primeiro da página, com «João» à margem (imagem m0044, página da direita)"
+    },
+    {
+     "f": "plrs12-001-b3-m0044.jpg",
+     "legenda": "As duas páginas do livro de batismos de Sacavém de 1729–1751 (imagem m0044)"
+    }
+   ],
+   "pessoas": [
+    "m108",
+    "m216",
+    "m217"
+   ],
+   "parentes": [],
+   "estado": "hipótese",
+   "nota": "João, filho de José da Silva e de Maria Tereza, ambos naturais de Sacavém, foi batizado em Sacavém a 19 de abril de 1733. O batismo do neto, em 1773, diz que João da Silva Campos (108) era natural de Sacavém e filho de José da Silva e de Maria Tereza, por isso este pode ser o batismo dele; teria cerca de 40 anos em 1773. O assento não diz mais nada sobre os pais. Encontrei-o pelo índice no fim do livro («João f.º de Joze da Silva e de M.ª Thereza, f. 33»). O mesmo índice tem um irmão José, na folha 17.",
+   "transcricao": [
+    "À margem: «João».",
+    "Aos dezanove dias do mes de Abril de mil settecentos trinta e tres, nesta Igr.ª Matriz de N. S.ra da Purificação de Sacavem, baptizei solemnem.te e puz os Santos Oleos a João, filho de Joseph da Sylva e de sua m.er M.ª Tereza, ambos naturais desta freg.ª. Foi seu padrinho Felix Cardoso(?) de Sá, e por procuração tocou por elle […(?)]. E por verdade fiz este termo que assinei, era ut supra.",
+    "O Prior Luis Joseph da Sylva."
+   ],
+   "duvidas": "Não leio quem tocou por procuração em nome do padrinho. Nada no assento liga este João ao João da Silva Campos que casou com Jozefa Maria, além dos nomes e da terra; José da Silva e Maria Tereza eram nomes comuns em Sacavém."
+  },
+  {
    "id": "m-1726-casamento-antunes",
    "lado": "materno",
    "ano": 1726,
@@ -16738,10 +16810,11 @@ window.DADOS = {
     "Óbito de Manuel Ferreira Aresta, viúvo em 1896: não está nos óbitos de Apelação de 1897 a 1905 nem nos de Sacavém de 1897 a 1910; talvez tenha morrido noutra freguesia.",
     "Batismos dos outros filhos de Domingos Ignacio de Campos e Joanna da Encarnação Gil: depois de 1880, e os quatro menores em 1908 (não estão nos índices de batismos de Sacavém de 1889 a 1902). Já encontrados: Luiz (1868), Izabel (1869), Agostinha e Augusto (1874), as gémeas Anna Maria e Guilhermina (1875) Joaquim (1878) um rapaz que morreu em agosto de 1880 com cerca de seis meses, batizado em casa, e, só pelos óbitos, Maria da Piedade (batizada em casa, morreu em 1872) e Lucinda(?) (morreu em 1873). Nas margens dos batismos de junho de 1867 a 1873 e de 1876, 1877, 1879 e 1880 não vi mais nenhum, mas o óbito de Lucinda diz que foi batizada em Sacavém em 1873, por isso posso ter falhado algum. Nas margens de 1881 a 1884 também não vi nenhum, mas li-as à procura de Maria Adelaide; Joanna tinha então mais de 40 anos.",
     "Que foi feito de Maria (n. 1839) e de Leocadia (n. 1843); se houve filhos de Luiz Ignacio e Maximiana batizados fora de Sacavém (nas margens dos batismos de Sacavém de agosto de 1838 a 1859 só encontrei Maria, Domingos, Leocadia, José e a Maria de 1853); batismo de Luiz Ignacio em Santa Iria de Azóia (depois de 1809); o parentesco entre os dois (dispensa de consanguinidade em 1838).",
-    "Primeiro casamento de Maria da Conceição com José da Cunha (Sacavém, c. 1790–1805) e irmãos mais velhos de Maximiana (1807–1812); batismo de Marcos Antunes em Sacavém (c. 1727–1736, depois do casamento dos pais em 1726) e de Anna Tereza em São Silvestre de Unhos; casamento de João da Silva e Jozefa Maria em Santo Antão do Tojal, antes de 1773, e o batismo dele em Sacavém.",
+    "Primeiro casamento de Maria da Conceição com José da Cunha (Sacavém, c. 1790–1805) e irmãos mais velhos de Maximiana (1807–1812); batismo de Marcos Antunes em Sacavém (c. 1727–1736, depois do casamento dos pais em 1726) e de Anna Tereza em São Silvestre de Unhos; casamento de João da Silva e Jozefa Maria em Santo Antão do Tojal, antes de 1773 (o batismo dele pode ser o de 1733).",
     "Batismo de Maria Adelaide de Campos, filha de José Ignacio e Lucia Maria. Já procurei nos índices de batismos de Sacavém de 1876, 1877, 1880, 1885 a 1887 e 1889 a 1902, e nas margens dos livros de junho de 1867 a 1876, 1878, 1879 e 1881 a 1884; antes de 1867 Lucia tinha menos de 13 anos (nasceu por volta de 1854). Falta também o batismo de Lucia Maria (c. 1853–1854; não está em Sacavém de abril de 1853 a outubro de 1854).",
     "Casamento civil de Luiz de Campos (n. 1886/87) com Mariana Fernandes em Loures (10-6-1911) e o óbito dele em Sacavém (24-8-1927, assento n.º 123).",
-    "Batismos de José Antunes no Lumiar e de Antónia Joaquina em Sacavém (antes de 1710); primeiro casamento de José Antunes com Damiana da Cruz (índice de Sacavém, folha 43)."
+    "Batismos de José Antunes no Lumiar e de Antónia Joaquina em Sacavém (antes de 1710); primeiro casamento de José Antunes com Damiana da Cruz (índice de Sacavém, folha 43).",
+    "Confirmar os pais de João da Silva Campos: achar o casamento de José da Silva com Maria Thereza de Jesus (Sacavém, 1750, folha 129 do índice, que não está na folha 129) e a idade de João no óbito ou no casamento."
    ],
    "procuras": [
     [
@@ -17103,6 +17176,16 @@ window.DADOS = {
      "Casamento de Manuel Ignacio e Luiza Rita",
      "Índice de noivos do livro de casamentos de Santa Iria de Azóia de 1780–1799 (letra M)",
      "Não está."
+    ],
+    [
+     "Batismo de João da Silva Campos, filho de José da Silva e de Maria Tereza",
+     "Índice de batizados no fim do livro de batismos de Sacavém de 1729–1751 (letra J)",
+     "Há um João destes pais a 19 de abril de 1733 (imagem m0044) e um José na folha 17. Fica como hipótese."
+    ],
+    [
+     "Casamento de José da Silva e Maria Tereza",
+     "Índice de noivos do livro de casamentos de Sacavém de 1701–1762",
+     "Há dois: 22 de dezembro de 1723 (imagem m0046, lido) e um com Maria Thereza de Jesus na folha 129 (1750), que não encontrei nas imagens m0129 a m0131."
     ]
    ],
    "livros": [
