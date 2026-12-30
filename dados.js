@@ -1495,7 +1495,8 @@ window.DADOS = {
    "lugar": "Marmelete",
    "texto": [
     "[documentado] Avó paterna de José Joaquim (casamento de 1831). Da freguesia do Marmelete.",
-    "[documentado] Filha de António Pires e de Isabel de Freitas, do Marmelete (casamento de 1801)."
+    "[documentado] Filha de António Pires e de Isabel de Freitas, do Marmelete (casamento de 1801).",
+    "[provável] Nasceu depois de junho(?) de 1725, quando os pais casaram no Marmelete. A mãe, Izabel de Freitas, era irmã de Catherina Fella (141), avó de Ignácia Maria (35)."
    ]
   },
   {
@@ -1876,7 +1877,8 @@ window.DADOS = {
    "aka": "",
    "lugar": "Marmelete",
    "texto": [
-    "[documentado] Avô materno de Joaquim Duarte (casamento de 1801). Da freguesia do Marmelete."
+    "[documentado] Avô materno de Joaquim Duarte (casamento de 1801). Da freguesia do Marmelete.",
+    "[provável] Casou no Marmelete em junho(?) de 1725 com Izabel de Freitas; o assento chama-lhe António Pires da Costa e dá-o como filho de Pedro(?) Gonçalves(?) e de Margarida Luis, já defuntos. O apelido Costa passou à filha Maria da Costa (65)."
    ]
   },
   {
@@ -1889,7 +1891,8 @@ window.DADOS = {
    "aka": "",
    "lugar": "Marmelete",
    "texto": [
-    "[documentado] Avó materna de Joaquim Duarte (casamento de 1801). Escrito «Izabel de Freitas». Da freguesia do Marmelete."
+    "[documentado] Avó materna de Joaquim Duarte (casamento de 1801). Escrito «Izabel de Freitas». Da freguesia do Marmelete.",
+    "[provável] Casou no Marmelete em junho(?) de 1725 com António Pires da Costa. Filha de Domingos Alvares e de Maria de Freitas, como Catherina Fella (141) e Maria de Freitas, que casou em 1719: eram irmãs. Tiveram dispensa de parentesco no 4.º grau."
    ]
   },
   {
@@ -2091,7 +2094,8 @@ window.DADOS = {
     "[documentado] Em fevereiro de 1768 é avó paterna de Ignácia, filha de José Fernandes e Maria Rodrigues, de «Gueyna»: muito provavelmente Ignácia Maria (35).",
     "[provável] Em agosto de 1739 era viúva e morava em Gueina; a filha Izabel Fernandes de Freitas casou nesse mês. O assento escreve claramente «Fella».",
     "[provável] Casou no Marmelete a 27 de julho de 1711 com Domingos Fernandes; o assento dá-a como filha de Domingos Alvares e de Maria de Freitas, moradores nos Grelhos. Daí deve vir o apelido «de Freitas» da filha Izabel.",
-    "[provável] Em outubro de 1719 a irmã Maria de Freitas, filha dos mesmos pais, casou no Marmelete com Gregório Lourenço, viúvo, da Bordeira(?)."
+    "[provável] Em outubro de 1719 a irmã Maria de Freitas, filha dos mesmos pais, casou no Marmelete com Gregório Lourenço, viúvo, da Bordeira(?).",
+    "[provável] Irmã de Izabel de Freitas (131), que casou em 1725 com António Pires da Costa: as duas são filhas de Domingos Alvares e de Maria de Freitas. Assim, José Fernandes (70) e Maria da Costa (65) eram primos direitos."
    ]
   },
   {
@@ -2346,6 +2350,60 @@ window.DADOS = {
    ]
   },
   {
+   "id": "p260",
+   "lado": "paterno",
+   "sosa": 260,
+   "nome": "Pedro(?) Gonçalves(?)",
+   "anos": "",
+   "estado": "provável",
+   "aka": "",
+   "lugar": "Gr[...]os(?), Marmelete",
+   "texto": [
+    "[provável] Pai de António Pires da Costa (130). Sabe-se pelo casamento do filho com Izabel de Freitas, em junho(?) de 1725, no Marmelete; já tinha morrido. O nome lê-se «P.º Glz», com dúvida."
+   ]
+  },
+  {
+   "id": "p261",
+   "lado": "paterno",
+   "sosa": 261,
+   "nome": "Margarida Luis",
+   "anos": "",
+   "estado": "provável",
+   "aka": "",
+   "lugar": "Gr[...]os(?), Marmelete",
+   "texto": [
+    "[provável] Mãe de António Pires da Costa (130). Já tinha morrido quando o filho casou no Marmelete, em junho(?) de 1725."
+   ]
+  },
+  {
+   "id": "p262",
+   "lado": "paterno",
+   "sosa": 262,
+   "nome": "Domingos Alvares",
+   "anos": "",
+   "estado": "provável",
+   "aka": "",
+   "lugar": "Gr[...]os(?), Marmelete",
+   "texto": [
+    "[provável] Pai de Izabel de Freitas (131) (casamento da filha, junho(?) de 1725, no Marmelete).",
+    "[provável] É o mesmo homem que 282, pai de Catherina Fella (141): Izabel de Freitas e Catherina Fella eram irmãs. Por isso aparece duas vezes na árvore."
+   ]
+  },
+  {
+   "id": "p263",
+   "lado": "paterno",
+   "sosa": 263,
+   "nome": "Maria de Freitas",
+   "anos": "",
+   "estado": "provável",
+   "aka": "",
+   "lugar": "Gr[...]os(?), Marmelete",
+   "texto": [
+    "[provável] Mãe de Izabel de Freitas (131) (casamento da filha, junho(?) de 1725, no Marmelete). A filha usa o apelido dela.",
+    "[provável] É a mesma mulher que 283, mãe de Catherina Fella (141): Izabel de Freitas e Catherina Fella eram irmãs. Por isso aparece duas vezes na árvore."
+   ]
+  },
+  {
    "id": "p360",
    "lado": "paterno",
    "sosa": 360,
@@ -2543,7 +2601,8 @@ window.DADOS = {
    "lugar": "Grelhos, Marmelete",
    "texto": [
     "[provável] Pai de Catherina Fella (141). Sabe-se só pelo casamento da filha com Domingos Fernandes, a 27 de julho de 1711, no Marmelete; moradores nos Grelhos.",
-    "[provável] Em outubro de 1719 a filha Maria de Freitas casou no Marmelete com Gregório Lourenço, viúvo de Izabel Dias. O assento não diz se os pais eram vivos."
+    "[provável] Em outubro de 1719 a filha Maria de Freitas casou no Marmelete com Gregório Lourenço, viúvo de Izabel Dias. O assento não diz se os pais eram vivos.",
+    "[provável] Em junho(?) de 1725 outra filha, Izabel de Freitas (131), casou no Marmelete com António Pires da Costa. Por isso aparece também como 262."
    ]
   },
   {
@@ -2557,7 +2616,8 @@ window.DADOS = {
    "lugar": "Grelhos, Marmelete",
    "texto": [
     "[provável] Mãe de Catherina Fella (141) (casamento da filha, 27 de julho de 1711). A neta Izabel Fernandes de Freitas, que casou em 1739, usa o apelido dela.",
-    "[provável] Em outubro de 1719 a filha Maria de Freitas casou no Marmelete com Gregório Lourenço, viúvo de Izabel Dias. O assento não diz se os pais eram vivos."
+    "[provável] Em outubro de 1719 a filha Maria de Freitas casou no Marmelete com Gregório Lourenço, viúvo de Izabel Dias. O assento não diz se os pais eram vivos.",
+    "[provável] Em junho(?) de 1725 outra filha, Izabel de Freitas (131), casou no Marmelete com António Pires da Costa. Por isso aparece também como 263."
    ]
   },
   {
@@ -4209,14 +4269,14 @@ window.DADOS = {
     "p283"
    ],
    "nome": "Maria de Freitas",
-   "relacao": "irmã provável de Catherina Fella",
-   "texto": "Filha de Domingos Alvares e de Maria de Freitas, como Catherina Fella (141). Casou no Marmelete em outubro de 1719 com Gregório Lourenço, viúvo de Izabel Dias, morador na Bordeira(?).",
+   "relacao": "irmã provável de Catherina Fella e de Izabel de Freitas",
+   "texto": "Filha de Domingos Alvares e de Maria de Freitas, como Catherina Fella (141). Casou no Marmelete em outubro de 1719 com Gregório Lourenço, viúvo de Izabel Dias, morador na Bordeira(?). Era também irmã de Izabel de Freitas (131), que casou em 1725.",
    "estado": "provável",
    "membros": [
     {
      "nome": "Maria de Freitas",
      "anos": "",
-     "relacao": "irmã provável de Catherina Fella",
+     "relacao": "irmã provável de Catherina Fella e de Izabel de Freitas",
      "docs": [
       "p-1719-casamento-maria-de-freitas"
      ],
@@ -4624,6 +4684,44 @@ window.DADOS = {
     "O Cura João de Thiago Duarte"
    ],
    "duvidas": "Leio com dúvida os dois sítios («dos Silos» e «do Esp[...]», talvez Espargal ou Esporão), o nome do pai da noiva (abreviado «L.º») e o apelido da mãe dela. O nome da primeira testemunha lê-se «Antonio Pires da Costa» ou «da Porta»: um António Pires é pai de Maria da Costa (65), mulher de Manoel Duarte, mas não sei se é o mesmo."
+  },
+  {
+   "id": "p-1725-casamento-antonio-pires-izabel-de-freitas",
+   "lado": "paterno",
+   "ano": 1725,
+   "tipo": "Casamento",
+   "titulo": "Casamento de António Pires da Costa e Izabel de Freitas, pais de Maria da Costa",
+   "data": "4 de junho(?) de 1725",
+   "local": "Marmelete, Monchique",
+   "cota": "PT/TT/PRQ/PMCQ02/002/C2, imagem 32, fundo da página da esquerda",
+   "link": "https://digitarq.arquivos.pt/details?id=06a440034d1d4281963725c4891ec0e6",
+   "imagens": [
+    {
+     "f": "1725-casamento-antonio-pires-izabel-de-freitas-marmelete-c2-img32.jpg",
+     "legenda": "Imagem 32, página da esquerda: na margem, «Ant.º Pires e Izabel de Freitas»; à direita, a nota da dispensa no 4.º grau."
+    }
+   ],
+   "pessoas": [
+    "p130",
+    "p131",
+    "p260",
+    "p261",
+    "p262",
+    "p263"
+   ],
+   "parentes": [
+    "r-maria-de-freitas"
+   ],
+   "estado": "provável",
+   "nota": "António Pires da Costa, filho de Pedro(?) Gonçalves(?) e de Margarida Luis, já defuntos, casou com Izabel de Freitas, filha de Domingos Alvares e de Maria de Freitas, todos dos «Gr[...]os», talvez os Grelhos, onde moravam os pais de Catherina Fella em 1711. São os nomes dos avós maternos de Joaquim Duarte (32) no casamento dele em 1801: António Pires e Isabel de Freitas, do Marmelete. A noiva é filha do mesmo casal que Catherina Fella (141): as duas eram irmãs, e por isso Domingos Alvares e Maria de Freitas aparecem duas vezes na árvore (262 e 263, 282 e 283). Os noivos tiveram dispensa de parentesco no 4.º grau.",
+   "transcricao": [
+    "[margem:] Ant.º Pires e Izabel de Freitas",
+    "Aos quatro dias do mes de Junho(?) de mil e settecentos e vinte e cinco annos, em prezença de mim o Padre João de Thiago Duarte, Cura nesta Igreja de Nossa Senhora da Encarnação do lugar do Marmelete, e das testemunhas abaixo nomeadas e assignadas, se celebraram por palavras de prezente na forma do Sagrado Concilio Tridentino e Constituições do Bispado Antonio Pires da Costa, filho de Pedro(?) Gonçalves(?) e de Margarida Luis, já defuntos, moradores no lugar dos Gr[...]os(?), e Izabel de Freitas, filha de Domingos Alvres e de Maria de Freitas, todos(?) do mesmo lugar. Foram testemunhas Alexandre(?) [...] Agoas(?), ajudador desta Igreja(?), e Manoel Roiz, dos [...](?), de que fiz este termo que assignei com as dittas testemunhas, dia, mes, era ut supra.",
+    "O Cura João de Thiago Duarte",
+    "[assinaturas e sinais das testemunhas]",
+    "[à direita:] Foram dispensados no 4.º grao de consanguinidade(?). Duarte"
+   ],
+   "duvidas": "Leio com dúvida o mês (junho ou julho), o nome do pai do noivo («P.º Glz», talvez Pedro Gonçalves ou Pedro Gil), o sítio («dos Gr[...]os», talvez Grelhos ou Gravatos) e os nomes das testemunhas. Não sei por que grau de parentesco os noivos precisaram de dispensa."
   },
   {
    "id": "p-1735-casamento-rodrigues-pacheca",
@@ -10756,7 +10854,7 @@ window.DADOS = {
     "Assento de nascimento de Isabel Maria Alves (1), de 28 de dezembro de 1931: registo civil com menos de 100 anos, só por certidão de uma conservatória. Confirmaria onde nasceu (Olhão?).",
     "[informação] Recado do avô paterno ao filho, em dezembro de 2026: «O nome do teu Avô paterno era Manuel Gomes de Figueiredo, e o da tua Avó materna era Maria do Céu sem apelidos. Todavia ela pertencia ao clan dos Leandros do Concelho de Viseu.» Manuel Gomes de Figueiredo deve ser o pai do avô paterno, marido de Isabel Maria Alves (1). Onde encaixa Maria do Céu está por confirmar: a mãe de Isabel Maria Alves é Teresa Joaquina, de Bensafrim (3). Nenhum registo lido ainda; a procurar nos livros do concelho de Viseu.",
     "Batismo e data de nascimento de Teresa Joaquina (3) e os pais dela. Os livros de Bensafrim de 1906 a 1911 e o Registo Civil de Lagos não aparecem no DigitArq.",
-    "Batismos dos filhos André(?) e Manoel, entre 1790 e 1802: não estão em linha. Casamento dos pais de Ignácia Maria (70, 71), da Gurina, no Marmelete, anterior a 1757 se a Maria batizada nesse ano for irmã de Ignácia: não está nas margens do Marmelete de 1733 a 1774 (C3); falta Bensafrim e a Mexilhoeira Grande. Casamento dos pais de 68 (136, 137): antes de 1733, no Marmelete C2 (em curso; um João Rodrigues casou com Joanna Maria em 1719, sem prova de que sejam 136 e 137). Batismos de Bartholomeu Dias (68) e Maria Pacheca (69), antes de 1736: Marmelete B1 a B3. Pais de 130 a 135: Marmelete e Montes Ruivos, em Odiáxere (os de 128 e 129 estão no casamento de 1721). Pais de 68 a 79: Marmelete, Bordeira, Lagos, Cercal, Odemira e Alvor.",
+    "Batismos dos filhos André(?) e Manoel, entre 1790 e 1802: não estão em linha. Casamento dos pais de Ignácia Maria (70, 71), da Gurina, no Marmelete, anterior a 1757 se a Maria batizada nesse ano for irmã de Ignácia: não está nas margens do Marmelete de 1733 a 1774 (C3); falta Bensafrim e a Mexilhoeira Grande. Casamento dos pais de 68 (136, 137): antes de 1733, no Marmelete C2 (em curso; um João Rodrigues casou com Joanna Maria em 1719, sem prova de que sejam 136 e 137). Batismos de Bartholomeu Dias (68) e Maria Pacheca (69), antes de 1736: Marmelete B1 a B3. Pais de 132 a 135: Marmelete e Montes Ruivos, em Odiáxere (os de 128 a 131 estão nos casamentos de 1721 e 1725). Pais de 68 a 79: Marmelete, Bordeira, Lagos, Cercal, Odemira e Alvor.",
     "Primeiro casamento de Jacinto d'Almeida (20). Batismos de Jacinto e de Joaquina Thereza (21). Pais de 40 a 43: livros de Aljezur, de Budens e de Bensafrim.",
     "Batismos de Domingos dos Reis (46) e Thereza de Jesus (47), por volta de 1770–1785, em Odiáxere e Lagos. Primeiro casamento de Thereza, com Ignacio Rodrigues. Pais de 184 a 187, de Odiáxere.",
     "Primeiro casamento de Joaquim José Barbudo, com Maria da Glória.",
@@ -10954,7 +11052,7 @@ window.DADOS = {
     [
      "Casamentos de 128 a 141 e de 360 a 367, anteriores a 1733",
      "Marmelete C2 (1710 a 1733), margens a partir da imagem 3",
-     "Em curso (imagens 3 a 25 lidas). Na imagem 24 está o casamento de João Rodrigues Duarte e Maria da Encarnação Faria (128, 129), a 6-10-1721, com os pais de ambos (256 a 259) (documento publicado). Na imagem 21 está o casamento de Maria de Freitas, irmã de Catherina Fella (141), em outubro de 1719 (documento publicado). Na imagem 20 está o casamento de Manoel Dias e Maria Rodrigues (138, 139), a 18-9-1719, com os pais de ambos (276 a 279); a mãe da noiva chama-se Maria Pacheca (documento publicado). Na imagem 4 está o casamento de Domingos Fernandes e Catherina Fella (140, 141), a 27-7-1711, com os pais de ambos (280 a 283); na imagem 17, o de Domingos Pires e Francisca de Jesus (366, 367), a 5-9-1718, com os pais de ambos (732 a 735); na imagem 19, a 25-7-1719, o de um João Rodrigues, de São Teotónio, com Joanna Maria, viúva de Manoel Luiz (hipótese para 136 e 137) (documentos publicados). Menções sem documento próprio: a 30-7-1714 Lourenço Rodrigues Andrez (364?) foi testemunha e assinou no casamento de João Andrez, da Rua Nova; a 17-10-1718 uma Margarida Fella, filha de Domingos e de Catherina Fella, já defuntos, casou com Manoel Vicente; não pode ser filha de 140 e 141, que casaram em 1711."
+     "Em curso (imagens 3 a 34 lidas). Na imagem 32 está o casamento de António Pires da Costa e Izabel de Freitas (130, 131), em junho(?) de 1725, com os pais de ambos (260 a 263); a noiva é irmã de Catherina Fella (141) (documento publicado). Na imagem 24 está o casamento de João Rodrigues Duarte e Maria da Encarnação Faria (128, 129), a 6-10-1721, com os pais de ambos (256 a 259) (documento publicado). Na imagem 21 está o casamento de Maria de Freitas, irmã de Catherina Fella (141), em outubro de 1719 (documento publicado). Na imagem 20 está o casamento de Manoel Dias e Maria Rodrigues (138, 139), a 18-9-1719, com os pais de ambos (276 a 279); a mãe da noiva chama-se Maria Pacheca (documento publicado). Na imagem 4 está o casamento de Domingos Fernandes e Catherina Fella (140, 141), a 27-7-1711, com os pais de ambos (280 a 283); na imagem 17, o de Domingos Pires e Francisca de Jesus (366, 367), a 5-9-1718, com os pais de ambos (732 a 735); na imagem 19, a 25-7-1719, o de um João Rodrigues, de São Teotónio, com Joanna Maria, viúva de Manoel Luiz (hipótese para 136 e 137) (documentos publicados). Menções sem documento próprio: a 30-7-1714 Lourenço Rodrigues Andrez (364?) foi testemunha e assinou no casamento de João Andrez, da Rua Nova; a 17-10-1718 uma Margarida Fella, filha de Domingos e de Catherina Fella, já defuntos, casou com Manoel Vicente; não pode ser filha de 140 e 141, que casaram em 1711. Na imagem 27, em fevereiro de 1722, outra Maria de Freitas, filha de Manoel Martins(?), casou com Vicente Gonçalves; não é a irmã de 141."
     ]
    ],
    "armadilhas": [
