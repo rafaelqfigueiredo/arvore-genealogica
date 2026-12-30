@@ -5241,7 +5241,7 @@ window.DADOS = {
    ],
    "nome": "Domingos Ignacio de Campos, Leocadia e José Ignacio de Campos",
    "relacao": "irmãos de Maria José",
-   "texto": "Filhos de Luiz Ignacio e Maximiana Maria da Conceição, com os mesmos quatro avós de Maria José. Domingos nasceu a 14-7-1842 e foi batizado a 7-8-1842 em Sacavém. Foi comerciante, morou na Rua da Palmeira, em Sacavém, casou com Dona Joanna da Conceição(?) Campos e morreu a 24-8-1908, com 65 anos, deixando quatro filhos menores; o assento dá aos pais o apelido Campos. Leocadia nasceu a 1-11-1843 e foi batizada a 10-12-1843; não sei o que foi feito dela. José nasceu a 29-4-1849 e foi batizado a 2-8-1849 em Sacavém. É muito provavelmente José Ignacio de Campos, pedreiro, que, casado com Lucia Maria, natural de Sacavém, morreu na Calçada do Chafariz a 25-3-1909, com 61 anos, sem filhos menores. Com Lucia Maria, filha de Manuel Marques e de Jesuina Maria, José Ignacio teve pelo menos cinco filhos batizados em Sacavém: Maria Adelaide (mais velha; madrinha da irmã em 1895), Maximiana (n. 23-12-1888, morreu em 1949), Manuel (n. 16-2-1889; os dois foram batizados no mesmo dia, em 1893), Izabel (n. 10-6-1895) e Leandro (n. 26-5-1898, casou em 1935 com Maria Guilhermina dos Santos). Os quatro assentos dão os avós paternos Luiz Ignacio de Campos e Maximiana Maria, o que confirma a ligação. Em 1909 Izabel e Leandro ainda eram menores, ao contrário do que diz o óbito do pai. José Ignacio e Lucia Maria casaram em Sacavém a 27-2-1893, no dia em que batizaram Maximiana e Manuel; ele tinha 43 anos e ela 39. Lucia nasceu por volta de 1853–1854 em Sacavém, filha natural de Manuel Marques, do Milharado, e de Jesuina Maria, de Igreja Nova. Antes do casamento já tinham pelo menos mais dois filhos, Jesuina (n. 11-9-1883) e Luiz (n. 4-1-1886 ou 1887), batizados juntos em Sacavém a 30-10-1887; os assentos dão o avô materno como Manoel Marques Vidinhas. Luiz casou em 1911 com Mariana Fernandes e morreu em Sacavém em 1927.",
+   "texto": "Filhos de Luiz Ignacio e Maximiana Maria da Conceição, com os mesmos quatro avós de Maria José. Domingos nasceu a 14-7-1842 e foi batizado a 7-8-1842 em Sacavém. Foi comerciante, morou na Rua da Palmeira, em Sacavém, casou com Dona Joanna da Conceição(?) Campos e morreu a 24-8-1908, com 65 anos, deixando quatro filhos menores; o assento dá aos pais o apelido Campos. Leocadia nasceu a 1-11-1843 e foi batizada a 10-12-1843; não sei o que foi feito dela. José nasceu a 29-4-1849 e foi batizado a 2-8-1849 em Sacavém. É muito provavelmente José Ignacio de Campos, pedreiro, que, casado com Lucia Maria, natural de Sacavém, morreu na Calçada do Chafariz a 25-3-1909, com 61 anos, sem filhos menores. Com Lucia Maria, filha de Manuel Marques e de Jesuina Maria, José Ignacio teve pelo menos cinco filhos batizados em Sacavém: Maria Adelaide (mais velha; madrinha da irmã em 1895), Maximiana (n. 23-12-1888, morreu em 1949), Manuel (n. 16-2-1889; os dois foram batizados no mesmo dia, em 1893), Izabel (n. 10-6-1895) e Leandro (n. 26-5-1898, casou em 1935 com Maria Guilhermina dos Santos). Os quatro assentos dão os avós paternos Luiz Ignacio de Campos e Maximiana Maria, o que confirma a ligação. Em 1909 Izabel e Leandro ainda eram menores, ao contrário do que diz o óbito do pai. José Ignacio e Lucia Maria casaram em Sacavém a 27-2-1893, no dia em que batizaram Maximiana e Manuel; ele tinha 43 anos e ela 39. Lucia nasceu por volta de 1853–1854 em Sacavém, filha natural de Manuel Marques, do Milharado, e de Jesuina Maria, de Igreja Nova. Antes do casamento já tinham pelo menos mais três filhos: Elisa (n. 11-3-1879, batizada a 7-9-1879, morreu em 1950), e Jesuina (n. 11-9-1883) e Luiz (n. 4-1-1886 ou 1887), batizados juntos em Sacavém a 30-10-1887; os assentos dão o avô materno como Manoel Marques Vidinhas. Luiz casou em 1911 com Mariana Fernandes e morreu em Sacavém em 1927.",
    "estado": "documentado",
    "membros": [
     {
@@ -5290,7 +5290,8 @@ window.DADOS = {
       "m-1899-leandro",
       "m-1893-jose-campos-casamento",
       "m-1887-jesuina",
-      "m-1887-luiz"
+      "m-1887-luiz",
+      "m-1879-elisa"
      ]
     },
     {
@@ -5305,7 +5306,8 @@ window.DADOS = {
       "m-1899-leandro",
       "m-1909-jose-campos",
       "m-1887-jesuina",
-      "m-1887-luiz"
+      "m-1887-luiz",
+      "m-1879-elisa"
      ]
     },
     {
@@ -5314,6 +5316,14 @@ window.DADOS = {
      "relacao": "filha de José Ignacio",
      "docs": [
       "m-1895-izabel"
+     ]
+    },
+    {
+     "nome": "Elisa",
+     "anos": "1879 – 1950",
+     "relacao": "filha de José Ignacio",
+     "docs": [
+      "m-1879-elisa"
      ]
     },
     {
@@ -11690,6 +11700,43 @@ window.DADOS = {
    "duvidas": "As notas à margem de Hortência estão escritas muito pequenas: o ano do casamento (1917?), o número do maço e o ano da nota 2 (1967?) leem-se com dúvida. A nota 2 não escreve o ano da morte de Américo. Não sei se Hortência e Américo tiveram filhos."
   },
   {
+   "id": "m-1879-elisa",
+   "lado": "materno",
+   "ano": 1879,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Elisa, filha de José Ignacio de Campos e Lucia Maria",
+   "data": "7 de setembro de 1879 (nasceu a 11 de março de 1879)",
+   "local": "Igreja de Nossa Senhora da Purificação, Sacavém, Loures",
+   "cota": "PT/TT/PRQ/PLRS12/001/B13, 1879, n.º 33, imagem m0012",
+   "link": "https://digitarq.arquivos.pt/fileViewer/f50910b9085143658733f14a185f3364?isRepresentation=false&selectedFile=26515678&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "jose-campos1879-elisa.jpg",
+     "legenda": "Recorte do assento n.º 33, com o averbamento do óbito à margem (imagem m0012)"
+    },
+    {
+     "f": "plrs12-001-b13-m0012.jpg",
+     "legenda": "Página do livro de batismos de Sacavém de 1879 com o assento de Elisa (imagem m0012)"
+    }
+   ],
+   "pessoas": [
+    "m26",
+    "m27"
+   ],
+   "parentes": [
+    "r-campos"
+   ],
+   "estado": "documentado",
+   "nota": "Elisa é a filha mais velha de José Ignacio e Lucia Maria que se conhece por documento, quatro anos mais velha do que Jesuina. Os pais ainda eram solteiros; ele era pedreiro. Os avós paternos, Luiz Ignacio de Campos e Maximiana Maria, são os pais de Maria José, por isso Elisa é prima direita de José Mendes (n. 1874). A madrinha, Lucia Monica, de Sacavém, é a mesma de Jesuina em 1887. O averbamento à margem diz que morreu a 10 de setembro de 1950 (registo n.º 341 da Conservatória de Loures).",
+   "transcricao": [
+    "À margem: «N.º 33 — Eliza — f.ª n.al de José Ignacio de Campos.»",
+    "Averbamento à margem: «N.º 1 — Faleceu em 10 do corrente. Registo 341 da Conservatória de Loures. Doc. n.º 3857, maço 3. Lisboa, 1?(7) de Setembro de 1950.» [assinatura]",
+    "Aos sete dias do mez de Setembro do anno de mil oito centos setenta e nove, nesta Egreja Parochial de Nossa Senhora da Purificação de Sacavem, concelho dos Olivaes, diocese de Lisbôa, baptizei solemnemente um individuo do sexo feminino a quem dei o nome de Eliza, que nasceu nesta freguezia ás cinco horas da manhã do dia onze de Março do dito anno, filha natural de José Ignacio de Campos, solteiro, pedreiro, e de Lucia Maria, solteira, ambos de Sacavem onde são moradores; neta paterna de Luiz Ignacio de Campos e Maximiana Maria, materna de Manoel Marques e Jesuina Maria. Foram padrinhos José dos Anjos, pedreiro, de Alcobaça, e Lucia Monica, de Sacavem, os quaes sei serem os proprios. E para constar lavrei em duplicado este assento, que foi lido e conferido perante o pae e padrinhos, não assignando a madrinha por não saber escrever, nem o pae. Era ut supra.",
+    "O Prior José Luiz de Gouvêa Rabaça."
+   ],
+   "duvidas": "O dia da nota do averbamento (1 de setembro de 1950 ou 17 de setembro de 1950) lê-se mal; «10 do corrente» refere-se ao mês dessa nota, por isso leio a morte como 10-9-1950. O apelido da madrinha lê-se «Monica»; no assento de Jesuina (1887) li «Monice(?)», que deve ser o mesmo nome. Não sei se o padrinho José dos Anjos assinou: a parte de baixo do assento não traz assinaturas além da do prior."
+  },
+  {
    "id": "m-1887-jesuina",
    "lado": "materno",
    "ano": 1887,
@@ -13527,7 +13574,7 @@ window.DADOS = {
     "Casamento de Domingos Ignacio de Campos e Joanna da Conceição(?) Campos, e os batismos dos quatro filhos (menores em 1908): não estão nos índices de batismos de Sacavém de 1889 a 1902; talvez tenham nascido noutra freguesia.",
     "Que foi feito de Leocadia (n. 1843); mais filhos de Luiz Ignacio e Maximiana nos batismos de Sacavém de 1838 a 1859; batismo de Luiz Ignacio em Santa Iria de Azóia (depois de 1809); o parentesco entre os dois (dispensa de consanguinidade em 1838).",
     "Primeiro casamento de Maria da Conceição com José da Cunha (Sacavém, c. 1790–1805) e irmãos mais velhos de Maximiana (1807–1812); batismo de Marcos Antunes em Sacavém (c. 1725–1736) e de Anna Tereza em São Silvestre de Unhos; casamento de João da Silva e Jozefa Maria em Santo Antão do Tojal, antes de 1773, e o batismo dele em Sacavém.",
-    "Batismo de Maria Adelaide de Campos, filha de José Ignacio e Lucia Maria (não está nos índices de batismos de Sacavém de 1885 a 1887 nem de 1889 a 1902), e o de Lucia Maria (c. 1853–1854; não está em Sacavém de abril de 1853 a outubro de 1854).",
+    "Batismo de Maria Adelaide de Campos, filha de José Ignacio e Lucia Maria. Já procurei nos índices de batismos de Sacavém de 1876, 1877, 1880, 1885 a 1887 e 1889 a 1902, e nas margens dos livros de 1879 e de 1881 a 1884; falta 1875, 1878 e os anos antes de 1875. Falta também o batismo de Lucia Maria (c. 1853–1854; não está em Sacavém de abril de 1853 a outubro de 1854).",
     "Casamento civil de Luiz de Campos (n. 1886/87) com Mariana Fernandes em Loures (10-6-1911) e o óbito dele em Sacavém (24-8-1927, assento n.º 123).",
     "Óbito de Luiza do Rosário, antes de dezembro de 1896: não está nos óbitos de Apelação de 1885 a 1896; talvez tenha morrido antes de 1885 ou noutra freguesia."
    ],
@@ -13796,6 +13843,11 @@ window.DADOS = {
      "Batismo de Lucia Maria (c. 1853–1854)",
      "Batismos de Sacavém de abril de 1853 a outubro de 1854 (livro B7, imagens m0162–m0172)",
      "Não encontrado."
+    ],
+    [
+     "Batismo de Maria Adelaide de Campos e de outros filhos de José Ignacio de Campos",
+     "Margens dos livros de batismos de Sacavém de 1879, 1881, 1882, 1883 e 1884",
+     "Encontrada Elisa (n. 11-3-1879), filha de José Ignacio e Lucia Maria. As Adelaides batizadas nesses anos (1879 n.º 40, 1882 n.os 2 e 37, 1883 n.os 7 e 52, 1884 n.º 2) são filhas de outros pais. Em 1879 o padrinho da Adelaide n.º 40 é um Domingos de Campos Rodrigues, solteiro, taberneiro; não sei se é Domingos Ignacio de Campos."
     ]
    ],
    "livros": [
