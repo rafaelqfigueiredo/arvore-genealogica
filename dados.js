@@ -11829,6 +11829,11 @@ window.DADOS = {
      "Casamento de Marcos Antunes e Anna Tereza (antes de 1771)",
      "Índices de noivos dos livros de casamentos de Sacavém de 1763–1792 (não está) e de 1701–1762 (no fim do livro)",
      "Encontrado no livro de 1701–1762: agosto(?) de 1756, imagem m0151. Ela foi batizada em São Silvestre de Unhos."
+    ],
+    [
+     "Casamento de Domingos Ignacio de Campos e Joanna da Conceição(?) Campos",
+     "Casamentos de Sacavém de 1889 e 1890 (livros anuais, nomes à margem)",
+     "Não está. Em 1889 há um Joaquim Agostinho de Campos, casado com Susanna Augusta de Jesus, que não é desta família."
     ]
    ],
    "livros": [
