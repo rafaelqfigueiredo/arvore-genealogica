@@ -670,16 +670,17 @@ window.DADOS = {
    "lado": "materno",
    "sosa": 220,
    "nome": "José Antunes",
-   "anos": "",
+   "anos": "1705",
    "estado": "provável",
    "aka": "",
    "lugar": "Lumiar; Sacavém",
    "texto": [
-    "[provável] Pai de Marcos Antunes (110), pelos batismos das netas Justina (1771) e Maria (1772), em Sacavém. Não sei onde nasceu nem quando morreu. Uma das testemunhas do casamento da neta Maria, em 1806, chama-se José Antunes; não sei se é ele.",
+    "[provável] Pai de Marcos Antunes (110), pelos batismos das netas Justina (1771) e Maria (1772), em Sacavém. Não sei quando morreu. Uma das testemunhas do casamento da neta Maria, em 1806, chama-se José Antunes; não sei se é ele.",
     "[provável] Também nomeado no casamento do filho Marcos, em Sacavém, em 1756.",
     "[provável] Casou, já viúvo de Damiana da Cruz, com Antónia Joaquina em Sacavém, a 19-5-1726. O assento diz que era filho de Francisco Antunes e de Maria da Conceição, que foi batizado no Lumiar e que vivia em Sacavém.",
     "[provável] O batismo do filho Marcos, em Sacavém, a 7-4-1737, repete os nomes e as terras do casamento de 1726.",
-    "[provável] Casou primeiro com Damiana da Cruz, em Sacavém, a 16-11-1722. Esse assento diz que foi batizado na freguesia de São João do lugar do Lumiar."
+    "[provável] Casou primeiro com Damiana da Cruz, em Sacavém, a 16-11-1722. Esse assento diz que foi batizado na freguesia de São João do lugar do Lumiar.",
+    "[provável] Batizado no Lumiar a 5-12-1705, filho de Francisco Antunes e de Maria da Conceição. Tinha 16 anos no primeiro casamento, em 1722."
    ]
   },
   {
@@ -739,7 +740,8 @@ window.DADOS = {
    "lugar": "Campo Grande (Lisboa)",
    "texto": [
     "[provável] Pai de José Antunes (220), pelo casamento deste em Sacavém, em 1726, onde se diz que foi batizado na freguesia dos Santos Reis do Campo Grande. O nome próprio está abreviado e lê-se com dúvida. Não sei mais nada.",
-    "[provável] O primeiro casamento do filho José, em Sacavém, a 16-11-1722, escreve o nome por inteiro: «Fran.co Antunes»."
+    "[provável] O primeiro casamento do filho José, em Sacavém, a 16-11-1722, escreve o nome por inteiro: «Fran.co Antunes».",
+    "[provável] Pai de José, batizado no Lumiar a 5-12-1705."
    ]
   },
   {
@@ -753,7 +755,8 @@ window.DADOS = {
    "lugar": "Lumiar (Lisboa)",
    "texto": [
     "[provável] Mulher de Francisco(?) Antunes e mãe de José Antunes (220), pelo casamento deste em Sacavém, em 1726, onde se diz que foi batizada no Lumiar. Não sei mais nada.",
-    "[provável] Também nomeada no primeiro casamento do filho José, em Sacavém, a 16-11-1722."
+    "[provável] Também nomeada no primeiro casamento do filho José, em Sacavém, a 16-11-1722.",
+    "[provável] Mãe de José, batizado no Lumiar a 5-12-1705."
    ]
   },
   {
@@ -12108,6 +12111,41 @@ window.DADOS = {
    "duvidas": "A tinta está gasta. O nome da mãe da noiva lê-se «M.ª» com dúvida, e os nomes das testemunhas e do prior leem-se mal. Não se diz onde foi batizado o noivo; o assento diz só que a mãe dele (ou ele) era natural do lugar de Frielas."
   },
   {
+   "id": "m-1705-jose-antunes",
+   "lado": "materno",
+   "ano": 1705,
+   "tipo": "Batismo",
+   "titulo": "Batismo de José, filho de Francisco Antunes e de Maria da Conceição",
+   "data": "5 de dezembro de 1705",
+   "local": "Igreja de São João Baptista do Lumiar, Lisboa",
+   "cota": "PT/TT/PRQ/PLSB18/001/B2, imagem m0192 (fl. 10v)",
+   "link": "https://digitarq.arquivos.pt/fileViewer/956fa0aa60d34f76920c2720b43dcae6?isRepresentation=false&selectedFile=26770737&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "batismo1705-jose-antunes.jpg",
+     "legenda": "O assento, o primeiro da página, com «Joseph» à margem (imagem m0192, página da esquerda)"
+    },
+    {
+     "f": "plsb18-001-b2-m0192.jpg",
+     "legenda": "As duas páginas do livro de batismos do Lumiar de 1704–1722 (imagem m0192)"
+    }
+   ],
+   "pessoas": [
+    "m220",
+    "m440",
+    "m441"
+   ],
+   "parentes": [],
+   "estado": "provável",
+   "nota": "José, filho de Francisco Antunes e de Maria da Conceição, foi batizado na igreja de São João Baptista do Lumiar a 5 de dezembro de 1705. Os dois casamentos de José Antunes em Sacavém (1722 e 1726) dão-lhe estes pais e dizem que foi batizado na freguesia de São João do Lumiar. É o único José destes pais nos índices dos livros de batismos do Lumiar de 1674–1707 e de 1704–1722 (até à folha 14). Se for ele, tinha 16 anos quando casou pela primeira vez, em 1722.",
+   "transcricao": [
+    "À margem: «Joseph».",
+    "Aos sinco dias do mes de dezembro de mil sete centos e sinco annos, em esta Parochial Igr.ª de S. João Baptista do Lumear, baptizei a Joseph, filho de Francisco Antunes e de sua m.er Maria da Conceição. P. Joseph Nunes da Rocha(?), M. Isabel Maria.",
+    "O Cura Ignacio Rebello do Amaral."
+   ],
+   "duvidas": "O assento não diz a data de nascimento, onde moravam os pais nem os avós. O apelido do padrinho lê-se com dúvida. Falta confirmar que este José é o José Antunes que casou em Sacavém: os nomes e a terra coincidem, mas não há outro dado que os ligue."
+  },
+  {
    "id": "m-1712-antonia",
    "lado": "materno",
    "ano": 1712,
@@ -17791,8 +17829,9 @@ window.DADOS = {
     "Primeiro casamento de Maria da Conceição com José da Cunha (Sacavém, c. 1790–1805) e irmãos mais velhos de Maximiana (1807–1812); batismo de Anna Tereza em São Silvestre de Unhos; casamento de João da Silva e Jozefa Maria em Santo Antão do Tojal, antes de 1773 (o batismo dele pode ser o de 1733).",
     "Batismo de Maria Adelaide de Campos, filha de José Ignacio e Lucia Maria. Já procurei nos índices de batismos de Sacavém de 1876, 1877, 1880, 1885 a 1887 e 1889 a 1902, e nas margens dos livros de junho de 1867 a 1876, 1878, 1879 e 1881 a 1884; antes de 1867 Lucia tinha menos de 13 anos (nasceu por volta de 1854). Falta também o batismo de Lucia Maria (c. 1853–1854; não está em Sacavém de abril de 1853 a outubro de 1854).",
     "Casamento civil de Luiz de Campos (n. 1886/87) com Mariana Fernandes em Loures (10-6-1911) e o óbito dele em Sacavém (24-8-1927, assento n.º 123).",
-    "Batismo de José Antunes no Lumiar (antes de 1710); confirmar no livro de batismos de Sacavém de 1667–1705, sem índice, que não há outra Antónia de Francisco George e Antónia Baptista entre 1700 e 1705; batismos de Francisco George (Frielas) e de Antónia Baptista (Sacavém), antes de 1685.",
-    "Confirmar os pais de João da Silva Campos (108): o casamento dele com Jozefa Maria, antes de 1773, não está no índice de casamentos de Sacavém de 1701–1762 nem, que eu consiga ler, no de Santo Antão do Tojal de 1660–1813 (parte do índice está apagada); falta o livro de Sacavém depois de 1762, e a idade dele no óbito."
+    "Confirmar no livro de batismos de Sacavém de 1667–1705, sem índice, que não há outra Antónia de Francisco George e Antónia Baptista entre 1700 e 1705; batismos de Francisco George (Frielas) e de Antónia Baptista (Sacavém), antes de 1685.",
+    "Confirmar os pais de João da Silva Campos (108): o casamento dele com Jozefa Maria, antes de 1773, não está no índice de casamentos de Sacavém de 1701–1762 nem, que eu consiga ler, no de Santo Antão do Tojal de 1660–1813 (parte do índice está apagada); falta o livro de Sacavém depois de 1762, e a idade dele no óbito.",
+    "Casamento de Francisco Antunes e Maria da Conceição, pais de José Antunes (220), antes de 1705, talvez no Lumiar ou no Campo Grande."
    ],
    "procuras": [
     [
@@ -18204,6 +18243,11 @@ window.DADOS = {
      "Primeiro casamento de José Antunes",
      "Livro de casamentos de Sacavém de 1701–1762, folha 43v (imagem m0043)",
      "Encontrado: 16 de novembro de 1722, com Damiana da Cruz. Confirma os pais e o batismo na freguesia de São João do Lumiar."
+    ],
+    [
+     "Batismo de José Antunes",
+     "Índices dos livros de batismos do Lumiar de 1674–1707 (letra J, inteira) e de 1704–1722 (letra J, até à folha 14)",
+     "Encontrado: 5 de dezembro de 1705, folha 10v do livro de 1704–1722 (imagem m0192). Não há outro José destes pais."
     ]
    ],
    "livros": [
