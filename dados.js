@@ -1501,7 +1501,8 @@ window.DADOS = {
     "[documentado] Em 1805, no batismo da neta Maria, ele e a mulher são dados «do sítio da Gurina(?) desta freguesia» do Marmelete.",
     "[não sei] Onde fica a Gurina. Em 1805 o assento diz «do sítio de Gurina desta freguesia» (Marmelete). Em 1807 os padrinhos do neto Joaquim são «do sítio da Terra da Gurina, freguesia de Bensafrim, termo de Lagos».",
     "[documentado] Em 1789, no casamento da filha Ignacia Maria, ele e a mulher são dados «da Gurina desta freguesia», o Marmelete.",
-    "[provável] Em março de 1757 um José Fernandes, casado com Maria Rodrigues e morador em «Gueyna», no Marmelete, batizou a filha Maria. O assento dá-o filho de Domingos Fernandes e de Catherina Fella(?), do mesmo sítio. «Gueyna» deve ser a Gurina dos assentos de 1789 a 1811, mas a grafia é outra."
+    "[provável] Em março de 1757 um José Fernandes, casado com Maria Rodrigues e morador em «Gueyna», no Marmelete, batizou a filha Maria. O assento dá-o filho de Domingos Fernandes e de Catherina Fella(?), do mesmo sítio. «Gueyna» deve ser a Gurina dos assentos de 1789 a 1811, mas a grafia é outra.",
+    "[provável] Em janeiro de 1758 a irmã Theodora(?) Maria, casada com Paulo Duarte, irmão de Maria Rodrigues, batizou o filho Manoel no Marmelete; os avós são Domingos Fernandes e Catherina Fella, de «Gueyna», e José Alves e Margarida Vicente, do Carvalhoso."
    ]
   },
   {
@@ -1517,7 +1518,8 @@ window.DADOS = {
     "[documentado] Avó materna de Francisca Maria (casamento de 1831). O apelido está partido entre duas linhas («Ro-/drigues») e lê-se com dúvida.",
     "[documentado] O batismo da neta Maria, em 1805, escreve o apelido inteiro, «Rodrigues» (partido em «Ro-/drigues»), e dá-a do sítio da Gurina(?), freguesia do Marmelete.",
     "[documentado] O casamento da filha, em 1789, escreve «Maria Rodrigues» (partido em «Rodri-/gues») e dá-a da Gurina, freguesia do Marmelete.",
-    "[provável] Em março de 1757, no batismo da filha Maria, em «Gueyna», no Marmelete, é dada filha de José Alves e de Margarida Vicente, do Carvalhoso."
+    "[provável] Em março de 1757, no batismo da filha Maria, em «Gueyna», no Marmelete, é dada filha de José Alves e de Margarida Vicente, do Carvalhoso.",
+    "[provável] Em janeiro de 1758 o irmão Paulo Duarte, casado com Theodora(?) Maria, irmã de José Fernandes, batizou o filho Manoel no Marmelete."
    ]
   },
   {
@@ -1849,7 +1851,8 @@ window.DADOS = {
    "texto": [
     "[provável] Pai de Bartholomeu Dias (68), do Val da Cerva, no Marmelete. Aparece no casamento do filho, a 30 de abril de 1754.",
     "[documentado] Em fevereiro de 1757 é avô materno de João, filho de António Justo e de Izidora Maria, do Val da Cerva; a filha Anna Maria, solteira, foi madrinha.",
-    "[documentado] Em novembro de 1757 é avô paterno de José, filho de Bartholomeu Dias e Maria Pacheca, «de Val da Cerva»."
+    "[documentado] Em novembro de 1757 é avô paterno de José, filho de Bartholomeu Dias e Maria Pacheca, «de Val da Cerva».",
+    "[documentado] Em janeiro de 1758 já era viúvo: foi padrinho, com a filha Suzana Maria, solteira, de Thereza, neta de Manoel Dias e Maria Rodrigues; os dois moravam no Val da Cerva."
    ]
   },
   {
@@ -1864,7 +1867,8 @@ window.DADOS = {
    "texto": [
     "[provável] Mãe de Bartholomeu Dias (68). O casamento do filho, a 30 de abril de 1754, dá-a já morta.",
     "[documentado] Em fevereiro de 1757 é avó materna de João, filho de António Justo e de Izidora Maria, do Val da Cerva. Esse assento não diz se era viva.",
-    "[documentado] Em novembro de 1757 é avó paterna de José, filho de Bartholomeu Dias e Maria Pacheca, «de Val da Cerva»."
+    "[documentado] Em novembro de 1757 é avó paterna de José, filho de Bartholomeu Dias e Maria Pacheca, «de Val da Cerva».",
+    "[documentado] Em janeiro de 1758 o marido, João Rodrigues, do Val da Cerva, é dado viúvo."
    ]
   },
   {
@@ -1879,7 +1883,8 @@ window.DADOS = {
    "texto": [
     "[provável] Pai de Maria Pacheca (69), da Rua Nova, freguesia do Marmelete. Sabe-se só pelo casamento da filha, a 30 de abril de 1754.",
     "[documentado] Em fevereiro de 1757 é avô paterno de João, filho de António Justo e de Izidora Maria, do Val da Cerva: António Justo era irmão de Maria Pacheca.",
-    "[documentado] Em novembro de 1757 é avô materno de José, filho de Bartholomeu Dias e Maria Pacheca; a filha Angélica Maria, solteira, foi madrinha."
+    "[documentado] Em novembro de 1757 é avô materno de José, filho de Bartholomeu Dias e Maria Pacheca; a filha Angélica Maria, solteira, foi madrinha.",
+    "[documentado] Em janeiro de 1758 é avô paterno de Thereza, filha do filho Manoel Rodrigues Dias e de Suzana Maria."
    ]
   },
   {
@@ -1894,7 +1899,8 @@ window.DADOS = {
    "texto": [
     "[provável] Mãe de Maria Pacheca (69), da Rua Nova, freguesia do Marmelete (casamento da filha, 30 de abril de 1754). O apelido está partido em «Rodri-/gues». Não se sabe de onde vem o apelido Pacheca da filha.",
     "[documentado] Em fevereiro de 1757 é avó paterna de João, filho de António Justo, «Maria Rodrigues da Rua nova».",
-    "[documentado] Em novembro de 1757 é avó materna de José, filho de Bartholomeu Dias e Maria Pacheca; a filha Angélica Maria, solteira, foi madrinha."
+    "[documentado] Em novembro de 1757 é avó materna de José, filho de Bartholomeu Dias e Maria Pacheca; a filha Angélica Maria, solteira, foi madrinha.",
+    "[documentado] Em janeiro de 1758 é avó paterna de Thereza, filha do filho Manoel Rodrigues Dias."
    ]
   },
   {
@@ -1907,7 +1913,8 @@ window.DADOS = {
    "aka": "",
    "lugar": "Gueyna (Gurina?), Marmelete",
    "texto": [
-    "[provável] Pai de José Fernandes (70), de «Gueyna». Sabe-se pelo batismo da neta Maria, em março de 1757, no Marmelete."
+    "[provável] Pai de José Fernandes (70), de «Gueyna». Sabe-se pelo batismo da neta Maria, em março de 1757, no Marmelete.",
+    "[provável] Em janeiro de 1758 é avô materno de Manoel, filho de Paulo Duarte e Theodora(?) Maria, no Brandão; «Catherina Fella de Gueyna»."
    ]
   },
   {
@@ -1920,7 +1927,8 @@ window.DADOS = {
    "aka": "",
    "lugar": "Gueyna (Gurina?), Marmelete",
    "texto": [
-    "[provável] Mãe de José Fernandes (70), de «Gueyna» (batismo da neta Maria, março de 1757). O apelido lê-se «Fella», com dúvida."
+    "[provável] Mãe de José Fernandes (70), de «Gueyna» (batismo da neta Maria, março de 1757). O apelido lê-se «Fella», com dúvida em 1757 e melhor em 1758.",
+    "[provável] Em janeiro de 1758 é avó materno de Manoel, filho de Paulo Duarte e Theodora(?) Maria, no Brandão; «Catherina Fella de Gueyna»."
    ]
   },
   {
@@ -1933,7 +1941,8 @@ window.DADOS = {
    "aka": "",
    "lugar": "Carvalhoso, Marmelete",
    "texto": [
-    "[provável] Pai de Maria Rodrigues (71), do Carvalhoso. Sabe-se pelo batismo da neta Maria, em março de 1757, no Marmelete."
+    "[provável] Pai de Maria Rodrigues (71), do Carvalhoso. Sabe-se pelo batismo da neta Maria, em março de 1757, no Marmelete.",
+    "[provável] Em janeiro de 1758 é avô paterno de Manoel, filho de Paulo Duarte e Theodora(?) Maria, no Brandão."
    ]
   },
   {
@@ -1946,7 +1955,8 @@ window.DADOS = {
    "aka": "",
    "lugar": "Carvalhoso, Marmelete",
    "texto": [
-    "[provável] Mãe de Maria Rodrigues (71), do Carvalhoso (batismo da neta Maria, março de 1757)."
+    "[provável] Mãe de Maria Rodrigues (71), do Carvalhoso (batismo da neta Maria, março de 1757).",
+    "[provável] Em janeiro de 1758 é avó paterna de Manoel, filho de Paulo Duarte e Theodora(?) Maria, no Brandão."
    ]
   },
   {
@@ -3334,9 +3344,9 @@ window.DADOS = {
     "p136",
     "p137"
    ],
-   "nome": "Izidora Maria e Anna Maria",
+   "nome": "Izidora Maria, Anna Maria e Suzana Maria",
    "relacao": "irmãs de Bartholomeu Dias",
-   "texto": "Filhas de João Rodrigues e de Joanna Maria, do Val da Cerva, no Marmelete. Izidora Maria casou com António Justo, irmão de Maria Pacheca; o filho João nasceu no Val da Cerva a 10 de fevereiro de 1757. Anna Maria, solteira, foi madrinha desse sobrinho.",
+   "texto": "Filhas de João Rodrigues e de Joanna Maria, do Val da Cerva, no Marmelete. Izidora Maria casou com António Justo, irmão de Maria Pacheca; o filho João nasceu no Val da Cerva a 10 de fevereiro de 1757. Anna Maria, solteira, foi madrinha desse sobrinho. Suzana Maria, solteira, foi madrinha com o pai, já viúvo, em janeiro de 1758.",
    "estado": "documentado",
    "membros": [
     {
@@ -3356,6 +3366,15 @@ window.DADOS = {
       "p-1757-joao-justo"
      ],
      "mesmosPais": true
+    },
+    {
+     "nome": "Suzana Maria",
+     "anos": "",
+     "relacao": "irmã de Bartholomeu Dias",
+     "docs": [
+      "p-1758-thereza-rodrigues-dias"
+     ],
+     "mesmosPais": true
     }
    ]
   },
@@ -3367,9 +3386,9 @@ window.DADOS = {
     "p138",
     "p139"
    ],
-   "nome": "António Justo e Angélica Maria",
+   "nome": "António Justo, Manoel Rodrigues Dias e Angélica Maria",
    "relacao": "irmãos de Maria Pacheca",
-   "texto": "Filhos de Manoel Dias e de Maria Rodrigues, da Rua Nova, no Marmelete. António Justo era casado com Izidora Maria, irmã de Bartholomeu Dias; moravam no Val da Cerva, onde o filho João nasceu a 10 de fevereiro de 1757. Angélica Maria, solteira, foi madrinha do sobrinho José em dezembro de 1757.",
+   "texto": "Filhos de Manoel Dias e de Maria Rodrigues, da Rua Nova, no Marmelete. António Justo era casado com Izidora Maria, irmã de Bartholomeu Dias; moravam no Val da Cerva, onde o filho João nasceu a 10 de fevereiro de 1757. Angélica Maria, solteira, foi madrinha do sobrinho José em dezembro de 1757. Manoel Rodrigues Dias, casado com Suzana Maria, batizou a filha Thereza em janeiro de 1758.",
    "estado": "documentado",
    "membros": [
     {
@@ -3378,6 +3397,15 @@ window.DADOS = {
      "relacao": "irmão de Maria Pacheca",
      "docs": [
       "p-1757-joao-justo"
+     ],
+     "mesmosPais": true
+    },
+    {
+     "nome": "Manoel Rodrigues Dias",
+     "anos": "",
+     "relacao": "irmão de Maria Pacheca",
+     "docs": [
+      "p-1758-thereza-rodrigues-dias"
      ],
      "mesmosPais": true
     },
@@ -3435,6 +3463,54 @@ window.DADOS = {
      "relacao": "irmão provável de Manoel Pacheco",
      "docs": [
       "p-1757-jose-dias"
+     ],
+     "mesmosPais": true
+    }
+   ]
+  },
+  {
+   "id": "r-paulo-duarte",
+   "lado": "paterno",
+   "ancora": [
+    "p71",
+    "p142",
+    "p143"
+   ],
+   "nome": "Paulo Duarte",
+   "relacao": "irmão provável de Maria Rodrigues",
+   "texto": "Filho de José Alves e de Margarida Vicente, do Carvalhoso. Casado com Theodora(?) Maria, irmã de José Fernandes; moravam no Brandão, no Marmelete, onde o filho Manoel nasceu a 9 de janeiro de 1758.",
+   "estado": "provável",
+   "membros": [
+    {
+     "nome": "Paulo Duarte",
+     "anos": "",
+     "relacao": "irmão provável de Maria Rodrigues",
+     "docs": [
+      "p-1758-manoel-paulo-duarte"
+     ],
+     "mesmosPais": true
+    }
+   ]
+  },
+  {
+   "id": "r-theodora",
+   "lado": "paterno",
+   "ancora": [
+    "p70",
+    "p140",
+    "p141"
+   ],
+   "nome": "Theodora(?) Maria",
+   "relacao": "irmã provável de José Fernandes",
+   "texto": "Filha de Domingos Fernandes e de Catherina Fella, de «Gueyna». Casada com Paulo Duarte, irmão de Maria Rodrigues; moravam no Brandão, no Marmelete, onde o filho Manoel nasceu a 9 de janeiro de 1758. O nome lê-se com dúvida.",
+   "estado": "provável",
+   "membros": [
+    {
+     "nome": "Theodora(?) Maria",
+     "anos": "",
+     "relacao": "irmã provável de José Fernandes",
+     "docs": [
+      "p-1758-manoel-paulo-duarte"
      ],
      "mesmosPais": true
     }
@@ -3948,6 +4024,75 @@ window.DADOS = {
     "[assinatura:] O Cura Dom.os Coelho de Almeyda"
    ],
    "duvidas": "O sítio onde moravam lê-se «Cotifo» ou «Cotofo», com dúvida; o Cotifo que aparece noutros assentos do site é de Bensafrim. O assento não diz o Val d'Horta, por isso a ligação a Manoel Pacheco (34) é provável e não certa. O resto lê-se bem."
+  },
+  {
+   "id": "p-1758-manoel-paulo-duarte",
+   "lado": "paterno",
+   "ano": 1758,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Manoel, filho de Paulo Duarte e Theodora(?) Maria",
+   "data": "nasceu a 9 de janeiro de 1758; santos óleos a 16",
+   "local": "Marmelete, Monchique",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B4, imagem 13, página da direita, segundo assento",
+   "link": "https://digitarq.arquivos.pt/details?id=21d4b04cf3834d848bf996fc720c27e4",
+   "imagens": [
+    {
+     "f": "1758-batismo-manoel-filho-de-paulo-duarte-marmelete-b4-img13.jpg",
+     "legenda": "Página da direita da imagem 13, segundo assento. Na margem: «M.el». A linha do alto é o fim do assento anterior."
+    }
+   ],
+   "pessoas": [
+    "p140",
+    "p141",
+    "p142",
+    "p143"
+   ],
+   "parentes": [
+    "r-paulo-duarte",
+    "r-theodora"
+   ],
+   "estado": "provável",
+   "nota": "Os quatro avós deste menino são os mesmos da Maria batizada em março de 1757, mas trocados: o pai, Paulo Duarte, é filho de José Alves e Margarida Vicente, do Carvalhoso, como Maria Rodrigues (71); a mãe, Theodora(?) Maria, é filha de Domingos Fernandes e Catherina Fella, de «Gueyna», como José Fernandes (70). Um irmão e uma irmã das duas famílias casaram entre si. Os dois assentos juntos confirmam os pais de José Fernandes e de Maria Rodrigues de 1757.",
+   "transcricao": [
+    "[margem:] M.el",
+    "Manoel filho de Paulo Duarte e de sua legitima mulher Theodora(?) Maria, moradores no Brandão, limitte desta freguezia do Marmelete, netto pela parte paterna de José Alves e de Margarida Vicente do Carvalhozo, e pela materna de Domingos Fernandes e de Catherina Fella de Gueyna: nasceo aos nove dias do mez de Janeyro de mil sette centos e sincoenta e oyto annos, e foy baptizado por mim o Padre Domingos Coelho de Almeyda, Cura desta Igreja de Nossa Senhora da Encarnação Parochial de Seus Pays, e lhe puz os Santos Oleos aos dezaseis dias do dito mez e era assima. Forão Padrinhos Antonio Duarte e sua mulher Marianna Faria do Brandão: de que fiz este termo, que assignei dia ut supra.",
+    "[assinatura:] O Cura Dom.os Coelho de Almeyda"
+   ],
+   "duvidas": "O nome da mãe lê-se «Theodora», com dúvida (talvez «Isidora»). O apelido «Fella» da avó materna lê-se agora melhor do que em 1757. A ligação aos pais de Ignácia Maria depende de a Maria de 1757 ser irmã de Ignácia: é provável e não certa."
+  },
+  {
+   "id": "p-1758-thereza-rodrigues-dias",
+   "lado": "paterno",
+   "ano": 1758,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Thereza, filha de Manoel Rodrigues Dias e Suzana Maria",
+   "data": "nasceu a 11 de janeiro de 1758; santos óleos a 19",
+   "local": "Marmelete, Monchique",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B4, imagem 14, página da esquerda, primeiro assento",
+   "link": "https://digitarq.arquivos.pt/details?id=21d4b04cf3834d848bf996fc720c27e4",
+   "imagens": [
+    {
+     "f": "1758-batismo-thereza-filha-de-manoel-rodrigues-dias-marmelete-b4-img14.jpg",
+     "legenda": "Página da esquerda da imagem 14, primeiro assento. Na margem: «Thereza»."
+    }
+   ],
+   "pessoas": [
+    "p136",
+    "p138",
+    "p139"
+   ],
+   "parentes": [
+    "r-antonio-justo",
+    "r-irmas-bartholomeu"
+   ],
+   "estado": "documentado",
+   "nota": "O pai, Manoel Rodrigues Dias, é filho de Manoel Dias e Maria Rodrigues, da Rua Nova: irmão de Maria Pacheca (69). O padrinho é João Rodrigues, viúvo, do Val da Cerva, com a filha Suzana Maria, solteira: o pai de Bartholomeu Dias (68) e outra irmã dele. O «viúvo» confirma que Joanna Maria (137) já tinha morrido, como diz o casamento de 1754.",
+   "transcricao": [
+    "[margem:] Thereza",
+    "Thereza filha de Manoel Rodriguez Dias e de sua legitima mulher Suzana Maria, moradores no Fogeyro(?), limitte desta freguezia do Marmelete, netta pela parte paterna de Manoel Dias e de Maria Rodriguez da Rua nova, e pela materna de Manoel Luiz e de Catherina da Costa do Cassil(?): nasceo aos quatorze, digo nasceo aos onze dias do mez de Janeyro de mil sette centos e sincoenta e oyto annos, e foy baptizada por mim o Padre Domingos Coelho de Almeyda, Cura desta Igreja de Nossa Senhora da Encarnação Parochial de Seus Pays, e lhe puz os Santos Oleos aos dezanove dias do dito mez e era assima. Forão Padrinhos João Rodriguez, viuvo, e sua filha Suzana Maria, solteyra, moradores em Val da Cerva: de que fiz este termo, que assignei dia ut supra.",
+    "[assinatura:] O Cura Dom.os Coelho de Almeyda"
+   ],
+   "duvidas": "Os sítios dos pais («Fogeyro»?) e dos avós maternos («Cassil»?) leem-se com dúvida. O assento não diz que o padrinho João Rodrigues é o pai de Bartholomeu Dias: deduz-se do nome, do sítio e de ser viúvo."
   },
   {
    "id": "p-1759-casamento",
@@ -8420,7 +8565,7 @@ window.DADOS = {
     [
      "Batismos de Manoel Pacheco (34) e Ignácia Maria (35)",
      "Marmelete B4 (1756–1778), lido assento a assento a partir da imagem 1",
-     "Em curso. Na imagem 6 (fevereiro de 1757) está o batismo de João, filho de António Justo e Izidora Maria: primo direito de Manoel Pacheco, confirma o Val da Cerva e os quatro pais do casamento de 1754. Na imagem 7 (março de 1757) está o batismo de Maria, filha de José Fernandes e Maria Rodrigues, de «Gueyna»: provável irmã de Ignácia, com os quatro avós dela. Na imagem 12 (novembro de 1757) está José, filho de Bartholomeu Dias e Maria Pacheca: o primeiro filho do casal encontrado."
+     "Em curso. Na imagem 6 (fevereiro de 1757) está o batismo de João, filho de António Justo e Izidora Maria: primo direito de Manoel Pacheco, confirma o Val da Cerva e os quatro pais do casamento de 1754. Na imagem 7 (março de 1757) está o batismo de Maria, filha de José Fernandes e Maria Rodrigues, de «Gueyna»: provável irmã de Ignácia, com os quatro avós dela. Na imagem 12 (novembro de 1757) está José, filho de Bartholomeu Dias e Maria Pacheca: o primeiro filho do casal encontrado. Nas imagens 13 e 14 (janeiro de 1758) estão Manoel, filho de Paulo Duarte e Theodora(?) Maria, com os mesmos quatro avós da Maria de 1757, e Thereza, filha de Manoel Rodrigues Dias, irmão de Maria Pacheca."
     ]
    ],
    "armadilhas": [
