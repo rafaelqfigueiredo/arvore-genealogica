@@ -1204,7 +1204,8 @@ window.DADOS = {
     "[documentado] Casado com Ignacia Maria e morador no Val d'Horta em 1805, quando a filha Maria foi batizada no Marmelete.",
     "[documentado] Em 1807 continua casado com Ignacia Maria e morador no Val d'Horta (batismo do filho Joaquim).",
     "[documentado] Em 1811 continua casado com Ignacia Maria e morador no Val d'Horta (batismo da filha Francisca).",
-    "[documentado] Em 1803 já era casado com Ignacia Maria e morador no Val d'Horta: dois filhos deles, André(?) e Manoel, foram crismados na visita de 1803 ao Marmelete. [provável] Um terceiro, de nome abreviado («Joad.º»?), aparece no segundo dia da mesma visita, sem sítio."
+    "[documentado] Em 1803 já era casado com Ignacia Maria e morador no Val d'Horta: dois filhos deles, André(?) e Manoel, foram crismados na visita de 1803 ao Marmelete. [provável] Um terceiro, de nome abreviado («Joad.º»?), aparece no segundo dia da mesma visita, sem sítio.",
+    "[documentado] Casou solteiro no Marmelete em setembro de 1789 (dia 10?) com Ignacia Maria. O assento dá-o filho de Bartholomeu Dias e de Maria Pacheca, do Val d'Horta."
    ]
   },
   {
@@ -1222,7 +1223,8 @@ window.DADOS = {
     "[documentado] Em 1805, no batismo da filha Maria, os pais dela são José Fernandes e Maria Rodrigues, do sítio da Gurina(?), no Marmelete.",
     "[documentado] Em 1807, no batismo do filho Joaquim, os pais dela voltam a ser José Fernandes e Maria Rodrigues, do sítio da Gurina.",
     "[documentado] Em 1811, no batismo da filha Francisca, os pais dela são outra vez José Fernandes e Maria Rodrigues, do sítio da Gurina.",
-    "[documentado] Em 1803, na lista de crismados da visita ao Marmelete, é mãe de André(?) e de Manoel, do Val d'Horta. O casamento com Manoel Pacheco é por isso anterior a 1803, e não está nos casamentos do Marmelete de novembro de 1802 a fevereiro de 1805."
+    "[documentado] Em 1803, na lista de crismados da visita ao Marmelete, é mãe de André(?) e de Manoel, do Val d'Horta. O casamento com Manoel Pacheco é por isso anterior a 1803, e não está nos casamentos do Marmelete de novembro de 1802 a fevereiro de 1805.",
+    "[documentado] Casou solteira no Marmelete em setembro de 1789 (dia 10?) com Manoel Pacheco. O assento dá-a filha de José Fernandes e de Maria Rodrigues, «da Gurina desta freguesia», o Marmelete."
    ]
   },
   {
@@ -1460,7 +1462,8 @@ window.DADOS = {
    "lugar": "Marmelete",
    "texto": [
     "[documentado] Avô paterno de Francisca Maria (casamento de 1831). Da freguesia do Marmelete.",
-    "[documentado] Em 1805 ele e a mulher são dados «do mesmo sítio», o Val d'Horta, no batismo da neta Maria."
+    "[documentado] Em 1805 ele e a mulher são dados «do mesmo sítio», o Val d'Horta, no batismo da neta Maria.",
+    "[documentado] Em 1789, no casamento do filho Manoel, ele e a mulher são dados do Val d'Horta."
    ]
   },
   {
@@ -1474,7 +1477,8 @@ window.DADOS = {
    "lugar": "Marmelete",
    "texto": [
     "[documentado] Avó paterna de Francisca Maria (casamento de 1831). «Da mesma freguesia» do Marmelete.",
-    "[não sei] Se é a mesma Maria Pacheca(?) que aparece como avó no batismo de Joaquim José Barbudo, em Bensafrim, em 1772: o nome é comum e essa leitura tem dúvida."
+    "[não sei] Se é a mesma Maria Pacheca(?) que aparece como avó no batismo de Joaquim José Barbudo, em Bensafrim, em 1772: o nome é comum e essa leitura tem dúvida.",
+    "[documentado] Em 1789, no casamento do filho Manoel, o nome dela é escrito «Maria Pacheca», do Val d'Horta."
    ]
   },
   {
@@ -1489,7 +1493,8 @@ window.DADOS = {
    "texto": [
     "[documentado] Avô materno de Francisca Maria (casamento de 1831). A terra lê-se mal; parece ser a mesma freguesia.",
     "[documentado] Em 1805, no batismo da neta Maria, ele e a mulher são dados «do sítio da Gurina(?) desta freguesia» do Marmelete.",
-    "[não sei] Onde fica a Gurina. Em 1805 o assento diz «do sítio de Gurina desta freguesia» (Marmelete). Em 1807 os padrinhos do neto Joaquim são «do sítio da Terra da Gurina, freguesia de Bensafrim, termo de Lagos»."
+    "[não sei] Onde fica a Gurina. Em 1805 o assento diz «do sítio de Gurina desta freguesia» (Marmelete). Em 1807 os padrinhos do neto Joaquim são «do sítio da Terra da Gurina, freguesia de Bensafrim, termo de Lagos».",
+    "[documentado] Em 1789, no casamento da filha Ignacia Maria, ele e a mulher são dados «da Gurina desta freguesia», o Marmelete."
    ]
   },
   {
@@ -1503,7 +1508,8 @@ window.DADOS = {
    "lugar": "Marmelete (Gurina?)",
    "texto": [
     "[documentado] Avó materna de Francisca Maria (casamento de 1831). O apelido está partido entre duas linhas («Ro-/drigues») e lê-se com dúvida.",
-    "[documentado] O batismo da neta Maria, em 1805, escreve o apelido inteiro, «Rodrigues» (partido em «Ro-/drigues»), e dá-a do sítio da Gurina(?), freguesia do Marmelete."
+    "[documentado] O batismo da neta Maria, em 1805, escreve o apelido inteiro, «Rodrigues» (partido em «Ro-/drigues»), e dá-a do sítio da Gurina(?), freguesia do Marmelete.",
+    "[documentado] O casamento da filha, em 1789, escreve «Maria Rodrigues» (partido em «Rodri-/gues») e dá-a da Gurina, freguesia do Marmelete."
    ]
   },
   {
@@ -3881,6 +3887,40 @@ window.DADOS = {
     "O Cura Pedro de Oliveira"
    ],
    "duvidas": "O nome do padrinho («Bento»?) lê-se com dúvida."
+  },
+  {
+   "id": "p-1789-casamento-pacheco",
+   "lado": "paterno",
+   "ano": 1789,
+   "tipo": "Casamento",
+   "titulo": "Casamento de Manoel Pacheco e Ignacia Maria",
+   "data": "setembro de 1789 (o dia lê-se «décimo»?, 10)",
+   "local": "Marmelete, Monchique",
+   "cota": "PT/TT/PRQ/PMCQ02/002/C4, imagem 9, página da esquerda, último assento",
+   "link": "https://digitarq.arquivos.pt/details?id=953e390bfb464696a2b4dbfe8f59306b",
+   "imagens": [
+    {
+     "f": "1789-casamento-manoel-pacheco-ignacia-maria-marmelete-c4-img9.jpg",
+     "legenda": "Página da esquerda da imagem 9. As duas primeiras linhas e as assinaturas no alto são do assento anterior. Na margem: «M.el Pach.º e Ign.a M.a, solt.os»."
+    }
+   ],
+   "pessoas": [
+    "p34",
+    "p35",
+    "p68",
+    "p69",
+    "p70",
+    "p71"
+   ],
+   "parentes": [],
+   "estado": "documentado",
+   "nota": "É o casamento dos pais de Francisca Maria (17). Os quatro pais dos noivos são os mesmos do casamento de 1831 e dos batismos de 1805, 1807 e 1811: Bartholomeu Dias e Maria Pacheca, do Val d'Horta; José Fernandes e Maria Rodrigues, da Gurina. O assento diz que a Gurina é «desta freguesia», o Marmelete. Os dois casaram solteiros. O assento não diz idades nem avós.",
+   "transcricao": [
+    "[margem:] M.el Pach.º e Ign.a M.a, Solt.os",
+    "Ao decimo(?) dia do mez de Setembro de mil e sete centos e oitenta e nove annos, em prezença de mim o Prior Salvador Fernandes Ayres(?), se receberão por palavras de prezente juxta formam Sacri Concilii Tridentini Manoel Pacheco, solteiro, filho de Bartholomeu Dias e de Maria Pacheca, do Val de Orta, e Ignacia Maria, solteira, filha de José Fernandes e de Maria Rodriguez, da Gurina, desta freguezia. Assistirão como testemunhas Domingos José(?), da Madr…(?), da freg.a de Bensa[frim](?), e Joaq.m(?) Duarte(?), do sitio(?) desta freguezia, de que fiz este termo que assignei, dia ut supra.",
+    "[assinaturas:] … Jorge(?) — O Pr. Salvador Fernandes Ayres(?)"
+   ],
+   "duvidas": "O dia está abreviado («dezim.º» ou «decim.º») e lê-se com dúvida como «décimo», 10 de setembro. O apelido do prior lê-se mal («Ayres»?). Os nomes, as terras e os sinais das testemunhas leem-se mal por causa de uma mancha no fundo da página: só «Domingos», «Bensa…» e «desta freguezia» são certos. Os nomes dos noivos e dos quatro pais leem-se bem."
   },
   {
    "id": "m-1791-ventura",
@@ -7774,7 +7814,7 @@ window.DADOS = {
     "Batismo de José Joaquim (16), nascido entre 1801 e 1804: não está no Marmelete de novembro de 1802 a abril de 1805 (B7, imagens 3–26); talvez numa página ilegível de Odiáxere ou noutra freguesia. Segundo casamento de Francisca Maria (33), entre 1804 e 1811: não está em Odiáxere C4 de 1805 a 1812; talvez em São Sebastião de Lagos, a freguesia do noivo.",
     "Assento de nascimento de Isabel Maria Alves (1), de 28 de dezembro de 1931: registo civil com menos de 100 anos, só por certidão de uma conservatória. Confirmaria onde nasceu (Olhão?).",
     "Batismo e data de nascimento de Teresa Joaquina (3) e os pais dela. Os livros de Bensafrim de 1906 a 1911 e o Registo Civil de Lagos não aparecem no DigitArq.",
-    "Batismos de Manoel Pacheco (34) e Ignácia Maria (35), por volta de 1775–1785, e o casamento deles, antes de 1803 (dois filhos foram crismados em 1803): Marmelete C4, antes de novembro de 1802, e batismos dos filhos André(?) e Manoel, que não estão em linha antes de 1802. Pais de Ignácia Maria (70, 71), da Gurina: talvez em Bensafrim, onde fica a Terra da Gurina. Pais de 128 a 135: Marmelete e Montes Ruivos, em Odiáxere. Pais de 68 a 79: Marmelete, Bordeira, Lagos, Cercal, Odemira e Alvor.",
+    "Batismos de Manoel Pacheco (34) e Ignácia Maria (35), antes de 1775 (casaram solteiros em 1789): Marmelete B4 (1756–1778). Batismos dos filhos André(?) e Manoel, entre 1790 e 1802: não estão em linha. Pais de Ignácia Maria (70, 71), da Gurina, no Marmelete (casamento de 1789): Marmelete C3 e Bensafrim. Pais de 128 a 135: Marmelete e Montes Ruivos, em Odiáxere. Pais de 68 a 79: Marmelete, Bordeira, Lagos, Cercal, Odemira e Alvor.",
     "Primeiro casamento de Jacinto d'Almeida (20). Batismos de Jacinto e de Joaquina Thereza (21). Pais de 40 a 43: livros de Aljezur, de Budens e de Bensafrim.",
     "Batismos de Domingos dos Reis (46) e Thereza de Jesus (47), por volta de 1770–1785, em Odiáxere e Lagos. Primeiro casamento de Thereza, com Ignacio Rodrigues. Pais de 184 a 187, de Odiáxere.",
     "Primeiro casamento de Joaquim José Barbudo, com Maria da Glória.",
@@ -7951,8 +7991,8 @@ window.DADOS = {
     ],
     [
      "Casamento de Manoel Pacheco e Ignácia Maria (34, 35)",
-     "Marmelete C5, margens das imagens 4–12 (novembro de 1802 a 1805); Marmelete C4, imagens 69–76",
-     "Não está no C5. No fim do C4 (imagens 73–76) está a lista dos crismados de 1803, com dois filhos deles, André(?) e Manoel, e talvez um terceiro."
+     "Marmelete C5, margens das imagens 4–12 (novembro de 1802 a 1805); Marmelete C4, margens de todas as imagens, de 1803 para trás até 1789",
+     "Encontrado: setembro de 1789, C4 imagem 9. No fim do C4 (imagens 73–76) está a lista dos crismados de 1803, com dois filhos deles, André(?) e Manoel, e talvez um terceiro."
     ]
    ],
    "armadilhas": [
