@@ -2129,7 +2129,8 @@ window.DADOS = {
    "aka": "",
    "lugar": "Marmelete",
    "texto": [
-    "[documentado] Casou no Marmelete a 9 de junho de 1750 com Francisca Duarte. Filho de Manoel Luiz(?) e Catherina da Costa, do Pacil. Já defunto em 1780."
+    "[documentado] Casou no Marmelete a 9 de junho de 1750 com Francisca Duarte. Filho de Manoel Luiz(?) e Catherina da Costa, do Pacil. Já defunto em 1780.",
+    "[provável] Domingas Alves, filha dos mesmos pais e do mesmo sítio, casou no Marmelete em fevereiro de 1746: deve ser irmã dele."
    ]
   },
   {
@@ -2228,13 +2229,14 @@ window.DADOS = {
    "id": "p360",
    "lado": "paterno",
    "sosa": 360,
-   "nome": "Manoel Luiz(?)",
+   "nome": "Manoel Luiz",
    "anos": "",
    "estado": "documentado",
    "aka": "",
    "lugar": "Pacil",
    "texto": [
-    "[documentado] Pai de Ponciano da Costa (casamento de 1750); o nome lê-se com dúvida."
+    "[documentado] Pai de Ponciano da Costa (casamento de 1750); o nome lê-se com dúvida.",
+    "[provável] Já tinha morrido em fevereiro de 1746, quando a filha Domingas Alves casou no Marmelete. Esse assento escreve claramente «Manoel Luis» e dá a família no sítio do Pacil(?)."
    ]
   },
   {
@@ -2247,7 +2249,8 @@ window.DADOS = {
    "aka": "",
    "lugar": "Pacil",
    "texto": [
-    "[documentado] Mãe de Ponciano da Costa (casamento de 1750)."
+    "[documentado] Mãe de Ponciano da Costa (casamento de 1750).",
+    "[provável] Em fevereiro de 1746 era viúva e morava no Pacil(?); a filha Domingas Alves casou nesse mês."
    ]
   },
   {
@@ -3893,6 +3896,30 @@ window.DADOS = {
    ]
   },
   {
+   "id": "r-domingas-alves",
+   "lado": "paterno",
+   "ancora": [
+    "p180",
+    "p360",
+    "p361"
+   ],
+   "nome": "Domingas Alves",
+   "relacao": "irmã provável de Ponciano da Costa",
+   "texto": "Filha de Manoel Luis, já defunto, e de Catharina da Costa, do Pacil(?), no Marmelete. Casou solteira em fevereiro de 1746 com Manoel Vicente, viúvo de Maria Rodrigues, também do Pacil(?).",
+   "estado": "provável",
+   "membros": [
+    {
+     "nome": "Domingas Alves",
+     "anos": "",
+     "relacao": "irmã provável de Ponciano da Costa",
+     "docs": [
+      "p-1746-casamento-domingas-alves"
+     ],
+     "mesmosPais": true
+    }
+   ]
+  },
+  {
    "id": "r-campos",
    "lado": "materno",
    "ancora": [
@@ -4313,6 +4340,38 @@ window.DADOS = {
     "[assinatura:] O Cura Alexandre Pereira Aguas"
    ],
    "duvidas": "Letra muito corrida. O nome do noivo e os dos pais dele leem-se com dúvida, tal como o sítio onde moravam. Os nomes da noiva, dos pais dela e do Carvalhoso leem-se bem."
+  },
+  {
+   "id": "p-1746-casamento-domingas-alves",
+   "lado": "paterno",
+   "ano": 1746,
+   "tipo": "Casamento",
+   "titulo": "Casamento de Domingas Alves, filha de Manoel Luis e Catharina da Costa, do Pacil",
+   "data": "2?(?) de fevereiro de 1746",
+   "local": "Marmelete, Monchique",
+   "cota": "PT/TT/PRQ/PMCQ02/002/C3, imagem 39, fundo da página da esquerda e alto da página da direita",
+   "link": "https://digitarq.arquivos.pt/details?id=332b2cf0d7d9497b9711543764c299e0",
+   "imagens": [
+    {
+     "f": "1746-casamento-domingas-alves-marmelete-c3-img39.jpg",
+     "legenda": "Em cima, fundo da página da esquerda da imagem 39, onde o assento começa; em baixo, alto da página da direita, onde acaba. Na margem: «Mel V.te, D.gas Alves»."
+    }
+   ],
+   "pessoas": [
+    "p360",
+    "p361"
+   ],
+   "parentes": [
+    "r-domingas-alves"
+   ],
+   "estado": "provável",
+   "nota": "A noiva, Domingas Alves, solteira, é filha de Manoel Luis, já defunto, e de Catharina da Costa, do sítio do Pacil(?): os mesmos nomes e o mesmo sítio dos pais de Ponciano da Costa (180) no casamento dele, em 1750. Deve ser irmã de Ponciano. Este assento lê claramente «Manoel Luis», o nome que no casamento de 1750 se lia com dúvida, e mostra que ele já tinha morrido em fevereiro de 1746. O noivo, Manoel Vicente, era viúvo de Maria Rodrigues e também morava no Pacil(?).",
+   "transcricao": [
+    "[margem:] Mel V.te, D.gas Alves",
+    "Aos vinte e [...] dias do mes de Fevereiro da era de mil e sette centos e quarenta e seis annos em presença de mim o Padre Manoel Nunes Varella, Cura nesta Igreja de Nossa Senhora da Encarnação de Marmelete, e das testemunhas abaixo assignadas se casarão por palavras de presente na forma do Sagrado Concilio Tridentino e Constituições deste Bispado Manoel Vicente, viuvo de Maria Roiz, morador no Pacil(?), limitte desta freguezia, e Domingas Alves, solteira, filha de Manoel Luis, já defunto, e de Catharina da Costa, do mesmo sitio do Pacil(?), de que fis este termo, que commigo assignarão o Padre Ignacio Gomes, Cura de Bensafrim, e Domingos Jorge Marreiro, da Bottoreira, e Domingos Marreiro, de [...], todos desta freguezia, e se assignarão dia, mes, era ut supra.",
+    "[assinaturas:] O Cura Manoel Nunes Varella — Ignacio Gomes Carlos(?) — Domingos Jorge(?)"
+   ],
+   "duvidas": "O dia está riscado ou borrado: lê-se «vinte e» e uma palavra curta, talvez «dois». O sítio pode ler-se «Pacil» ou «Salil»; escolhi «Pacil» porque é o sítio dos pais de Ponciano da Costa em 1750. Não li o batismo de Domingas."
   },
   {
    "id": "m-1747-helena",
@@ -10319,7 +10378,7 @@ window.DADOS = {
     [
      "Casamentos dos pais de 68 a 71 (136 a 143)",
      "Marmelete C3, margens das imagens 2–49 (1733 a 1749), e de 1749 a 1774 numa leitura anterior",
-     "Feito no C3. Encontrado o de José Alves e Margarida Vicente (142, 143): 18-4-1735, imagens 7 e 8. Nas imagens 2 a 9 há outros nomes da família, sem ligação provada: a 13-10-1733 (imagem 3) casou um Bartholomeu Dias, filho de Domingos António(?) e de Helena(?) Dias, do Casal de Cima, com Maria Maria(?), filha de António Luis e de Maria Luis, do «Cotofio»; a 16-3-1735 (imagem 7) Francisca Pacheca(?), da Rua Nova, filha de Maria Pacheca(?), já defunta, casou com Manoel Rodrigues, viúvo, da Torre de Gueina, e Manoel Dias, da Rua Nova, foi testemunha (documento publicado); a 18-4-1735 (imagem 8) casou Joseph Duarte Pacheco, filho de Manoel Pacheco(?), já defunto, e de Margarida Duarte, de Monchique, com Izabel Maria, filha de António Luis e de Maria Pacheca, já defuntos, dos Cazais, em Monchique. Nas imagens 10 a 24 não estão os casamentos de 136 a 141, mas estão duas irmãs prováveis: Izabel Fernandes de Freitas, filha de Domingos Fernandes (já defunto) e Catherina Fella (agosto de 1739), e Anna Camacha Duarte, filha de Manoel Luis (já defunto) e Maria Camacha (outubro de 1739). Na imagem 28 está o casamento de Manoel Rodrigues, filho de Manoel Dias e Maria Rodrigues, da Rua Nova (27-11-1741): os pais de Maria Pacheca (69) já tinham um filho casadoiro em 1741, por isso o casamento deles deve ser anterior a 1733 (livro C2). Na imagem 34 está Barbara Duarte, outra irmã provável de José Alves (1-10-1743). Em fevereiro de 1743 (imagem 32) um João Rodrigues, «morador em a aldeia do Val da Cerva», foi testemunha de um casamento: talvez João Rodrigues (136). Nas imagens 37 a 49 (1744 a 1749) não há casamentos de 136 a 143, nem dos pais de Ignácia Maria (70, 71); em janeiro de 1745 (imagem 37) outro João Rodrigues, do Val da Cerva, foi testemunha, e em setembro de 1749 (imagem 49) casou Simão Pacheco, filho de Manoel Dias e Maria Rodrigues (documento publicado). Os casamentos de 136 a 141 devem estar no livro anterior (C2)."
+     "Feito no C3. Encontrado o de José Alves e Margarida Vicente (142, 143): 18-4-1735, imagens 7 e 8. Nas imagens 2 a 9 há outros nomes da família, sem ligação provada: a 13-10-1733 (imagem 3) casou um Bartholomeu Dias, filho de Domingos António(?) e de Helena(?) Dias, do Casal de Cima, com Maria Maria(?), filha de António Luis e de Maria Luis, do «Cotofio»; a 16-3-1735 (imagem 7) Francisca Pacheca(?), da Rua Nova, filha de Maria Pacheca(?), já defunta, casou com Manoel Rodrigues, viúvo, da Torre de Gueina, e Manoel Dias, da Rua Nova, foi testemunha (documento publicado); a 18-4-1735 (imagem 8) casou Joseph Duarte Pacheco, filho de Manoel Pacheco(?), já defunto, e de Margarida Duarte, de Monchique, com Izabel Maria, filha de António Luis e de Maria Pacheca, já defuntos, dos Cazais, em Monchique. Nas imagens 10 a 24 não estão os casamentos de 136 a 141, mas estão duas irmãs prováveis: Izabel Fernandes de Freitas, filha de Domingos Fernandes (já defunto) e Catherina Fella (agosto de 1739), e Anna Camacha Duarte, filha de Manoel Luis (já defunto) e Maria Camacha (outubro de 1739). Na imagem 28 está o casamento de Manoel Rodrigues, filho de Manoel Dias e Maria Rodrigues, da Rua Nova (27-11-1741): os pais de Maria Pacheca (69) já tinham um filho casadoiro em 1741, por isso o casamento deles deve ser anterior a 1733 (livro C2). Na imagem 34 está Barbara Duarte, outra irmã provável de José Alves (1-10-1743). Em fevereiro de 1743 (imagem 32) um João Rodrigues, «morador em a aldeia do Val da Cerva», foi testemunha de um casamento: talvez João Rodrigues (136). Nas imagens 37 a 49 (1744 a 1749) não há casamentos de 136 a 143, nem dos pais de Ignácia Maria (70, 71); em janeiro de 1745 (imagem 37) outro João Rodrigues, do Val da Cerva, foi testemunha, e em setembro de 1749 (imagem 49) casou Simão Pacheco, filho de Manoel Dias e Maria Rodrigues (documento publicado). Os casamentos de 136 a 141 devem estar no livro anterior (C2). Na imagem 39 (fevereiro de 1746) casou Domingas Alves, filha de Manoel Luis, já defunto, e de Catharina da Costa, do Pacil(?): irmã provável de Ponciano da Costa (180) (documento publicado)."
     ]
    ],
    "armadilhas": [
