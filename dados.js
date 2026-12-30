@@ -2104,7 +2104,8 @@ window.DADOS = {
     "[provável] Em agosto de 1739 era viúva e morava em Gueina; a filha Izabel Fernandes de Freitas casou nesse mês. O assento escreve claramente «Fella».",
     "[provável] Casou no Marmelete a 27 de julho de 1711 com Domingos Fernandes; o assento dá-a como filha de Domingos Alvares e de Maria de Freitas, moradores nos Grelhos. Daí deve vir o apelido «de Freitas» da filha Izabel.",
     "[provável] Em outubro de 1719 a irmã Maria de Freitas, filha dos mesmos pais, casou no Marmelete com Gregório Lourenço, viúvo, da Bordeira(?).",
-    "[provável] Irmã de Izabel de Freitas (131), que casou em 1725 com António Pires da Costa: as duas são filhas de Domingos Alvares e de Maria de Freitas. Assim, José Fernandes (70) e Maria da Costa (65) eram primos direitos."
+    "[provável] Irmã de Izabel de Freitas (131), que casou em 1725 com António Pires da Costa: as duas são filhas de Domingos Alvares e de Maria de Freitas. Assim, José Fernandes (70) e Maria da Costa (65) eram primos direitos.",
+    "[provável] Tem o nome da avó materna, Catherina Fella, mãe de Maria de Freitas (283), que casou com Domingos Alvares no Marmelete a 11 de setembro de 1684."
    ]
   },
   {
@@ -2399,7 +2400,8 @@ window.DADOS = {
    "lugar": "Gr[...]os(?), Marmelete",
    "texto": [
     "[provável] Pai de Izabel de Freitas (131) (casamento da filha, junho(?) de 1725, no Marmelete).",
-    "[provável] É o mesmo homem que 282, pai de Catherina Fella (141): Izabel de Freitas e Catherina Fella eram irmãs. Por isso aparece duas vezes na árvore."
+    "[provável] É o mesmo homem que 282, pai de Catherina Fella (141): Izabel de Freitas e Catherina Fella eram irmãs. Por isso aparece duas vezes na árvore.",
+    "[provável] Casou no Marmelete a 11 de setembro de 1684; os pais dele (Vicente Francisco e Maria Domingues) estão na árvore como 564 e 565, por cima de 282."
    ]
   },
   {
@@ -2413,7 +2415,8 @@ window.DADOS = {
    "lugar": "Gr[...]os(?), Marmelete",
    "texto": [
     "[provável] Mãe de Izabel de Freitas (131) (casamento da filha, junho(?) de 1725, no Marmelete). A filha usa o apelido dela.",
-    "[provável] É a mesma mulher que 283, mãe de Catherina Fella (141): Izabel de Freitas e Catherina Fella eram irmãs. Por isso aparece duas vezes na árvore."
+    "[provável] É a mesma mulher que 283, mãe de Catherina Fella (141): Izabel de Freitas e Catherina Fella eram irmãs. Por isso aparece duas vezes na árvore.",
+    "[provável] Casou no Marmelete a 11 de setembro de 1684; os pais dela (Braz de Freitas e Catherina Fella) estão na árvore como 566 e 567, por cima de 283."
    ]
   },
   {
@@ -2624,7 +2627,8 @@ window.DADOS = {
    "texto": [
     "[provável] Pai de Catherina Fella (141). Sabe-se só pelo casamento da filha com Domingos Fernandes, a 27 de julho de 1711, no Marmelete; moradores nos Grelhos.",
     "[provável] Em outubro de 1719 a filha Maria de Freitas casou no Marmelete com Gregório Lourenço, viúvo de Izabel Dias. O assento não diz se os pais eram vivos.",
-    "[provável] Em junho(?) de 1725 outra filha, Izabel de Freitas (131), casou no Marmelete com António Pires da Costa. Por isso aparece também como 262."
+    "[provável] Em junho(?) de 1725 outra filha, Izabel de Freitas (131), casou no Marmelete com António Pires da Costa. Por isso aparece também como 262.",
+    "[provável] Casou no Marmelete a 11 de setembro de 1684 com Maria de Freitas; o assento dá-o como filho de Vicente Francisco e de Maria Domingues (564, 565)."
    ]
   },
   {
@@ -2639,7 +2643,8 @@ window.DADOS = {
    "texto": [
     "[provável] Mãe de Catherina Fella (141) (casamento da filha, 27 de julho de 1711). A neta Izabel Fernandes de Freitas, que casou em 1739, usa o apelido dela.",
     "[provável] Em outubro de 1719 a filha Maria de Freitas casou no Marmelete com Gregório Lourenço, viúvo de Izabel Dias. O assento não diz se os pais eram vivos.",
-    "[provável] Em junho(?) de 1725 outra filha, Izabel de Freitas (131), casou no Marmelete com António Pires da Costa. Por isso aparece também como 263."
+    "[provável] Em junho(?) de 1725 outra filha, Izabel de Freitas (131), casou no Marmelete com António Pires da Costa. Por isso aparece também como 263.",
+    "[provável] Casou no Marmelete a 11 de setembro de 1684 com Domingos Alvares; o assento dá-a como filha de Braz de Freitas e de Catherina Fella (566, 567). Daí vêm o apelido de Freitas e o nome Catherina Fella das filhas."
    ]
   },
   {
@@ -2748,6 +2753,58 @@ window.DADOS = {
    "lugar": "Marmelete",
    "texto": [
     "[provável] Mãe de Beatris (Briatiz) da Costa (257), pelo casamento da filha, no Marmelete, a 30 de agosto de 1683."
+   ]
+  },
+  {
+   "id": "p564",
+   "lado": "paterno",
+   "sosa": 564,
+   "nome": "Vicente Francisco",
+   "anos": "",
+   "estado": "provável",
+   "aka": "",
+   "lugar": "Marmelete",
+   "texto": [
+    "[provável] Pai de Domingos Alvares (282), pelo casamento do filho com Maria de Freitas, no Marmelete, a 11 de setembro de 1684. A mulher chamava-se Maria Domingues."
+   ]
+  },
+  {
+   "id": "p565",
+   "lado": "paterno",
+   "sosa": 565,
+   "nome": "Maria Domingues",
+   "anos": "",
+   "estado": "provável",
+   "aka": "",
+   "lugar": "Marmelete",
+   "texto": [
+    "[provável] Mãe de Domingos Alvares (282), pelo casamento do filho, no Marmelete, a 11 de setembro de 1684."
+   ]
+  },
+  {
+   "id": "p566",
+   "lado": "paterno",
+   "sosa": 566,
+   "nome": "Braz de Freitas",
+   "anos": "",
+   "estado": "provável",
+   "aka": "",
+   "lugar": "Marmelete",
+   "texto": [
+    "[provável] Pai de Maria de Freitas (283), pelo casamento da filha com Domingos Alvares, no Marmelete, a 11 de setembro de 1684. O apelido passou à filha e às netas Maria e Izabel de Freitas."
+   ]
+  },
+  {
+   "id": "p567",
+   "lado": "paterno",
+   "sosa": 567,
+   "nome": "Catherina Fella",
+   "anos": "",
+   "estado": "provável",
+   "aka": "",
+   "lugar": "Marmelete",
+   "texto": [
+    "[provável] Mãe de Maria de Freitas (283), pelo casamento da filha, no Marmelete, a 11 de setembro de 1684. A neta Catherina Fella (141), que casou em 1711, tem o nome dela."
    ]
   },
   {
@@ -4577,6 +4634,41 @@ window.DADOS = {
     "O Cura Manoel Luis Rebello"
    ],
    "duvidas": "Leio com dúvida o apelido do pai da noiva (Amado ou Camacho) e uma palavra da margem a seguir a «Manoel». Falta um documento que ligue este casal aos «Silos», o sítio dado em 1721 (por exemplo, o batismo de João Rodrigues, no Marmelete B1 ou B2)."
+  },
+  {
+   "id": "p-1684-casamento-domingos-alvares-maria-de-freitas",
+   "lado": "paterno",
+   "ano": 1684,
+   "tipo": "Casamento",
+   "titulo": "Casamento de Domingos Alvares e Maria de Freitas, pais de Catherina Fella e de Izabel de Freitas",
+   "data": "11 de setembro de 1684",
+   "local": "Marmelete, Monchique",
+   "cota": "PT/TT/PRQ/PMCQ02/002/C1, imagem 22, página da direita",
+   "link": "https://digitarq.arquivos.pt/details?id=2c38ca3acf16450181b99e38acfcf7f2",
+   "imagens": [
+    {
+     "f": "1684-casamento-domingos-alvares-maria-de-freitas-marmelete-c1-img22.jpg",
+     "legenda": "Imagem 22, página da direita: o assento de 11 de setembro de 1684, sem nota na margem."
+    }
+   ],
+   "pessoas": [
+    "p282",
+    "p283",
+    "p262",
+    "p263",
+    "p564",
+    "p565",
+    "p566",
+    "p567"
+   ],
+   "parentes": [],
+   "estado": "provável",
+   "nota": "Domingos Alvares, filho de Vicente Francisco e de Maria Domingues, casou com Maria de Freitas, filha de Braz de Freitas e de Catherina Fella, todos da freguesia do Marmelete. São os nomes dos pais de Catherina Fella (141), de Maria de Freitas e de Izabel de Freitas (131), que casaram em 1711, 1719 e 1725. A filha Catherina Fella tem o nome da avó materna. Por isso este deve ser o casamento de 282 e 283 (os mesmos que 262 e 263); o assento dá a geração seguinte (564 a 567).",
+   "transcricao": [
+    "Aos onze dias do mez de Setembro da era de mil e seiscentos e outenta e quatro annos, em presença de mim o Padre Manoel Luis Rebello, Cura nesta Igreja da Senhora da Encarnação, freguesia do Marmelete, e de Francisco Dias(?), Ajudante, morador na Cidade de Lagos, e de Antonio Lopes, testemunhas que presentes estavão, contrahirão matrimonio por palavras de presente em face da Igreja Domingos Alvares, filho de Vicente Francisco e de Maria Domingues, e Maria de Freytas, filha de Braz de Freytas e de Catherina Fella, todos desta freguesia. E por verdade fiz este termo em que me assiney com as testemunhas acima, dia, mes e era ut supra.",
+    "O Cura Manoel Luis Rebello"
+   ],
+   "duvidas": "Leio com dúvida o apelido da primeira testemunha. O assento não diz o sítio; em 1711 a família morava nos Grelhos."
   },
   {
    "id": "m-1685-domingas",
@@ -11462,7 +11554,7 @@ window.DADOS = {
     [
      "Casamentos de 256 a 287 e de 360 e 361, anteriores a 1710",
      "Marmelete C1 (1679 a 1710), página a página a partir da imagem 4",
-     "Em curso (imagens 4 a 18 e 20 lidas, de 1679 a 1684). Na imagem 17 está o casamento de Manoel Rodrigues e Beatris da Costa (256, 257), a 30-8-1683, com os pais de ambos (512 a 515) (documento publicado). Pistas sem documento próprio: em outubro de 1680 casou uma Briatis Luis, filha de António Justo e de Margarida Andrez; pode ser da família de António Justo (276), da geração anterior. Em agosto de 1681 casou Valentim Cardozo de Souza, de Portimão, com Maria Fernandes, dos Grelhos; pode ser da família de Francisco(?) de Souza (730), dos Grelhos. Em maio de 1684 aparecem uma Catherina Fella e uma Maria Camacha, nomes da família de 141 e de 285; não sei se há ligação."
+     "Em curso (imagens 4 a 22 lidas, de 1679 a setembro de 1684). Na imagem 22 está o casamento de Domingos Alvares e Maria de Freitas (282, 283, os mesmos que 262 e 263), a 11-9-1684, com os pais de ambos (564 a 567) (documento publicado). Na imagem 17 está o casamento de Manoel Rodrigues e Beatris da Costa (256, 257), a 30-8-1683, com os pais de ambos (512 a 515) (documento publicado). Pistas sem documento próprio: em outubro de 1680 casou uma Briatis Luis, filha de António Justo e de Margarida Andrez; pode ser da família de António Justo (276), da geração anterior; em agosto de 1684 casou um Luis, filho do mesmo António Justo e de Margarida [Andrez](?). Em agosto de 1681 casou Valentim Cardozo de Souza, de Portimão, com Maria Fernandes, dos Grelhos; pode ser da família de Francisco(?) de Souza (730), dos Grelhos. Em maio de 1684 aparecem uma Catherina Fella e uma Maria Camacha, nomes da família de 141 e de 285; não sei se há ligação."
     ]
    ],
    "armadilhas": [
