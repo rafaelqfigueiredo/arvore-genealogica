@@ -391,7 +391,7 @@
       aplicar();
       return;
     }
-    var m = posicoes[porLado.materno[1].id], p = posicoes[porLado[LADOS[LADOS.length - 1]][1].id];
+    var m = posicoes[porLado.materno[1].id], p = posicoes[porLado.paterno[1].id];
     var k = Math.min(1, Math.max(0.3, (r.width - 2 * MARGEM) / (p.x + LARG - m.x)));
     vista.k = k;
     vista.x = r.width / 2 - ((m.x + p.x + LARG) / 2) * k;
