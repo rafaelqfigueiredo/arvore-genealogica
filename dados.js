@@ -1058,7 +1058,8 @@ window.DADOS = {
    "texto": [
     "[documentado] Mãe de Manuel Joaquim, do Marmelete (1855 e 1867).",
     "[documentado] Casou solteira no Marmelete a 27 de setembro de 1831 com José Joaquim. Filha de Manoel Pacheco e de Ignacia Maria, do Val d'Horta, freguesia do Marmelete.",
-    "[documentado] Natural do Marmelete e moradora no Val d'Horta em 1832 (batismo do filho)."
+    "[documentado] Natural do Marmelete e moradora no Val d'Horta em 1832 (batismo do filho).",
+    "[documentado] Teve uma irmã, Maria, nascida a 10 de abril de 1805 no Val d'Horta e batizada no Marmelete."
    ]
   },
   {
@@ -1195,7 +1196,8 @@ window.DADOS = {
    "texto": [
     "[documentado] Avô materno de Manuel Joaquim (casamento de 1855).",
     "[documentado] Filho de Bartholomeu Dias e de Maria Pacheca, do Marmelete (casamento da filha, 1831).",
-    "[provável] O apelido Pacheco vem-lhe da mãe, Maria Pacheca; o pai chama-se Dias."
+    "[provável] O apelido Pacheco vem-lhe da mãe, Maria Pacheca; o pai chama-se Dias.",
+    "[documentado] Casado com Ignacia Maria e morador no Val d'Horta em 1805, quando a filha Maria foi batizada no Marmelete."
    ]
   },
   {
@@ -1209,7 +1211,8 @@ window.DADOS = {
    "lugar": "Marmelete (Val d'Horta)",
    "texto": [
     "[documentado] Avó materna de Manuel Joaquim (casamento de 1855).",
-    "[documentado] Do Val d'Horta, freguesia do Marmelete (casamento da filha, 1831). Filha de José Fernandes e de Maria Ro[drigues?]."
+    "[documentado] Do Val d'Horta, freguesia do Marmelete (casamento da filha, 1831). Filha de José Fernandes e de Maria Ro[drigues?].",
+    "[documentado] Em 1805, no batismo da filha Maria, os pais dela são José Fernandes e Maria Rodrigues, do sítio da Gurina(?), no Marmelete."
    ]
   },
   {
@@ -1446,7 +1449,8 @@ window.DADOS = {
    "aka": "",
    "lugar": "Marmelete",
    "texto": [
-    "[documentado] Avô paterno de Francisca Maria (casamento de 1831). Da freguesia do Marmelete."
+    "[documentado] Avô paterno de Francisca Maria (casamento de 1831). Da freguesia do Marmelete.",
+    "[documentado] Em 1805 ele e a mulher são dados «do mesmo sítio», o Val d'Horta, no batismo da neta Maria."
    ]
   },
   {
@@ -1471,22 +1475,24 @@ window.DADOS = {
    "anos": "",
    "estado": "documentado",
    "aka": "",
-   "lugar": "Marmelete?",
+   "lugar": "Marmelete (Gurina?)",
    "texto": [
-    "[documentado] Avô materno de Francisca Maria (casamento de 1831). A terra lê-se mal; parece ser a mesma freguesia."
+    "[documentado] Avô materno de Francisca Maria (casamento de 1831). A terra lê-se mal; parece ser a mesma freguesia.",
+    "[documentado] Em 1805, no batismo da neta Maria, ele e a mulher são dados «do sítio da Gurina(?) desta freguesia» do Marmelete."
    ]
   },
   {
    "id": "p71",
    "lado": "paterno",
    "sosa": 71,
-   "nome": "Maria Ro[drigues?]",
+   "nome": "Maria Rodrigues",
    "anos": "",
    "estado": "documentado",
    "aka": "",
-   "lugar": "Marmelete?",
+   "lugar": "Marmelete (Gurina?)",
    "texto": [
-    "[documentado] Avó materna de Francisca Maria (casamento de 1831). O apelido está partido entre duas linhas («Ro-/drigues») e lê-se com dúvida."
+    "[documentado] Avó materna de Francisca Maria (casamento de 1831). O apelido está partido entre duas linhas («Ro-/drigues») e lê-se com dúvida.",
+    "[documentado] O batismo da neta Maria, em 1805, escreve o apelido inteiro, «Rodrigues» (partido em «Ro-/drigues»), e dá-a do sítio da Gurina(?), freguesia do Marmelete."
    ]
   },
   {
@@ -3073,6 +3079,30 @@ window.DADOS = {
      ]
     }
    ]
+  },
+  {
+   "id": "r-maria-1805",
+   "lado": "paterno",
+   "ancora": [
+    "p17",
+    "p34",
+    "p35"
+   ],
+   "nome": "Maria",
+   "relacao": "irmã de Francisca Maria",
+   "texto": "Filha de Manoel Pacheco e de Ignacia Maria, do Val d'Horta, no Marmelete. Nasceu a 10 de abril de 1805. Os quatro avós do assento são os mesmos do casamento de Francisca Maria em 1831.",
+   "estado": "documentado",
+   "membros": [
+    {
+     "nome": "Maria",
+     "anos": "1805",
+     "relacao": "irmã de Francisca Maria",
+     "docs": [
+      "p-1805-maria-pacheco"
+     ],
+     "mesmosPais": true
+    }
+   ]
   }
  ],
  "documentos": [
@@ -4064,6 +4094,42 @@ window.DADOS = {
     "Aos dezanove dias do mez de Fevereiro de mil oito centos e cinco, na minha presença e das testemunhas abaixo declaradas, na Igreja Parochial de N. Sr.ª da Encarnação do Marmelete, se receberam por palavras de presente, conforme o determinado no Sagrado Concilio e Constituições deste Bispado, Joachim José Barbudo, viuvo de Maria da Gloria, morador no monte do Cotifo, freguezia de Bensafrim, com Thereza Maria Pacheca, solteira, filha de Manoel Rodrigues e de Maria Vicencia, moradores no monte do Pocil, neta paterna de Ponciano da Costa e Francisca Duarte, e materna de José Rodrigues Andrez(?), todos da freguezia do Marmelete; por corridos os banhos e feitas as mais diligencias do estilo, não resultou impedimento algum, em tudo se guardou a forma determinada pela Igreja; e os papeis se acham(?) guardados no Cartorio(?) desta Igreja. Foram testemunhas presentes o Capitão Manoel Machado, da Cidade de Lagos, e o Capitão Antonio Gonçalves Marreiros(?), de Bensafrim; e para constar fiz este termo, que assignei. [Assinaturas cortadas na imagem.]"
    ],
    "duvidas": "Letra muito apagada; várias palavras do meio leem-se com dúvida. «Andrez» é o apelido do avô materno (releitura); o assento não dá o nome da avó materna. O nome do padre que celebrou não é legível com segurança."
+  },
+  {
+   "id": "p-1805-maria-pacheco",
+   "lado": "paterno",
+   "ano": 1805,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Maria, irmã de Francisca Maria",
+   "data": "1805 (nasceu a 10 de abril; batizada a 16(?) de abril)",
+   "local": "Marmelete, Monchique",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B7, imagem 26, página da esquerda",
+   "link": "https://digitarq.arquivos.pt/details?id=d582770ab5364363bce0e4548bd9f300",
+   "imagens": [
+    {
+     "f": "1805-batismo-maria-irma-francisca-maria-marmelete-b7-img26.jpg",
+     "legenda": "Último assento da página da esquerda da imagem 26. Na margem: «Maria»."
+    }
+   ],
+   "pessoas": [
+    "p34",
+    "p35",
+    "p68",
+    "p69",
+    "p70",
+    "p71"
+   ],
+   "parentes": [
+    "r-maria-1805"
+   ],
+   "estado": "documentado",
+   "nota": "Os pais (Manoel Pacheco e Ignacia Maria, do Val d'Horta) e os quatro avós (Bartolomeu Dias e Maria Pacheca; José Fernandes e Maria Rodrigues) são os mesmos do casamento de Francisca Maria (17) em 1831. Por isso esta Maria é irmã dela. O assento confirma o apelido Rodrigues da avó materna (71) e dá o sítio dos avós maternos, a Gurina(?).",
+   "transcricao": [
+    "[margem:] Maria",
+    "Maria, filha de legitimo Matrimonio de Manoel Pacheco e de Ignacia Maria, do sitio de Val da Horta; neta paterna de Bartolameu Dias e de Maria Pacheca, do mesmo sitio; e pela materna de José Fernandes e de Maria Rodrigues, do sitio da Gurina(?) desta freguezia. Nasceo aos dez dias do mes de Abril da era de mil oito centos e cinco, e foi baptizada e postos os santos oleos por mim o Padre Joachim Palermo de Aragão, Cura desta Parochial Igreja de Nossa Senhora da Encarnação do Marmelete, aos dezaseis(?) dias do dito mez e era. E forão padrinhos Manoel Duarte e sua mulher Domingas Pacheca, do sitio da Terra(?) da Gurina(?); de que para constar fiz este termo que assignei dia ut supra.",
+    "O Cura Joachim Palermo de Aragão"
+   ],
+   "duvidas": "Leem-se com dúvida o nome do sítio dos avós maternos e dos padrinhos («Gurina», talvez «Guerina») e o dia do batismo. O padrinho Manoel Duarte não é ligado aqui a Manoel Duarte (64), pai de Joaquim Duarte: em 1801 a mulher deste chamava-se Maria da Costa, e o nome é comum no Marmelete."
   },
   {
    "id": "m-1806-felisardo",
@@ -7217,10 +7283,10 @@ window.DADOS = {
   },
   "paterno": {
    "falta": [
-    "Batismo de José Joaquim (16), nascido entre 1801 e 1804: talvez no Marmelete (B6, B7) ou numa página ilegível de Odiáxere. Segundo casamento de Francisca Maria (33), entre 1804 e 1811: não está em Odiáxere C4 de 1805 a 1812; talvez em São Sebastião de Lagos, a freguesia do noivo.",
+    "Batismo de José Joaquim (16), nascido entre 1801 e 1804: não está no Marmelete de novembro de 1802 a abril de 1805 (B7, imagens 3–26); talvez numa página ilegível de Odiáxere ou noutra freguesia. Segundo casamento de Francisca Maria (33), entre 1804 e 1811: não está em Odiáxere C4 de 1805 a 1812; talvez em São Sebastião de Lagos, a freguesia do noivo.",
     "Assento de nascimento de Isabel Maria Alves (1), de 28 de dezembro de 1931: registo civil com menos de 100 anos, só por certidão de uma conservatória. Confirmaria onde nasceu (Olhão?).",
     "Batismo e data de nascimento de Teresa Joaquina (3) e os pais dela. Os livros de Bensafrim de 1906 a 1911 e o Registo Civil de Lagos não aparecem no DigitArq.",
-    "Batismo de Francisca Maria (17), do Marmelete, por volta de 1805–1812. Pais de 128 a 135: Marmelete e Montes Ruivos, em Odiáxere. Pais de 68 a 79: Marmelete, Bordeira, Lagos, Cercal, Odemira e Alvor.",
+    "Batismo de Francisca Maria (17), do Marmelete, depois de 1805 (a irmã Maria nasceu em abril de 1805): livros B7 (até 1808) e B8 (1808–1814). Pais de 128 a 135: Marmelete e Montes Ruivos, em Odiáxere. Pais de 68 a 79: Marmelete, Bordeira, Lagos, Cercal, Odemira e Alvor.",
     "Primeiro casamento de Jacinto d'Almeida (20). Batismos de Jacinto e de Joaquina Thereza (21). Pais de 40 a 43: livros de Aljezur, de Budens e de Bensafrim.",
     "Batismos de Domingos dos Reis (46) e Thereza de Jesus (47), por volta de 1770–1785, em Odiáxere e Lagos. Primeiro casamento de Thereza, com Ignacio Rodrigues. Pais de 184 a 187, de Odiáxere.",
     "Primeiro casamento de Joaquim José Barbudo, com Maria da Glória.",
@@ -7379,6 +7445,11 @@ window.DADOS = {
      "Óbito de Joaquim Duarte (32)",
      "Odiáxere O5 (1802–1818), margens das imagens 1–6",
      "Encontrado (6-2-1804, imagem 5)."
+    ],
+    [
+     "Batismo de José Joaquim (16), como José ou Joaquim",
+     "Odiáxere B5, imagens 3–22 (1801 a janeiro de 1805), todos os Joaquim; Marmelete B7, imagens 3–26 (novembro de 1802 a abril de 1805), todos os José e Joaquim",
+     "Não encontrado. Encontrado o batismo de Maria (1805, B7 imagem 26), irmã de Francisca Maria (17)."
     ]
    ],
    "armadilhas": [
@@ -7532,6 +7603,11 @@ window.DADOS = {
      "Odiáxere",
      "Óbitos 1802–1818, PT/TT/PRQ/PLGS04/003/O5",
      "76b5cae469c74c9381680608e44a8265"
+    ],
+    [
+     "Marmelete",
+     "Batismos 1802–1808, PT/TT/PRQ/PMCQ02/001/B7",
+     "d582770ab5364363bce0e4548bd9f300"
     ]
    ]
   }
