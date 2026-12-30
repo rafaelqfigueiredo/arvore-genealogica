@@ -2446,9 +2446,9 @@ window.DADOS = {
     "m14",
     "m15"
    ],
-   "nome": "Avelino, Manoel, Joaquim, Hortência, Cezaltina, Luiz, Arthur e Victorino",
+   "nome": "Avelino, Manoel, Joaquim, Hortência, Cezaltina, Luiz, um menino (1899), Arthur e Victorino",
    "relacao": "irmãos de Bebiana do Rosário",
-   "texto": "Todos batizados em Sacavém. Avelino nasceu a 26-1-1886 e foi batizado a 18-7-1886; padrinhos Ventura Ferreira e Felismina do Rosário, «tios maternos do baptizado»; nota à margem: «fallecido» em outubro de 1903 (provável). Manoel nasceu a 6-9-1888 e foi batizado a 25-12-1888, com os tios João José Vaz e Amélia Ferreira por padrinhos; segundo as notas à margem, casou em 1914(?) em Bucelas com Al…(?) Maria, de Arranhó, e morreu na freguesia de Bucelas antes de abril de 1967(?). Joaquim nasceu a 19-11-1890 e morreu a 12-8-1894, com três anos (nota à margem). As gémeas Hortência e Cezaltina nasceram a 19-11-1893 e foram batizadas a 24-12-1893; o padrinho de Hortência foi o tio Ventura Ferreira. Hortência casou em Lisboa, em 1917(?), com Américo Soares de Albuquerque, enviuvou e morreu a 17-3-1988 em Carnaxide, Oeiras (notas à margem). Luiz nasceu a 9-9-1896; o padrinho foi o avô Manoel Ferreira, já viúvo. Arthur nasceu a 21-2-1901, quase dois anos depois da sobrinha Aurelina. Victorino, o último, nasceu a 15-3-1904 e foi batizado a 24-4-1904, já órfão de mãe; morreu a 3-6-1904, com três meses.",
+   "texto": "Todos batizados em Sacavém. Avelino nasceu a 26-1-1886 e foi batizado a 18-7-1886; padrinhos Ventura Ferreira e Felismina do Rosário, «tios maternos do baptizado»; nota à margem: «fallecido» em outubro de 1903 (provável). Manoel nasceu a 6-9-1888 e foi batizado a 25-12-1888, com os tios João José Vaz e Amélia Ferreira por padrinhos; segundo as notas à margem, casou em 1914(?) em Bucelas com Al…(?) Maria, de Arranhó, e morreu na freguesia de Bucelas antes de abril de 1967(?). Joaquim nasceu a 19-11-1890 e morreu a 12-8-1894, com três anos (nota à margem). As gémeas Hortência e Cezaltina nasceram a 19-11-1893 e foram batizadas a 24-12-1893; o padrinho de Hortência foi o tio Ventura Ferreira. Hortência casou em Lisboa, em 1917(?), com Américo Soares de Albuquerque, enviuvou e morreu a 17-3-1988 em Carnaxide, Oeiras (notas à margem). Luiz nasceu a 9-9-1896; o padrinho foi o avô Manoel Ferreira, já viúvo. Um menino sem nome, batizado em casa em perigo de vida, nasceu por volta de março de 1899 e morreu a 19-7-1899, com quatro meses, na Rua da Oliveirinha. Arthur nasceu a 21-2-1901, quase dois anos depois da sobrinha Aurelina. Victorino, o último, nasceu a 15-3-1904 e foi batizado a 24-4-1904, já órfão de mãe; morreu a 3-6-1904, com três meses.",
    "estado": "documentado",
    "membros": [
     {
@@ -2497,6 +2497,14 @@ window.DADOS = {
      "relacao": "irmão de Bebiana do Rosário",
      "docs": [
       "m-1896-luiz"
+     ]
+    },
+    {
+     "nome": "Um menino (nome não sei)",
+     "anos": "1899 – 1899",
+     "relacao": "irmão de Bebiana do Rosário",
+     "docs": [
+      "m-1899-irmao"
      ]
     },
     {
@@ -7912,6 +7920,42 @@ window.DADOS = {
    "duvidas": "A letra é rápida. A profissão do padrinho («caixeiro»?) e o nome da fábrica («de Nova Ponte»?) leem-se com dúvida."
   },
   {
+   "id": "m-1899-irmao",
+   "lado": "materno",
+   "ano": 1899,
+   "tipo": "Óbito",
+   "titulo": "Óbito de um filho de Bernardino e Victorina, de quatro meses",
+   "data": "19 de julho de 1899, às sete da manhã",
+   "local": "Sacavém, Loures (Rua da Oliveirinha)",
+   "cota": "PT/TT/PRQ/PLRS12/003/00023, 1899, folha 7, n.º 24, imagem m0019",
+   "link": "https://digitarq.arquivos.pt/fileViewer/1fb92ad2c53e419d8e88c84cf4164acf?isRepresentation=false&selectedFile=26521600&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "irmao1899-obito.jpg",
+     "legenda": "Recorte do assento n.º 24 (imagem m0019)"
+    },
+    {
+     "f": "plrs12-003-00023-m0019.jpg",
+     "legenda": "Página do livro de óbitos de Sacavém de 1899 (imagem m0019)"
+    }
+   ],
+   "pessoas": [
+    "m14",
+    "m15"
+   ],
+   "parentes": [
+    "r-avelino"
+   ],
+   "estado": "documentado",
+   "nota": "O assento não dá o nome do menino: foi batizado em casa, em perigo de vida («em caso de necessidade»), e tinha quatro meses, por isso nasceu por volta de março de 1899. Encontrei-o pelo índice do livro, que diz «Idem masculino — Bernardino Ferr.ª e Victorina Ferr.ª».",
+   "transcricao": [
+    "À margem: «N.º 24 — Um individuo do sexo masculino».",
+    "Aos desanove dias do mez de julho do anno de mil oito centos noventa e nove, pelas sete horas da manhã, na rua da Oliveirinha d'esta freguezia de Nossa Senhora da Purificação de Sacavem, Concelho de Loures, Patriarchado de Lisboa, falleceu um individuo do sexo masculino, baptizado em caso de necessidade, de quatro mezes d'edade, natural d'esta freguezia onde residia, filho legitimo de Bernardino Ferreira, natural d'esta freguezia, e de Victorina Ferreira, natural da freguezia da Appelação d'este concelho, o qual foi sepultado no cemiterio publico d'esta freguezia. E para constar lavrei em duplicado este assento que assigno. Era ut supra.",
+    "O Prior Porphyrio da Cruz Quintella."
+   ],
+   "duvidas": "Não sei o nome do menino nem a data certa em que nasceu."
+  },
+  {
    "id": "m-1899-francisco",
    "lado": "materno",
    "ano": 1899,
@@ -9352,8 +9396,13 @@ window.DADOS = {
     ],
     [
      "Óbitos de Bernardino Ferreira Rasteiro e de Ventura Ferreira",
-     "Óbitos de Sacavém de 1905 a 1910 (todos os assentos até setembro de 1910)",
+     "Óbitos de Sacavém de 1905 a 1910 (todos os assentos; o livro de 1910 acaba em outubro, no n.º 41)",
      "Encontrado: Bernardino morreu viúvo a 19-9-1910 (1910, n.º 38). Ventura Ferreira, filho de Manuel Ferreira e Luiza do Rosario, morreu a 13-2-1906 na fábrica de louça de Sacavém (1906, n.º 9)."
+    ],
+    [
+     "Óbito de Manuel Ferreira Aresta e de mais filhos de Bernardino e Victorina em Sacavém",
+     "Óbitos de Sacavém de 1897 a 1899 (índices no fim de cada livro)",
+     "Em 1899 há um filho de Bernardino e Victorina, sem nome, com quatro meses (n.º 24). Manuel Ferreira Aresta não está."
     ]
    ],
    "livros": [
