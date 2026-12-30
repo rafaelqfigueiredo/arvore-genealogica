@@ -15,9 +15,10 @@ a imagem como evidência, uma legenda e a transcrição em texto. Funciona sem s
 
 ## O que há em cada parte
 
-- **Árvore**: uma só vista com os dois lados, o materno (a partir da avó materna) e o paterno (a partir da avó paterna).
-  Abre na horizontal, da esquerda para a direita, com o lado materno por cima do paterno; o botão **Vertical** mostra-a
-  de baixo para cima, com os dois lados lado a lado, e a escolha fica guardada no navegador. Também se abre por endereço:
+- **Árvore**: uma só vista com os dois lados, o materno (a partir da avó materna) e o paterno, este em dois blocos:
+  o da avó paterna (`lado: "paterno"`) e o do avô paterno (`lado: "avopaterno"`), cada um numerado a partir dele.
+  Abre na horizontal, da esquerda para a direita, com o lado materno por cima dos paternos; o botão **Vertical** mostra-a
+  de baixo para cima, com os lados lado a lado, e a escolha fica guardada no navegador. Também se abre por endereço:
   `#/arvore/horizontal` ou `#/arvore/vertical`. Roda do rato para percorrer, Ctrl + roda ou dois dedos para o zoom,
   arrastar para mover, clicar numa pessoa para a ficha.
   Cada irmão ou outro parente tem a sua caixa tracejada na mesma geração, encostada à pessoa e ligada por um traço

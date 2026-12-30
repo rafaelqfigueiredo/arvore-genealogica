@@ -16,7 +16,9 @@
   CLASSE['descartado'] = 'descartado';
   var COR = { documentado: '#2f7d4f', provavel: '#2b62a8', hipotese: '#b0700a', informacao: '#7a3fa0', naosei: '#7d7d7d' };
 
-  var pessoas = {}, porLado = { materno: {}, paterno: {} };
+  // O avô paterno não é antepassado da avó paterna, por isso tem um lado próprio, numerado a partir dele.
+  var NOME_LADO = { materno: 'materno', paterno: 'paterno (avó)', avopaterno: 'paterno (avô)' };
+  var pessoas = {}, porLado = { materno: {}, paterno: {}, avopaterno: {} };
   D.pessoas.forEach(function (p) { pessoas[p.id] = p; porLado[p.lado][p.sosa] = p; });
   var docs = {};
   D.documentos.forEach(function (d) { docs[d.id] = d; });
@@ -120,7 +122,7 @@
   var LARG, ALT, LINHA, FILA = 120, COL = 252, MARGEM = 40, TOPO = 40, ESPACO = 120, ESPACO_H = 90;
   var svg = $('#arvore');
   var camada, vista = { x: 0, y: 0, k: 1 }, limites = null, posicoes = {}, posParentes = {}, arvoreDesenhada = false;
-  var TITULOS = ['avó', 'bisavós', 'trisavós', 'tetravós', 'pentavós', 'hexavós', 'heptavós', 'octavós', 'eneavós', 'decavós', 'undecavós', 'duodecavós'];
+  var TITULOS = ['avós', 'bisavós', 'trisavós', 'tetravós', 'pentavós', 'hexavós', 'heptavós', 'octavós', 'eneavós', 'decavós', 'undecavós', 'duodecavós'];
 
   function criar(tag, attrs, pai) {
     var el = document.createElementNS(SVGNS, tag);
@@ -147,7 +149,7 @@
     encaixar(el2, pal.slice(n).join(' '), larg);
   }
 
-  var LADOS = ['materno', 'paterno'];
+  var LADOS = ['materno', 'paterno', 'avopaterno'].filter(function (l) { return porLado[l][1]; });
 
   function desenharArvore(reajustar) {
     var horiz = estado.orient === 'horizontal', geo = GEOMETRIA[estado.orient];
@@ -236,7 +238,7 @@
       var raiz = posicoes[porLado[b.lado][1].id];
       var t = criar('text', horiz ? { x: MARGEM, y: b.topo - 14, 'class': 'lado-titulo ' + b.lado }
         : { x: raiz.x + LARG / 2, y: chao + 30, 'class': 'lado-titulo ' + b.lado, 'text-anchor': 'middle' }, camada);
-      t.textContent = 'Lado ' + b.lado;
+      t.textContent = 'Lado ' + NOME_LADO[b.lado];
     });
     var linhaDireta = {};
     if (estado.sel && pessoas[estado.sel]) {
@@ -389,7 +391,7 @@
       aplicar();
       return;
     }
-    var m = posicoes[porLado.materno[1].id], p = posicoes[porLado.paterno[1].id];
+    var m = posicoes[porLado.materno[1].id], p = posicoes[porLado[LADOS[LADOS.length - 1]][1].id];
     var k = Math.min(1, Math.max(0.3, (r.width - 2 * MARGEM) / (p.x + LARG - m.x)));
     vista.k = k;
     vista.x = r.width / 2 - ((m.x + p.x + LARG) / 2) * k;
@@ -492,7 +494,7 @@
   // Procura de pessoas
   var dl = $('#lista-pessoas'), porNome = {};
   D.pessoas.forEach(function (p) {
-    var rotuloP = p.nome + (p.anos ? ' (' + p.anos + ')' : '') + ' — ' + p.lado + ', n.º ' + p.sosa;
+    var rotuloP = p.nome + (p.anos ? ' (' + p.anos + ')' : '') + ' — ' + NOME_LADO[p.lado] + ', n.º ' + p.sosa;
     porNome[rotuloP] = p.id;
     var o = document.createElement('option'); o.value = rotuloP; dl.appendChild(o);
   });
@@ -517,7 +519,7 @@
     var h = '<button type="button" class="fechar" aria-label="Fechar ficha">×</button>';
     h += '<h2>' + esc(p.nome) + '</h2>';
     if (p.aka) h += '<p class="aka">Também: ' + esc(p.aka) + '</p>';
-    h += '<div class="meta">' + rotulo(p.estado) + '<span class="chip">Lado ' + p.lado + '</span><span class="chip">N.º ' + p.sosa + '</span>' +
+    h += '<div class="meta">' + rotulo(p.estado) + '<span class="chip">Lado ' + NOME_LADO[p.lado] + '</span><span class="chip">N.º ' + p.sosa + '</span>' +
       (p.anos ? '<span class="chip">' + esc(p.anos) + '</span>' : '') + (p.lugar ? '<span class="chip">' + esc(p.lugar) + '</span>' : '') + '</div>';
     h += p.texto.map(paragrafo).join('');
     var fam = [];
@@ -581,7 +583,7 @@
     }
     h += '</figure><div class="texto-doc"><button type="button" class="fechar" aria-label="Fechar documento">×</button>';
     h += '<h2 id="visor-titulo">' + esc(d.titulo) + '</h2>';
-    h += '<div class="meta">' + rotulo(d.estado) + '<span class="chip">' + esc(d.tipo) + '</span><span class="chip">' + esc(d.data) + '</span><span class="chip">' + esc(d.local) + '</span><span class="chip">Lado ' + d.lado + '</span></div>';
+    h += '<div class="meta">' + rotulo(d.estado) + '<span class="chip">' + esc(d.tipo) + '</span><span class="chip">' + esc(d.data) + '</span><span class="chip">' + esc(d.local) + '</span><span class="chip">Lado ' + NOME_LADO[d.lado] + '</span></div>';
     h += '<h3>Legenda</h3><p class="legenda-doc">' + esc(legendaDoc(d)) + '</p>';
     h += '<p class="cota">' + (d.link ? '<a href="' + esc(d.link) + '" target="_blank" rel="noopener">Abrir no DigitArq</a>' : 'Este livro não tem ligação direta no DigitArq; procure-o pela cota.') + '</p>';
     if (d.nota) h += '<p class="nota-doc">' + esc(d.nota) + '</p>';
@@ -625,7 +627,7 @@
   function desenharDocs() {
     var q = filtro.texto.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
     var lista = D.documentos.filter(function (d) {
-      if (filtro.lado && d.lado !== filtro.lado) return false;
+      if (filtro.lado && d.lado.replace('avopaterno', 'paterno') !== filtro.lado) return false;
       if (filtro.tipo && d.tipo !== filtro.tipo) return false;
       if (!q) return true;
       var t = (d.titulo + ' ' + d.local + ' ' + d.data + ' ' + d.cota + ' ' + d.transcricao.join(' ')).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
@@ -634,7 +636,7 @@
     $('#contagem-docs').textContent = lista.length + ' de ' + D.documentos.length + ' documentos, do mais antigo para o mais recente. Cada um tem a imagem, a legenda e a transcrição.';
     $('#grelha-docs').innerHTML = lista.map(function (d) {
       return '<button type="button" class="cartao-doc" data-doc="' + d.id + '"><img src="' + imagem(d.imagens[0].f, true) + '" alt="" loading="lazy">' +
-        '<span class="corpo"><span class="t">' + esc(d.titulo) + '</span><span class="d">' + esc(d.data) + '</span><span class="d">' + esc(d.local) + ' · lado ' + d.lado +
+        '<span class="corpo"><span class="t">' + esc(d.titulo) + '</span><span class="d">' + esc(d.data) + '</span><span class="d">' + esc(d.local) + ' · lado ' + NOME_LADO[d.lado] +
         ' · ' + d.imagens.length + (d.imagens.length > 1 ? ' imagens' : ' imagem') + '</span><span>' + rotulo(d.estado) + '</span></span></button>';
     }).join('') || '<p>Nenhum documento corresponde à procura.</p>';
     $$('[data-filtro-lado]').forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-filtro-lado') === filtro.lado); });
@@ -675,8 +677,8 @@
     var h = '<div><h2>Sobre este documento</h2>' +
       '<p>Reúne a pesquisa genealógica dos dois lados da família: ' + nPes + ' pessoas, ' + D.parentes.length + ' grupos de irmãos e parentes e ' + D.documentos.length +
       ' documentos paroquiais, com ' + nImg + ' imagens. Cada documento tem a imagem como evidência, uma legenda e a transcrição em texto. Atualizado a ' + esc(D.atualizado) + '.</p>' +
-      '<h3>Como ler a árvore</h3><p>Cada pessoa tem um número (numeração de Sosa): o pai de uma pessoa com o número n tem o número 2n e a mãe 2n+1. No lado materno o número 1 é a avó materna, Bebiana Adosinda; no lado paterno o número 1 é a avó paterna, Isabel Maria Alves.</p>' +
-      '<p>A árvore abre da esquerda para a direita, com as avós à esquerda e o lado materno por cima do paterno. O botão «Vertical» mostra-a de baixo para cima, com os dois lados lado a lado.</p>' +
+      '<h3>Como ler a árvore</h3><p>Cada pessoa tem um número (numeração de Sosa): o pai de uma pessoa com o número n tem o número 2n e a mãe 2n+1. No lado materno o número 1 é a avó materna, Bebiana Adosinda; no lado paterno da avó o número 1 é a avó paterna, Isabel Maria Alves, e no lado paterno do avô o número 1 é o avô paterno, António Leandro de Figueiredo.</p>' +
+      '<p>A árvore abre da esquerda para a direita, com os avós à esquerda e o lado materno por cima dos paternos. O botão «Vertical» mostra-a de baixo para cima, com os lados lado a lado.</p>' +
       '<h3>Rótulos</h3><dl>' + ESTADOS.map(function (e) { return '<dt>' + rotulo(e[0]) + '</dt><dd>' + esc(e[2]) + '</dd>'; }).join('') +
       '<dt>' + rotulo('bloqueado') + '</dt><dd>a fonte existe mas não está acessível em linha</dd></dl>' +
       '<p>Só entram dados de assentos lidos. Quando um assento não diz tudo, a ligação fica como provável ou hipótese e o texto explica porquê.</p>' +

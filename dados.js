@@ -3656,6 +3656,50 @@ window.DADOS = {
    "texto": [
     "[provável] Mãe de Francisca de Jesus (367). Já tinha morrido a 5 de setembro de 1718, quando a filha casou no Marmelete."
    ]
+  },
+  {
+   "id": "a1",
+   "lado": "avopaterno",
+   "sosa": 1,
+   "nome": "António Leandro de Figueiredo",
+   "anos": "vivo",
+   "estado": "informação",
+   "aka": "",
+   "lugar": "",
+   "texto": [
+    "[informação] É o avô paterno; a avó paterna é Isabel Maria Alves (lado paterno da avó, n.º 1). Está vivo: em dezembro de 2026 mandou ao filho o recado sobre os pais dele. Fonte: o neto, não um registo lido.",
+    "[informação] Filho de Manuel Gomes de Figueiredo e de Maria do Céu, do clã dos Leandros do concelho de Viseu, pelo recado que ele próprio mandou ao filho.",
+    "[hipótese] O apelido Leandro deve vir da mãe, que pertencia aos Leandros.",
+    "[não sei] Data e lugar de nascimento. O assento é do registo civil e, com menos de 100 anos, só se lê por certidão de uma conservatória."
+   ]
+  },
+  {
+   "id": "a2",
+   "lado": "avopaterno",
+   "sosa": 2,
+   "nome": "Manuel Gomes de Figueiredo",
+   "anos": "",
+   "estado": "informação",
+   "aka": "",
+   "lugar": "",
+   "texto": [
+    "[informação] Pai do avô paterno, António Leandro de Figueiredo, pelo recado deste ao filho, em dezembro de 2026: «Carlitos, uns beijinhos para Vocês. O nome do teu Avô paterno era Manuel Gomes de Figueiredo, e o da tua Avó materna era Maria do Céu sem apelidos. Todavia ela pertencia ao clan dos Leandros do Concelho de Viseu.»",
+    "[não sei] Datas, lugar e pais. Nenhum registo lido ainda."
+   ]
+  },
+  {
+   "id": "a3",
+   "lado": "avopaterno",
+   "sosa": 3,
+   "nome": "Maria do Céu",
+   "anos": "",
+   "estado": "informação",
+   "aka": "",
+   "lugar": "concelho de Viseu (família)",
+   "texto": [
+    "[informação] Mãe do avô paterno, António Leandro de Figueiredo, e mulher de Manuel Gomes de Figueiredo. O recado do avô ao filho diz que era «Maria do Céu sem apelidos» e que «pertencia ao clan dos Leandros do Concelho de Viseu». O neto confirmou que é a mãe do avô paterno.",
+    "[não sei] Datas, freguesia e pais. Nenhum registo lido ainda."
+   ]
   }
  ],
  "parentes": [
@@ -18415,7 +18459,7 @@ window.DADOS = {
    "falta": [
     "Batismo de José Joaquim (16), nascido entre 1801 e 1804: não está no Marmelete de novembro de 1802 a abril de 1805 (B7, imagens 3–26); talvez numa página ilegível de Odiáxere ou noutra freguesia. Segundo casamento de Francisca Maria (33), entre 1804 e 1811: não está em Odiáxere C4 de 1805 a 1812; talvez em São Sebastião de Lagos, a freguesia do noivo.",
     "Assento de nascimento de Isabel Maria Alves (1), de 28 de dezembro de 1931: registo civil com menos de 100 anos, só por certidão de uma conservatória. Confirmaria onde nasceu (Olhão?).",
-    "[informação] Recado do avô paterno ao filho, em dezembro de 2026: «O nome do teu Avô paterno era Manuel Gomes de Figueiredo, e o da tua Avó materna era Maria do Céu sem apelidos. Todavia ela pertencia ao clan dos Leandros do Concelho de Viseu.» Manuel Gomes de Figueiredo deve ser o pai do avô paterno, marido de Isabel Maria Alves (1). Onde encaixa Maria do Céu está por confirmar: a mãe de Isabel Maria Alves é Teresa Joaquina, de Bensafrim (3). Nenhum registo lido ainda; a procurar nos livros do concelho de Viseu.",
+    "[informação] Recado do avô paterno, António Leandro de Figueiredo, ao filho, em dezembro de 2026: «Carlitos, uns beijinhos para Vocês. O nome do teu Avô paterno era Manuel Gomes de Figueiredo, e o da tua Avó materna era Maria do Céu sem apelidos. Todavia ela pertencia ao clan dos Leandros do Concelho de Viseu.» Dito ao filho, «o teu Avô paterno» é o pai do avô, Manuel Gomes de Figueiredo; o neto confirmou que Maria do Céu é a mulher dele e mãe do avô paterno, não a mãe de Isabel Maria Alves. Estão na árvore no lado paterno do avô, como informação da família. Falta: o nascimento do avô e o casamento dos pais dele, provavelmente no concelho de Viseu; sem freguesia nem datas ainda não se encontraram nos livros.",
     "Batismo e data de nascimento de Teresa Joaquina (3) e os pais dela. Os livros de Bensafrim de 1906 a 1911 e o Registo Civil de Lagos não aparecem no DigitArq.",
     "Batismos dos filhos André(?) e Manoel, entre 1790 e 1802: não estão em linha. Casamento dos pais de Ignácia Maria (70, 71), da Gurina, no Marmelete, anterior a 1757 se a Maria batizada nesse ano for irmã de Ignácia: não está nas margens do Marmelete de 1733 a 1774 (C3); falta Bensafrim e a Mexilhoeira Grande. Casamento dos pais de 68 (136, 137): antes de 1733, no Marmelete C2 (em curso; um João Rodrigues casou com Joanna Maria em 1719, sem prova de que sejam 136 e 137). Batismos de Bartholomeu Dias (68) e Maria Pacheca (69), antes de 1736: Marmelete B1 a B3. Pais de 132 a 135: Marmelete e Montes Ruivos, em Odiáxere (os de 128 a 131 estão nos casamentos de 1721 e 1725). Pais de 68 a 79: Marmelete, Bordeira, Lagos, Cercal, Odemira e Alvor.",
     "Primeiro casamento de Jacinto d'Almeida (20). Batismos de Jacinto e de Joaquina Thereza (21). Pais de 40 a 43: livros de Aljezur, de Budens e de Bensafrim.",
