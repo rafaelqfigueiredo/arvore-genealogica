@@ -2087,7 +2087,8 @@ window.DADOS = {
     "[provável] Em fevereiro de 1765 é avó paterna de António, filho de José Fernandes e Maria Rodrigues, de «Gueyna».",
     "[documentado] Em fevereiro de 1768 é avó paterna de Ignácia, filha de José Fernandes e Maria Rodrigues, de «Gueyna»: muito provavelmente Ignácia Maria (35).",
     "[provável] Em agosto de 1739 era viúva e morava em Gueina; a filha Izabel Fernandes de Freitas casou nesse mês. O assento escreve claramente «Fella».",
-    "[provável] Casou no Marmelete a 27 de julho de 1711 com Domingos Fernandes; o assento dá-a como filha de Domingos Alvares e de Maria de Freitas, moradores nos Grelhos. Daí deve vir o apelido «de Freitas» da filha Izabel."
+    "[provável] Casou no Marmelete a 27 de julho de 1711 com Domingos Fernandes; o assento dá-a como filha de Domingos Alvares e de Maria de Freitas, moradores nos Grelhos. Daí deve vir o apelido «de Freitas» da filha Izabel.",
+    "[provável] Em outubro de 1719 a irmã Maria de Freitas, filha dos mesmos pais, casou no Marmelete com Gregório Lourenço, viúvo, da Bordeira(?)."
    ]
   },
   {
@@ -2486,7 +2487,8 @@ window.DADOS = {
    "aka": "",
    "lugar": "Grelhos, Marmelete",
    "texto": [
-    "[provável] Pai de Catherina Fella (141). Sabe-se só pelo casamento da filha com Domingos Fernandes, a 27 de julho de 1711, no Marmelete; moradores nos Grelhos."
+    "[provável] Pai de Catherina Fella (141). Sabe-se só pelo casamento da filha com Domingos Fernandes, a 27 de julho de 1711, no Marmelete; moradores nos Grelhos.",
+    "[provável] Em outubro de 1719 a filha Maria de Freitas casou no Marmelete com Gregório Lourenço, viúvo de Izabel Dias. O assento não diz se os pais eram vivos."
    ]
   },
   {
@@ -2499,7 +2501,8 @@ window.DADOS = {
    "aka": "",
    "lugar": "Grelhos, Marmelete",
    "texto": [
-    "[provável] Mãe de Catherina Fella (141) (casamento da filha, 27 de julho de 1711). A neta Izabel Fernandes de Freitas, que casou em 1739, usa o apelido dela."
+    "[provável] Mãe de Catherina Fella (141) (casamento da filha, 27 de julho de 1711). A neta Izabel Fernandes de Freitas, que casou em 1739, usa o apelido dela.",
+    "[provável] Em outubro de 1719 a filha Maria de Freitas casou no Marmelete com Gregório Lourenço, viúvo de Izabel Dias. O assento não diz se os pais eram vivos."
    ]
   },
   {
@@ -4143,6 +4146,30 @@ window.DADOS = {
    ]
   },
   {
+   "id": "r-maria-de-freitas",
+   "lado": "paterno",
+   "ancora": [
+    "p141",
+    "p282",
+    "p283"
+   ],
+   "nome": "Maria de Freitas",
+   "relacao": "irmã provável de Catherina Fella",
+   "texto": "Filha de Domingos Alvares e de Maria de Freitas, como Catherina Fella (141). Casou no Marmelete em outubro de 1719 com Gregório Lourenço, viúvo de Izabel Dias, morador na Bordeira(?).",
+   "estado": "provável",
+   "membros": [
+    {
+     "nome": "Maria de Freitas",
+     "anos": "",
+     "relacao": "irmã provável de Catherina Fella",
+     "docs": [
+      "p-1719-casamento-maria-de-freitas"
+     ],
+     "mesmosPais": true
+    }
+   ]
+  },
+  {
    "id": "r-campos",
    "lado": "materno",
    "ancora": [
@@ -4444,6 +4471,39 @@ window.DADOS = {
     "[assinaturas das testemunhas:] V.te Lourenço(?) — Manoel Roiz"
    ],
    "duvidas": "Não sei ler com certeza o sítio dos pais do noivo («Esmoutada» ou «Esmontada»). O dia lê-se «dezoito»; o mês foi emendado de agosto para setembro no próprio assento."
+  },
+  {
+   "id": "p-1719-casamento-maria-de-freitas",
+   "lado": "paterno",
+   "ano": 1719,
+   "tipo": "Casamento",
+   "titulo": "Casamento de Maria de Freitas, irmã de Catherina Fella, com Gregório Lourenço",
+   "data": "16(?) de outubro de 1719",
+   "local": "Marmelete, Monchique",
+   "cota": "PT/TT/PRQ/PMCQ02/002/C2, imagem 21, página da esquerda, segundo assento",
+   "link": "https://digitarq.arquivos.pt/details?id=06a440034d1d4281963725c4891ec0e6",
+   "imagens": [
+    {
+     "f": "1719-casamento-maria-de-freitas-marmelete-c2-img21.jpg",
+     "legenda": "Imagem 21, página da esquerda, segundo assento. Na margem: «Gregorio Lour.º e M.a de Freytas»."
+    }
+   ],
+   "pessoas": [
+    "p141",
+    "p282",
+    "p283"
+   ],
+   "parentes": [
+    "r-maria-de-freitas"
+   ],
+   "estado": "provável",
+   "nota": "Gregório Lourenço, viúvo de Izabel Dias, morador na Bordeira(?), casou com Maria de Freitas, filha de Domingos Alvares e de Maria de Freitas. São os pais de Catherina Fella (141) no casamento dela, em 1711; por isso esta Maria de Freitas deve ser irmã de Catherina e tia de José Fernandes (70). O assento não diz se a noiva era solteira nem onde morava.",
+   "transcricao": [
+    "[margem:] Gregorio Lour.º e M.a de Freytas",
+    "Aos dezaseis(?) dias do mes de Outubro de mil e sete centos e dezanove annos, em minha prezença e das testemunhas abaixo assignadas, ajuntei em matrimonio in facie Ecclesiae, segundo determina o Sagrado Concilio Tridentino e Constituiçõens deste Bispado, a Gregorio Lourenço, viuvo de Izabel Dias, morador na Bordeira(?), com Maria de Freitas, filha de Domingos Alvares e de Maria de Freitas. Foram testemunhas Manoel de Lima(?) e Vicente [...], de que fiz este termo e assignei.",
+    "O Cura [...] Lima(?)"
+   ],
+   "duvidas": "Leio com dúvida o dia (16 ou 17), o lugar do noivo («Bordeira»), o nome da segunda testemunha e o do cura. O assento chama à noiva «Maria de Freitas», como a mãe; a irmã chama-se Catherina Fella."
   },
   {
    "id": "m-1720-joao",
@@ -10804,7 +10864,7 @@ window.DADOS = {
     [
      "Casamentos de 136 a 141 e de 360 a 367, anteriores a 1733",
      "Marmelete C2 (1710 a 1733), margens a partir da imagem 3",
-     "Em curso (imagens 3 a 20 lidas). Na imagem 20 está o casamento de Manoel Dias e Maria Rodrigues (138, 139), a 18-9-1719, com os pais de ambos (276 a 279); a mãe da noiva chama-se Maria Pacheca (documento publicado). Na imagem 4 está o casamento de Domingos Fernandes e Catherina Fella (140, 141), a 27-7-1711, com os pais de ambos (280 a 283); na imagem 17, o de Domingos Pires e Francisca de Jesus (366, 367), a 5-9-1718, com os pais de ambos (732 a 735); na imagem 19, a 25-7-1719, o de um João Rodrigues, de São Teotónio, com Joanna Maria, viúva de Manoel Luiz (hipótese para 136 e 137) (documentos publicados). Menções sem documento próprio: a 30-7-1714 Lourenço Rodrigues Andrez (364?) foi testemunha e assinou no casamento de João Andrez, da Rua Nova; a 17-10-1718 uma Margarida Fella, filha de Domingos e de Catherina Fella, já defuntos, casou com Manoel Vicente; não pode ser filha de 140 e 141, que casaram em 1711."
+     "Em curso (imagens 3 a 22 lidas). Na imagem 21 está o casamento de Maria de Freitas, irmã de Catherina Fella (141), em outubro de 1719 (documento publicado). Na imagem 20 está o casamento de Manoel Dias e Maria Rodrigues (138, 139), a 18-9-1719, com os pais de ambos (276 a 279); a mãe da noiva chama-se Maria Pacheca (documento publicado). Na imagem 4 está o casamento de Domingos Fernandes e Catherina Fella (140, 141), a 27-7-1711, com os pais de ambos (280 a 283); na imagem 17, o de Domingos Pires e Francisca de Jesus (366, 367), a 5-9-1718, com os pais de ambos (732 a 735); na imagem 19, a 25-7-1719, o de um João Rodrigues, de São Teotónio, com Joanna Maria, viúva de Manoel Luiz (hipótese para 136 e 137) (documentos publicados). Menções sem documento próprio: a 30-7-1714 Lourenço Rodrigues Andrez (364?) foi testemunha e assinou no casamento de João Andrez, da Rua Nova; a 17-10-1718 uma Margarida Fella, filha de Domingos e de Catherina Fella, já defuntos, casou com Manoel Vicente; não pode ser filha de 140 e 141, que casaram em 1711."
     ]
    ],
    "armadilhas": [
