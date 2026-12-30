@@ -677,8 +677,9 @@ window.DADOS = {
    "texto": [
     "[provável] Pai de Marcos Antunes (110), pelos batismos das netas Justina (1771) e Maria (1772), em Sacavém. Não sei onde nasceu nem quando morreu. Uma das testemunhas do casamento da neta Maria, em 1806, chama-se José Antunes; não sei se é ele.",
     "[provável] Também nomeado no casamento do filho Marcos, em Sacavém, em 1756.",
-    "[provável] Casou, já viúvo de Damiana da Cruz, com Antónia Joaquina em Sacavém, a 19-5-1726. O assento diz que era filho de Francisco(?) Antunes e de Maria da Conceição, que foi batizado no Lumiar e que vivia em Sacavém.",
-    "[provável] O batismo do filho Marcos, em Sacavém, a 7-4-1737, repete os nomes e as terras do casamento de 1726."
+    "[provável] Casou, já viúvo de Damiana da Cruz, com Antónia Joaquina em Sacavém, a 19-5-1726. O assento diz que era filho de Francisco Antunes e de Maria da Conceição, que foi batizado no Lumiar e que vivia em Sacavém.",
+    "[provável] O batismo do filho Marcos, em Sacavém, a 7-4-1737, repete os nomes e as terras do casamento de 1726.",
+    "[provável] Casou primeiro com Damiana da Cruz, em Sacavém, a 16-11-1722. Esse assento diz que foi batizado na freguesia de São João do lugar do Lumiar."
    ]
   },
   {
@@ -731,13 +732,14 @@ window.DADOS = {
    "id": "m440",
    "lado": "materno",
    "sosa": 440,
-   "nome": "Francisco(?) Antunes",
+   "nome": "Francisco Antunes",
    "anos": "",
    "estado": "provável",
    "aka": "",
    "lugar": "Campo Grande (Lisboa)",
    "texto": [
-    "[provável] Pai de José Antunes (220), pelo casamento deste em Sacavém, em 1726, onde se diz que foi batizado na freguesia dos Santos Reis do Campo Grande. O nome próprio está abreviado e lê-se com dúvida. Não sei mais nada."
+    "[provável] Pai de José Antunes (220), pelo casamento deste em Sacavém, em 1726, onde se diz que foi batizado na freguesia dos Santos Reis do Campo Grande. O nome próprio está abreviado e lê-se com dúvida. Não sei mais nada.",
+    "[provável] O primeiro casamento do filho José, em Sacavém, a 16-11-1722, escreve o nome por inteiro: «Fran.co Antunes»."
    ]
   },
   {
@@ -750,7 +752,8 @@ window.DADOS = {
    "aka": "",
    "lugar": "Lumiar (Lisboa)",
    "texto": [
-    "[provável] Mulher de Francisco(?) Antunes e mãe de José Antunes (220), pelo casamento deste em Sacavém, em 1726, onde se diz que foi batizada no Lumiar. Não sei mais nada."
+    "[provável] Mulher de Francisco(?) Antunes e mãe de José Antunes (220), pelo casamento deste em Sacavém, em 1726, onde se diz que foi batizada no Lumiar. Não sei mais nada.",
+    "[provável] Também nomeada no primeiro casamento do filho José, em Sacavém, a 16-11-1722."
    ]
   },
   {
@@ -11973,6 +11976,41 @@ window.DADOS = {
    "duvidas": "O assento não diz a data de nascimento, as terras dos pais nem os avós. O nome do padre que batizou lê-se mal. Falta confirmar que esta Antónia é Antónia Joaquina: o segundo nome não aparece aqui."
   },
   {
+   "id": "m-1722-casamento-antunes-cruz",
+   "lado": "materno",
+   "ano": 1722,
+   "tipo": "Casamento",
+   "titulo": "Primeiro casamento de José Antunes, com Damiana da Cruz",
+   "data": "16 de novembro de 1722",
+   "local": "Igreja Matriz de Nossa Senhora da Purificação, Sacavém, Loures",
+   "cota": "PT/TT/PRQ/PLRS12/002/C2, imagem m0043 (fl. 43v–44)",
+   "link": "https://digitarq.arquivos.pt/fileViewer/bd15d45641d14810a1e76b6b68457cb8?isRepresentation=false&selectedFile=26518768&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "casamento1722-jose-antunes-damiana.jpg",
+     "legenda": "O assento: começa no fundo da página da esquerda, com os nomes à margem, e acaba no alto da página da direita (imagem m0043)"
+    },
+    {
+     "f": "plrs12-002-c2-m0043.jpg",
+     "legenda": "As duas páginas do livro de casamentos de Sacavém de 1701–1762 (imagem m0043)"
+    }
+   ],
+   "pessoas": [
+    "m220",
+    "m440",
+    "m441"
+   ],
+   "parentes": [],
+   "estado": "provável",
+   "nota": "José Antunes, filho de Francisco Antunes e de Maria da Conceição, batizado na freguesia de São João do lugar do Lumiar, casou em Sacavém a 16 de novembro de 1722 com Damiana da Cruz, filha de António Fernandes(?) e de Clara da Cruz, batizada em Sacavém. É o primeiro casamento que o assento de 1726 refere («viúvo de Damiana da Cruz»), com os mesmos pais do noivo. Aqui o nome do pai lê-se por inteiro, «Fran.co Antunes», e a igreja do batismo é São João Baptista do Lumiar. Damiana não é antepassada do Rafael: Marcos Antunes é filho do segundo casamento.",
+   "transcricao": [
+    "À margem: «Joseph Antunes com Dimianna da Cruz».",
+    "Aos dezaceis dias do mes de Novembro de mil settecentos vinte e dous, eu o Prior abaixo assignado, nesta Igr.ª Matriz de N. S.ra da Purificação de Sacavem, termo de Lx.ª Occ.al, por Alvará do M. R. D.or Manoel de Freitas Falleiro, Provisor dos Casam.tos, recebi em Matrimonio de prezente na forma do Sagrado Conc. Trid. e Const. deste Arcebispado, á porta da dita Igreja Matriz, a Joseph Antunes com Dimianna da Cruz; elle filho de Fran.co Antunes e de sua m.er M.ª da Conceição, bap.do na freg.ª de S. João do lugar do Lumiar, termo de Lx.ª Occ.al, e ella f.ª de Ant.º Frz(?) e de sua m.er Clara da Cruz, bap.da nesta Matriz, onde os contrahentes se desobrigarão a quaresma passada, e outras m.tas [vezes?]. O qual recebim.to fiz perante as test.as seguintes: o B.el Felippe Freyre de Moura, o L.do Pedro Fagundes(?) Pimenta, Bento da Cunha, Fran.co Nogueira e outras m.tas pessoas; e por verdade fiz este termo que assignei no mesmo dia, mes e anno.",
+    "O Prior Joseph da Sylva [...]."
+   ],
+   "duvidas": "A imagem tem pouca resolução. O nome do pai da noiva está abreviado («Ant.º Frz»); leio António Fernandes, mas não é certo. Os nomes das testemunhas leem-se com dúvida. Não li o batismo de Damiana nem o óbito dela."
+  },
+  {
    "id": "m-1724-casamento-george",
    "lado": "materno",
    "ano": 1724,
@@ -12036,13 +12074,13 @@ window.DADOS = {
    ],
    "parentes": [],
    "estado": "provável",
-   "nota": "Os noivos têm os nomes dos pais de Marcos Antunes no casamento dele (1756) e nos batismos das netas (1771, 1772), e casaram na mesma freguesia de Sacavém, onde Marcos foi batizado. Não li o batismo de Marcos, por isso a ligação fica como provável. José Antunes era viúvo de Damiana da Cruz; o índice do livro tem esse primeiro casamento na folha 43. Encontrei este assento pelo índice de noivos no fim do livro («… Antunes com Ant.ª Joachina, f. 52»).",
+   "nota": "Os noivos têm os nomes dos pais de Marcos Antunes no casamento dele (1756) e nos batismos das netas (1771, 1772), e casaram na mesma freguesia de Sacavém, onde Marcos foi batizado. O batismo de Marcos, em 1737, repete os pais e as terras. José Antunes era viúvo de Damiana da Cruz; esse primeiro casamento está na folha 43v do mesmo livro, a 16 de novembro de 1722. Encontrei este assento pelo índice de noivos no fim do livro («… Antunes com Ant.ª Joachina, f. 52»).",
    "transcricao": [
     "À margem: «Joseph Antunes com Ant.ª Joachina».",
-    "Aos dezanove dias do mes de Mayo de mil settecentos vinte e seis, eu Prior abaixo assinado nesta Igreja Matriz de N. Sr.ª da Purificação de Sacavem recebi á porta da Igreja, de tarde, em Matrimonio de presente na forma do Sag. Conc. Trid. e Const. deste Arcebispado a Joseph Antunes, viuvo de Dimianna da Cruz, com Antonia Joachina; elle filho de Fran.co(?) Antunes, bap.do na freguezia dos Santos Reis do Campo Grande do Patriarchado, e de sua m.er M.ª da Conceição, bap.da na freg.ª do Lumiar do mesmo Patriarchado, onde o contrahente foi bap.do, e m.or nesta freg.ª onde se desobrigou as quaresmas passadas […(?)]; com Antonia Joachina, ella filha de Fran.co George, bap.do na freg.ª de Frielas(?), e de sua molher Antonia Bap.ta, bap.da nesta freguezia, onde a contrahente e moradora foi bap.da e se desobrigou as quaresmas passadas; o qual recebimento fiz perante as testemunhas seguintes: o R.do Ben.do Felix Alexandre de Vera(?), Fran.co Lobo de Velada(?), o R.do P.e Pedro Frazão(?) Pimenta, o R.do Ben.do Phelippe de Moura(?) […(?)], e outras m.tas pessoas; e por verdade fiz este termo que assinei, era ut supra.",
+    "Aos dezanove dias do mes de Mayo de mil settecentos vinte e seis, eu Prior abaixo assinado nesta Igreja Matriz de N. Sr.ª da Purificação de Sacavem recebi á porta da Igreja, de tarde, em Matrimonio de presente na forma do Sag. Conc. Trid. e Const. deste Arcebispado a Joseph Antunes, viuvo de Dimianna da Cruz, com Antonia Joachina; elle filho de Fran.co Antunes, bap.do na freguezia dos Santos Reis do Campo Grande do Patriarchado, e de sua m.er M.ª da Conceição, bap.da na freg.ª do Lumiar do mesmo Patriarchado, onde o contrahente foi bap.do, e m.or nesta freg.ª onde se desobrigou as quaresmas passadas […(?)]; com Antonia Joachina, ella filha de Fran.co George, bap.do na freg.ª de Frielas(?), e de sua molher Antonia Bap.ta, bap.da nesta freguezia, onde a contrahente e moradora foi bap.da e se desobrigou as quaresmas passadas; o qual recebimento fiz perante as testemunhas seguintes: o R.do Ben.do Felix Alexandre de Vera(?), Fran.co Lobo de Velada(?), o R.do P.e Pedro Frazão(?) Pimenta, o R.do Ben.do Phelippe de Moura(?) […(?)], e outras m.tas pessoas; e por verdade fiz este termo que assinei, era ut supra.",
     "O Prior Luis Joseph da Sylva."
    ],
-   "duvidas": "A imagem tem pouca resolução. O nome do pai do noivo está abreviado: leio «Fran.co», Francisco, mas não é certo. Leio que o noivo foi batizado no Lumiar, a terra da mãe, e que vivia em Sacavém. A terra do pai da noiva parece «Frielas», mas pode ser outra. Os nomes das testemunhas leem-se com dúvida. A folha do índice diz 52; o assento começa no verso da folha 52 e acaba na 53."
+   "duvidas": "A imagem tem pouca resolução. O nome do pai do noivo está abreviado: leio «Fran.co», Francisco, como no primeiro casamento dele, de 1722, onde se lê melhor. Leio que o noivo foi batizado no Lumiar, a terra da mãe, e que vivia em Sacavém. A terra do pai da noiva parece «Frielas», mas pode ser outra. Os nomes das testemunhas leem-se com dúvida. A folha do índice diz 52; o assento começa no verso da folha 52 e acaba na 53."
   },
   {
    "id": "m-1728-casamentos-george",
@@ -17586,7 +17624,7 @@ window.DADOS = {
     "Primeiro casamento de Maria da Conceição com José da Cunha (Sacavém, c. 1790–1805) e irmãos mais velhos de Maximiana (1807–1812); batismo de Anna Tereza em São Silvestre de Unhos; casamento de João da Silva e Jozefa Maria em Santo Antão do Tojal, antes de 1773 (o batismo dele pode ser o de 1733).",
     "Batismo de Maria Adelaide de Campos, filha de José Ignacio e Lucia Maria. Já procurei nos índices de batismos de Sacavém de 1876, 1877, 1880, 1885 a 1887 e 1889 a 1902, e nas margens dos livros de junho de 1867 a 1876, 1878, 1879 e 1881 a 1884; antes de 1867 Lucia tinha menos de 13 anos (nasceu por volta de 1854). Falta também o batismo de Lucia Maria (c. 1853–1854; não está em Sacavém de abril de 1853 a outubro de 1854).",
     "Casamento civil de Luiz de Campos (n. 1886/87) com Mariana Fernandes em Loures (10-6-1911) e o óbito dele em Sacavém (24-8-1927, assento n.º 123).",
-    "Batismo de José Antunes no Lumiar (antes de 1710); confirmar no livro de batismos de Sacavém de 1667–1705, sem índice, que não há outra Antónia de Francisco George e Antónia Baptista entre 1700 e 1705; batismos de Francisco George (Frielas) e de Antónia Baptista (Sacavém), antes de 1685; primeiro casamento de José Antunes com Damiana da Cruz (índice de Sacavém, folha 43).",
+    "Batismo de José Antunes no Lumiar (antes de 1710); confirmar no livro de batismos de Sacavém de 1667–1705, sem índice, que não há outra Antónia de Francisco George e Antónia Baptista entre 1700 e 1705; batismos de Francisco George (Frielas) e de Antónia Baptista (Sacavém), antes de 1685.",
     "Confirmar os pais de João da Silva Campos (108): o casamento dele com Jozefa Maria, antes de 1773, não está no índice de casamentos de Sacavém de 1701–1762 nem, que eu consiga ler, no de Santo Antão do Tojal de 1660–1813 (parte do índice está apagada); falta o livro de Sacavém depois de 1762, e a idade dele no óbito."
    ],
    "procuras": [
@@ -17994,6 +18032,11 @@ window.DADOS = {
      "Casamento de João da Silva e Jozefa Maria",
      "Índice de noivos do livro de casamentos de Sacavém de 1763–1792 (letra J)",
      "Não está. Há casamentos de João da Silva com Anna Joaquina e com Rosa Maria, e de João Silva com Maria da Conceição, viúva (folha 136), mas nenhum com Jozefa Maria."
+    ],
+    [
+     "Primeiro casamento de José Antunes",
+     "Livro de casamentos de Sacavém de 1701–1762, folha 43v (imagem m0043)",
+     "Encontrado: 16 de novembro de 1722, com Damiana da Cruz. Confirma os pais e o batismo na freguesia de São João do Lumiar."
     ]
    ],
    "livros": [
