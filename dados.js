@@ -453,12 +453,13 @@ window.DADOS = {
    "lado": "materno",
    "sosa": 123,
    "nome": "Maria Thereza de São Pedro",
-   "anos": "",
+   "anos": "1767?",
    "estado": "documentado",
    "aka": "Maria de São Pedro",
    "lugar": "Apelação",
    "texto": [
     "[documentado] Natural de Apelação, onde casou com José Marques Mendes antes de 1791. Em 1795 chama-se Maria de São Pedro; em 1827 e 1836, Maria Thereza de São Pedro.",
+    "[provável] Batizada em Apelação a 1 de novembro de 1767 com o nome Maria, filha de António Fernandes e de Thereza Maria de Jesus. Os pais e o apelido do avô batem com os batismos dos filhos; o assento não diz «de São Pedro».",
     "[documentado] Filha de António Fernandes e de Thereza de Jesus, moradores em Apelação (batismos dos filhos Ventura, 1791, Gertrudes, 1795, e Felisardo, 1803).",
     "[documentado] Viúva desde 1808. Filhos conhecidos: Ventura José Marques (1791), solteiro, assassinado em 1829; Gertrudes Ignacia (1795); e Felisardo (1803), que morreu menino em 1806. Vivia ainda em março de 1829: o assento do filho diz o pai «já defunto» e não diz o mesmo dela."
    ]
@@ -553,7 +554,8 @@ window.DADOS = {
    "lugar": "Apelação",
    "texto": [
     "[documentado] Avô materno de Ventura, Gertrudes Ignacia e Felisardo, morador em Apelação com a mulher Tereza de Jesus (batismos de 1791, 1795 e 1803).",
-    "Em 1803 o padre escreveu a seguir ao nome uma palavra que parece «Massianno»: pode ser alcunha ou segundo apelido."
+    "Em 1803 o padre escreveu a seguir ao nome uma palavra que parece «Massianno»: pode ser alcunha ou segundo apelido.",
+    "[provável] Pelo batismo da filha Maria (1767): filho de António Fernandes Mariano(?) e de Ana Gomes, e batizado numa freguesia de São Tiago, de nome que se lê «da Mouta(?)», fora do Patriarcado. O apelido do pai dele explica a palavra «Massianno» de 1803."
    ]
   },
   {
@@ -563,11 +565,12 @@ window.DADOS = {
    "nome": "Thereza de Jesus",
    "anos": "",
    "estado": "documentado",
-   "aka": "Tereza de Jesus",
+   "aka": "Tereza de Jesus; Thereza Maria de Jesus",
    "lugar": "Apelação",
    "texto": [
     "[documentado] Avó materna de Ventura, Gertrudes Ignacia e Felisardo, moradora em Apelação com o marido António Fernandes (batismos de 1791, 1795 e 1803).",
-    "A filha usou mais tarde o nome Maria Thereza de São Pedro."
+    "A filha usou mais tarde o nome Maria Thereza de São Pedro.",
+    "[provável] No batismo da filha Maria (1767) chama-se Thereza Maria de Jesus; é filha de António da Cunha(?) e de Maria Pereira, naturais de São João da Talha(?)."
    ]
   },
   {
@@ -622,6 +625,58 @@ window.DADOS = {
    "lugar": "",
    "texto": [
     "[documentado] Avó materna de Joaquim (1808) e Fortunato (1810), mãe de Gertrudes Magna."
+   ]
+  },
+  {
+   "id": "m492",
+   "lado": "materno",
+   "sosa": 492,
+   "nome": "António Fernandes Mariano(?)",
+   "anos": "",
+   "estado": "provável",
+   "aka": "",
+   "lugar": "",
+   "texto": [
+    "[provável] Pai de António Fernandes (246), natural de uma vila de nome que se lê com dúvida («Dana»?). O apelido pode ser «Massiano». Sabe-se só pelo batismo de Maria, de 1 de novembro de 1767, em Apelação, que é provavelmente o de Maria de São Pedro."
+   ]
+  },
+  {
+   "id": "m493",
+   "lado": "materno",
+   "sosa": 493,
+   "nome": "Ana Gomes",
+   "anos": "",
+   "estado": "provável",
+   "aka": "",
+   "lugar": "",
+   "texto": [
+    "[provável] Mãe de António Fernandes (246), mulher de António Fernandes Mariano(?) e natural da mesma vila. Sabe-se só pelo batismo de Maria, de 1 de novembro de 1767, em Apelação, que é provavelmente o de Maria de São Pedro."
+   ]
+  },
+  {
+   "id": "m494",
+   "lado": "materno",
+   "sosa": 494,
+   "nome": "António da Cunha(?)",
+   "anos": "",
+   "estado": "provável",
+   "aka": "",
+   "lugar": "São João da Talha(?)",
+   "texto": [
+    "[provável] Pai de Thereza Maria de Jesus (247), natural de São João da Talha(?). O apelido lê-se com dúvida. Sabe-se só pelo batismo de Maria, de 1 de novembro de 1767, em Apelação, que é provavelmente o de Maria de São Pedro."
+   ]
+  },
+  {
+   "id": "m495",
+   "lado": "materno",
+   "sosa": 495,
+   "nome": "Maria Pereira",
+   "anos": "",
+   "estado": "provável",
+   "aka": "",
+   "lugar": "São João da Talha(?)",
+   "texto": [
+    "[provável] Mãe de Thereza Maria de Jesus (247), mulher de António da Cunha(?), natural de São João da Talha(?). Sabe-se só pelo batismo de Maria, de 1 de novembro de 1767, em Apelação, que é provavelmente o de Maria de São Pedro."
    ]
   },
   {
@@ -2973,6 +3028,45 @@ window.DADOS = {
    "duvidas": "Leituras com dúvida: o apelido do avô paterno, coberto por uma mancha de tinta; «Pacheca»; «Travassos»; «Fernandes»; o lugar «Corte»; o nome da madrinha, abreviado; o apelido do cura."
   },
   {
+   "id": "m-1767-maria",
+   "lado": "materno",
+   "ano": 1767,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Maria, filha de António Fernandes e Thereza Maria de Jesus",
+   "data": "1 de novembro de 1767 (nasceu a 19(?) de outubro)",
+   "local": "Apelação, Loures",
+   "cota": "PT/TT/PRQ/PLRS01/001/B1, 1767, imagem m0023 (página da esquerda)",
+   "link": "https://digitarq.arquivos.pt/fileViewer/c5af8cc656fa47c9a384d20c44f4bb31?isRepresentation=false&selectedFile=26458545&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "maria1767-batismo.jpg",
+     "legenda": "Recorte do assento, com o nome Maria na margem"
+    },
+    {
+     "f": "plrs01-001-b1-m0023.jpg",
+     "legenda": "Páginas do livro (imagem m0023)"
+    }
+   ],
+   "pessoas": [
+    "m123",
+    "m246",
+    "m247",
+    "m492",
+    "m493",
+    "m494",
+    "m495"
+   ],
+   "parentes": [],
+   "estado": "provável",
+   "nota": "É muito provavelmente o batismo de Maria de São Pedro, mãe de Gertrudes Ignacia. Os pais têm os mesmos nomes que nos batismos dos filhos dela (António Fernandes e Thereza de Jesus, moradores em Apelação), e o avô paterno usa o apelido «Mariano(?)», o mesmo que em 1803 aparece a seguir ao nome do pai dela («Massianno(?)»). O assento não diz «de São Pedro», que ela usou mais tarde; por isso fica como provável. Dá mais quatro antepassados: os pais de António Fernandes e os pais de Thereza.",
+   "transcricao": [
+    "[Margem:] Maria",
+    "Ao primeyro de Novembro de mil e sete sentos e sessenta e sete annos, nesta Parochial Igreja de Nossa Senhora da Encarnação deste Lugar da Appellação, termo e Patriarchado de Lisboa, eu o Padre Thomé de Villa Nova Rodrigues(?), Cura desta dita freguesia, baptizei e pus os santos oleos a huma menina por nome Maria, que havia nascido a dezanove(?) de Outubro, filha legitima de Antonio Fernandes e de sua mulher Thereza Maria de Jesus, recebidos e moradores nesta mesma freguesia; neta pella parte paterna de Antonio Fernandes Mariano(?) e Anna Gomes, naturaes da villa de Dana(?) (…), e baptizado o dito Antonio Fernandes, Pay da dita menina Maria, em a freguesia de São Tiago da Mouta(?), Bispado de (…); e neta pella parte materna de Antonio da Cunha(?) e sua mulher Maria Pereyra, naturaes de São João da Talha(?) deste Patriarchado. Foi padrinho Feliciano José da Costa, desta freguesia. Se fez este assento dia, mez e era ut supra.",
+    "O Cura Thomé de Villa Nova Rodrigues(?)"
+   ],
+   "duvidas": "O ano lê-se «sessenta e sete» e as páginas vizinhas são de junho, julho e dezembro de 1767. Leem-se com dúvida o dia do nascimento, o apelido «Mariano» (pode ser «Massiano»), a terra dos avós paternos e o bispado da freguesia onde o pai foi batizado, o nome «da Cunha» do avô materno e a terra «São João da Talha» dos avós maternos."
+  },
+  {
    "id": "m-1773-jose",
    "lado": "materno",
    "ano": 1773,
@@ -5314,7 +5408,8 @@ window.DADOS = {
     "Batismos de Pedro João e Maria João (1994–1995) em Almargem do Bispo, provavelmente antes de 1655 (livro de 1637–1672 em linha).",
     "Óbito de Felipe João (3988), antes de novembro de 1674 (livro de óbitos de Almargem de 1637–1687 em linha).",
     "Casamento de Manuel Ferreira Sénior e Gertrudes Ignacia em Apelação (c. 1815–1826).",
-    "Batismos de José Marques Mendes em Santo André de Cordinhã (Cantanhede) e de Maria de São Pedro em Apelação.",
+    "Batismo de José Marques Mendes em Santo André de Cordinhã (Cantanhede).",
+    "Leitura certa da terra de António Fernandes Mariano(?) e Ana Gomes (492–493) e da freguesia de São Tiago onde foi batizado o filho António Fernandes (246); batismo de Thereza Maria de Jesus (247), talvez em São João da Talha.",
     "Óbito de Maria de São Pedro depois de 1829 (livro de óbitos de 1784–1864).",
     "Casamento de José Marques Mendes e Maria de São Pedro em Apelação, antes de 1791: não há livro de casamentos de Apelação em linha entre 1762 e 1860."
    ],
@@ -5438,6 +5533,11 @@ window.DADOS = {
      "Batismo de Ventura José Marques, irmão de Gertrudes Ignacia",
      "Batismos de Apelação 1762–1821 (margens de 1780 a 1815)",
      "Encontrado: 12 de março de 1791, imagem m0069. As margens dão só o nome da criança; outros filhos do casal com outros nomes podem estar no livro."
+    ],
+    [
+     "Batismo de Maria de São Pedro, mãe de Gertrudes Ignacia",
+     "Batismos de Apelação 1762–1821 (as meninas Maria, pelas margens de 1762 a 1777)",
+     "Provável: 1 de novembro de 1767, imagem m0023, filha de António Fernandes e Thereza Maria de Jesus. As outras oito meninas Maria encontradas nessas margens têm outros pais."
     ]
    ],
    "livros": [
