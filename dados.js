@@ -2027,7 +2027,8 @@ window.DADOS = {
     "[provável] Em 16 de março de 1735 um Manoel Dias, da Rua Nova, foi testemunha do casamento de Francisca Pacheca(?), da Rua Nova, filha de uma Maria Pacheca(?) já falecida. É uma pista para o apelido Pacheca dos filhos, sem ligação provada.",
     "[documentado] Em 27 de novembro de 1741 o filho Manoel Rodrigues, solteiro, casou no Marmelete com Catherina Jorge; o assento dá os pais «moradores em a Rua nova». Manoel Dias devia estar casado com Maria Rodrigues por volta de 1720 ou antes.",
     "[provável] Em 20 de setembro de 1749 um Simão Pacheco, filho de Manoel Dias e de Maria Rodrigues, casou no Marmelete com Maria Duarte. O assento não diz onde moravam os pais, mas os nomes e o apelido coincidem com os de Simão Pacheco, irmão de Maria Pacheca.",
-    "[provável] Casou no Marmelete a 18 de setembro de 1719 com Maria Rodrigues, da Rua Nova; o assento dá-o como filho de António Justo e de Izabel Fernandes, moradores no sítio da «Esmoutada»(?)."
+    "[provável] Casou no Marmelete a 18 de setembro de 1719 com Maria Rodrigues, da Rua Nova; o assento dá-o como filho de António Justo e de Izabel Fernandes, moradores no sítio da «Esmoutada»(?).",
+    "[provável] Irmão de Vicente Francisco, que casou no Marmelete em outubro de 1731 com Ignes Duarte: os dois são filhos de António Justo e de Izabel Fernandes, da Esmoitada."
    ]
   },
   {
@@ -2527,9 +2528,10 @@ window.DADOS = {
    "anos": "",
    "estado": "provável",
    "aka": "",
-   "lugar": "Esmoutada(?), Marmelete",
+   "lugar": "Esmoitada, Marmelete",
    "texto": [
-    "[provável] Pai de Manoel Dias (138). Sabe-se pelo casamento do filho com Maria Rodrigues, a 18 de setembro de 1719, no Marmelete; vivia no sítio da «Esmoutada»(?). Dois netos, António Justo e José Justo, têm o nome dele."
+    "[provável] Pai de Manoel Dias (138). Sabe-se pelo casamento do filho com Maria Rodrigues, a 18 de setembro de 1719, no Marmelete; vivia no sítio da «Esmoutada»(?). Dois netos, António Justo e José Justo, têm o nome dele.",
+    "[provável] Em outubro de 1731 o filho Vicente Francisco casou no Marmelete; o assento dá os pais «moradores na Esmoitada», o sítio que em 1719 se lia «Esmoutada»."
    ]
   },
   {
@@ -2540,9 +2542,10 @@ window.DADOS = {
    "anos": "",
    "estado": "provável",
    "aka": "",
-   "lugar": "Esmoutada(?), Marmelete",
+   "lugar": "Esmoitada, Marmelete",
    "texto": [
-    "[provável] Mãe de Manoel Dias (138) (casamento do filho, 18 de setembro de 1719, no Marmelete)."
+    "[provável] Mãe de Manoel Dias (138) (casamento do filho, 18 de setembro de 1719, no Marmelete).",
+    "[provável] Em outubro de 1731 o filho Vicente Francisco casou no Marmelete; a família morava na Esmoitada."
    ]
   },
   {
@@ -4089,6 +4092,30 @@ window.DADOS = {
    ]
   },
   {
+   "id": "r-vicente-francisco",
+   "lado": "paterno",
+   "ancora": [
+    "p138",
+    "p276",
+    "p277"
+   ],
+   "nome": "Vicente Francisco",
+   "relacao": "irmão provável de Manoel Dias",
+   "texto": "Filho de António Justo e de Izabel Fernandes(?), da Esmoitada, como Manoel Dias (138). Casou no Marmelete a 9 de outubro de 1731 com Ignes Duarte, filha de Luis Camacho e de Thereza(?) Duarte, da Matta da Velha.",
+   "estado": "provável",
+   "membros": [
+    {
+     "nome": "Vicente Francisco",
+     "anos": "",
+     "relacao": "irmão provável de Manoel Dias",
+     "docs": [
+      "p-1731-casamento-vicente-francisco-ignes-duarte"
+     ],
+     "mesmosPais": true
+    }
+   ]
+  },
+  {
    "id": "r-maria-1757",
    "lado": "paterno",
    "ancora": [
@@ -4850,6 +4877,38 @@ window.DADOS = {
     "[sinal de] Manoel Martins · O Cura João de Thiago Duarte · [sinal de] Domingos Francisco"
    ],
    "duvidas": "Leio com dúvida o apelido da mãe da noiva («Pacheca» ou «Pachela»), o nome da primeira mulher do noivo e os sítios das testemunhas. O assento não dá os pais do noivo."
+  },
+  {
+   "id": "p-1731-casamento-vicente-francisco-ignes-duarte",
+   "lado": "paterno",
+   "ano": 1731,
+   "tipo": "Casamento",
+   "titulo": "Casamento de Vicente Francisco, irmão de Manoel Dias, com Ignes Duarte",
+   "data": "9 de outubro de 1731",
+   "local": "Marmelete, Monchique",
+   "cota": "PT/TT/PRQ/PMCQ02/002/C2, imagem 49, alto da página da direita",
+   "link": "https://digitarq.arquivos.pt/details?id=06a440034d1d4281963725c4891ec0e6",
+   "imagens": [
+    {
+     "f": "1731-casamento-vicente-francisco-ignes-duarte-marmelete-c2-img49.jpg",
+     "legenda": "Imagem 49, página da direita, com a margem «V.te Fr.co e Ignes D.te»."
+    }
+   ],
+   "pessoas": [
+    "p276",
+    "p277"
+   ],
+   "parentes": [
+    "r-vicente-francisco"
+   ],
+   "estado": "provável",
+   "nota": "Vicente Francisco, solteiro, filho de António Justo e de Izabel Fernandes(?), moradores na Esmoitada, casou com Ignes Duarte, solteira, filha de Luis Camacho, já defunto, e de Thereza(?) Duarte, da Matta da Velha. Os pais e o sítio são os de Manoel Dias (138) no casamento dele em 1719, que se lia «Esmoutada»; aqui lê-se melhor, Esmoitada. Por isso Vicente Francisco deve ser irmão de Manoel Dias.",
+   "transcricao": [
+    "[margem:] V.te Fr.co e Ignes D.te",
+    "Aos nove dias do mes de Outubro de mil e settecentos e trinta e hum annos, em prezença de mim o Padre João de Thiago Duarte, Cura nesta Igreja, e das testemunhas abaixo nomeadas e assignadas, se celebraram por palavras de prezente na forma do Sagrado Concilio Tridentino e Constituições do Bispado Vicente Francisco, solteiro, filho de Antonio Justo e de Izabel Fernandes(?), moradores na Esmoitada, limite desta freguesia, e Ignes Duarte, solteira, filha de Luis Camacho, já defunto, e de Thereza(?) Duarte, moradores na Matta da Velha, limite desta freguesia. Foram testemunhas Antonio Duarte da Costa, Cabeças(?), e Manoel Roiz, dos Silos(?), todos desta freguesia, de que fiz este termo que assignei com as dittas testemunhas, dia, mes, era ut supra.",
+    "O Cura João de Thiago Duarte"
+   ],
+   "duvidas": "Leio com dúvida o apelido da mãe do noivo (abreviado, como em 1719, onde se leu Fernandes), o nome da mãe da noiva e as alcunhas ou sítios das testemunhas."
   },
   {
    "id": "p-1735-casamento-rodrigues-pacheca",
@@ -11225,7 +11284,7 @@ window.DADOS = {
     [
      "Casamentos de 128 a 141 e de 360 a 367, anteriores a 1733",
      "Marmelete C2 (1710 a 1733), margens a partir da imagem 3",
-     "Em curso (imagens 3 a 46 lidas). Na imagem 44 está o casamento de Francisco Rodrigues e Margarida Lopes (362, 363), a 11-1-1729, com os pais dela (726, 727) (documento publicado). Na imagem 42 está o casamento de Lourenço Rodrigues Andrez e Izabel de Souza (364, 365), a 30-6-1728, com os pais dela (730, 731) (documento publicado). Na imagem 32 está o casamento de António Pires da Costa e Izabel de Freitas (130, 131), em junho(?) de 1725, com os pais de ambos (260 a 263); a noiva é irmã de Catherina Fella (141) (documento publicado). Na imagem 24 está o casamento de João Rodrigues Duarte e Maria da Encarnação Faria (128, 129), a 6-10-1721, com os pais de ambos (256 a 259) (documento publicado). Na imagem 21 está o casamento de Maria de Freitas, irmã de Catherina Fella (141), em outubro de 1719 (documento publicado). Na imagem 20 está o casamento de Manoel Dias e Maria Rodrigues (138, 139), a 18-9-1719, com os pais de ambos (276 a 279); a mãe da noiva chama-se Maria Pacheca (documento publicado). Na imagem 4 está o casamento de Domingos Fernandes e Catherina Fella (140, 141), a 27-7-1711, com os pais de ambos (280 a 283); na imagem 17, o de Domingos Pires e Francisca de Jesus (366, 367), a 5-9-1718, com os pais de ambos (732 a 735); na imagem 19, a 25-7-1719, o de um João Rodrigues, de São Teotónio, com Joanna Maria, viúva de Manoel Luiz (hipótese para 136 e 137) (documentos publicados). Menções sem documento próprio: a 30-7-1714 Lourenço Rodrigues Andrez (364?) foi testemunha e assinou no casamento de João Andrez, da Rua Nova; a 17-10-1718 uma Margarida Fella, filha de Domingos e de Catherina Fella, já defuntos, casou com Manoel Vicente; não pode ser filha de 140 e 141, que casaram em 1711. Na imagem 27, em fevereiro de 1722, outra Maria de Freitas, filha de Manoel Martins(?), casou com Vicente Gonçalves; não é a irmã de 141."
+     "Em curso (imagens 3 a 49 lidas). Na imagem 49 está o casamento de Vicente Francisco, irmão de Manoel Dias (138), a 9-10-1731 (documento publicado). Na imagem 44 está o casamento de Francisco Rodrigues e Margarida Lopes (362, 363), a 11-1-1729, com os pais dela (726, 727) (documento publicado). Na imagem 42 está o casamento de Lourenço Rodrigues Andrez e Izabel de Souza (364, 365), a 30-6-1728, com os pais dela (730, 731) (documento publicado). Na imagem 32 está o casamento de António Pires da Costa e Izabel de Freitas (130, 131), em junho(?) de 1725, com os pais de ambos (260 a 263); a noiva é irmã de Catherina Fella (141) (documento publicado). Na imagem 24 está o casamento de João Rodrigues Duarte e Maria da Encarnação Faria (128, 129), a 6-10-1721, com os pais de ambos (256 a 259) (documento publicado). Na imagem 21 está o casamento de Maria de Freitas, irmã de Catherina Fella (141), em outubro de 1719 (documento publicado). Na imagem 20 está o casamento de Manoel Dias e Maria Rodrigues (138, 139), a 18-9-1719, com os pais de ambos (276 a 279); a mãe da noiva chama-se Maria Pacheca (documento publicado). Na imagem 4 está o casamento de Domingos Fernandes e Catherina Fella (140, 141), a 27-7-1711, com os pais de ambos (280 a 283); na imagem 17, o de Domingos Pires e Francisca de Jesus (366, 367), a 5-9-1718, com os pais de ambos (732 a 735); na imagem 19, a 25-7-1719, o de um João Rodrigues, de São Teotónio, com Joanna Maria, viúva de Manoel Luiz (hipótese para 136 e 137) (documentos publicados). Menções sem documento próprio: a 30-7-1714 Lourenço Rodrigues Andrez (364?) foi testemunha e assinou no casamento de João Andrez, da Rua Nova; a 17-10-1718 uma Margarida Fella, filha de Domingos e de Catherina Fella, já defuntos, casou com Manoel Vicente; não pode ser filha de 140 e 141, que casaram em 1711. Na imagem 27, em fevereiro de 1722, outra Maria de Freitas, filha de Manoel Martins(?), casou com Vicente Gonçalves; não é a irmã de 141."
     ]
    ],
    "armadilhas": [
