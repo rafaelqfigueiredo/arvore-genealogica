@@ -758,7 +758,8 @@ window.DADOS = {
     "[provável] Mulher de Francisco(?) Antunes e mãe de José Antunes (220), pelo casamento deste em Sacavém, em 1726, onde se diz que foi batizada no Lumiar. Não sei mais nada.",
     "[provável] Também nomeada no primeiro casamento do filho José, em Sacavém, a 16-11-1722.",
     "[provável] Mãe de José, batizado no Lumiar a 5-12-1705.",
-    "[provável] Casou com Francisco Antunes no Lumiar, a 14-2-1705. Era filha de João Francisco e de Francisca da Costa, natural do Lumiar, onde vivia."
+    "[provável] Casou com Francisco Antunes no Lumiar, a 14-2-1705. Era filha de João Francisco e de Francisca da Costa, natural do Lumiar, onde vivia.",
+    "[hipótese] O índice de batismos do Lumiar (1674–1707) não tem nenhuma Maria de João Francisco e Francisca da Costa, só uma Marianna, batizada a 8-12-1687. Pode ser ela, com o nome mudado, ou uma irmã."
    ]
   },
   {
@@ -829,7 +830,8 @@ window.DADOS = {
    "aka": "",
    "lugar": "Lumiar (Lisboa)",
    "texto": [
-    "[provável] Pai de Maria da Conceição (441), pelo casamento dela no Lumiar, a 14-2-1705, que o diz natural e batizado na freguesia de São João Baptista do Lumiar. Não sei mais nada."
+    "[provável] Pai de Maria da Conceição (441), pelo casamento dela no Lumiar, a 14-2-1705, que o diz natural e batizado na freguesia de São João Baptista do Lumiar. Não sei mais nada.",
+    "[hipótese] Em 1687 um casal João Francisco e Francisca da Costa batizou no Lumiar uma filha Marianna (8-12-1687). Pode ser a Maria da Conceição de 1705 ou uma irmã dela."
    ]
   },
   {
@@ -842,7 +844,8 @@ window.DADOS = {
    "aka": "",
    "lugar": "Lumiar (Lisboa)",
    "texto": [
-    "[provável] Mulher de João Francisco (882) e mãe de Maria da Conceição (441), pelo casamento da filha no Lumiar, a 14-2-1705. Não sei mais nada."
+    "[provável] Mulher de João Francisco (882) e mãe de Maria da Conceição (441), pelo casamento da filha no Lumiar, a 14-2-1705. Não sei mais nada.",
+    "[hipótese] Mãe de uma Marianna batizada no Lumiar a 8-12-1687, filha de João Francisco. Não encontrei o casamento do casal no livro de casamentos do Lumiar de 1665–1710."
    ]
   },
   {
@@ -12245,6 +12248,45 @@ window.DADOS = {
    "duvidas": "A tinta está gasta. O nome da mãe da noiva lê-se «M.ª» com dúvida, e os nomes das testemunhas e do prior leem-se mal. Não se diz onde foi batizado o noivo; o assento diz só que a mãe dele (ou ele) era natural do lugar de Frielas."
   },
   {
+   "id": "m-1687-marianna",
+   "lado": "materno",
+   "ano": 1687,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Marianna, filha de João Francisco e Francisca da Costa (talvez a Maria da Conceição de 1705)",
+   "data": "8 de dezembro de 1687",
+   "local": "Igreja de São João Baptista do Lumiar, Lisboa",
+   "cota": "PT/TT/PRQ/PLSB18/001/B1, imagem m0075 (fl. 54v)",
+   "link": "https://digitarq.arquivos.pt/fileViewer/a10a8520a5794c0e8e59114ca4a70467?isRepresentation=false&selectedFile=26770303&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "batismo1687-marianna.jpg",
+     "legenda": "O assento, o último da folha 54v, com o nome «Marianna» à margem (imagem m0075)"
+    },
+    {
+     "f": "indice1687-marianna.jpg",
+     "legenda": "A linha do índice do livro, na letra M: «Mar.na f.a de João Fran.co e Fran.ca da Costa, f. 54v»"
+    },
+    {
+     "f": "plsb18-001-b1-m0075.jpg",
+     "legenda": "As duas páginas do livro de batismos do Lumiar de 1674–1707 (imagem m0075)"
+    }
+   ],
+   "pessoas": [
+    "m882",
+    "m883",
+    "m441"
+   ],
+   "parentes": [],
+   "estado": "hipótese",
+   "nota": "Marianna, filha de João Francisco e de Francisca da Costa, foi batizada no Lumiar a 8 de dezembro de 1687. Os pais têm os mesmos nomes que os pais de Maria da Conceição no casamento de 1705, e a freguesia é a mesma. Mas o nome da filha não é o mesmo: aqui é «Marianna», no casamento é «Maria». Li toda a letra M do índice deste livro (1674–1707) e não há nenhuma Maria destes pais; esta Marianna é a única filha deles no índice. Por isso fica como hipótese: pode ser a mesma pessoa, ou uma irmã. Se for a mesma, Maria da Conceição tinha 17 anos quando casou.",
+   "transcricao": [
+    "À margem: «Marianna».",
+    "Aos oito dias do mes de Dezembro de mil e seis sentos e oitenta e sete annos, eu o P.e Manoel de Couto(?), nesta Matriz de S. João Bap.ta della, baptizei a Marianna, filha de João Francisco e de Francisca da Costa, mor.es no caminho(?) do Paço(?); padrinho Manoel de Mendonça(?) Arais(?); de que fis este termo e assinei.",
+    "Assinatura: o P.e Manoel de Couto(?)."
+   ],
+   "duvidas": "A tinta é fraca e a letra apertada. Leio com dúvida o apelido do padre, a morada («caminho do Paço»?) e o apelido do padrinho. O assento não diz quando a criança nasceu. Não encontrei o casamento de João Francisco e Francisca da Costa no índice de noivos do livro de casamentos do Lumiar de 1665–1710 (letra J): devem ter casado antes de 1665 ou noutra freguesia."
+  },
+  {
    "id": "m-1705-casamento-antunes",
    "lado": "materno",
    "ano": 1705,
@@ -18003,7 +18045,8 @@ window.DADOS = {
     "Casamento civil de Luiz de Campos (n. 1886/87) com Mariana Fernandes em Loures (10-6-1911) e o óbito dele em Sacavém (24-8-1927, assento n.º 123).",
     "Confirmar no livro de batismos de Sacavém de 1667–1705, sem índice, que não há outra Antónia de Francisco George e Antónia Baptista entre 1700 e 1705; batismos de Francisco George (Frielas) e de Antónia Baptista (Sacavém), antes de 1685.",
     "Confirmar os pais de João da Silva Campos (108): o casamento dele com Jozefa Maria, antes de 1773, não está no índice de casamentos de Sacavém de 1701–1762 nem, que eu consiga ler, no de Santo Antão do Tojal de 1660–1813 (parte do índice está apagada); falta o livro de Sacavém depois de 1762, e a idade dele no óbito.",
-    "Batismos de Francisco Antunes (Santos Reis, Campo Grande) e de Maria da Conceição (Lumiar), antes de 1690; primeiro casamento de Francisco Antunes, com Maria Antunes."
+    "Batismos de Francisco Antunes (Santos Reis, Campo Grande) e de Maria da Conceição (Lumiar; talvez a Marianna de 1687); primeiro casamento de Francisco Antunes, com Maria Antunes.",
+    "Casamento de João Francisco e Francisca da Costa: não está no livro de casamentos do Lumiar de 1665–1710."
    ],
    "procuras": [
     [
@@ -18425,6 +18468,16 @@ window.DADOS = {
      "Casamento de Francisco Antunes e Maria da Conceição",
      "Índice de noivos do livro de casamentos do Lumiar de 1665–1710 (letra F)",
      "Encontrado: 14 de fevereiro de 1705, folha 119v–120 (imagem m0984). Nomeia os pais dos dois noivos."
+    ],
+    [
+     "Batismo de Maria da Conceição, filha de João Francisco e Francisca da Costa",
+     "Índice de batizados do livro do Lumiar de 1674–1707 (letra M, folhas 1 a 112)",
+     "Nenhuma Maria destes pais. Há uma Marianna, batizada a 8-12-1687 (folha 54v), que fica como hipótese."
+    ],
+    [
+     "Casamento de João Francisco e Francisca da Costa",
+     "Índice de noivos do livro de casamentos do Lumiar de 1665–1710 (letra J)",
+     "Não encontrado. Há dois casamentos de um João Francisco, com Maria Antunes (folha 2) e com Domingas João (folha 67), mas nenhum com Francisca da Costa."
     ]
    ],
    "livros": [
