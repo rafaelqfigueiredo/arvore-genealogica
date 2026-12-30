@@ -1852,7 +1852,8 @@ window.DADOS = {
    "lugar": "Marmelete",
    "texto": [
     "[documentado] Avô paterno de Joaquim Duarte (casamento de 1801). O assento escreve «João Roiz», abreviatura de Rodrigues. Da freguesia do Marmelete.",
-    "[provável] Casou no Marmelete a 6 de outubro de 1721 com Maria da Encarnação Faria; o assento chama-lhe João Rodrigues Duarte e dá-o como filho de Manoel Rodrigues e de Briatiz da Costa, dos «Silos»(?). O apelido Duarte passou ao filho Manoel (64)."
+    "[provável] Casou no Marmelete a 6 de outubro de 1721 com Maria da Encarnação Faria; o assento chama-lhe João Rodrigues Duarte e dá-o como filho de Manoel Rodrigues e de Briatiz da Costa, dos «Silos»(?). O apelido Duarte passou ao filho Manoel (64).",
+    "[provável] Os pais, Manoel Rodrigues e Beatris da Costa, devem ser o casal que casou no Marmelete a 30 de agosto de 1683 (livro C1)."
    ]
   },
   {
@@ -2313,7 +2314,8 @@ window.DADOS = {
    "aka": "",
    "lugar": "Silos(?), Marmelete",
    "texto": [
-    "[provável] Pai de João Rodrigues Duarte (128). Sabe-se pelo casamento do filho com Maria da Encarnação Faria, a 6 de outubro de 1721, no Marmelete; a família é dada «dos Silos»(?). O neto Manoel Duarte (64) tem o nome dele."
+    "[provável] Pai de João Rodrigues Duarte (128). Sabe-se pelo casamento do filho com Maria da Encarnação Faria, a 6 de outubro de 1721, no Marmelete; a família é dada «dos Silos»(?). O neto Manoel Duarte (64) tem o nome dele.",
+    "[provável] Casou no Marmelete a 30 de agosto de 1683 com Beatris da Costa; o assento dá-o como filho de João Andrez e de Barbara Lourenço (512, 513), da freguesia."
    ]
   },
   {
@@ -2326,7 +2328,8 @@ window.DADOS = {
    "aka": "",
    "lugar": "Silos(?), Marmelete",
    "texto": [
-    "[provável] Mãe de João Rodrigues Duarte (128) (casamento do filho, 6 de outubro de 1721, no Marmelete)."
+    "[provável] Mãe de João Rodrigues Duarte (128) (casamento do filho, 6 de outubro de 1721, no Marmelete).",
+    "[provável] Casou no Marmelete a 30 de agosto de 1683 com Manoel Rodrigues; o assento escreve Beatris da Costa e dá-a como filha de André Amado(?) e de Catherina Alvares (514, 515)."
    ]
   },
   {
@@ -2689,6 +2692,58 @@ window.DADOS = {
    "lugar": "Bottoreira, Marmelete",
    "texto": [
     "[provável] Mãe de Margarida Vicente (143), da Bottoreira, no Marmelete (casamento da filha, 18 de abril de 1735). Tem o nome da neta, Maria Rodrigues (71)."
+   ]
+  },
+  {
+   "id": "p512",
+   "lado": "paterno",
+   "sosa": 512,
+   "nome": "João Andrez",
+   "anos": "",
+   "estado": "provável",
+   "aka": "",
+   "lugar": "Marmelete",
+   "texto": [
+    "[provável] Pai de Manoel Rodrigues (256), pelo casamento do filho com Beatris da Costa, no Marmelete, a 30 de agosto de 1683. A mulher chamava-se Barbara Lourenço."
+   ]
+  },
+  {
+   "id": "p513",
+   "lado": "paterno",
+   "sosa": 513,
+   "nome": "Barbara Lourenço",
+   "anos": "",
+   "estado": "provável",
+   "aka": "",
+   "lugar": "Marmelete",
+   "texto": [
+    "[provável] Mãe de Manoel Rodrigues (256), pelo casamento do filho, no Marmelete, a 30 de agosto de 1683."
+   ]
+  },
+  {
+   "id": "p514",
+   "lado": "paterno",
+   "sosa": 514,
+   "nome": "André Amado(?)",
+   "anos": "",
+   "estado": "provável",
+   "aka": "",
+   "lugar": "Marmelete",
+   "texto": [
+    "[provável] Pai de Beatris (Briatiz) da Costa (257), pelo casamento da filha com Manoel Rodrigues, no Marmelete, a 30 de agosto de 1683. Leio o apelido com dúvida: Amado ou Camacho."
+   ]
+  },
+  {
+   "id": "p515",
+   "lado": "paterno",
+   "sosa": 515,
+   "nome": "Catherina Alvares",
+   "anos": "",
+   "estado": "provável",
+   "aka": "",
+   "lugar": "Marmelete",
+   "texto": [
+    "[provável] Mãe de Beatris (Briatiz) da Costa (257), pelo casamento da filha, no Marmelete, a 30 de agosto de 1683."
    ]
   },
   {
@@ -4484,6 +4539,40 @@ window.DADOS = {
     "Aos quatro dias do mes de Novembro de mil e seiscentos e setenta e quatro annos, em presença de mim João Simões, digo, nesta Igreja de São Pedro de Almargem do Bispo, em presença de mim João Simões, Cura da ditta Igreja, e sendo presentes por testemunhas Pedro Cabral(?) e Pedro da Costa, moradores neste lugar de Almargem, se casarão por palavras de presente Pedro João, filho de Felippe João, já defunto, e de Isabel Simões, moradores que forão no lugar dos Negrais, com Maria João, filha de Pedro Simões e de Maria João, moradores no mesmo lugar, e eles contrahentes baptizados nesta Igreja de São Pedro de Almargem do Bispo; de que fiz este assento e o assignei com as dittas testemunhas."
    ],
    "duvidas": "O apelido da primeira testemunha («Cabral»?) lê-se com dúvida."
+  },
+  {
+   "id": "p-1683-casamento-manoel-rodrigues-briatiz-da-costa",
+   "lado": "paterno",
+   "ano": 1683,
+   "tipo": "Casamento",
+   "titulo": "Casamento de Manoel Rodrigues e Beatris da Costa, pais prováveis de João Rodrigues Duarte",
+   "data": "30 de agosto de 1683",
+   "local": "Marmelete, Monchique",
+   "cota": "PT/TT/PRQ/PMCQ02/002/C1, imagem 17, fundo da página da direita, e imagem 18, alto da página da esquerda",
+   "link": "https://digitarq.arquivos.pt/details?id=2c38ca3acf16450181b99e38acfcf7f2",
+   "imagens": [
+    {
+     "f": "1683-casamento-manoel-rodrigues-briatiz-da-costa-marmelete-c1-img17-18.jpg",
+     "legenda": "Em cima, imagem 17, página da direita, com a margem «Manoel [...] Roiz solt.º e Briatiz»; em baixo, o resto do assento no alto da imagem 18."
+    }
+   ],
+   "pessoas": [
+    "p256",
+    "p257",
+    "p512",
+    "p513",
+    "p514",
+    "p515"
+   ],
+   "parentes": [],
+   "estado": "provável",
+   "nota": "Manoel Rodrigues, filho de João Andrez e de Barbara Lourenço, casou com Beatris da Costa, filha de André Amado(?) e de Catherina Alvares, todos da freguesia do Marmelete. São os nomes dos pais de João Rodrigues Duarte (128) no casamento dele em 1721, Manoel Rodrigues e Briatiz da Costa. A data serve: o filho casaria 38 anos depois. O assento não diz o sítio, e os nomes são comuns; por isso fica como provável.",
+   "transcricao": [
+    "[margem:] Manoel [...] Roiz solt.º e Briatiz",
+    "Aos trinta dias do mez de Agosto da era de mil e seiscentos e outenta e tres annos, em prezença de mim o Padre Manoel Luis Rebello, Cura nesta Igreja da Senhora da Encarnação, freguesia do Marmelete, e de Antonio Affonso e de Gregorio Lourenço, testemunhas que presentes estavão, contrahirão matrimonio por palavras de presente em face da Igreja Manoel [mudança de página] Roiz, filho de João Andrez e de Barbara Lourenço, e Beatris da Costa, filha de André Amado(?) e de Catherina Alvares, todos desta freguesia. E por verdade fiz este termo em que me assiney com as testemunhas acima, dia, mes e era ut supra.",
+    "O Cura Manoel Luis Rebello"
+   ],
+   "duvidas": "Leio com dúvida o apelido do pai da noiva (Amado ou Camacho) e uma palavra da margem a seguir a «Manoel». Falta um documento que ligue este casal aos «Silos», o sítio dado em 1721 (por exemplo, o batismo de João Rodrigues, no Marmelete B1 ou B2)."
   },
   {
    "id": "m-1685-domingas",
@@ -11329,6 +11418,11 @@ window.DADOS = {
      "Casamentos de 128 a 141 e de 360 a 367, anteriores a 1733",
      "Marmelete C2 (1710 a 1733), margens a partir da imagem 3",
      "Feito: margens das imagens 3 a 54 lidas, até ao termo de encerramento do livro. Não aparecem os casamentos de 136 e 137 (além da hipótese de 1719), de 142 e 143, nem de 360 e 361; devem ser anteriores a 1710 (livro C1) ou de outra freguesia. Na imagem 49 estão os casamentos de Vicente Francisco e de Izabel, irmãos de Manoel Dias (138), ambos a 9-10-1731 (documentos publicados). Na imagem 44 está o casamento de Francisco Rodrigues e Margarida Lopes (362, 363), a 11-1-1729, com os pais dela (726, 727) (documento publicado). Na imagem 42 está o casamento de Lourenço Rodrigues Andrez e Izabel de Souza (364, 365), a 30-6-1728, com os pais dela (730, 731) (documento publicado). Na imagem 32 está o casamento de António Pires da Costa e Izabel de Freitas (130, 131), em junho(?) de 1725, com os pais de ambos (260 a 263); a noiva é irmã de Catherina Fella (141) (documento publicado). Na imagem 24 está o casamento de João Rodrigues Duarte e Maria da Encarnação Faria (128, 129), a 6-10-1721, com os pais de ambos (256 a 259) (documento publicado). Na imagem 21 está o casamento de Maria de Freitas, irmã de Catherina Fella (141), em outubro de 1719 (documento publicado). Na imagem 20 está o casamento de Manoel Dias e Maria Rodrigues (138, 139), a 18-9-1719, com os pais de ambos (276 a 279); a mãe da noiva chama-se Maria Pacheca (documento publicado). Na imagem 4 está o casamento de Domingos Fernandes e Catherina Fella (140, 141), a 27-7-1711, com os pais de ambos (280 a 283); na imagem 17, o de Domingos Pires e Francisca de Jesus (366, 367), a 5-9-1718, com os pais de ambos (732 a 735); na imagem 19, a 25-7-1719, o de um João Rodrigues, de São Teotónio, com Joanna Maria, viúva de Manoel Luiz (hipótese para 136 e 137) (documentos publicados). Menções sem documento próprio: a 30-7-1714 Lourenço Rodrigues Andrez (364?) foi testemunha e assinou no casamento de João Andrez, da Rua Nova; a 17-10-1718 uma Margarida Fella, filha de Domingos e de Catherina Fella, já defuntos, casou com Manoel Vicente; não pode ser filha de 140 e 141, que casaram em 1711. Na imagem 27, em fevereiro de 1722, outra Maria de Freitas, filha de Manoel Martins(?), casou com Vicente Gonçalves; não é a irmã de 141."
+    ],
+    [
+     "Casamentos de 256 a 287 e de 360 e 361, anteriores a 1710",
+     "Marmelete C1 (1679 a 1710), página a página a partir da imagem 4",
+     "Em curso (imagens 4 a 18 e 20 lidas, de 1679 a 1684). Na imagem 17 está o casamento de Manoel Rodrigues e Beatris da Costa (256, 257), a 30-8-1683, com os pais de ambos (512 a 515) (documento publicado). Pistas sem documento próprio: em outubro de 1680 casou uma Briatis Luis, filha de António Justo e de Margarida Andrez; pode ser da família de António Justo (276), da geração anterior. Em agosto de 1681 casou Valentim Cardozo de Souza, de Portimão, com Maria Fernandes, dos Grelhos; pode ser da família de Francisco(?) de Souza (730), dos Grelhos. Em maio de 1684 aparecem uma Catherina Fella e uma Maria Camacha, nomes da família de 141 e de 285; não sei se há ligação."
     ]
    ],
    "armadilhas": [
@@ -11493,6 +11587,16 @@ window.DADOS = {
      "Marmelete",
      "Batismos 1808–1814, PT/TT/PRQ/PMCQ02/001/B8",
      "98af835bf35141f5a2790cded7255580"
+    ],
+    [
+     "Marmelete",
+     "Casamentos 1679–1710, PT/TT/PRQ/PMCQ02/002/C1",
+     "2c38ca3acf16450181b99e38acfcf7f2"
+    ],
+    [
+     "Marmelete",
+     "Casamentos 1710–1733, PT/TT/PRQ/PMCQ02/002/C2",
+     "06a440034d1d4281963725c4891ec0e6"
     ]
    ]
   }
