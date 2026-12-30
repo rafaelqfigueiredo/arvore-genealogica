@@ -2269,7 +2269,7 @@ window.DADOS = {
    ],
    "nome": "Ventura Ferreira e Felismina do Rosário",
    "relacao": "irmãos de Victorina",
-   "texto": "Solteiros, moradores em Apelação em 1886. O batismo do Avelino chama-lhes tios maternos. Em 1899 Ventura era carroceiro e morava em Sacavém, solteiro, com Carolina da Conceição, natural de Sacavém, filha de Carlos de Campos e de Felismina da Conceição; o batismo do filho Francisco dá-lhe os mesmos pais de Victorina. Em 1903 e 1904 Ventura era trabalhador (jornaleiro) e morava em Apelação, casado com Carolina; os batismos de Domingos e Ilda dizem que tinham casado em Sacavém.",
+   "texto": "Solteiros, moradores em Apelação em 1886. O batismo do Avelino chama-lhes tios maternos. Em 1899 Ventura era carroceiro e morava em Sacavém, solteiro, com Carolina da Conceição, natural de Sacavém, filha de Carlos de Campos e de Felismina da Conceição; o batismo do filho Francisco dá-lhe os mesmos pais de Victorina. De 1903 a 1905 Ventura era trabalhador (jornaleiro) e morava em Apelação, casado com Carolina; os batismos de Domingos e Ilda dizem que tinham casado em Sacavém.",
    "estado": "documentado",
    "membros": [
     {
@@ -2282,7 +2282,8 @@ window.DADOS = {
       "m-1897-herminia",
       "m-1899-francisco",
       "m-1903-domingos",
-      "m-1904-ilda-batismo"
+      "m-1904-ilda-batismo",
+      "m-1905-diogo"
      ]
     },
     {
@@ -2424,9 +2425,9 @@ window.DADOS = {
     "m30",
     "m31"
    ],
-   "nome": "Hermínia, Francisco, Domingos e Ilda",
+   "nome": "Hermínia, Francisco, Domingos, Ilda e Diogo",
    "relacao": "primos direitos de Bebiana do Rosário",
-   "texto": "Filhos de Ventura Ferreira e de Carolina da Conceição (ou da Purificação). Os dois primeiros nasceram em Sacavém com os pais solteiros, e o pai reconheceu-os nos assentos; os pais casaram depois em Sacavém e em 1903 moravam em Apelação. Hermínia nasceu a 4-11-1896 e foi batizada a 14-2-1897; a madrinha, Bibiana Ferreira, operária na fábrica de louça, pode ser a prima Bebiana do Rosário (hipótese). Francisco nasceu a 17-9-1898, foi batizado a 4-9-1899, com a irmã Hermínia por madrinha, e morreu a 23-7-1900, com 22 meses, na Rua José Luiz de Moraes, em Sacavém. Domingos nasceu a 4-3-1901 em Benfica, Lisboa, e foi batizado em Apelação a 16-8-1903; as notas à margem dizem que casou (1929?) e morreu em Lisboa. Ilda nasceu a 23-1-1903, foi batizada em Apelação a 18-2-1904 e morreu lá a 7-3-1904, com um ano.",
+   "texto": "Filhos de Ventura Ferreira e de Carolina da Conceição (ou da Purificação). Os dois primeiros nasceram em Sacavém com os pais solteiros, e o pai reconheceu-os nos assentos; os pais casaram depois em Sacavém e em 1903 moravam em Apelação. Hermínia nasceu a 4-11-1896 e foi batizada a 14-2-1897; a madrinha, Bibiana Ferreira, operária na fábrica de louça, pode ser a prima Bebiana do Rosário (hipótese). Francisco nasceu a 17-9-1898, foi batizado a 4-9-1899, com a irmã Hermínia por madrinha, e morreu a 23-7-1900, com 22 meses, na Rua José Luiz de Moraes, em Sacavém. Domingos nasceu a 4-3-1901 em Benfica, Lisboa, e foi batizado em Apelação a 16-8-1903; as notas à margem dizem que casou (1929?) e morreu em Lisboa. Ilda nasceu a 23-1-1903, foi batizada em Apelação a 18-2-1904 e morreu lá a 7-3-1904, com um ano. Diogo nasceu em Apelação a 20-1-1905 e foi batizado lá a 23-7-1905.",
    "estado": "documentado",
    "membros": [
     {
@@ -2463,6 +2464,14 @@ window.DADOS = {
       "m-1904-ilda-batismo",
       "m-1904-ilda"
      ]
+    },
+    {
+     "nome": "Diogo",
+     "anos": "1905",
+     "relacao": "primo direito de Bebiana do Rosário",
+     "docs": [
+      "m-1905-diogo"
+     ]
     }
    ]
   },
@@ -2476,7 +2485,7 @@ window.DADOS = {
    ],
    "nome": "Leopoldina do Rosário e Francisco dos Santos",
    "relacao": "provável irmã de Victorina, e o marido",
-   "texto": "Leopoldina do Rosário, doméstica, natural e moradora em Apelação, era casada com Francisco dos Santos, trabalhador (1902) e fabricante (1903), também natural de Apelação, filho de José dos Santos e de Cypriana Gertrudes. O batismo da filha Albertina (1903) dá como avós maternos Manoel Ferreira e Luiza do Rosário, os nomes dos pais de Victorina; por isso Leopoldina é provavelmente irmã de Victorina e de Ventura. Fica provável até eu ler o batismo ou o casamento dela. A 9-8-1902 morreu-lhes, na Rua da Fonte, um filho recém-nascido, batizado em casa pela parteira; Albertina nasceu a 23-4-1903 e foi batizada a 21-6-1903.",
+   "texto": "Leopoldina do Rosário, doméstica, natural e moradora em Apelação, era casada com Francisco dos Santos, trabalhador (1902) e fabricante (1903), também natural de Apelação, filho de José dos Santos e de Cypriana Gertrudes. O batismo da filha Albertina (1903) dá como avós maternos Manoel Ferreira e Luiza do Rosário, os nomes dos pais de Victorina; por isso Leopoldina é provavelmente irmã de Victorina e de Ventura. Fica provável até eu ler o batismo ou o casamento dela. A 9-8-1902 morreu-lhes, na Rua da Fonte, um filho recém-nascido, batizado em casa pela parteira; Albertina nasceu a 23-4-1903 e foi batizada a 21-6-1903. Jayme nasceu a 13-10-1904 e foi batizado a 1-1-1905; a nota à margem diz que casou.",
    "estado": "provável",
    "membros": [
     {
@@ -2485,7 +2494,8 @@ window.DADOS = {
      "relacao": "provável irmã de Victorina",
      "docs": [
       "m-1902-filho-leopoldina",
-      "m-1903-albertina"
+      "m-1903-albertina",
+      "m-1905-jayme"
      ]
     },
     {
@@ -2494,7 +2504,8 @@ window.DADOS = {
      "relacao": "marido de Leopoldina",
      "docs": [
       "m-1902-filho-leopoldina",
-      "m-1903-albertina"
+      "m-1903-albertina",
+      "m-1905-jayme"
      ]
     },
     {
@@ -2511,6 +2522,14 @@ window.DADOS = {
      "relacao": "provável prima direita de Bebiana do Rosário",
      "docs": [
       "m-1903-albertina"
+     ]
+    },
+    {
+     "nome": "Jayme",
+     "anos": "1904",
+     "relacao": "provável primo direito de Bebiana do Rosário",
+     "docs": [
+      "m-1905-jayme"
      ]
     }
    ]
@@ -6587,6 +6606,90 @@ window.DADOS = {
    "duvidas": "Lê-se bem."
   },
   {
+   "id": "m-1905-jayme",
+   "lado": "materno",
+   "ano": 1905,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Jayme, filho de Francisco dos Santos e Leopoldina do Rosário",
+   "data": "1 de janeiro de 1905 (nasceu a 13 de outubro de 1904, às onze e meia da noite)",
+   "local": "Apelação, Loures",
+   "cota": "PT/TT/PRQ/PLRS01/005/dB39, 1905, n.º 1, fl. 1–2, imagens m0001–m0002",
+   "link": "https://digitarq.arquivos.pt/fileViewer/0e2369d9ee3f4ae985e46e11f814a2b6?isRepresentation=false&selectedFile=26460406&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "jayme1905-batismo.jpg",
+     "legenda": "Recorte do assento n.º 1, com a nota à margem (folha 1, imagem m0001), e as assinaturas no alto da folha seguinte (imagem m0002)"
+    },
+    {
+     "f": "plrs01-005-db39-m0001.jpg",
+     "legenda": "Folha 1 do livro de batismos de 1905 (imagem m0001)"
+    },
+    {
+     "f": "plrs01-005-db39-m0002.jpg",
+     "legenda": "Folhas 1v e 2 do livro de batismos de 1905 (imagem m0002)"
+    }
+   ],
+   "pessoas": [
+    "m30",
+    "m31"
+   ],
+   "parentes": [
+    "r-leopoldina"
+   ],
+   "estado": "provável",
+   "nota": "Os mesmos pais e os mesmos quatro avós de Albertina (1903): Jayme é irmão dela. O pai aparece agora como operário. A nota à margem diz que Jayme casou e que o registo foi averbado em 1969(?). Fica provável pela mesma razão de Albertina: o parentesco de Leopoldina com Victorina assenta nos nomes dos avós.",
+   "transcricao": [
+    "À margem: «N.º 1 — Jayme». Nota: «1.º Casamento. Boletim n.º 840, maço 10. Em 30 de maio(?) de 1969(?). [rubrica]».",
+    "Ao primeiro dia do mez de janeiro do anno de mil novecentos e cinco, n'esta parochial egreja de Nossa Senhora da Encarnação da freguezia da Appellação, do Concelho de Loures, Patriarchado de Lisboa, baptizei solemnemente um individuo do sexo masculino a quem dei o nome de Jayme, e que nasceu n'esta freguezia ás onze horas e meia da noite do dia treze do mez de outubro do anno de mil novecentos e quatro, filho legitimo, primeiro do nome, de Francisco dos Santos, operario, e de Leopoldina do Rozario, de profissão domestica, ambos naturaes, recebidos, parochianos e moradores n'esta freguezia; neto paterno de José dos Santos e de Cypriana Gertrudes, e materno de Manoel Ferreira e de Luiza do Rozario. Foi padrinho Frederico Martins, operario, e madrinha Izaura Maria, de profissão domestica, ambos solteiros e moradores n'esta freguezia, os quaes todos sei serem os proprios. E para constar lavrei em duplicado este assento que, depois de ser lido e conferido perante os padrinhos, commigo o assignaram. Era ut supra. Vae collada e n'esta data por mim inutilisada uma estampilha de sello de cem reis á margem d'este assento.",
+    "Frederico Martins",
+    "Izaura Maria",
+    "O Parocho, Diogo da Piedade Costa(?)"
+   ],
+   "duvidas": "O assento lê-se bem. A data da nota à margem (30 de maio de 1969?) lê-se com dúvida e não diz com quem Jayme casou."
+  },
+  {
+   "id": "m-1905-diogo",
+   "lado": "materno",
+   "ano": 1905,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Diogo, filho de Ventura Ferreira e Carolina da Conceição",
+   "data": "23 de julho de 1905 (nasceu a 20 de janeiro de 1905, às sete da manhã)",
+   "local": "Apelação, Loures",
+   "cota": "PT/TT/PRQ/PLRS01/005/dB39, 1905, n.º 4, fl. 2v–3, imagens m0002–m0003",
+   "link": "https://digitarq.arquivos.pt/fileViewer/0e2369d9ee3f4ae985e46e11f814a2b6?isRepresentation=false&selectedFile=26460405&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "diogo1905-batismo.jpg",
+     "legenda": "Recorte do assento n.º 4: começa no fundo da folha 2v (imagem m0002) e continua na folha 3 (imagem m0003)"
+    },
+    {
+     "f": "plrs01-005-db39-m0002.jpg",
+     "legenda": "Folhas 1v e 2 do livro de batismos de 1905 (imagem m0002)"
+    },
+    {
+     "f": "plrs01-005-db39-m0003.jpg",
+     "legenda": "Folhas 2v e 3 do livro de batismos de 1905 (imagem m0003)"
+    }
+   ],
+   "pessoas": [
+    "m30",
+    "m31"
+   ],
+   "parentes": [
+    "r-ventura",
+    "r-filhos-ventura"
+   ],
+   "estado": "documentado",
+   "nota": "Os mesmos pais e os mesmos avós de Domingos (1903) e Ilda (1904): Diogo é irmão deles. Este assento escreve o avô materno por inteiro, «Carlos Benicio Campos», o que junta as duas formas dos assentos anteriores (Carlos de Campos e Carlos Benicio). A madrinha foi Nossa Senhora da Encarnação, e quem tocou com a prenda foi António Bento dos Santos, comerciante. A nota à margem diz que o assento não leva selo porque os pais eram pobres.",
+   "transcricao": [
+    "À margem: «N.º 4 — Diogo — Este assento não leva sello por serem pobres os paes(?) … O Parocho, [rubrica]».",
+    "Aos vinte e tres dias do mez de julho do anno de mil novecentos e cinco, n'esta parochial egreja de Nossa Senhora da Encarnação da freguezia da Appellação, do concelho de Loures, Patriarchado de Lisboa, baptizei solemnemente um individuo do sexo masculino a quem dei o nome de Diogo, e que nasceu n'esta freguezia ás sete horas da manhã do dia vinte do mez de janeiro do corrente anno, filho legitimo, primeiro do nome, de Ventura Ferreira, trabalhador, natural d'esta freguezia, e de Carolina da Conceição, de profissão domestica, natural da freguezia de Nossa Senhora da Purificação de Sacavem, d'este concelho e d'este Patriarchado, recebidos na dita de Sacavem, e parochianos moradores n'esta dita da Appellação; neto paterno de Manoel Ferreira e de Luiza do Rozario, e materno de Carlos Benicio Campos e de Felismina da Conceição. Foi padrinho Francisco Nunes de Sequeira, viuvo, sachristão d'esta egreja, sendo invocada para madrinha Nossa Senhora da Encarnação, com cuja prenda tocou Antonio Bento dos Santos, casado, commerciante, ambos moradores n'esta dita da Appellação, os quaes todos sei serem os proprios. E para constar lavrei em duplicado este assento que, depois de ser lido e conferido perante o padrinho e quem tocou com a prenda, commigo o assignou o padrinho, não assignando o outro por não saber escrever. Era ut supra.",
+    "Francisco Nunes de Sequeira",
+    "O Parocho, Diogo da Piedade Costa(?)"
+   ],
+   "duvidas": "O livro de 1905 está em linha com pouca resolução. O texto lê-se, mas a nota à margem, muito pequena, só em parte."
+  },
+  {
    "id": "m-1905-julia",
    "lado": "materno",
    "ano": 1905,
@@ -6737,8 +6840,8 @@ window.DADOS = {
     "Onde nasceu Adelino Queirós e quem foram os pais.",
     "Óbitos de José Mendes (n. 1874) e de Bebiana do Rosário.",
     "Batismos de Sacavém: livros de 1903 a 1905, que não têm índice, à procura de mais filhos de Bernardino e Victorina e de Amélia e João José Vaz.",
-    "Batismo de Aurélio (n. 15-3-1901), talvez em Apelação, a terra da mãe.",
-    "Casamento de Ventura Ferreira e Carolina da Conceição em Sacavém, entre setembro de 1899 e agosto de 1903 (até julho de 1900 não está); filhos deles depois de 1904; batismos de Ventura e de Felismina do Rosário em Apelação.",
+    "Batismo de Aurélio (n. 15-3-1901): não está nos batismos de Apelação de 1902 a 1905, e o livro de Apelação de 1901 não está digitalizado.",
+    "Casamento de Ventura Ferreira e Carolina da Conceição em Sacavém, entre setembro de 1899 e agosto de 1903 (até julho de 1900 não está); filhos deles depois de 1905; batismos de Ventura e de Felismina do Rosário em Apelação.",
     "Se Bibiana (n. 1903) sobreviveu: o batismo não tem averbamentos.",
     "Nome próprio do marido de Maria José (casamento n.º 274 de 1927, no Porto); filhos dela e de Leopoldo, já no registo civil.",
     "Se Maria Fernanda e Perfeito de Jesus Monteiro tiveram filhos, e os nomes: só a família o sabe.",
@@ -6759,7 +6862,7 @@ window.DADOS = {
     "Óbito de Manuel Ferreira Sénior, entre 1836 e 1878.",
     "Casamento de Manoel (n. 1888), filho de Bernardino, em Bucelas (1914?), e o óbito dele em Bucelas, no registo civil; filhos dele.",
     "Se Cezaltina (n. 1893) sobreviveu; filhos de Hortência e Américo Soares de Albuquerque, já no registo civil de Lisboa.",
-    "Batismo de Leopoldina do Rosário em Apelação, ou o casamento dela com Francisco dos Santos (não está nos casamentos de Apelação de 1897 a 1902), para confirmar que é irmã de Victorina; mais filhos dela.",
+    "Batismo de Leopoldina do Rosário em Apelação, ou o casamento dela com Francisco dos Santos (não está nos casamentos de Apelação de 1897 a 1902), para confirmar que é irmã de Victorina; mais filhos dela depois de 1905.",
     "Óbito de Manuel Ferreira Aresta, viúvo em 1896: não está nos óbitos de Apelação de 1897 a 1905; talvez tenha morrido noutra freguesia."
    ],
    "procuras": [
@@ -6914,9 +7017,9 @@ window.DADOS = {
      "Encontrados: Manoel, batizado a 25-12-1888 (n.º 60, no livro suplementar), e as gémeas Hortência e Cezaltina, batizadas a 24-12-1893 (n.os 63 e 64). Em 1889 não há filhos de Bernardino nem de João José Vaz; em 1893 também não há filhos de João José Vaz. Em 1894 não há filhos de Bernardino nem de João José Vaz."
     ],
     [
-     "Óbito de Manuel Ferreira Aresta e mais filhos de Ventura Ferreira",
-     "Óbitos de Apelação de 1897 a 1905 (todos os assentos); batismos de Apelação de 1903 e o começo de 1904; casamentos de Apelação de 1897 a 1902 (margens)",
-     "Manuel não aparece: o Manuel de c. 80 anos que morreu em 1900 era casado com Gertrudes do Carmo, e o nosso já era viúvo em 1896. Encontrados: Domingos (n. 1901) e Ilda (1903–1904), filhos de Ventura; e Albertina (1903) e um recém-nascido (1902), filhos de Leopoldina do Rosário, que o batismo de Albertina dá como filha de Manoel Ferreira e Luiza do Rosário."
+     "Óbito de Manuel Ferreira Aresta e mais netos dele em Apelação",
+     "Óbitos de Apelação de 1897 a 1905 (todos os assentos); batismos de Apelação de 1902 a 1905 (todos os assentos; o livro de 1901 não está digitalizado); casamentos de Apelação de 1897 a 1902 (margens)",
+     "Manuel não aparece: o Manuel de c. 80 anos que morreu em 1900 era casado com Gertrudes do Carmo, e o nosso já era viúvo em 1896. Encontrados: Domingos (n. 1901) e Ilda (1903–1904), filhos de Ventura; e Albertina (1903) e um recém-nascido (1902), filhos de Leopoldina do Rosário, que o batismo de Albertina dá como filha de Manoel Ferreira e Luiza do Rosário. Em 1905 apareceram mais dois: Jayme, filho de Leopoldina, e Diogo, filho de Ventura. Nos batismos de 1902 não há nenhum deles, nem Aurélio."
     ]
    ],
    "livros": [
