@@ -470,7 +470,8 @@ window.DADOS = {
    "lugar": "Sacavém",
    "texto": [
     "[provável] Pai de Maria da Conceição, avô materno de Maximiana, pelo batismo dela em 1813.",
-    "[provável] Natural, batizado e casado em Sacavém, filho de José Antunes e de Antónia Joaquina, pelos batismos das filhas Justina (1771) e Maria (1772). O índice do livro de batismos de 1765–1779 tem mais filhos dele (Jozefa, Luiza e José), que ainda não li."
+    "[provável] Natural, batizado e casado em Sacavém, filho de José Antunes e de Antónia Joaquina, pelos batismos das filhas Justina (1771) e Maria (1772). O índice do livro de batismos de 1765–1779 tem mais filhos dele (Jozefa, Luiza e José), que ainda não li.",
+    "[provável] Casou com Anna Tereza em Sacavém, a 4-8(?)-1756; o assento diz que foi batizado em Sacavém."
    ]
   },
   {
@@ -481,10 +482,11 @@ window.DADOS = {
    "anos": "",
    "estado": "provável",
    "aka": "Ana Joaquina",
-   "lugar": "Sacavém",
+   "lugar": "Unhos; Sacavém",
    "texto": [
     "[provável] Mulher de Marcos Antunes, avó materna de Maximiana, pelo batismo dela em 1813.",
-    "[provável] Natural, batizada e casada em Sacavém, filha de João Marques e de Escolástica Maria. No batismo de Justina (1771) chama-se Ana Joaquina, com os mesmos pais."
+    "[provável] Natural, batizada e casada em Sacavém, filha de João Marques e de Escolástica Maria. No batismo de Justina (1771) chama-se Ana Joaquina, com os mesmos pais.",
+    "[provável] Casou com Marcos Antunes em Sacavém, a 4-8(?)-1756; foi batizada em São Silvestre de Unhos e já vivia em Sacavém."
    ]
   },
   {
@@ -660,7 +662,8 @@ window.DADOS = {
    "aka": "",
    "lugar": "",
    "texto": [
-    "[provável] Pai de Marcos Antunes (110), pelos batismos das netas Justina (1771) e Maria (1772), em Sacavém. Não sei onde nasceu nem quando morreu. Uma das testemunhas do casamento da neta Maria, em 1806, chama-se José Antunes; não sei se é ele."
+    "[provável] Pai de Marcos Antunes (110), pelos batismos das netas Justina (1771) e Maria (1772), em Sacavém. Não sei onde nasceu nem quando morreu. Uma das testemunhas do casamento da neta Maria, em 1806, chama-se José Antunes; não sei se é ele.",
+    "[provável] Também nomeado no casamento do filho Marcos, em Sacavém, em 1756."
    ]
   },
   {
@@ -673,7 +676,8 @@ window.DADOS = {
    "aka": "",
    "lugar": "",
    "texto": [
-    "[provável] Mulher de José Antunes e mãe de Marcos Antunes (110), pelos batismos das netas Justina (1771) e Maria (1772). Não sei mais nada."
+    "[provável] Mulher de José Antunes e mãe de Marcos Antunes (110), pelos batismos das netas Justina (1771) e Maria (1772). Não sei mais nada.",
+    "[provável] Também nomeada no casamento do filho Marcos, em Sacavém, em 1756."
    ]
   },
   {
@@ -684,9 +688,10 @@ window.DADOS = {
    "anos": "",
    "estado": "provável",
    "aka": "",
-   "lugar": "",
+   "lugar": "Unhos(?)",
    "texto": [
-    "[provável] Pai de Anna Tereza (111), pelos batismos das netas Justina (1771) e Maria (1772), em Sacavém. Não sei mais nada."
+    "[provável] Pai de Anna Tereza (111), pelos batismos das netas Justina (1771) e Maria (1772), em Sacavém. Não sei mais nada.",
+    "[provável] Também nomeado no casamento da filha Anna Tereza, em Sacavém, em 1756."
    ]
   },
   {
@@ -697,9 +702,10 @@ window.DADOS = {
    "anos": "",
    "estado": "provável",
    "aka": "",
-   "lugar": "",
+   "lugar": "Unhos(?)",
    "texto": [
-    "[provável] Mulher de João Marques e mãe de Anna Tereza (111), pelos batismos das netas Justina (1771) e Maria (1772). Não sei mais nada."
+    "[provável] Mulher de João Marques e mãe de Anna Tereza (111), pelos batismos das netas Justina (1771) e Maria (1772). Não sei mais nada.",
+    "[provável] Também nomeada no casamento da filha Anna Tereza, em Sacavém, em 1756."
    ]
   },
   {
@@ -7024,6 +7030,44 @@ window.DADOS = {
    "duvidas": "Leituras com dúvida: o apelido do avô paterno, coberto por uma mancha de tinta; «Pacheca»; «Travassos»; «Fernandes»; o lugar «Corte»; o nome da madrinha, abreviado; o apelido do cura."
   },
   {
+   "id": "m-1756-casamento",
+   "lado": "materno",
+   "ano": 1756,
+   "tipo": "Casamento",
+   "titulo": "Casamento de Marcos Antunes e Anna Tereza, avós de Maria da Conceição",
+   "data": "4 de agosto(?) de 1756",
+   "local": "Ermida de Nossa Senhora da Vitória, que servia de igreja paroquial, Sacavém, Loures",
+   "cota": "PT/TT/PRQ/PLRS12/002/C2, imagem m0151 (página da esquerda)",
+   "link": "https://digitarq.arquivos.pt/fileViewer/bd15d45641d14810a1e76b6b68457cb8?isRepresentation=false&selectedFile=26518876&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "casamento1756-marcos-anna.jpg",
+     "legenda": "O assento, com os nomes à margem (imagem m0151, página da esquerda)"
+    },
+    {
+     "f": "plrs12-002-c2-m0151.jpg",
+     "legenda": "As duas páginas do livro de casamentos de Sacavém de 1701–1762 (imagem m0151)"
+    }
+   ],
+   "pessoas": [
+    "m110",
+    "m111",
+    "m220",
+    "m221",
+    "m222",
+    "m223"
+   ],
+   "parentes": [],
+   "estado": "provável",
+   "nota": "Os noivos e os quatro pais são os mesmos dos batismos de Justina (1771) e de Maria (1772), por isso é quase certo que é o casamento dos pais de Maria da Conceição. O assento diz que Marcos foi batizado em Sacavém e que Anna Tereza foi batizada em São Silvestre de Unhos, mas já vivia em Sacavém. Encontrei-o pelo índice de noivos no fim do livro («Marcos Antunes com Anna Tereza, f. 150v»).",
+   "transcricao": [
+    "À margem: «Marcos Antunes com Anna Tereza».",
+    "Em os quatro dias do mes de Agosto de mil sette centos sincoenta e seis, neste lugar de Sacavem, freguezia de Nossa Senhora da Purificação, termo da Cidade de Lisboa, na Ermida de Nossa Senhora da Vitoria que serve de freguezia, pellas oito oras da menhã, com banhos correntes, á porta da Igreja, de minha licença se receberão em prezença do R.do Tezoureiro Manoel Thomas Pereira por marido e molher com palavras de prezente, como manda a Santa Madre Igreja de Roma e Const.ns deste Patriarcado, Marcos Antunes, baptizado nesta freguezia de Sacavem, onde se desobrigou as quaresmas passadas, filho legitimo de Joze Antunes e de Antonia Joachina, com Anna Tereza, baptizada na freguezia de Sam Silvestre de Unhos, e se desobrigou as quaresmas passadas nesta de Sacavem, filha legitima de João Marques e de sua molher Escolastica Maria. Forão testemunhas que prezentes estavão o R.do P.e João da Cunha Reis e Ricardo Joze de Oliveira, moradores neste lugar de Sacavem; e por verdade fiz este assento que assignei, dia, era ut supra.",
+    "O Prior Jorge Affonso Godinho. O P.e João da Cunha Reis. Ricardo Joze de Oliveira."
+   ],
+   "duvidas": "Leio «Agosto», mas o assento seguinte, na outra página, é de 26 de agosto e o terceiro volta a ser de dia 4, por isso o mês pode estar mal lido. O ano (1756) está por extenso. Uma das testemunhas, o padre João da Cunha Reis, foi também procurador da madrinha no batismo de Maria (1772)."
+  },
+  {
    "id": "m-1767-maria",
    "lado": "materno",
    "ano": 1767,
@@ -7136,10 +7180,10 @@ window.DADOS = {
    "nota": "É muito provavelmente o batismo de Maria da Conceição, mãe de Maximiana: o batismo de Maximiana (1813) diz que a mãe era natural de Sacavém e filha de Marcos Antunes e de Anna Tereza, como aqui, e o índice do livro só tem uma Maria destes pais. O assento dá os quatro avós dela: José Antunes e Antonia Joaquina, pais de Marcos, e João Marques e Escolástica Maria, pais de Anna Tereza. A madrinha também se chamava Maria da Conceição.",
    "transcricao": [
     "À margem: «M.ª».",
-    "Aos dez(?) dias do mez de Outubro de 1772 baptizei e puz os Santos Oleos a M.ª, que naceo a vinte de Ag.to do d.to anno, filha de Marcos Antunes e de Anna Tereza, naturaes e recebidos nesta freg.ª de Sacavem; o pai filho de Joze Antunes e de Ant.ª Joaquina, a mai filha de Escolastica M.ª e de João Marques. Foi padrinho Bento Ant.º de Souza, m.or nesta freg.ª, e madrinha M.ª da Conceição, por procuração ao P.e João da Cunha, …(?) desta freg.ª, de que fiz este termo que assignei. Sacavem, ut s.ª.",
+    "Aos dez(?) dias do mez de Outubro de 1772 baptizei e puz os Santos Oleos a M.ª, que naceo a vinte de Ag.to do d.to anno, filha de Marcos Antunes e de Anna Tereza, naturaes e recebidos nesta freg.ª de Sacavem; o pai filho de Joze Antunes e de Ant.ª Joaquina, a mai filha de Escolastica M.ª e de João Marques. Foi padrinho Bento Ant.º de Souza, m.or nesta freg.ª, e madrinha M.ª da Conceição, por procuração ao P.e João da Cunha Reis(?) desta freg.ª, de que fiz este termo que assignei. Sacavem, ut s.ª.",
     "O P.e Encomendado Joze Teixeira."
    ],
-   "duvidas": "O dia do batismo está abreviado («dz»): leio dez, mas pode ser dous. Não consigo ler a palavra a seguir a «João da Cunha». Não sei se o padre João da Cunha era parente de José da Cunha, o primeiro marido de Maria."
+   "duvidas": "O dia do batismo está abreviado («dz»): leio dez, mas pode ser dous. A palavra a seguir a «João da Cunha» está abreviada; deve ser «Reis», porque o padre João da Cunha Reis foi testemunha do casamento dos pais, em 1756. Não sei se era parente de José da Cunha, o primeiro marido de Maria."
   },
   {
    "id": "m-1773-joao",
@@ -11541,7 +11585,7 @@ window.DADOS = {
     "Óbito de Manuel Ferreira Aresta, viúvo em 1896: não está nos óbitos de Apelação de 1897 a 1905 nem nos de Sacavém de 1897 a 1910; talvez tenha morrido noutra freguesia.",
     "Casamento de Domingos Ignacio de Campos e Joanna da Conceição(?) Campos, e os batismos dos quatro filhos (menores em 1908), em Sacavém.",
     "Que foi feito de Leocadia (n. 1843); mais filhos de Luiz Ignacio e Maximiana nos batismos de Sacavém de 1838 a 1859; batismo de Luiz Ignacio em Santa Iria de Azóia (depois de 1809); o parentesco entre os dois (dispensa de consanguinidade em 1838).",
-    "Primeiro casamento de Maria da Conceição com José da Cunha (Sacavém, c. 1790–1805) e irmãos mais velhos de Maximiana (1807–1812); casamento de Marcos Antunes e Anna Tereza em Sacavém, antes de 1771 (livro de casamentos de 1763–1792), e os batismos deles; casamento de João da Silva e Jozefa Maria em Santo Antão do Tojal, antes de 1773, e o batismo dele em Sacavém.",
+    "Primeiro casamento de Maria da Conceição com José da Cunha (Sacavém, c. 1790–1805) e irmãos mais velhos de Maximiana (1807–1812); batismo de Marcos Antunes em Sacavém (c. 1725–1736) e de Anna Tereza em São Silvestre de Unhos; casamento de João da Silva e Jozefa Maria em Santo Antão do Tojal, antes de 1773, e o batismo dele em Sacavém.",
     "Casamento de José Ignacio de Campos (n. 1849) com Lucia(?) Maria, em Sacavém.",
     "Óbito de Luiza do Rosário, antes de dezembro de 1896: não está nos óbitos de Apelação de 1885 a 1896; talvez tenha morrido antes de 1885 ou noutra freguesia."
    ],
@@ -11780,6 +11824,11 @@ window.DADOS = {
      "Batismos de João da Silva e de Maria da Conceição, pais de Maximiana",
      "Índice de batizados do livro de batismos de Sacavém de 1765–1779 (imagens m0011–m0014), depois os assentos",
      "Encontrados: Maria, nascida a 20-8-1772 (imagem m0088), e João, nascido a 5-5-1773 (imagem m0095); e Justina, irmã de Maria, nascida a 23-2-1771 (imagem m0078). O índice só tem uma Maria e um João destes pais."
+    ],
+    [
+     "Casamento de Marcos Antunes e Anna Tereza (antes de 1771)",
+     "Índices de noivos dos livros de casamentos de Sacavém de 1763–1792 (não está) e de 1701–1762 (no fim do livro)",
+     "Encontrado no livro de 1701–1762: agosto(?) de 1756, imagem m0151. Ela foi batizada em São Silvestre de Unhos."
     ]
    ],
    "livros": [
