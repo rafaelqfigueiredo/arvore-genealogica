@@ -3439,7 +3439,7 @@ window.DADOS = {
     "p138",
     "p139"
    ],
-   "nome": "Os irmãos de Maria Pacheca: António Justo, Manoel Rodrigues Dias, João Rodrigues Dias, Simão Pacheco, Francisca Angélica e Angélica Maria",
+   "nome": "António Justo, Manoel Rodrigues Dias, João Rodrigues Dias, Simão Pacheco, Francisca Angélica e Angélica Maria",
    "relacao": "irmãos de Maria Pacheca",
    "texto": "Filhos de Manoel Dias e de Maria Rodrigues, da Rua Nova, no Marmelete. António Justo era casado com Izidora Maria, irmã de Bartholomeu Dias; moravam no Val da Cerva, onde nasceram os filhos João (10-2-1757) e Maria (16-1-1759). Manoel Rodrigues Dias, casado com Suzana Maria, batizou a filha Thereza em janeiro de 1758. João Rodrigues Dias, casado com Anna Maria, irmã de Bartholomeu Dias, batizou a filha Izabel no Monte Alegre em novembro de 1760. Simão Pacheco, casado com Guiomar da Costa, de Budens, batizou o filho António na Rua Nova em março de 1760. Francisca Angélica, casada com Vicente Marreiro, de Aljezur, batizou o filho Manoel no Marmelete a 4-1-1759. Angélica Maria, solteira, foi madrinha dos sobrinhos José (1757), Manoel (1759) e António (1760).",
    "estado": "documentado",
