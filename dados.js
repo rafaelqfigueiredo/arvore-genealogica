@@ -1329,8 +1329,8 @@ window.DADOS = {
    "aka": "",
    "lugar": "Odiáxere",
    "texto": [
-    "[documentado] De Odiáxere, filho de José Gonçalves, da Mexilhoeira, e de Ignácia Maria, de Odiáxere (batismo da filha, 1815, e casamento dela, 1837).",
-    "[documentado] Em 1815 a filha Ignácia é «do primeiro matrimónio» dele. O casamento com Thereza de Jesus, antes de 1815, ainda não foi lido."
+    "[documentado] De Odiáxere, filho de José Gonçalves e de Ignácia Maria (casamento de 1804, batismo da filha em 1815 e casamento dela em 1837).",
+    "[documentado] Casou solteiro a 15 de maio de 1804 na Colegiada de São Sebastião de Lagos com Thereza de Jesus, viúva de Ignacio Rodrigues. Por isso a filha Ignácia é, em 1815, «do primeiro matrimónio» dele."
    ]
   },
   {
@@ -1343,8 +1343,9 @@ window.DADOS = {
    "aka": "",
    "lugar": "Lagos",
    "texto": [
-    "[documentado] De Lagos, filha de Luís António, de Lagos, e de Maria da Conceição, da Bordeira (batismo da filha, 1815, e casamento dela, 1837).",
-    "[documentado] Em 1815 a filha Ignácia é do «segundo» matrimónio dela: Thereza era viúva quando casou com Domingos dos Reis. [não sei] Quem foi o primeiro marido."
+    "[documentado] De Lagos, filha de Luís António (casamento de 1804, batismo da filha em 1815 e casamento dela em 1837).",
+    "[documentado] Viúva de Ignacio Rodrigues, casou a 15 de maio de 1804 em São Sebastião de Lagos com Domingos dos Reis. Por isso a filha Ignácia é do «segundo» matrimónio dela.",
+    "A mãe chama-se Maria de Jesus(?) no casamento de 1804 e Maria da Conceição, da Bordeira, em 1815 e 1837."
    ]
   },
   {
@@ -1411,7 +1412,8 @@ window.DADOS = {
    "aka": "",
    "lugar": "Mexilhoeira",
    "texto": [
-    "[documentado] Avô paterno de Ignácia Maria (batismo de 1815 e casamento de 1837)."
+    "[documentado] Avô paterno de Ignácia Maria (batismo de 1815 e casamento de 1837). Pai de Domingos dos Reis (casamento de 1804).",
+    "[documentado] Filho de João Gonçalves(?) e de Ignez(?) de Andrade, todos de Odiáxere (casamento do filho, 1804). Em 1815 diz-se da Mexilhoeira."
    ]
   },
   {
@@ -1424,7 +1426,8 @@ window.DADOS = {
    "aka": "",
    "lugar": "Odiáxere",
    "texto": [
-    "[documentado] Avó paterna de Ignácia Maria (batismo de 1815 e casamento de 1837)."
+    "[documentado] Avó paterna de Ignácia Maria (batismo de 1815 e casamento de 1837). Mãe de Domingos dos Reis (casamento de 1804).",
+    "[documentado] Filha de Domingos dos Reis e de Maria … da Assumpção(?), todos de Odiáxere (casamento do filho, 1804). O filho Domingos tem o nome deste avô."
    ]
   },
   {
@@ -1437,7 +1440,7 @@ window.DADOS = {
    "aka": "",
    "lugar": "Lagos",
    "texto": [
-    "[documentado] Avô materno de Ignácia Maria (batismo de 1815 e casamento de 1837)."
+    "[documentado] Avô materno de Ignácia Maria (batismo de 1815 e casamento de 1837). Pai de Thereza de Jesus, natural de Lagos (casamento de 1804)."
    ]
   },
   {
@@ -1450,7 +1453,8 @@ window.DADOS = {
    "aka": "",
    "lugar": "Bordeira",
    "texto": [
-    "[documentado] Avó materna de Ignácia Maria (batismo de 1815 e casamento de 1837)."
+    "[documentado] Avó materna de Ignácia Maria (batismo de 1815 e casamento de 1837).",
+    "No casamento da filha, em 1804, lê-se «Maria de Jesus»(?). Pode ser o mesmo nome escrito de outra forma; [não sei] ao certo."
    ]
   },
   {
@@ -1556,6 +1560,58 @@ window.DADOS = {
    "lugar": "Marmelete",
    "texto": [
     "[documentado] Segunda mulher de José Rodrigues Andrez (1756), filha de Domingos Pires e Francisca de Jesus."
+   ]
+  },
+  {
+   "id": "p184",
+   "lado": "paterno",
+   "sosa": 184,
+   "nome": "João Gonçalves(?)",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Odiáxere",
+   "texto": [
+    "[documentado] Avô paterno de Domingos dos Reis (casamento de 1804). Natural de Odiáxere. O apelido lê-se com dúvida."
+   ]
+  },
+  {
+   "id": "p185",
+   "lado": "paterno",
+   "sosa": 185,
+   "nome": "Ignez(?) de Andrade",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Odiáxere",
+   "texto": [
+    "[documentado] Avó paterna de Domingos dos Reis (casamento de 1804). Natural de Odiáxere. O nome próprio lê-se com dúvida."
+   ]
+  },
+  {
+   "id": "p186",
+   "lado": "paterno",
+   "sosa": 186,
+   "nome": "Domingos dos Reis",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Odiáxere",
+   "texto": [
+    "[documentado] Avô materno de Domingos dos Reis (casamento de 1804), que tem o nome dele. Natural de Odiáxere."
+   ]
+  },
+  {
+   "id": "p187",
+   "lado": "paterno",
+   "sosa": 187,
+   "nome": "Maria … da Assumpção(?)",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Odiáxere",
+   "texto": [
+    "[documentado] Avó materna de Domingos dos Reis (casamento de 1804). Natural de Odiáxere. O nome lê-se só em parte."
    ]
   },
   {
@@ -3331,6 +3387,44 @@ window.DADOS = {
     "O Cura Vicente Fr.co dos Santos"
    ],
    "duvidas": "O nome do menino lê-se com alguma dúvida neste assento; o batismo de 1803 escreve-o «Felizardo»."
+  },
+  {
+   "id": "p-1804-casamento",
+   "lado": "paterno",
+   "ano": 1804,
+   "tipo": "Casamento",
+   "titulo": "Casamento de Domingos dos Reis e Thereza de Jesus",
+   "data": "15 de maio de 1804",
+   "local": "São Sebastião de Lagos",
+   "cota": "PT/TT/PRQ/PLGS06/002/C6, imagem 26, página da esquerda",
+   "link": "https://digitarq.arquivos.pt/details?id=db8993fa39574f0a8f04183abffe60a4",
+   "imagens": [
+    {
+     "f": "1804-casamento-domingos-thereza-sao-sebastiao-c6-img26.jpg",
+     "legenda": "Recorte do assento, com «D.os dos Reis» e «Thereza de Jesus» na margem"
+    }
+   ],
+   "pessoas": [
+    "p46",
+    "p47",
+    "p92",
+    "p93",
+    "p94",
+    "p95",
+    "p184",
+    "p185",
+    "p186",
+    "p187"
+   ],
+   "parentes": [],
+   "estado": "documentado",
+   "nota": "O noivo é filho de José Gonçalves e Ignácia Maria, de Odiáxere, e a noiva é viúva e filha de Luís António, de Lagos: os mesmos do batismo de Ignácia em 1815. Ele casa solteiro e ela viúva, como diz esse batismo («primeiro matrimónio» dele, «segundo» dela).",
+   "transcricao": [
+    "[margem:] D.os dos Reis — Thereza de Jesus",
+    "[Aos] quinze dias do mez de Mayo de mil oitto centos e quatro annos, nesta Collegiada Igreja de S. Sebastião de Lagos, em prezença do R.do Prior della o Doutor José de Azevedo(?) Magalhães, e das testemunhas abaixo declaradas e assignadas, […] se cazarão por palavras de prezente […] Domingos dos Reis, solteiro, filho de José Gonçalves e de Ignacia Maria, neto paterno de João Gonçalves(?) e de Ignez(?) de Andrade, e pella materna de Domingos dos Reis e de Maria […] da Assumpção(?), todos naturaes do Povo do Diaxere, com Thereza de Jesus, viuva que ficou de Ignacio Rodrigues, filha de Luiz Antonio e de Maria de Jesus(?), naturaes desta Cidade, […] por mandado do Muito Reverendo Senhor Doutor Joaquim Pedro de Sottomaior(?), Provisor […], datado em […] de Mayo do mesmo anno, […] forão testemunhas deste matrimonio o Doutor Francisco Pereira(?) […] e […] Corte Real, de que fiz este termo que assignei ut supra.",
+    "[assinatura do padre que fez o termo]"
+   ],
+   "duvidas": "Leem-se com dúvida: o nome do Prior; os nomes dos avós paternos do noivo («João Gonçalves», «Ignez de Andrade»); o nome da avó materna, de que só se lê «Maria … da Assumpção»; e o nome da mãe da noiva («Maria de Jesus»?), que em 1815 e 1837 é Maria da Conceição. A página está manchada; as partes marcadas […] não se leem."
   },
   {
    "id": "p-1805-casamento",
@@ -5612,7 +5706,7 @@ window.DADOS = {
     "Batismo e data de nascimento de Teresa Joaquina (3) e os pais dela. Os livros de Bensafrim de 1906 a 1911 e o Registo Civil de Lagos não aparecem no DigitArq.",
     "Batismos de Manuel Joaquim (8) e Victorina Maria (9); casamentos dos pais deles (16 a 19).",
     "Primeiro casamento de Jacinto d'Almeida (20). Batismos de Jacinto e de Joaquina Thereza (21). Pais de 40 a 43: livros de Aljezur, de Budens e de Bensafrim.",
-    "Casamento de Domingos dos Reis (46) e Thereza de Jesus (47), antes de 1815: dele o primeiro, dela o segundo. Primeiro marido de Thereza; batismos dos dois; os avós de Ignácia (92 a 95).",
+    "Batismos de Domingos dos Reis (46) e Thereza de Jesus (47), por volta de 1770–1785, em Odiáxere e Lagos. Primeiro casamento de Thereza, com Ignacio Rodrigues. Pais de 184 a 187, de Odiáxere.",
     "Primeiro casamento de Joaquim José Barbudo, com Maria da Glória.",
     "Pais de António de Barbudo e Maria Caxeda/Paxeca (176, 177) e de António de Carvalho e Maria Fernandes (178, 179): antes de 1738 Bensafrim não tem livros em linha.",
     "Bisavós de Thereza Maria Pacheca (pais de 360 a 367), no livro C2 do Marmelete.",
@@ -5714,6 +5808,16 @@ window.DADOS = {
      "Casamento de Domingos dos Reis e Thereza de Jesus",
      "São Sebastião de Lagos C7, margens das imagens 2–102 (1809 a 1815)",
      "Não encontrado. Três outras Thereza de Jesus casam neste livro (ver armadilhas)."
+    ],
+    [
+     "Casamento de Domingos dos Reis e Thereza de Jesus",
+     "Santa Maria de Lagos C9, margens das imagens 2–45 (1810 a setembro de 1814)",
+     "Não encontrado. Várias páginas estão manchadas no microfilme e algumas margens não se leem (imagens 29, 30 e 32)."
+    ],
+    [
+     "Casamento de Domingos dos Reis e Thereza de Jesus",
+     "São Sebastião de Lagos C6, margens das imagens 2–26 (1801 a maio de 1804)",
+     "Encontrado (15-5-1804, imagem 26)."
     ]
    ],
    "armadilhas": [
@@ -5722,7 +5826,9 @@ window.DADOS = {
     "Em São Sebastião, a 1-8-1836, casa «Ignacia Maria viúva de Domingos dos Reis»; o Domingos da linha direta não aparece como defunto em 1837.",
     "Joaquim António Barbudo (Bensafrim, 1843) é filho de António Vicente e Maria Theresa: não é irmão de Manuel.",
     "Ignácia, filha de Lourenço Rodrigues e de uma mãe «… de Jesus», de Lagos, nasceu a 12-4-1814 em São Sebastião: não é a da linha direta. Em 1813 há também um Domingos dos Reis casado com Luiza Maria Roza (ama de uma exposta).",
-    "No livro C7 de São Sebastião de Lagos casam três outras Thereza de Jesus: com Manoel Moreira (6-11-1809, filha de Francisco José e Apolonia Maria); com Antonio José Amores(?) (3-9-1810, filha de José dos Reis e Isabel Angelica); e com Francisco Pires de Sequeira(?), viúvo de Maria Paula (imagem 69). Nenhuma casa com Domingos dos Reis."
+    "No livro C7 de São Sebastião de Lagos casam três outras Thereza de Jesus: com Manoel Moreira (6-11-1809, filha de Francisco José e Apolonia Maria); com Antonio José Amores(?) (3-9-1810, filha de José dos Reis e Isabel Angelica); e com Francisco Pires de Sequeira(?), viúvo de Maria Paula (imagem 69). Nenhuma casa com Domingos dos Reis.",
+    "Em São Sebastião de Lagos casa a 14-11-1803 outro Domingos dos Reis, natural de Lagos, filho de José dos Reis e Laurencia Maria, viúvo de Rosa Angelica, com Luiza Maria (C6, imagem 12). Não é o da linha direta, que é de Odiáxere e casa solteiro em 1804.",
+    "No livro C6 de São Sebastião casam mais duas Thereza de Jesus solteiras: com Antonio Joaquim (outubro de 1802, imagem 11) e com José Manoel Pereira (imagem 23). Nenhuma é filha de Luís António."
    ],
    "livros": [
     [
@@ -5819,6 +5925,16 @@ window.DADOS = {
      "São Sebastião de Lagos",
      "Casamentos 1809–1815, PT/TT/PRQ/PLGS06/002/C7",
      "c87cbdde1bc64a9b830a179933cfdd58"
+    ],
+    [
+     "São Sebastião de Lagos",
+     "Casamentos 1801–1809, PT/TT/PRQ/PLGS06/002/C6",
+     "db8993fa39574f0a8f04183abffe60a4"
+    ],
+    [
+     "Santa Maria de Lagos",
+     "Casamentos 1810–1817, PT/TT/PRQ/PLGS05/002/C9",
+     "32f305b3533a4f658a83f4dcacde8853"
     ]
    ]
   }
