@@ -10561,6 +10561,16 @@ window.DADOS = {
      "Batismo de Luiz Ignacio, filho de Manuel Ignacio e Luiza Rita",
      "Batismos de Santa Iria de Azóia de 1803 a 1809 (nomes à margem)",
      "Não está. Nas imagens seguintes do livro (1809–1821) a margem não aparece na fotografia, por isso não as pude ler pelos nomes."
+    ],
+    [
+     "Casamento de João da Silva Campos (ou José de Campos) e Maria da Conceição, pais de Maximiana",
+     "Casamentos de Sacavém de 1808 ao começo de 1813 (livro de 1792–1871, nomes à margem)",
+     "Não está nesses anos. Talvez tenham casado antes de 1808 (Maximiana pode não ser a primeira filha) ou noutra freguesia."
+    ],
+    [
+     "Vitor Manuel da Costa e Silva (n. 1938) e a mãe, Gabriela Costa e Silva",
+     "DigitArq (todos os arquivos, pelos nomes, e o Arquivo Distrital de Setúbal) e pesquisa na web",
+     "Não estão. O nascimento de 1938 e o óbito de cerca de 2007 ainda não são públicos. Os livros de Setúbal em linha não têm índice por nome, e sem o ano em que Gabriela nasceu nem a freguesia não é possível procurá-la. Um processo de 1965 em Almada com nome parecido é de outra pessoa (Vítor Manuel da Conceição)."
     ]
    ],
    "livros": [
