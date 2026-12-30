@@ -2663,7 +2663,8 @@ window.DADOS = {
     "[provável] Em outubro de 1731 o filho Vicente Francisco casou no Marmelete; o assento dá os pais «moradores na Esmoitada», o sítio que em 1719 se lia «Esmoutada».",
     "[provável] No mesmo dia, 9 de outubro de 1731, a filha Izabel casou no Marmelete com António da Costa.",
     "[provável] Casou no Marmelete a 9 de outubro de 1696 com Izabel Fernandes; o assento dá-o como filho de António Justo, já defunto, e de Margarida Andreza (552, 553).",
-    "[provável] Em abril de 1692 o irmão Domingos Justo, filho dos mesmos António Justo e Margarida Andreza, casou no Marmelete com Catherina Fella, irmã de Izabel Fernandes (277)."
+    "[provável] Em abril de 1692 o irmão Domingos Justo, filho dos mesmos António Justo e Margarida Andreza, casou no Marmelete com Catherina Fella, irmã de Izabel Fernandes (277).",
+    "[provável] Mais três irmãos casaram no Marmelete, filhos de António Justo e de Margarida Andrez: Briatis Luis em outubro de 1680, Luis Pires em agosto de 1684 e Rodrigo em fevereiro de 1687. António devia ser dos mais novos."
    ]
   },
   {
@@ -2892,7 +2893,8 @@ window.DADOS = {
    "lugar": "Marmelete",
    "texto": [
     "[provável] Pai de António Justo (276), pelo casamento do filho com Izabel Fernandes, no Marmelete, a 9 de outubro de 1696. Já tinha morrido nessa data. A mulher chamava-se Margarida Andreza. O neto e um bisneto têm o nome dele.",
-    "[provável] Pai também de Domingos Justo, que casou no Marmelete a 14 de abril de 1692 com Catherina Fella. O assento não o diz defunto."
+    "[provável] Pai também de Domingos Justo, que casou no Marmelete a 14 de abril de 1692 com Catherina Fella. O assento não o diz defunto.",
+    "[provável] Pai também de Briatis Luis (casou em 1680), Luis Pires (1684) e Rodrigo (1687). Era vivo em 1680: o assento desse ano não o diz defunto."
    ]
   },
   {
@@ -2906,7 +2908,8 @@ window.DADOS = {
    "lugar": "Marmelete",
    "texto": [
     "[provável] Mãe de António Justo (276), pelo casamento do filho, no Marmelete, a 9 de outubro de 1696. Era viva: o assento só diz defunto o marido.",
-    "[provável] Mãe também de Domingos Justo, que casou no Marmelete a 14 de abril de 1692."
+    "[provável] Mãe também de Domingos Justo, que casou no Marmelete a 14 de abril de 1692.",
+    "[provável] Mãe também de Briatis Luis (casou em 1680), Luis Pires (1684) e Rodrigo (1687). Nos assentos o apelido aparece como Andres, Andrez ou Andreza."
    ]
   },
   {
@@ -4781,11 +4784,38 @@ window.DADOS = {
     "p552",
     "p553"
    ],
-   "nome": "Domingos Justo",
-   "relacao": "irmão provável de António Justo",
-   "texto": "Filho de António Justo e de Margarida Andreza, da freguesia do Marmelete. Casou solteiro a 14 de abril de 1692 com Catherina Fella, irmã provável de Izabel Fernandes (277).",
+   "nome": "Briatis Luis, Luis Pires, Rodrigo e Domingos Justo",
+   "relacao": "irmãos prováveis de António Justo",
+   "texto": "Filhos de António Justo e de Margarida Andrez (ou Andreza), da freguesia do Marmelete, os pais de António Justo (276) no casamento dele. Casaram no Marmelete: Briatis Luis em 1680, Luis Pires em 1684, Rodrigo em 1687 e Domingos Justo em 1692, este com Catherina Fella, irmã provável de Izabel Fernandes (277).",
    "estado": "provável",
    "membros": [
+    {
+     "nome": "Briatis Luis",
+     "anos": "",
+     "relacao": "irmã provável de António Justo",
+     "docs": [
+      "p-1680-casamento-briatis-luis"
+     ],
+     "mesmosPais": true
+    },
+    {
+     "nome": "Luis Pires",
+     "anos": "",
+     "relacao": "irmão provável de António Justo",
+     "docs": [
+      "p-1684-casamento-luis-pires-maria-vicente"
+     ],
+     "mesmosPais": true
+    },
+    {
+     "nome": "Rodrigo",
+     "anos": "",
+     "relacao": "irmão provável de António Justo",
+     "docs": [
+      "p-1687-casamento-rodrigo-maria-luis"
+     ],
+     "mesmosPais": true
+    },
     {
      "nome": "Domingos Justo",
      "anos": "",
@@ -4969,6 +4999,38 @@ window.DADOS = {
    "duvidas": "O apelido da primeira testemunha («Cabral»?) lê-se com dúvida."
   },
   {
+   "id": "p-1680-casamento-briatis-luis",
+   "lado": "paterno",
+   "ano": 1680,
+   "tipo": "Casamento",
+   "titulo": "Casamento de Briatis Luis, filha de António Justo e Margarida Andrez, com Domingos Gonçalves",
+   "data": "14 de outubro de 1680",
+   "local": "Marmelete, Monchique",
+   "cota": "PT/TT/PRQ/PMCQ02/002/C1, imagem 9, página da esquerda, primeiro assento",
+   "link": "https://digitarq.arquivos.pt/details?id=2c38ca3acf16450181b99e38acfcf7f2",
+   "imagens": [
+    {
+     "f": "1680-casamento-briatis-luis-marmelete-c1-img9.jpg",
+     "legenda": "Página da esquerda da imagem 9. Na margem, quase cortada: «D.os G.lvs»(?)."
+    }
+   ],
+   "pessoas": [
+    "p276",
+    "p552",
+    "p553"
+   ],
+   "parentes": [
+    "r-domingos-justo"
+   ],
+   "estado": "provável",
+   "nota": "Briatis Luis, solteira, filha de António Justo e de Margarida Andrez, moradores na freguesia do Marmelete, casou com Domingos Gonçalves, viúvo de Angela Domingues, da diocese de Braga, com licença do provisor do bispado. Os pais têm os nomes dos pais de António Justo (276) no casamento dele, em 1696: Briatis deve ser irmã mais velha dele.",
+   "transcricao": [
+    "Aos quatorze dias do mes de Outubro de seis centos e oitenta annos, em presença de mim Diogo Fernandes, Cura nesta Igreja da N. Senhora da Encarnação, freguesia do Marmelete, termo da cidade de Lagos, e das testemunhas abaixo assinadas, a saber Bento(?) Simões(?), morador no [...], e Ant.o Nunes(?), deste lugar, e outras muitas pessoas que estavão presentes, se casarão por palavras de presente em face da Igreja, na forma do Sagrado Concilio Tridentino e Constituições do Bispado, Domingos Gonçalves, viuvo de Angela Domingues, morador que foi na freguesia de [...] de Neiva(?), termo da vila de Barcellos, Arcebispado de Braga, e Briatis Luis, solteira, filha de Ant.o Justo e de sua mulher Margarida Andres, moradores nesta freguesia; e por me ser apresentada a licença do Senhor Doutor [...] Simões(?), Provisor deste Bispado, fiz este termo que assinei, dia, mes, era ut supra.",
+    "O Cura Diogo Fernandes [e sinais das testemunhas]"
+   ],
+   "duvidas": "Leio com dúvida os nomes das testemunhas, a freguesia do noivo e o nome do provisor. O assento não diz se os pais da noiva eram vivos."
+  },
+  {
    "id": "p-1683-casamento-manoel-rodrigues-briatiz-da-costa",
    "lado": "paterno",
    "ano": 1683,
@@ -5071,6 +5133,38 @@ window.DADOS = {
    "duvidas": "Leio com dúvida a freguesia dos pais do noivo (Odeceixe?), a palavra antes dela e o sítio da segunda testemunha. «Frz» é a abreviatura de Fernandes."
   },
   {
+   "id": "p-1684-casamento-luis-pires-maria-vicente",
+   "lado": "paterno",
+   "ano": 1684,
+   "tipo": "Casamento",
+   "titulo": "Casamento de Luis Pires, filho de António Justo e Margarida Andrez, com Maria Vicente",
+   "data": "28 de agosto de 1684",
+   "local": "Marmelete, Monchique",
+   "cota": "PT/TT/PRQ/PMCQ02/002/C1, imagem 22, fundo da página da esquerda e alto da página da direita",
+   "link": "https://digitarq.arquivos.pt/details?id=2c38ca3acf16450181b99e38acfcf7f2",
+   "imagens": [
+    {
+     "f": "1684-casamento-luis-pires-maria-vicente-marmelete-c1-img22.jpg",
+     "legenda": "Imagem 22: em cima, o começo do assento no fundo da página da esquerda; em baixo, o fim, no alto da página da direita. Sem nota na margem."
+    }
+   ],
+   "pessoas": [
+    "p276",
+    "p552",
+    "p553"
+   ],
+   "parentes": [
+    "r-domingos-justo"
+   ],
+   "estado": "provável",
+   "nota": "Luis Pires, filho de António Justo e de Margarida Andrez, casou com Maria Vicente, filha de Pedro Francisco e de Maria Jorge, todos da freguesia do Marmelete. Deve ser irmão de António Justo (276). Em 1696 um Luis Pires foi testemunha do casamento de António Justo.",
+   "transcricao": [
+    "Aos vinte e outo dias do mez de Agosto da era de mil e seis centos e outenta e quatro annos, em presença de mim o P.e Manoel Luis Rebello, Cura nesta Igreja da Senhora da Encarnação, e de Antonio Lourenço e de Vicente Vaz, testemunhas que presentes estavão, contrahirão matrimonio por palavras de presente em face da Igreja Luis Pires(?), filho de Antonio Justo e de Margarida [mudança de página] Andrez, e Maria Vicente, filha de Pedro Francisco e de Maria Jorge, todos desta freguesia. E por verdade fiz este termo em que me assiney com as testemunhas acima, dia, mes e era ut supra.",
+    "O Cura Manoel Luis Rebello"
+   ],
+   "duvidas": "O apelido do noivo («Pires») lê-se com alguma dúvida. O assento não diz se os pais eram vivos."
+  },
+  {
    "id": "m-1685-domingas",
    "lado": "materno",
    "ano": 1685,
@@ -5133,6 +5227,38 @@ window.DADOS = {
     "De Antonio [cruz] Duarte. De Antonio [cruz] Frz."
    ],
    "duvidas": "O ano lê-se «outenta e sinco» no fundo da imagem 27; o assento seguinte é de janeiro de 1686. Não li o batismo de Barbara nem o primeiro casamento dela, com Francisco Vicente."
+  },
+  {
+   "id": "p-1687-casamento-rodrigo-maria-luis",
+   "lado": "paterno",
+   "ano": 1687,
+   "tipo": "Casamento",
+   "titulo": "Casamento de Rodrigo, filho de António Justo e Margarida Andrez, com Maria Luis",
+   "data": "25 de fevereiro de 1687 (o assento diz 1686)",
+   "local": "Marmelete, Monchique",
+   "cota": "PT/TT/PRQ/PMCQ02/002/C1, imagem 32, página da esquerda, segundo assento",
+   "link": "https://digitarq.arquivos.pt/details?id=2c38ca3acf16450181b99e38acfcf7f2",
+   "imagens": [
+    {
+     "f": "1687-casamento-rodrigo-maria-luis-marmelete-c1-img32.jpg",
+     "legenda": "Página da esquerda da imagem 32, segundo assento. Sem nota na margem."
+    }
+   ],
+   "pessoas": [
+    "p276",
+    "p552",
+    "p553"
+   ],
+   "parentes": [
+    "r-domingos-justo"
+   ],
+   "estado": "provável",
+   "nota": "Rodrigo, filho de António Justo e de Margarida Andrez, moradores na freguesia do Marmelete, casou com Maria Luis, filha de pais já defuntos. Deve ser irmão de António Justo (276).",
+   "transcricao": [
+    "Aos vinte sinco do mes de Fevereiro de seis centos e outenta e seis, eu João Alvares Duarte, Cura desta freguesia da Senhora da Encarnação do lugar do Marmelete, presentes as testemunhas abaixo assinadas Ant.o Duarte e [...], ajuntei em matrimonio a Rodrigo, filho de Ant.o Justo e de Margarida Andres, moradores nesta freguesia, e Maria Luis, filha de M.el(?) [...] e de [...] Luis, ja defuntos, todos desta freguesia; de que fiz este termo que assinei com as testemunhas, dia, mes e era ut supra.",
+    "João Alvares Duarte. [Sinais das testemunhas:] Ant.o Duarte"
+   ],
+   "duvidas": "O ano escrito é 1686, mas o assento está entre um de 18 de novembro de 1686 e um de abril de 1687, e o cura João Alvares Duarte só aparece no livro a partir de setembro de 1686: deve ser fevereiro de 1687. Não leio a segunda testemunha nem os nomes dos pais da noiva. O apelido do noivo não é dito."
   },
   {
    "id": "p-1690-casamento-marcos-vicente-maria-rodrigues",
@@ -12267,7 +12393,7 @@ window.DADOS = {
     [
      "Casamentos de 256 a 287 e de 360 e 361, anteriores a 1710",
      "Marmelete C1 (1679 a 1710), página a página a partir da imagem 4",
-     "Em curso (imagens 4 a 53 lidas, de 1679 a novembro de 1696). Na imagem 53 está o casamento de António Justo e Izabel Fernandes (276, 277), a 9-10-1696, com os pais de ambos (552 a 555) (documento publicado). Na imagem 44 estão os casamentos de Briatis Fernandes e Catherina Fella, irmãs prováveis de Izabel Fernandes (277), a 14-4-1692; Catherina casou com Domingos Justo, irmão provável de António Justo (276) (documento publicado). Na imagem 39 está o casamento de Marcos Vicente, irmão provável de Domingos Alvares (282), em janeiro de 1690 (documento publicado). Nas imagens 27 e 28 está o casamento de Barbara Fella, irmã provável de Maria de Freitas (283), a 26-11-1685 (documento publicado). Na imagem 24 está o casamento de Phelippe Lourenço e Margarida Lourenço (280, 281), a 13-11-1684, com os pais de ambos (560 a 563) (documento publicado). Na imagem 22 está o casamento de Domingos Alvares e Maria de Freitas (282, 283, os mesmos que 262 e 263), a 11-9-1684, com os pais de ambos (564 a 567) (documento publicado). Na imagem 17 está o casamento de Manoel Rodrigues e Beatris da Costa (256, 257), a 30-8-1683, com os pais de ambos (512 a 515) (documento publicado). Pistas sem documento próprio: em outubro de 1680 casou uma Briatis Luis, filha de António Justo e de Margarida Andrez: os pais de António Justo (276) chamavam-se assim (casamento de 1696), por isso deve ser irmã dele; em agosto de 1684 casou um Luis, filho do mesmo António Justo e de Margarida [Andrez](?). Em agosto de 1681 casou Valentim Cardozo de Souza, de Portimão, com Maria Fernandes, dos Grelhos; pode ser da família de Francisco(?) de Souza (730), dos Grelhos. Em fevereiro(?) de 1686 casou um Rodrigo, filho de António Justo e de Margarida Andrez (imagem 32). Em maio de 1687 casou uma Maria Camacha, filha de Vicente Francisco e de Leonor Rodrigues, com Gaspar de Navais, de Aljezur (imagem 32); os nomes lembram 285 e 286, mas a mãe não é a de 143 e não sei se há ligação. Em maio(?) de 1691 (imagem 42) Catherina Esteves, filha de António Justo, do Val da Cerva, casou com Luis Alvares; o assento não dá a mãe. Em outubro(?) de 1691 (imagem 43) Domingos Jorge, filho de Gaspar(?) Francisco e de Maria Jorge, já defunta, da Bottoreira, casou com Maria da Encarnação; em setembro de 1696 (imagem 53) Catherina Jorge, filha de Pedro Francisco e de Maria Jorge, já defunta, casou com Francisco Affonso, e Domingos Jorge foi testemunha. Não são os pais de 286 e 287, nem se prova que esta Maria Jorge seja a 731. Em agosto de 1696 (imagem 52) Manoel Pacheco, filho de João Pacheco e de Catherina Andrez, casou com Maria Dias; em junho de 1696 (imagem 51) Luis Camacho e Manoel Vicente, do Carvalhoso, foram testemunhas de um casamento: pistas para os apelidos Pacheco e Camacho, sem ligação provada. Em maio de 1684 aparecem uma Catherina Fella e uma Maria Camacha, nomes da família de 141 e de 285; não sei se há ligação."
+     "Em curso (imagens 4 a 53 lidas, de 1679 a novembro de 1696). Na imagem 53 está o casamento de António Justo e Izabel Fernandes (276, 277), a 9-10-1696, com os pais de ambos (552 a 555) (documento publicado). Na imagem 44 estão os casamentos de Briatis Fernandes e Catherina Fella, irmãs prováveis de Izabel Fernandes (277), a 14-4-1692; Catherina casou com Domingos Justo, irmão provável de António Justo (276) (documento publicado). Na imagem 39 está o casamento de Marcos Vicente, irmão provável de Domingos Alvares (282), em janeiro de 1690 (documento publicado). Nas imagens 27 e 28 está o casamento de Barbara Fella, irmã provável de Maria de Freitas (283), a 26-11-1685 (documento publicado). Na imagem 24 está o casamento de Phelippe Lourenço e Margarida Lourenço (280, 281), a 13-11-1684, com os pais de ambos (560 a 563) (documento publicado). Na imagem 22 está o casamento de Domingos Alvares e Maria de Freitas (282, 283, os mesmos que 262 e 263), a 11-9-1684, com os pais de ambos (564 a 567) (documento publicado). Na imagem 17 está o casamento de Manoel Rodrigues e Beatris da Costa (256, 257), a 30-8-1683, com os pais de ambos (512 a 515) (documento publicado). Nas imagens 9, 22 e 32 estão os casamentos de mais três irmãos prováveis de António Justo (276): Briatis Luis (1680), Luis Pires (1684) e Rodrigo (1687) (documentos publicados). Pistas sem documento próprio: Em agosto de 1681 casou Valentim Cardozo de Souza, de Portimão, com Maria Fernandes, dos Grelhos; pode ser da família de Francisco(?) de Souza (730), dos Grelhos. Em maio de 1687 casou uma Maria Camacha, filha de Vicente Francisco e de Leonor Rodrigues, com Gaspar de Navais, de Aljezur (imagem 32); os nomes lembram 285 e 286, mas a mãe não é a de 143 e não sei se há ligação. Em maio(?) de 1691 (imagem 42) Catherina Esteves, filha de António Justo, do Val da Cerva, casou com Luis Alvares; o assento não dá a mãe. Em outubro(?) de 1691 (imagem 43) Domingos Jorge, filho de Gaspar(?) Francisco e de Maria Jorge, já defunta, da Bottoreira, casou com Maria da Encarnação; em setembro de 1696 (imagem 53) Catherina Jorge, filha de Pedro Francisco e de Maria Jorge, já defunta, casou com Francisco Affonso, e Domingos Jorge foi testemunha. Não são os pais de 286 e 287, nem se prova que esta Maria Jorge seja a 731. Em agosto de 1696 (imagem 52) Manoel Pacheco, filho de João Pacheco e de Catherina Andrez, casou com Maria Dias; em junho de 1696 (imagem 51) Luis Camacho e Manoel Vicente, do Carvalhoso, foram testemunhas de um casamento: pistas para os apelidos Pacheco e Camacho, sem ligação provada. Em maio de 1684 aparecem uma Catherina Fella e uma Maria Camacha, nomes da família de 141 e de 285; não sei se há ligação."
     ]
    ],
    "armadilhas": [
