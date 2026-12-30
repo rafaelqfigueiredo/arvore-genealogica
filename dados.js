@@ -1987,7 +1987,8 @@ window.DADOS = {
    "lugar": "Marmelete",
    "texto": [
     "[documentado] Avó paterna de Joaquim Duarte (casamento de 1801). Escrito «Maria da Incarnação». Da freguesia do Marmelete.",
-    "[provável] Casou no Marmelete a 6 de outubro de 1721 com João Rodrigues Duarte; o assento chama-lhe Maria da Encarnação Faria e dá-a como filha de Lourenço(?) Martins e de Andreza da Costa(?)."
+    "[provável] Casou no Marmelete a 6 de outubro de 1721 com João Rodrigues Duarte; o assento chama-lhe Maria da Encarnação Faria e dá-a como filha de Lourenço(?) Martins e de Andreza da Costa(?).",
+    "[hipótese] A mãe pode chamar-se Andreza da Graça e não da Costa: a 3 de agosto de 1700 uma Andreza da Graça, filha de pais de Lagos, casou no Marmelete com Francisco Martins, viúvo, filho de Lourenço Martins. Não sei se é a mesma."
    ]
   },
   {
@@ -2465,7 +2466,8 @@ window.DADOS = {
    "aka": "",
    "lugar": "",
    "texto": [
-    "[provável] Pai de Maria da Encarnação Faria (129) (casamento da filha, 6 de outubro de 1721, no Marmelete). O nome próprio está abreviado «L.º» e lê-se com dúvida."
+    "[provável] Pai de Maria da Encarnação Faria (129) (casamento da filha, 6 de outubro de 1721, no Marmelete). O nome próprio está abreviado «L.º» e lê-se com dúvida.",
+    "[hipótese] A 3 de agosto de 1700 casou no Marmelete Francisco Martins, viúvo, filho de Lourenço Martins e de Catherina(?) Luis, com Andreza da Graça. Se esta for a mãe de Maria da Encarnação (129), o pai pode ser Francisco Martins, e Lourenço Martins o avô, ou Andreza casou depois com um Lourenço Martins. Não sei."
    ]
   },
   {
@@ -2478,7 +2480,8 @@ window.DADOS = {
    "aka": "",
    "lugar": "",
    "texto": [
-    "[provável] Mãe de Maria da Encarnação Faria (129) (casamento da filha, 6 de outubro de 1721, no Marmelete). O apelido lê-se com dúvida."
+    "[provável] Mãe de Maria da Encarnação Faria (129) (casamento da filha, 6 de outubro de 1721, no Marmelete). O apelido lê-se com dúvida.",
+    "[hipótese] O apelido, abreviado em 1721, pode ser «da Graça»: a 3 de agosto de 1700 uma Andreza da Graça, solteira, filha de Domingos Pires e de Maria Moreira(?), defuntos, que moravam em Lagos, casou no Marmelete com Francisco Martins, filho de Lourenço Martins. Não sei se é ela."
    ]
   },
   {
@@ -2504,7 +2507,8 @@ window.DADOS = {
    "aka": "",
    "lugar": "Gr[...]os(?), Marmelete",
    "texto": [
-    "[provável] Mãe de António Pires da Costa (130). Já tinha morrido quando o filho casou no Marmelete, em junho(?) de 1725."
+    "[provável] Mãe de António Pires da Costa (130). Já tinha morrido quando o filho casou no Marmelete, em junho(?) de 1725.",
+    "[não sei] Em 1700 uma Izabel Pires, filha de Domingos Fernandes e de Margarida Luis (563), casou no Marmelete. O nome da mãe e o apelido Pires coincidem com os de António Pires da Costa (130), mas o pai dele lê-se «P.º Glz». Não sei se há ligação."
    ]
   },
   {
@@ -2694,7 +2698,8 @@ window.DADOS = {
    "aka": "",
    "lugar": "Rua Nova, Marmelete",
    "texto": [
-    "[provável] Pai de Maria Rodrigues (139), da Rua Nova, no Marmelete. Já tinha morrido a 18 de setembro de 1719, quando a filha casou."
+    "[provável] Pai de Maria Rodrigues (139), da Rua Nova, no Marmelete. Já tinha morrido a 18 de setembro de 1719, quando a filha casou.",
+    "[hipótese] A 13 de julho de 1700 uma Maria Pacheca, viúva de Manoel Rodrigues, casou outra vez no Marmelete, com Lourenço Rodrigues. O assento dá este Manoel Rodrigues como filho de João Martins(?) e de Ignes Luis. Se for ele, já tinha morrido em 1700. Não está provado."
    ]
   },
   {
@@ -2709,7 +2714,8 @@ window.DADOS = {
    "texto": [
     "[provável] Mãe de Maria Rodrigues (139), da Rua Nova, no Marmelete (casamento da filha, 18 de setembro de 1719). É a mais antiga Pacheca encontrada: o apelido passou à neta Maria Pacheca (69) e ao neto Simão Pacheco, e daí a Manuel Pacheco (34).",
     "[provável] Em 16 de março de 1735 uma Francisca Pacheca(?), da Rua Nova, filha de uma Maria Pacheca(?) já falecida, casou no Marmelete e Manoel Dias (138), da Rua Nova, foi testemunha. Pode ser outra filha desta Maria Pacheca, já morta em 1735; não está provado.",
-    "[hipótese] Em 1729 uma Maria Pacheca(?) da Rua Nova (727) é dada como mulher de Francisco Rodrigues Lopes. Não sei se é ela, casada outra vez."
+    "[hipótese] Em 1729 uma Maria Pacheca(?) da Rua Nova (727) é dada como mulher de Francisco Rodrigues Lopes. Não sei se é ela, casada outra vez.",
+    "[hipótese] A 13 de julho de 1700 uma Maria Pacheca, viúva de Manoel Rodrigues, filha de Gregório Pais e de Gracia Dias, casou outra vez no Marmelete, com Lourenço Rodrigues. Uma irmã dela, Catherina Furtada, era da Quinta de Santo António dos Casais(?), em Monchique. Se for ela, os pais seriam Gregório Pais e Gracia Dias; não está provado, e o assento de 1719 não fala do segundo marido."
    ]
   },
   {
@@ -2737,7 +2743,8 @@ window.DADOS = {
    "lugar": "Grelhos, Marmelete",
    "texto": [
     "[provável] Mãe de Domingos Fernandes (140) (casamento do filho, 27 de julho de 1711). O apelido está partido entre duas linhas («Lou-renço»).",
-    "[provável] Casou no Marmelete a 13 de novembro de 1684 com Phelippe Lourenço; o assento dá-a como filha de Domingos Fernandes e de Margarida Luis (562, 563), moradores nos Grelhos."
+    "[provável] Casou no Marmelete a 13 de novembro de 1684 com Phelippe Lourenço; o assento dá-a como filha de Domingos Fernandes e de Margarida Luis (562, 563), moradores nos Grelhos.",
+    "[provável] A irmã Izabel Pires, filha de Domingos Fernandes, já defunto, e de Margarida Luis, casou no Marmelete a 22 de setembro de 1700 com Vicente Francisco."
    ]
   },
   {
@@ -2814,7 +2821,8 @@ window.DADOS = {
    "aka": "",
    "lugar": "Bottoreira, Marmelete",
    "texto": [
-    "[provável] Pai de Margarida Vicente (143), da Bottoreira, no Marmelete (casamento da filha, 18 de abril de 1735). O segundo nome está abreviado («Fr.co») e lê-se com dúvida."
+    "[provável] Pai de Margarida Vicente (143), da Bottoreira, no Marmelete (casamento da filha, 18 de abril de 1735). O segundo nome está abreviado («Fr.co») e lê-se com dúvida.",
+    "[não sei] A 22 de setembro de 1700 um Vicente Francisco, filho de Pedro Francisco e de Maria Jorge, casou no Marmelete com Izabel Pires. Não sei se é o mesmo, casado depois com Maria Rodrigues (287)."
    ]
   },
   {
@@ -2977,7 +2985,8 @@ window.DADOS = {
    "aka": "",
    "lugar": "Grelhos, Marmelete",
    "texto": [
-    "[provável] Pai de Margarida Lourenço (281), pelo casamento da filha com Phelippe Lourenço, no Marmelete, a 13 de novembro de 1684; moradores nos Grelhos. O neto Domingos Fernandes (140) tem o nome dele."
+    "[provável] Pai de Margarida Lourenço (281), pelo casamento da filha com Phelippe Lourenço, no Marmelete, a 13 de novembro de 1684; moradores nos Grelhos. O neto Domingos Fernandes (140) tem o nome dele.",
+    "[provável] Já tinha morrido a 22 de setembro de 1700, quando a filha Izabel Pires casou no Marmelete."
    ]
   },
   {
@@ -2990,7 +2999,8 @@ window.DADOS = {
    "aka": "",
    "lugar": "Grelhos, Marmelete",
    "texto": [
-    "[provável] Mãe de Margarida Lourenço (281), pelo casamento da filha, no Marmelete, a 13 de novembro de 1684; moradores nos Grelhos."
+    "[provável] Mãe de Margarida Lourenço (281), pelo casamento da filha, no Marmelete, a 13 de novembro de 1684; moradores nos Grelhos.",
+    "[provável] Mãe também de Izabel Pires, que casou no Marmelete a 22 de setembro de 1700; o assento dá só o marido como defunto."
    ]
   },
   {
@@ -4828,6 +4838,30 @@ window.DADOS = {
    ]
   },
   {
+   "id": "r-izabel-pires",
+   "lado": "paterno",
+   "ancora": [
+    "p281",
+    "p562",
+    "p563"
+   ],
+   "nome": "Izabel Pires",
+   "relacao": "irmã provável de Margarida Lourenço",
+   "texto": "Filha de Domingos Fernandes, já defunto, e de Margarida Luis, da freguesia do Marmelete, os nomes dos pais de Margarida Lourenço (281). Casou solteira a 22 de setembro de 1700 com Vicente Francisco, filho de Pedro Francisco e de Maria Jorge, com dispensa de parentesco no 3.º e 4.º grau.",
+   "estado": "provável",
+   "membros": [
+    {
+     "nome": "Izabel Pires",
+     "anos": "",
+     "relacao": "irmã provável de Margarida Lourenço",
+     "docs": [
+      "p-1700-casamento-vicente-francisco-izabel-pires"
+     ],
+     "mesmosPais": true
+    }
+   ]
+  },
+  {
    "id": "r-marcos-vicente",
    "lado": "paterno",
    "ancora": [
@@ -5368,6 +5402,100 @@ window.DADOS = {
     "[assinaturas e cruzes das testemunhas:] Fr.co Mendes, Luis Pires, Dom.os Alz"
    ],
    "duvidas": "O nome próprio do cura lê-se mal (no livro assina «P.e Jo... Miz Cabrita»). «Frz» é a abreviatura de Fernandes, «Miz» de Martins e «Alz» de Alvares. Não li os batismos dos noivos."
+  },
+  {
+   "id": "p-1700-casamento-lourenco-rodrigues-maria-pacheca",
+   "lado": "paterno",
+   "ano": 1700,
+   "tipo": "Casamento",
+   "titulo": "Casamento de Lourenço Rodrigues com Maria Pacheca, viúva de Manoel Rodrigues",
+   "data": "13 de julho de 1700",
+   "local": "Marmelete, Monchique",
+   "cota": "PT/TT/PRQ/PMCQ02/002/C1, imagem 62, página da esquerda, primeiro assento",
+   "link": "https://digitarq.arquivos.pt/details?id=2c38ca3acf16450181b99e38acfcf7f2",
+   "imagens": [
+    {
+     "f": "1700-casamento-lourenco-rodrigues-maria-pacheca-marmelete-c1-img62.jpg",
+     "legenda": "Página da esquerda da imagem 62. Na margem, «L.ço Roiz e M.a Pacheca, julho de 700»."
+    }
+   ],
+   "pessoas": [
+    "p278",
+    "p279"
+   ],
+   "parentes": [],
+   "estado": "hipótese",
+   "nota": "Lourenço Rodrigues, solteiro, filho de Lourenço Rodrigues, já defunto, e de Margarida Lopes, casou com Maria Pacheca, viúva de Manoel Rodrigues (filho de João Martins(?) e de Ignes Luis) e filha de Gregório Pais e de Gracia Dias. Em 1719 a mãe de Maria Rodrigues (139) era Maria Pacheca, mulher de Manoel Rodrigues, já defunto, da Rua Nova (278, 279). Os dois nomes coincidem e as datas servem: Maria Rodrigues teria nascido antes de 1700 e casado com 19 anos ou mais. Mas este assento não diz onde moravam, e o de 1719 não fala do segundo marido. Por isso fica como hipótese, sem acrescentar estes pais à árvore. No mesmo mês, a 20 de julho de 1700 (imagem 62, página da direita), uma Catherina Furtada, filha dos mesmos Gregório Pais e Gracia Dias, da Quinta de Santo António dos Casais(?), freguesia de Monchique, casou com António Rodrigues da Costa, viúvo: deve ser irmã desta Maria Pacheca. É o mesmo sítio de Monchique de onde vinham outros Pachecos casados no Marmelete em 1726 e 1735.",
+   "transcricao": [
+    "[margem:] L.ço Roiz e M.a Pacheca, julho de 700",
+    "Aos treze dias do mes de Julho de mil sette centos annos, em presença de mim o Padre João Miz Cabrita, Cura nesta Parochial do Marmelete, a Senhora da Encarnação, e das testemunhas abaixo assinadas, celebrarão o Sacramento do Matrimonio por palavras de presente na forma do Sagrado Concilio Tridentino e Constituições do Bispado Lourenço Roiz, solteiro, filho de L.ço Roiz, defunto, e de Margarida Lopes, e Maria Pacheca, viuva de Manoel Roiz, filho de João Miz(?) e Ignes Luis, e filha de Gregorio Pais e Gracia Dias; de que fiz este termo que assignei, e João Roiz da Bottoreira, e Antonio Roiz da Costa, e Fr.co Roiz Andres, todos desta freguesia, dia, mes e anno ut supra.",
+    "[sinais das testemunhas e assinatura do] Cura João Miz Cabrita"
+   ],
+   "duvidas": "Leio com dúvida o nome do pai de Manoel Rodrigues («João Miz», talvez João Martins). O assento não diz quando morreu Manoel Rodrigues nem se Maria Pacheca tinha filhos. Falta encontrar o primeiro casamento, de Manoel Rodrigues com Maria Pacheca: não o vi nas imagens 4 a 61 do livro C1, de 1679 a 1700, e pode ser anterior a 1679."
+  },
+  {
+   "id": "p-1700-casamento-francisco-martins-andreza-da-graca",
+   "lado": "paterno",
+   "ano": 1700,
+   "tipo": "Casamento",
+   "titulo": "Casamento de Francisco Martins, filho de Lourenço Martins, com Andreza da Graça",
+   "data": "3 de agosto de 1700",
+   "local": "Marmelete, Monchique",
+   "cota": "PT/TT/PRQ/PMCQ02/002/C1, imagem 62, fundo da página da direita, e imagem 63, alto da página da esquerda",
+   "link": "https://digitarq.arquivos.pt/details?id=2c38ca3acf16450181b99e38acfcf7f2",
+   "imagens": [
+    {
+     "f": "1700-casamento-francisco-martins-andreza-da-graca-marmelete-c1-img62.jpg",
+     "legenda": "Em cima, o começo do assento no fundo da imagem 62, com a margem «Fr.co Miz e Andreza da Graça, Agosto de 1700»; em baixo, o fim, no alto da imagem 63."
+    }
+   ],
+   "pessoas": [
+    "p129",
+    "p258",
+    "p259"
+   ],
+   "parentes": [],
+   "estado": "hipótese",
+   "nota": "Francisco Martins, viúvo de Maria Francisca, filho de Lourenço Martins e de Catherina(?) Luis, casou com Andreza da Graça, solteira, filha de Domingos Pires e de Maria Moreira(?), já defuntos, que moravam na cidade de Lagos. Em 1721 Maria da Encarnação Faria (129) é dada filha de «L.ço Miz» e de «Andreza da Gr[...]»(?): o apelido da mãe, que eu tinha lido «da Costa», pode ser «da Graça». Se for este casal, o pai de Maria da Encarnação seria Francisco Martins e Lourenço Martins o avô, ou Andreza casou outra vez com um Lourenço Martins. Não está provado: fica como hipótese.",
+   "transcricao": [
+    "[margem:] Fr.co Miz e Andreza da Graça, Agosto de 1700",
+    "Aos tres dias do mes de Agosto de mil e sette centos annos, em presença de mim o Cura João Miz Cabrita e das testemunhas abaixo assinadas, nesta Igreja da Senhora da Encarnação do Marmelete, na forma do Sagrado Concilio Tridentino e Constituições do Bispado, celebrarão por palavras de presente o Sacramento do Matrimonio Francisco Miz, viuvo de Maria Francisca, e filho de Lourenço Miz e Cat.a(?) Luiz, e Andreza da Graça, solteira, filha de Domingos Pires e de Maria Moreira(?), defuntos, e moradores que forão na [mudança de página] cidade de Lagos; de que fiz este termo que assignei dia, mes e anno ut supra, com Vicente Francisco e André Miz, todos desta freguesia.",
+    "Vicente Fr.co. O Cura João Miz Cabrita"
+   ],
+   "duvidas": "Leio com dúvida o nome da mãe do noivo («Cn.a» ou «Cat.a» Luiz) e o apelido da mãe da noiva («Moreira»). Não sei se Andreza da Graça é a mãe de Maria da Encarnação Faria (129): o pai dela, em 1721, é «L.ço Miz», não Francisco."
+  },
+  {
+   "id": "p-1700-casamento-vicente-francisco-izabel-pires",
+   "lado": "paterno",
+   "ano": 1700,
+   "tipo": "Casamento",
+   "titulo": "Casamento de Izabel Pires, filha de Domingos Fernandes e Margarida Luis, com Vicente Francisco",
+   "data": "22 de setembro de 1700",
+   "local": "Marmelete, Monchique",
+   "cota": "PT/TT/PRQ/PMCQ02/002/C1, imagem 63, fundo da página da esquerda e alto da página da direita",
+   "link": "https://digitarq.arquivos.pt/details?id=2c38ca3acf16450181b99e38acfcf7f2",
+   "imagens": [
+    {
+     "f": "1700-casamento-vicente-francisco-izabel-pires-marmelete-c1-img63.jpg",
+     "legenda": "Imagem 63: em cima, o começo do assento no fundo da página da esquerda, com a margem «Vicente Fr.co e Izabel Pires, Setembro de 1700»; em baixo, o resto, no alto da página da direita."
+    }
+   ],
+   "pessoas": [
+    "p281",
+    "p562",
+    "p563"
+   ],
+   "parentes": [
+    "r-izabel-pires"
+   ],
+   "estado": "provável",
+   "nota": "Vicente Francisco, solteiro, filho de Pedro Francisco e de Maria Jorge, já defuntos, casou com Izabel Pires, solteira, filha de Domingos Fernandes, já defunto, e de Margarida Luis, todos da freguesia do Marmelete. Tiveram dispensa do Núncio Apostólico no 3.º e 4.º grau de consanguinidade. Os pais da noiva têm os nomes dos pais de Margarida Lourenço (281), dos Grelhos, no casamento dela, em 1684 (562, 563): Izabel deve ser irmã dela. O noivo é irmão de Maria Vicente, que casou em 1684 com Luis Pires, irmão provável de António Justo (276).",
+   "transcricao": [
+    "[margem:] Vicente Fr.co e Izabel Pires, Setembro de 1700",
+    "Aos vinte e dous dias do mes de Setembro de mil e sette centos annos, em presença de mim o Padre João Miz Cabrita, Cura nesta Parochial do Marmelete, a Senhora da Encarnação, e das testemunhas abaixo assinadas, celebrarão o Sacramento do Matrimonio por palavras de presente na forma do Sagrado Concilio Tridentino e Constituições do Bispado Vicente Francisco, solteiro, [mudança de página] filho de Pedro Francisco e de Maria Jorge, defuntos, e Izabel Pires, solteira, filha de Domingos Fernandes, defunto, e de Margarida Luis, todos desta freguesia, os quaes forão dispensados pello Senhor Nuncio Apostolico em terceiro e quarto grao de consanguinidade, e não tem em a sua [...] pendente alguma mais que a penitencia que pello dito Senhor Reverendissimo foi imposta(?); [...] com as testemunhas [...], de que assignei este termo dia, mes e anno ut supra.",
+    "O Cura João Miz Cabrita"
+   ],
+   "duvidas": "Não consigo ler as linhas sobre a penitência nem os nomes das testemunhas. O assento não diz o sítio da noiva, por isso a ligação a Margarida Lourenço (281) vem só dos nomes dos pais. Não sei por que parentesco os noivos precisaram de dispensa."
   },
   {
    "id": "m-1711-casamento",
@@ -12393,7 +12521,7 @@ window.DADOS = {
     [
      "Casamentos de 256 a 287 e de 360 e 361, anteriores a 1710",
      "Marmelete C1 (1679 a 1710), página a página a partir da imagem 4",
-     "Em curso (imagens 4 a 53 lidas, de 1679 a novembro de 1696). Na imagem 53 está o casamento de António Justo e Izabel Fernandes (276, 277), a 9-10-1696, com os pais de ambos (552 a 555) (documento publicado). Na imagem 44 estão os casamentos de Briatis Fernandes e Catherina Fella, irmãs prováveis de Izabel Fernandes (277), a 14-4-1692; Catherina casou com Domingos Justo, irmão provável de António Justo (276) (documento publicado). Na imagem 39 está o casamento de Marcos Vicente, irmão provável de Domingos Alvares (282), em janeiro de 1690 (documento publicado). Nas imagens 27 e 28 está o casamento de Barbara Fella, irmã provável de Maria de Freitas (283), a 26-11-1685 (documento publicado). Na imagem 24 está o casamento de Phelippe Lourenço e Margarida Lourenço (280, 281), a 13-11-1684, com os pais de ambos (560 a 563) (documento publicado). Na imagem 22 está o casamento de Domingos Alvares e Maria de Freitas (282, 283, os mesmos que 262 e 263), a 11-9-1684, com os pais de ambos (564 a 567) (documento publicado). Na imagem 17 está o casamento de Manoel Rodrigues e Beatris da Costa (256, 257), a 30-8-1683, com os pais de ambos (512 a 515) (documento publicado). Nas imagens 9, 22 e 32 estão os casamentos de mais três irmãos prováveis de António Justo (276): Briatis Luis (1680), Luis Pires (1684) e Rodrigo (1687) (documentos publicados). Pistas sem documento próprio: Em agosto de 1681 casou Valentim Cardozo de Souza, de Portimão, com Maria Fernandes, dos Grelhos; pode ser da família de Francisco(?) de Souza (730), dos Grelhos. Em maio de 1687 casou uma Maria Camacha, filha de Vicente Francisco e de Leonor Rodrigues, com Gaspar de Navais, de Aljezur (imagem 32); os nomes lembram 285 e 286, mas a mãe não é a de 143 e não sei se há ligação. Em maio(?) de 1691 (imagem 42) Catherina Esteves, filha de António Justo, do Val da Cerva, casou com Luis Alvares; o assento não dá a mãe. Em outubro(?) de 1691 (imagem 43) Domingos Jorge, filho de Gaspar(?) Francisco e de Maria Jorge, já defunta, da Bottoreira, casou com Maria da Encarnação; em setembro de 1696 (imagem 53) Catherina Jorge, filha de Pedro Francisco e de Maria Jorge, já defunta, casou com Francisco Affonso, e Domingos Jorge foi testemunha. Não são os pais de 286 e 287, nem se prova que esta Maria Jorge seja a 731. Em agosto de 1696 (imagem 52) Manoel Pacheco, filho de João Pacheco e de Catherina Andrez, casou com Maria Dias; em junho de 1696 (imagem 51) Luis Camacho e Manoel Vicente, do Carvalhoso, foram testemunhas de um casamento: pistas para os apelidos Pacheco e Camacho, sem ligação provada. Em maio de 1684 aparecem uma Catherina Fella e uma Maria Camacha, nomes da família de 141 e de 285; não sei se há ligação."
+     "Em curso (imagens 4 a 63 lidas, de 1679 a outubro de 1700). Na imagem 63 está o casamento de Izabel Pires, irmã provável de Margarida Lourenço (281), a 22-9-1700 (documento publicado). Na imagem 62 estão dois casamentos de julho e agosto de 1700 que podem tocar a árvore, publicados como hipótese: Maria Pacheca, viúva de Manoel Rodrigues (talvez 278 e 279), casou outra vez; e Andreza da Graça (talvez 259) casou com Francisco Martins, filho de Lourenço Martins. Na imagem 53 está o casamento de António Justo e Izabel Fernandes (276, 277), a 9-10-1696, com os pais de ambos (552 a 555) (documento publicado). Na imagem 44 estão os casamentos de Briatis Fernandes e Catherina Fella, irmãs prováveis de Izabel Fernandes (277), a 14-4-1692; Catherina casou com Domingos Justo, irmão provável de António Justo (276) (documento publicado). Na imagem 39 está o casamento de Marcos Vicente, irmão provável de Domingos Alvares (282), em janeiro de 1690 (documento publicado). Nas imagens 27 e 28 está o casamento de Barbara Fella, irmã provável de Maria de Freitas (283), a 26-11-1685 (documento publicado). Na imagem 24 está o casamento de Phelippe Lourenço e Margarida Lourenço (280, 281), a 13-11-1684, com os pais de ambos (560 a 563) (documento publicado). Na imagem 22 está o casamento de Domingos Alvares e Maria de Freitas (282, 283, os mesmos que 262 e 263), a 11-9-1684, com os pais de ambos (564 a 567) (documento publicado). Na imagem 17 está o casamento de Manoel Rodrigues e Beatris da Costa (256, 257), a 30-8-1683, com os pais de ambos (512 a 515) (documento publicado). Nas imagens 9, 22 e 32 estão os casamentos de mais três irmãos prováveis de António Justo (276): Briatis Luis (1680), Luis Pires (1684) e Rodrigo (1687) (documentos publicados). Pistas sem documento próprio: Em agosto de 1681 casou Valentim Cardozo de Souza, de Portimão, com Maria Fernandes, dos Grelhos; pode ser da família de Francisco(?) de Souza (730), dos Grelhos. Em maio de 1687 casou uma Maria Camacha, filha de Vicente Francisco e de Leonor Rodrigues, com Gaspar de Navais, de Aljezur (imagem 32); os nomes lembram 285 e 286, mas a mãe não é a de 143 e não sei se há ligação. Em maio(?) de 1691 (imagem 42) Catherina Esteves, filha de António Justo, do Val da Cerva, casou com Luis Alvares; o assento não dá a mãe. Em outubro(?) de 1691 (imagem 43) Domingos Jorge, filho de Gaspar(?) Francisco e de Maria Jorge, já defunta, da Bottoreira, casou com Maria da Encarnação; em setembro de 1696 (imagem 53) Catherina Jorge, filha de Pedro Francisco e de Maria Jorge, já defunta, casou com Francisco Affonso, e Domingos Jorge foi testemunha. Não são os pais de 286 e 287, nem se prova que esta Maria Jorge seja a 731. Em agosto de 1696 (imagem 52) Manoel Pacheco, filho de João Pacheco e de Catherina Andrez, casou com Maria Dias; em junho de 1696 (imagem 51) Luis Camacho e Manoel Vicente, do Carvalhoso, foram testemunhas de um casamento: pistas para os apelidos Pacheco e Camacho, sem ligação provada. Em outubro de 1697 (imagem 57) Gregório Camacho, filho de Pedro Vianna, já defunto, e de Maria Camacha, casou com Margarida Dias: pista para os apelidos de 285 e 732. Em julho de 1699 (imagem 59) Marianna Rodrigues, filha de Lourenço Martins(?) e de Maria [...], casou com José Fernandes; a mãe não é Andreza. Em junho de 1700 (imagem 61) Maria Pacheca, solteira, filha de João Pacheco e de Maria dos Santos(?), já defuntos, casou com José Fernandes, filho de António Vicente. Em maio de 1684 aparecem uma Catherina Fella e uma Maria Camacha, nomes da família de 141 e de 285; não sei se há ligação."
     ]
    ],
    "armadilhas": [
