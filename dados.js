@@ -1573,7 +1573,8 @@ window.DADOS = {
     "[documentado] Em setembro de 1765 batizou a filha Angélica.",
     "[documentado] Em 1766 aparecem mais dois irmãos dela: a cunhada Suzana Maria casada com Manoel da Costa, e o irmão José Justo, solteiro, padrinho com a mãe.",
     "[documentado] Em fevereiro de 1767 batizou o filho João.",
-    "[documentado] Em setembro de 1769 batizou o filho Manoel, o futuro Manoel Pacheco (34). A madrinha também se chamava Maria Pacheca, do Val de Carros, em Bensafrim. Em outubro de 1769 aparece mais um irmão dela, José Dias, casado com Andreza Maria, nos Três Figos."
+    "[documentado] Em setembro de 1769 batizou o filho Manoel, o futuro Manoel Pacheco (34). A madrinha também se chamava Maria Pacheca, do Val de Carros, em Bensafrim. Em outubro de 1769 aparece mais um irmão dela, José Dias, casado com Andreza Maria, nos Três Figos.",
+    "[provável] O apelido vem-lhe da avó materna, Maria Pacheca (279), da Rua Nova: os pais casaram no Marmelete a 18 de setembro de 1719, e a mãe, Maria Rodrigues, era filha de Manoel Rodrigues e de Maria Pacheca. O irmão António Justo tem o nome do avô paterno, António Justo (276)."
    ]
   },
   {
@@ -2017,7 +2018,8 @@ window.DADOS = {
     "[documentado] Em outubro de 1769 o filho José Dias batizou a filha Maria, nos Três Figos.",
     "[provável] Em 16 de março de 1735 um Manoel Dias, da Rua Nova, foi testemunha do casamento de Francisca Pacheca(?), da Rua Nova, filha de uma Maria Pacheca(?) já falecida. É uma pista para o apelido Pacheca dos filhos, sem ligação provada.",
     "[documentado] Em 27 de novembro de 1741 o filho Manoel Rodrigues, solteiro, casou no Marmelete com Catherina Jorge; o assento dá os pais «moradores em a Rua nova». Manoel Dias devia estar casado com Maria Rodrigues por volta de 1720 ou antes.",
-    "[provável] Em 20 de setembro de 1749 um Simão Pacheco, filho de Manoel Dias e de Maria Rodrigues, casou no Marmelete com Maria Duarte. O assento não diz onde moravam os pais, mas os nomes e o apelido coincidem com os de Simão Pacheco, irmão de Maria Pacheca."
+    "[provável] Em 20 de setembro de 1749 um Simão Pacheco, filho de Manoel Dias e de Maria Rodrigues, casou no Marmelete com Maria Duarte. O assento não diz onde moravam os pais, mas os nomes e o apelido coincidem com os de Simão Pacheco, irmão de Maria Pacheca.",
+    "[provável] Casou no Marmelete a 18 de setembro de 1719 com Maria Rodrigues, da Rua Nova; o assento dá-o como filho de António Justo e de Izabel Fernandes, moradores no sítio da «Esmoutada»(?)."
    ]
   },
   {
@@ -2044,7 +2046,8 @@ window.DADOS = {
     "[documentado] Em setembro de 1769 é avó materna de Manoel, filho de Bartholomeu Dias e Maria Pacheca: Manoel Pacheco (34).",
     "[documentado] Em outubro de 1769 o filho José Dias batizou a filha Maria, nos Três Figos.",
     "[documentado] Em 27 de novembro de 1741 o filho Manoel Rodrigues, solteiro, casou no Marmelete com Catherina Jorge. Era portanto mãe já por volta de 1720.",
-    "[provável] Em 20 de setembro de 1749 o filho Simão Pacheco casou no Marmelete com Maria Duarte; o assento chama à mãe «[...] Maria Roiz», com uma palavra antes que não consigo ler."
+    "[provável] Em 20 de setembro de 1749 o filho Simão Pacheco casou no Marmelete com Maria Duarte; o assento chama à mãe «[...] Maria Roiz», com uma palavra antes que não consigo ler.",
+    "[provável] Casou no Marmelete a 18 de setembro de 1719 com Manoel Dias; o assento dá-a como filha de Manoel Rodrigues, já defunto, e de Maria Pacheca, moradores na Rua Nova. Daí vem o apelido Pacheca da filha Maria (69) e Pacheco do filho Simão."
    ]
   },
   {
@@ -2392,6 +2395,59 @@ window.DADOS = {
    "texto": [
     "[documentado] Mãe de Vicência de Jesus (casamento de 1756, batismo de 1757).",
     "[provável] Casou no Marmelete a 5 de setembro de 1718 com Domingos Pires; o assento dá-a como filha de Vicente de Seixas(?) e de Izabel Luiz, já defunta, e diz «naturais de Monchique»."
+   ]
+  },
+  {
+   "id": "p276",
+   "lado": "paterno",
+   "sosa": 276,
+   "nome": "António Justo",
+   "anos": "",
+   "estado": "provável",
+   "aka": "",
+   "lugar": "Esmoutada(?), Marmelete",
+   "texto": [
+    "[provável] Pai de Manoel Dias (138). Sabe-se pelo casamento do filho com Maria Rodrigues, a 18 de setembro de 1719, no Marmelete; vivia no sítio da «Esmoutada»(?). Dois netos, António Justo e José Justo, têm o nome dele."
+   ]
+  },
+  {
+   "id": "p277",
+   "lado": "paterno",
+   "sosa": 277,
+   "nome": "Izabel Fernandes",
+   "anos": "",
+   "estado": "provável",
+   "aka": "",
+   "lugar": "Esmoutada(?), Marmelete",
+   "texto": [
+    "[provável] Mãe de Manoel Dias (138) (casamento do filho, 18 de setembro de 1719, no Marmelete)."
+   ]
+  },
+  {
+   "id": "p278",
+   "lado": "paterno",
+   "sosa": 278,
+   "nome": "Manoel Rodrigues",
+   "anos": "",
+   "estado": "provável",
+   "aka": "",
+   "lugar": "Rua Nova, Marmelete",
+   "texto": [
+    "[provável] Pai de Maria Rodrigues (139), da Rua Nova, no Marmelete. Já tinha morrido a 18 de setembro de 1719, quando a filha casou."
+   ]
+  },
+  {
+   "id": "p279",
+   "lado": "paterno",
+   "sosa": 279,
+   "nome": "Maria Pacheca",
+   "anos": "",
+   "estado": "provável",
+   "aka": "",
+   "lugar": "Rua Nova, Marmelete",
+   "texto": [
+    "[provável] Mãe de Maria Rodrigues (139), da Rua Nova, no Marmelete (casamento da filha, 18 de setembro de 1719). É a mais antiga Pacheca encontrada: o apelido passou à neta Maria Pacheca (69) e ao neto Simão Pacheco, e daí a Manuel Pacheco (34).",
+    "[provável] Em 16 de março de 1735 uma Francisca Pacheca(?), da Rua Nova, filha de uma Maria Pacheca(?) já falecida, casou no Marmelete e Manoel Dias (138), da Rua Nova, foi testemunha. Pode ser outra filha desta Maria Pacheca, já morta em 1735; não está provado."
    ]
   },
   {
@@ -3765,7 +3821,7 @@ window.DADOS = {
    ],
    "nome": "António Justo, Manoel Rodrigues Dias, João Rodrigues Dias, Simão Pacheco, José Justo, José Dias, Francisca Angélica e Angélica Maria",
    "relacao": "irmãos de Maria Pacheca",
-   "texto": "Filhos de Manoel Dias e de Maria Rodrigues, da Rua Nova, no Marmelete. António Justo era casado com Izidora Maria, irmã de Bartholomeu Dias; moravam no Val da Cerva, onde nasceram os filhos João (10-2-1757) e Maria (16-1-1759). Em setembro de 1765 foram padrinhos da sobrinha Angélica, irmã de Manoel Pacheco. Manoel Rodrigues Dias, casado com Suzana Maria, batizou a filha Thereza em janeiro de 1758. João Rodrigues Dias, casado com Anna Maria, irmã de Bartholomeu Dias, batizou a filha Izabel no Monte Alegre em novembro de 1760. Simão Pacheco, casado com Guiomar da Costa, de Budens, batizou o filho António na Rua Nova em março de 1760. José Justo, solteiro, foi padrinho com a mãe em junho de 1766. José Dias, casado com Andreza Maria, batizou a filha Maria nos Três Figos em outubro de 1769; não sei se é o mesmo José Justo. Francisca Angélica, casada com Vicente Marreiro, de Aljezur, batizou o filho Manoel no Marmelete a 4-1-1759. Angélica Maria, solteira, foi madrinha dos sobrinhos José (1757), Manoel (1759) e António (1760). Em 27 de novembro de 1741 um Manoel Rodrigues, solteiro, filho de Manoel Dias e Maria Rodrigues, da Rua Nova, casou com Catherina Jorge, filha de Sebastião Dias e Leonor Fernandes; não sei se é o mesmo Manoel Rodrigues Dias, casado outra vez, ou outro irmão com o mesmo nome. Em 20 de setembro de 1749 um Simão Pacheco, filho de Manoel Dias e de Maria Rodrigues, casou no Marmelete com Maria Duarte, filha de Francisco Duarte e Izabel Ma[...](?); não sei se é o mesmo Simão Pacheco que em 1760 era casado com Guiomar da Costa.",
+   "texto": "Filhos de Manoel Dias e de Maria Rodrigues, da Rua Nova, no Marmelete. António Justo era casado com Izidora Maria, irmã de Bartholomeu Dias; moravam no Val da Cerva, onde nasceram os filhos João (10-2-1757) e Maria (16-1-1759). Em setembro de 1765 foram padrinhos da sobrinha Angélica, irmã de Manoel Pacheco. Manoel Rodrigues Dias, casado com Suzana Maria, batizou a filha Thereza em janeiro de 1758. João Rodrigues Dias, casado com Anna Maria, irmã de Bartholomeu Dias, batizou a filha Izabel no Monte Alegre em novembro de 1760. Simão Pacheco, casado com Guiomar da Costa, de Budens, batizou o filho António na Rua Nova em março de 1760. José Justo, solteiro, foi padrinho com a mãe em junho de 1766. José Dias, casado com Andreza Maria, batizou a filha Maria nos Três Figos em outubro de 1769; não sei se é o mesmo José Justo. Francisca Angélica, casada com Vicente Marreiro, de Aljezur, batizou o filho Manoel no Marmelete a 4-1-1759. Angélica Maria, solteira, foi madrinha dos sobrinhos José (1757), Manoel (1759) e António (1760). Em 27 de novembro de 1741 um Manoel Rodrigues, solteiro, filho de Manoel Dias e Maria Rodrigues, da Rua Nova, casou com Catherina Jorge, filha de Sebastião Dias e Leonor Fernandes; não sei se é o mesmo Manoel Rodrigues Dias, casado outra vez, ou outro irmão com o mesmo nome. Em 20 de setembro de 1749 um Simão Pacheco, filho de Manoel Dias e de Maria Rodrigues, casou no Marmelete com Maria Duarte, filha de Francisco Duarte e Izabel Ma[...](?); não sei se é o mesmo Simão Pacheco que em 1760 era casado com Guiomar da Costa. Os pais casaram no Marmelete a 18 de setembro de 1719; os filhos António Justo e José Justo têm o nome do avô paterno, António Justo, e Maria Pacheca e Simão Pacheco o apelido da avó materna, Maria Pacheca.",
    "estado": "documentado",
    "membros": [
     {
@@ -4351,6 +4407,43 @@ window.DADOS = {
     "[sinais das testemunhas:] Ant.º + Duarte — Manoel + Roiz"
    ],
    "duvidas": "O assento não diz o sítio de morada nem se Joanna Maria tinha filhos do primeiro casamento. Falta um documento que ligue este casal ao Val da Cerva (por exemplo, o batismo de Bartholomeu Dias, no Marmelete B1 a B3)."
+  },
+  {
+   "id": "p-1719-casamento-manoel-dias-maria-rodrigues",
+   "lado": "paterno",
+   "ano": 1719,
+   "tipo": "Casamento",
+   "titulo": "Casamento de Manoel Dias e Maria Rodrigues, pais de Maria Pacheca",
+   "data": "18 de setembro de 1719",
+   "local": "Marmelete, Monchique",
+   "cota": "PT/TT/PRQ/PMCQ02/002/C2, imagem 20, fim da página da esquerda e início da página da direita",
+   "link": "https://digitarq.arquivos.pt/details?id=06a440034d1d4281963725c4891ec0e6",
+   "imagens": [
+    {
+     "f": "1719-casamento-manoel-dias-maria-rodrigues-marmelete-c2-img20.jpg",
+     "legenda": "Imagem 20: em cima, o início do assento no fundo da página da esquerda, com a margem «M.el Dias e M.a Roiz»; em baixo, a continuação no alto da página da direita."
+    }
+   ],
+   "pessoas": [
+    "p138",
+    "p139",
+    "p276",
+    "p277",
+    "p278",
+    "p279"
+   ],
+   "parentes": [
+    "r-antonio-justo"
+   ],
+   "estado": "provável",
+   "nota": "Manoel Dias, filho de António Justo e de Izabel Fernandes, moradores no sítio da «Esmoutada»(?), casou com Maria Rodrigues, filha de Manoel Rodrigues, já defunto, e de Maria Pacheca, moradores na Rua Nova, todos do Marmelete. São os nomes e o sítio dos pais de Maria Pacheca (69), e os nomes repetem-se nos filhos: António Justo e José Justo têm o nome do avô, e Maria Pacheca e Simão Pacheco o apelido da avó. Por isso este deve ser o casamento de 138 e 139; o assento dá a geração seguinte (276 a 279) e responde de onde vem o apelido Pacheco: de Maria Pacheca, avó materna de Maria Pacheca (69).",
+   "transcricao": [
+    "[margem:] M.el Dias e M.a Roiz",
+    "Aos dezoito dias do Mes de Agosto, digo, de Setembro de mil e sette centos e dezanove annos em prezença de mim o Padre Antonio da Costa, Ajudador nesta Freguesia de Nossa Senhora da Encarnação do lugar do Marmelete, e das testemunhas que prezentes estavam, Manoel Rodrigues Andres, solteiro, e Vicente Lourenço, sanchristam desta Igreja, se cazaram por palavras de prezente em face de Igreja Manoel Dias, filho de Antonio Justo e de sua mulher [mudança de página] Izabel Fernandes, moradores no sitio da Esmoutada(?), e Maria Rodrigues, filha de Manoel Rodrigues, defunto, e de sua mulher Maria Pacheca, moradores na Rua Nova, todos desta freguesia, de que fiz este termo. Die, mense, era ut supra.",
+    "O Ajudador Antonio da Costa",
+    "[assinaturas das testemunhas:] V.te Lourenço(?) — Manoel Roiz"
+   ],
+   "duvidas": "Não sei ler com certeza o sítio dos pais do noivo («Esmoutada» ou «Esmontada»). O dia lê-se «dezoito»; o mês foi emendado de agosto para setembro no próprio assento."
   },
   {
    "id": "m-1720-joao",
@@ -10503,13 +10596,13 @@ window.DADOS = {
     "Batismo de José Joaquim (16), nascido entre 1801 e 1804: não está no Marmelete de novembro de 1802 a abril de 1805 (B7, imagens 3–26); talvez numa página ilegível de Odiáxere ou noutra freguesia. Segundo casamento de Francisca Maria (33), entre 1804 e 1811: não está em Odiáxere C4 de 1805 a 1812; talvez em São Sebastião de Lagos, a freguesia do noivo.",
     "Assento de nascimento de Isabel Maria Alves (1), de 28 de dezembro de 1931: registo civil com menos de 100 anos, só por certidão de uma conservatória. Confirmaria onde nasceu (Olhão?).",
     "Batismo e data de nascimento de Teresa Joaquina (3) e os pais dela. Os livros de Bensafrim de 1906 a 1911 e o Registo Civil de Lagos não aparecem no DigitArq.",
-    "Batismos dos filhos André(?) e Manoel, entre 1790 e 1802: não estão em linha. Casamento dos pais de Ignácia Maria (70, 71), da Gurina, no Marmelete, anterior a 1757 se a Maria batizada nesse ano for irmã de Ignácia: não está nas margens do Marmelete de 1733 a 1774 (C3); falta Bensafrim e a Mexilhoeira Grande. Casamentos dos pais de 68 e 69 (136 a 139): antes de 1733, no Marmelete C2 (em curso; um João Rodrigues casou com Joanna Maria em 1719, sem prova de que sejam 136 e 137). Batismos de Bartholomeu Dias (68) e Maria Pacheca (69), antes de 1736: Marmelete B1 a B3. Pais de 128 a 135: Marmelete e Montes Ruivos, em Odiáxere. Pais de 68 a 79: Marmelete, Bordeira, Lagos, Cercal, Odemira e Alvor.",
+    "Batismos dos filhos André(?) e Manoel, entre 1790 e 1802: não estão em linha. Casamento dos pais de Ignácia Maria (70, 71), da Gurina, no Marmelete, anterior a 1757 se a Maria batizada nesse ano for irmã de Ignácia: não está nas margens do Marmelete de 1733 a 1774 (C3); falta Bensafrim e a Mexilhoeira Grande. Casamento dos pais de 68 (136, 137): antes de 1733, no Marmelete C2 (em curso; um João Rodrigues casou com Joanna Maria em 1719, sem prova de que sejam 136 e 137). Batismos de Bartholomeu Dias (68) e Maria Pacheca (69), antes de 1736: Marmelete B1 a B3. Pais de 128 a 135: Marmelete e Montes Ruivos, em Odiáxere. Pais de 68 a 79: Marmelete, Bordeira, Lagos, Cercal, Odemira e Alvor.",
     "Primeiro casamento de Jacinto d'Almeida (20). Batismos de Jacinto e de Joaquina Thereza (21). Pais de 40 a 43: livros de Aljezur, de Budens e de Bensafrim.",
     "Batismos de Domingos dos Reis (46) e Thereza de Jesus (47), por volta de 1770–1785, em Odiáxere e Lagos. Primeiro casamento de Thereza, com Ignacio Rodrigues. Pais de 184 a 187, de Odiáxere.",
     "Primeiro casamento de Joaquim José Barbudo, com Maria da Glória.",
     "Pais de António de Barbudo e Maria Caxeda/Paxeca (176, 177) e de António de Carvalho e Maria Fernandes (178, 179): antes de 1738 Bensafrim não tem livros em linha.",
     "Bisavós de Thereza Maria Pacheca (pais de 360 a 367), no livro C2 do Marmelete.",
-    "De onde vem o apelido Pacheca de Thereza. Pistas: Manuel Pacheco (34), do Marmelete; Maria Pacheca (177, leitura com dúvida); Manoel Pacheco, do Madronhal, padrinho em 1819; José Rodrigues Pacheco, talvez irmão de Thereza. Manuel Pacheco (34) é filho de Bartholomeu Dias e de Maria Pacheca (69), do Marmelete (casamento de 1831). Em 1760 Simão Pacheco, irmão de Maria Pacheca e filho de Manoel Dias e Maria Rodrigues, da Rua Nova, já usava o apelido; falta saber de onde vem na geração de Manoel Dias. Em 1769 os padrinhos de Manoel Pacheco foram Gregorio Rodrigues e a mulher, Maria Pacheca, do Val de Carros, freguesia de Bensafrim: outra Maria Pacheca, talvez parente. Em 1735, no Marmelete: Francisca Pacheca(?), da Rua Nova, filha de uma Maria Pacheca(?) já falecida, casou com Manoel Rodrigues, viúvo, e Manoel Dias, da Rua Nova, foi testemunha; e Joseph Duarte Pacheco casou com Izabel Maria, filha de António Luis e de Maria Pacheca, dos Cazais, em Monchique.",
+    "De onde vem o apelido Pacheca de Thereza. Pistas: Manuel Pacheco (34), do Marmelete; Maria Pacheca (177, leitura com dúvida); Manoel Pacheco, do Madronhal, padrinho em 1819; José Rodrigues Pacheco, talvez irmão de Thereza. Manuel Pacheco (34) é filho de Bartholomeu Dias e de Maria Pacheca (69), do Marmelete (casamento de 1831). Em 1760 Simão Pacheco, irmão de Maria Pacheca e filho de Manoel Dias e Maria Rodrigues, da Rua Nova, já usava o apelido; em 1719 a mãe de Maria Rodrigues (139) chamava-se Maria Pacheca (279), da Rua Nova: o apelido vem dela (casamento de 138 e 139, publicado). Em 1769 os padrinhos de Manoel Pacheco foram Gregorio Rodrigues e a mulher, Maria Pacheca, do Val de Carros, freguesia de Bensafrim: outra Maria Pacheca, talvez parente. Em 1735, no Marmelete: Francisca Pacheca(?), da Rua Nova, filha de uma Maria Pacheca(?) já falecida, casou com Manoel Rodrigues, viúvo, e Manoel Dias, da Rua Nova, foi testemunha; e Joseph Duarte Pacheco casou com Izabel Maria, filha de António Luis e de Maria Pacheca, dos Cazais, em Monchique.",
     "Óbitos: só o de Joaquim Duarte (32), de 1804, foi lido neste lado."
    ],
    "procuras": [
@@ -10701,7 +10794,7 @@ window.DADOS = {
     [
      "Casamentos de 136 a 141 e de 360 a 367, anteriores a 1733",
      "Marmelete C2 (1710 a 1733), margens a partir da imagem 3",
-     "Em curso (imagens 3 a 20 lidas). Na imagem 4 está o casamento de Domingos Fernandes e Catherina Fella (140, 141), a 27-7-1711, com os pais de ambos (280 a 283); na imagem 17, o de Domingos Pires e Francisca de Jesus (366, 367), a 5-9-1718, com os pais de ambos (732 a 735); na imagem 19, a 25-7-1719, o de um João Rodrigues, de São Teotónio, com Joanna Maria, viúva de Manoel Luiz (hipótese para 136 e 137) (documentos publicados). Menções sem documento próprio: a 30-7-1714 Lourenço Rodrigues Andrez (364?) foi testemunha e assinou no casamento de João Andrez, da Rua Nova; a 17-10-1718 uma Margarida Fella, filha de Domingos e de Catherina Fella, já defuntos, casou com Manoel Vicente; não pode ser filha de 140 e 141, que casaram em 1711."
+     "Em curso (imagens 3 a 20 lidas). Na imagem 20 está o casamento de Manoel Dias e Maria Rodrigues (138, 139), a 18-9-1719, com os pais de ambos (276 a 279); a mãe da noiva chama-se Maria Pacheca (documento publicado). Na imagem 4 está o casamento de Domingos Fernandes e Catherina Fella (140, 141), a 27-7-1711, com os pais de ambos (280 a 283); na imagem 17, o de Domingos Pires e Francisca de Jesus (366, 367), a 5-9-1718, com os pais de ambos (732 a 735); na imagem 19, a 25-7-1719, o de um João Rodrigues, de São Teotónio, com Joanna Maria, viúva de Manoel Luiz (hipótese para 136 e 137) (documentos publicados). Menções sem documento próprio: a 30-7-1714 Lourenço Rodrigues Andrez (364?) foi testemunha e assinou no casamento de João Andrez, da Rua Nova; a 17-10-1718 uma Margarida Fella, filha de Domingos e de Catherina Fella, já defuntos, casou com Manoel Vicente; não pode ser filha de 140 e 141, que casaram em 1711."
     ]
    ],
    "armadilhas": [
