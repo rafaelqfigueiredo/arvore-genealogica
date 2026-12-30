@@ -110,7 +110,7 @@ window.DADOS = {
    "lado": "materno",
    "sosa": 14,
    "nome": "Bernardino Ferreira Rasteiro",
-   "anos": "1857",
+   "anos": "1857 – 1910",
    "estado": "documentado",
    "aka": "Bernardino Ferreira; «Bernardino Teixeira» (1905)",
    "lugar": "Sacavém",
@@ -119,7 +119,8 @@ window.DADOS = {
     "[documentado] Casou a 8 de junho de 1884 em Sacavém com Victorina do Rosário: 27 anos, solteiro, carroceiro. No mesmo ato legitimaram a filha Bebiana, nascida em 1881.",
     "Em 1881 era fabricante. O batismo da neta Júlia (1905) chama-lhe «Bernardino Teixeira»; lê-se Ferreira por estar em dois assentos.",
     "[documentado] Trabalhador em 1891, 1896 e 1901 (batismos dos filhos Joaquim, Luiz e Arthur, em Sacavém).",
-    "[documentado] Ficou viúvo a 14 de abril de 1904 (óbito de Victorina). Era trabalhador, natural de Sacavém, em 1904 (batismo e óbito do filho Victorino)."
+    "[documentado] Ficou viúvo a 14 de abril de 1904 (óbito de Victorina) e não voltou a casar. Era trabalhador, natural de Sacavém, em 1904 (batismo e óbito do filho Victorino).",
+    "[documentado] Morreu viúvo a 19 de setembro de 1910, às onze da manhã, no Largo do Terreirinho, em Sacavém, sem sacramentos. Era trabalhador e deixou filhos. O assento dá-lhe 49 anos (pelo batismo tinha 53)."
    ]
   },
   {
@@ -200,11 +201,12 @@ window.DADOS = {
    "anos": "",
    "estado": "documentado",
    "aka": "Daniel Rasteiro; Daniel Ferreira",
-   "lugar": "Tentúgal (provável); Sacavém",
+   "lugar": "Tentúgal (Montemor-o-Velho); Sacavém",
    "texto": [
     "[documentado] Pai de Bernardino; natural da freguesia de Santa Maria do «Moirão», Bispado de Coimbra, e morador em Sacavém (casamentos de 1884).",
-    "[provável] A terra é Tentúgal (Montemor-o-Velho): o batismo de 1857 diz «naturaes de Tentugal» e a igreja matriz de Tentúgal chama-se Santa Maria do Mourão.",
-    "[hipótese] No casamento da filha Amélia (1884) só a mãe deu consentimento; Daniel podia já ter morrido, mas o batismo de 1885 não o diz."
+    "[documentado] A terra é Tentúgal, concelho de Montemor-o-Velho: o batismo de 1857 diz «naturaes de Tentugal», o óbito do filho Bernardino (1910) diz «freguesia de Tentugal, concelho de Montemor-o-Velho», e a igreja matriz de Tentúgal chama-se Santa Maria do Mourão.",
+    "[hipótese] No casamento da filha Amélia (1884) só a mãe deu consentimento; Daniel podia já ter morrido, mas o batismo de 1885 não o diz.",
+    "[documentado] Era trabalhador; o óbito do filho (1910) chama-lhe Daniel Ferreira Rasteiro."
    ]
   },
   {
@@ -214,10 +216,11 @@ window.DADOS = {
    "nome": "Anna de Jesus",
    "anos": "",
    "estado": "documentado",
-   "aka": "Ana Ferreira (1882)",
-   "lugar": "Tentúgal (provável); Sacavém",
+   "aka": "Ana Ferreira (1882); Anna Tinoca(?) (1910)",
+   "lugar": "Tentúgal (Montemor-o-Velho); Sacavém",
    "texto": [
-    "[documentado] Mãe de Bernardino. Aparece como «Ana Ferreira» em 1882 e como «Anna de Jesus» em 1884, 1885 e 1886; fica Anna de Jesus, que está em três assentos."
+    "[documentado] Mãe de Bernardino. Aparece como «Ana Ferreira» em 1882 e como «Anna de Jesus» em 1884, 1885 e 1886; fica Anna de Jesus, que está em três assentos.",
+    "[documentado] No óbito do filho Bernardino (1910) lê-se «Anna Tinoca»(?), doméstica, natural de Tentúgal."
    ]
   },
   {
@@ -8825,6 +8828,42 @@ window.DADOS = {
     "2 — Faleceu na freguesia de São Nicolau, Porto, pelas 15 horas e 30 minutos do dia 6 de Dezembro de 1960. Boletim n.º 598 da 3.ª Conservatória do Porto. Porto, 14 de Dezembro de 1960."
    ],
    "duvidas": "O nome próprio do marido lê-se mal («Julterio»?). A data do primeiro averbamento lê-se com dúvida."
+  },
+  {
+   "id": "m-1910-bernardino",
+   "lado": "materno",
+   "ano": 1910,
+   "tipo": "Óbito",
+   "titulo": "Óbito de Bernardino Ferreira Rasteiro",
+   "data": "19 de setembro de 1910, às onze da manhã",
+   "local": "Sacavém, Loures (Largo do Terreirinho)",
+   "cota": "PT/TT/PRQ/PLRS12/003/00034, 1910, n.º 38, imagem m0026",
+   "link": "https://digitarq.arquivos.pt/fileViewer/3f026fac3e6a4c468224a831eff97b59?isRepresentation=false&selectedFile=26523082&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "bernardino1910-obito.jpg",
+     "legenda": "Recorte do assento n.º 38 (imagem m0026)"
+    },
+    {
+     "f": "plrs12-003-00034-m0026.jpg",
+     "legenda": "Página do livro de óbitos de Sacavém de 1910 (imagem m0026)"
+    }
+   ],
+   "pessoas": [
+    "m14",
+    "m15",
+    "m28",
+    "m29"
+   ],
+   "parentes": [],
+   "estado": "documentado",
+   "nota": "É o Bernardino da árvore: viúvo de Victorina do Rosário, natural de Sacavém, filho de Daniel Ferreira Rasteiro. O assento confirma que os pais eram de Tentúgal, concelho de Montemor-o-Velho. Dá-lhe 49 anos, mas pelo batismo de 1857 tinha 53. Deixou filhos e não voltou a casar.",
+   "transcricao": [
+    "À margem: «N.º 38 — Bernardino Ferreira Rasteiro, viuvo».",
+    "Aos desenove dias do mez de setembro do anno de mil novecentos e dez, pelas onze horas da manhã, no Largo do Terreirinho d'esta freguesia de Nossa Senhora da Purificação de Sacavem, concelho de Loures, diocese de Lisboa, falleceu sem sacramentos um individuo do sexo masculino por nome Bernardino Ferreira Rasteiro, viuvo de Victorina do Rozario, trabalhador, de edade de quarenta e nove annos, natural e residente n'esta freguesia; filho legitimo de Daniel Ferreira Rasteiro, trabalhador, e Anna Tinoca(?), domestica, naturaes da freguesia de Tentugal, concelho de Montemor-o-Velho, diocese de Le[iria], digo, Coimbra; o qual não fez testamento, deixou filhos, e foi sepultado no cemiterio publico d'esta freguesia. E para constar lavrei em duplicado este assento, que, depois de ser, digo, que assigno. Era ut supra.",
+    "O Encarregado da Freguesia = Padre Antonio Nunes Carreira."
+   ],
+   "duvidas": "O apelido da mãe lê-se «Tinoca», com dúvida; nos outros assentos chama-se Anna de Jesus ou Ana Ferreira. A idade (49 anos) não bate com o batismo de 1857 (53 anos)."
   }
  ],
  "pesquisa": {
@@ -8835,7 +8874,6 @@ window.DADOS = {
     "Onde nasceu Adelino Queirós e quem foram os pais.",
     "Óbitos de José Mendes (n. 1874) e de Bebiana do Rosário.",
     "Filhos de Amélia Ferreira e João José Vaz depois de 1890: não estão nos batismos de Sacavém de 1903 a 1905; talvez tenham ido morar para outra freguesia.",
-    "Óbito de Bernardino Ferreira Rasteiro, viúvo desde 1904 (não está nos óbitos de Sacavém de 1904 a 1908), e se voltou a casar.",
     "Batismo de Aurélio (n. 15-3-1901): não está nos batismos de Apelação de 1902 a 1909, e o livro de Apelação de 1901 não está digitalizado.",
     "Casamento de Ventura Ferreira e Carolina da Conceição em Sacavém, entre setembro de 1899 e agosto de 1903 (até julho de 1900 não está); batismos de Ventura (c. 1860–1861, pela idade no óbito) e de Felismina do Rosário em Apelação.",
     "Se Bibiana (n. 1903) sobreviveu: o batismo não tem averbamentos.",
@@ -9042,8 +9080,8 @@ window.DADOS = {
     ],
     [
      "Óbitos de Bernardino Ferreira Rasteiro e de Ventura Ferreira",
-     "Óbitos de Sacavém de 1905 a 1908 (todos os assentos) e de 1909 até ao n.º 33",
-     "Bernardino não está. Ventura Ferreira, filho de Manuel Ferreira e Luiza do Rosario, morreu a 13-2-1906 na fábrica de louça de Sacavém (1906, n.º 9)."
+     "Óbitos de Sacavém de 1905 a 1910 (todos os assentos até setembro de 1910)",
+     "Encontrado: Bernardino morreu viúvo a 19-9-1910 (1910, n.º 38). Ventura Ferreira, filho de Manuel Ferreira e Luiza do Rosario, morreu a 13-2-1906 na fábrica de louça de Sacavém (1906, n.º 9)."
     ]
    ],
    "livros": [
