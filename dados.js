@@ -1041,7 +1041,8 @@ window.DADOS = {
    "texto": [
     "[documentado] Pai de Manuel Joaquim. Do Marmelete (1855) ou de Odiáxere (1867): os assentos divergem.",
     "[documentado] Casou solteiro no Marmelete a 27 de setembro de 1831 com Francisca Maria. Filho de Joaquim Duarte, natural do Marmelete, e de Francisca Maria, de Odiáxere.",
-    "[documentado] Natural de Odiáxere e lavrador, morador no Val d'Horta, no Marmelete, em 1832 (batismo do filho). Isto concorda com 1867 e não com 1855."
+    "[documentado] Natural de Odiáxere e lavrador, morador no Val d'Horta, no Marmelete, em 1832 (batismo do filho). Isto concorda com 1867 e não com 1855.",
+    "[provável] Nasceu depois de maio de 1801, quando os pais casaram em Odiáxere. O batismo dele não foi lido."
    ]
   },
   {
@@ -1157,7 +1158,8 @@ window.DADOS = {
    "texto": [
     "[documentado] Avô paterno de Manuel Joaquim (casamento de 1855).",
     "[documentado] Natural do Marmelete, segundo o casamento do filho (casamento de 1831); o de 1855 dá-o de Odiáxere. Filho de Manoel Duarte e de Maria da Costa, do Marmelete.",
-    "[documentado] O batismo do neto (1832) também o dá do Marmelete."
+    "[documentado] O batismo do neto (1832) também o dá do Marmelete.",
+    "[documentado] Casou solteiro em Odiáxere a 19 de maio de 1801 com Francisca Maria. O assento dá os pais, Manoel Duarte e Maria da Costa, «naturaes de Marmelete», e os avós, João Rodrigues e Maria da Encarnação, António Pires e Isabel de Freitas, todos do Marmelete."
    ]
   },
   {
@@ -1172,7 +1174,8 @@ window.DADOS = {
    "texto": [
     "[documentado] Avó paterna de Manuel Joaquim (casamento de 1855).",
     "[documentado] De Odiáxere, segundo o casamento do filho (casamento de 1831); o de 1855 dá-a do Marmelete. Filha de Ignacio Vicente, de Odiáxere, e de Catharina Alves, da Bordeira.",
-    "[documentado] O batismo do neto (1832) também a dá de Odiáxere."
+    "[documentado] O batismo do neto (1832) também a dá de Odiáxere.",
+    "[documentado] Casou solteira em Odiáxere a 19 de maio de 1801 com Joaquim Duarte. Filha de Ignacio Vicente e de Catharina Alvares; os avós, Vicente Annes(?) e Maria Gonçalves, Manoel Marreiros e Marianna Dias, são dados como «naturaes dos Montes Ruivos desta freguezia» de Odiáxere."
    ]
   },
   {
@@ -1380,7 +1383,8 @@ window.DADOS = {
    "aka": "",
    "lugar": "Marmelete",
    "texto": [
-    "[documentado] Avô paterno de José Joaquim (casamento de 1831). Da freguesia do Marmelete, com a mulher, Maria da Costa."
+    "[documentado] Avô paterno de José Joaquim (casamento de 1831). Da freguesia do Marmelete, com a mulher, Maria da Costa.",
+    "[documentado] Filho de João Rodrigues e de Maria da Encarnação, do Marmelete (casamento de 1801)."
    ]
   },
   {
@@ -1393,7 +1397,8 @@ window.DADOS = {
    "aka": "",
    "lugar": "Marmelete",
    "texto": [
-    "[documentado] Avó paterna de José Joaquim (casamento de 1831). Da freguesia do Marmelete."
+    "[documentado] Avó paterna de José Joaquim (casamento de 1831). Da freguesia do Marmelete.",
+    "[documentado] Filha de António Pires e de Isabel de Freitas, do Marmelete (casamento de 1801)."
    ]
   },
   {
@@ -1406,7 +1411,8 @@ window.DADOS = {
    "aka": "",
    "lugar": "Odiáxere",
    "texto": [
-    "[documentado] Avô materno de José Joaquim (casamento de 1831). De Odiáxere."
+    "[documentado] Avô materno de José Joaquim (casamento de 1831). De Odiáxere.",
+    "[documentado] Filho de Vicente Annes(?) e de Maria Gonçalves (casamento de 1801). O assento dá a família toda dos Montes Ruivos, em Odiáxere; o neto Manuel Joaquim viveu em Odiáxere, no Monte Ruivo."
    ]
   },
   {
@@ -1419,7 +1425,8 @@ window.DADOS = {
    "aka": "",
    "lugar": "Bordeira",
    "texto": [
-    "[documentado] Avó materna de José Joaquim (casamento de 1831). Da Bordeira."
+    "[documentado] Avó materna de José Joaquim (casamento de 1831). Da Bordeira.",
+    "[documentado] Filha de Manoel Marreiros e de Marianna Dias (casamento de 1801). Aqui o assento dá-a, com a família, dos Montes Ruivos, em Odiáxere; o casamento do neto, em 1831, dá-a da Bordeira."
    ]
   },
   {
@@ -1686,6 +1693,110 @@ window.DADOS = {
    "texto": [
     "[documentado] Avó materna de Ignácia Maria (batismo de 1815 e casamento de 1837).",
     "No casamento da filha, em 1804, lê-se «Maria de Jesus»(?). Pode ser o mesmo nome escrito de outra forma; [não sei] ao certo."
+   ]
+  },
+  {
+   "id": "p128",
+   "lado": "paterno",
+   "sosa": 128,
+   "nome": "João Rodrigues",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Marmelete",
+   "texto": [
+    "[documentado] Avô paterno de Joaquim Duarte (casamento de 1801). O assento escreve «João Roiz», abreviatura de Rodrigues. Da freguesia do Marmelete."
+   ]
+  },
+  {
+   "id": "p129",
+   "lado": "paterno",
+   "sosa": 129,
+   "nome": "Maria da Encarnação",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Marmelete",
+   "texto": [
+    "[documentado] Avó paterna de Joaquim Duarte (casamento de 1801). Escrito «Maria da Incarnação». Da freguesia do Marmelete."
+   ]
+  },
+  {
+   "id": "p130",
+   "lado": "paterno",
+   "sosa": 130,
+   "nome": "António Pires",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Marmelete",
+   "texto": [
+    "[documentado] Avô materno de Joaquim Duarte (casamento de 1801). Da freguesia do Marmelete."
+   ]
+  },
+  {
+   "id": "p131",
+   "lado": "paterno",
+   "sosa": 131,
+   "nome": "Isabel de Freitas",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Marmelete",
+   "texto": [
+    "[documentado] Avó materna de Joaquim Duarte (casamento de 1801). Escrito «Izabel de Freitas». Da freguesia do Marmelete."
+   ]
+  },
+  {
+   "id": "p132",
+   "lado": "paterno",
+   "sosa": 132,
+   "nome": "Vicente Annes(?)",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Odiáxere (Montes Ruivos?)",
+   "texto": [
+    "[documentado] Avô paterno de Francisca Maria (casamento de 1801). O apelido está partido entre duas linhas («An-/nes») e lê-se com dúvida; pode ser Anes ou Eanes."
+   ]
+  },
+  {
+   "id": "p133",
+   "lado": "paterno",
+   "sosa": 133,
+   "nome": "Maria Gonçalves",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Odiáxere (Montes Ruivos?)",
+   "texto": [
+    "[documentado] Avó paterna de Francisca Maria (casamento de 1801). Escrito «Maria Gonsalves»."
+   ]
+  },
+  {
+   "id": "p134",
+   "lado": "paterno",
+   "sosa": 134,
+   "nome": "Manoel Marreiros",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Odiáxere (Montes Ruivos?)",
+   "texto": [
+    "[documentado] Avô materno de Francisca Maria (casamento de 1801)."
+   ]
+  },
+  {
+   "id": "p135",
+   "lado": "paterno",
+   "sosa": 135,
+   "nome": "Marianna Dias",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Odiáxere (Montes Ruivos?)",
+   "texto": [
+    "[documentado] Avó materna de Francisca Maria (casamento de 1801)."
    ]
   },
   {
@@ -3637,6 +3748,49 @@ window.DADOS = {
     "O Cura Vicente Fr.co dos Santos"
    ],
    "duvidas": "O nome do menino lê-se com alguma dúvida neste assento; o batismo de 1803 escreve-o «Felizardo»."
+  },
+  {
+   "id": "p-1801-casamento",
+   "lado": "paterno",
+   "ano": 1801,
+   "tipo": "Casamento",
+   "titulo": "Casamento de Joaquim Duarte e Francisca Maria",
+   "data": "19 de maio de 1801",
+   "local": "Odiáxere, Lagos",
+   "cota": "PT/TT/PRQ/PLGS04/002/C3, imagem 50, página da esquerda",
+   "link": "https://digitarq.arquivos.pt/details?id=cd4136eb533a4ae581978d14196d3c33",
+   "imagens": [
+    {
+     "f": "1801-casamento-joaquim-duarte-francisca-maria-odiaxere-c3-img50.jpg",
+     "legenda": "Página da esquerda da imagem 50. Na margem: «Joaq.m Duarte e Fran.ca M.a solteiros». A marca «ADL» e a faixa «Páginas» são do arquivo."
+    }
+   ],
+   "pessoas": [
+    "p16",
+    "p32",
+    "p33",
+    "p64",
+    "p65",
+    "p66",
+    "p67",
+    "p128",
+    "p129",
+    "p130",
+    "p131",
+    "p132",
+    "p133",
+    "p134",
+    "p135"
+   ],
+   "parentes": [],
+   "estado": "documentado",
+   "nota": "Os noivos são os pais de José Joaquim (casamento de 1831). Batem os quatro pais: Manoel Duarte e Maria da Costa, do Marmelete; Ignacio Vicente e Catharina Alvares. O assento acrescenta oito avós: os do noivo, do Marmelete, e os da noiva, dos Montes Ruivos, em Odiáxere. O casamento de 1831 dá Catharina da Bordeira; este, mais antigo, dá toda a família da noiva dos Montes Ruivos.",
+   "transcricao": [
+    "[margem:] Joaq.m Duarte e Fran.ca M.a solteiros",
+    "Aos dezanove dias do mes de Maio de mil oito centos e hum annos, se receberão por palavras de prezente, na forma do Sagrado Concilio Trident. e Const. deste Bispado, na minha prezença, e das testemunhas Manoel Roiz de Gueina(?), e Manoel Furtado da freguezia de Bemsafrim, in facie Ecclesiae, Joaquim Duarte solteiro filho de Manoel Duarte e de Maria da Costa naturaes de Marmelete, neto paterno de João Roiz e de Maria da Incarnação, e materno de Antonio Pires e de Izabel de Freitas, todos da dita freguezia de Marmelite: e Francisca Maria solteira filha de Ignacio Vicente e de Catharina Alvares, neta paterna de Vicente An-nes(?) e de Maria Gonsalves, e materna de Manoel Marreiros e de Marianna Dias todos naturaes dos montes ruivos(?) desta freguezia, e que para constar fiz este termo que assinei.",
+    "O C.(?) Bern.do Luiz Machado Cur.a(?) de B.(?) — Sinal de M.el + Roiz — Sinal de M.el + Furtado"
+   ],
+   "duvidas": "Leem-se com dúvida: o apelido «An-nes», partido entre duas linhas; o lugar da primeira testemunha («de Gueina»); «montes ruivos», que se lê bem mas sem maiúscula; o título do padre que assina («Cur.a de B.», talvez cura de Bensafrim). Não é claro se «todos naturaes dos montes ruivos» inclui os pais da noiva ou só os avós."
   },
   {
    "id": "p-1804-casamento",
@@ -6338,7 +6492,7 @@ window.DADOS = {
    "falta": [
     "Assento de nascimento de Isabel Maria Alves (1), de 28 de dezembro de 1931: registo civil com menos de 100 anos, só por certidão de uma conservatória. Confirmaria onde nasceu (Olhão?).",
     "Batismo e data de nascimento de Teresa Joaquina (3) e os pais dela. Os livros de Bensafrim de 1906 a 1911 e o Registo Civil de Lagos não aparecem no DigitArq.",
-    "Batismos de José Joaquim (16), de Odiáxere, e de Francisca Maria (17), do Marmelete, por volta de 1805–1812. Pais de 64 a 79: Marmelete, Odiáxere, Bordeira, Lagos, Cercal, Odemira e Alvor.",
+    "Batismo de José Joaquim (16), depois de maio de 1801, talvez em Odiáxere (B5) ou no Marmelete. Batismo de Francisca Maria (17), do Marmelete, por volta de 1805–1812. Pais de 128 a 135: Marmelete e Montes Ruivos, em Odiáxere. Pais de 68 a 79: Marmelete, Bordeira, Lagos, Cercal, Odemira e Alvor.",
     "Primeiro casamento de Jacinto d'Almeida (20). Batismos de Jacinto e de Joaquina Thereza (21). Pais de 40 a 43: livros de Aljezur, de Budens e de Bensafrim.",
     "Batismos de Domingos dos Reis (46) e Thereza de Jesus (47), por volta de 1770–1785, em Odiáxere e Lagos. Primeiro casamento de Thereza, com Ignacio Rodrigues. Pais de 184 a 187, de Odiáxere.",
     "Primeiro casamento de Joaquim José Barbudo, com Maria da Glória.",
@@ -6472,6 +6626,11 @@ window.DADOS = {
      "Batismo de Manuel Joaquim (8)",
      "Marmelete B10, imagens 120–125 (outubro de 1831 a julho de 1832)",
      "Encontrado («Manoel», 15-7-1832, imagens 124 e 125)."
+    ],
+    [
+     "Casamento de Joaquim Duarte e Francisca Maria (32, 33)",
+     "Odiáxere C4 (1802–1815), margens das 46 imagens; Odiáxere C3 (1789–1818), imagens 1–50",
+     "Não está no C4. Encontrado no C3 (19-5-1801, imagem 50)."
     ]
    ],
    "armadilhas": [
@@ -6605,6 +6764,16 @@ window.DADOS = {
      "Marmelete",
      "Batismos 1820–1840, PT/TT/PRQ/PMCQ02/001/B10",
      "6a29639d65f14337bb1331d733341523"
+    ],
+    [
+     "Odiáxere",
+     "Casamentos 1789–1818, PT/TT/PRQ/PLGS04/002/C3",
+     "cd4136eb533a4ae581978d14196d3c33"
+    ],
+    [
+     "Odiáxere",
+     "Casamentos 1802–1815, PT/TT/PRQ/PLGS04/002/C4",
+     "f5c033fa9c53463ca16e07b28212582b"
     ]
    ]
   }
