@@ -438,14 +438,14 @@ window.DADOS = {
    "lado": "materno",
    "sosa": 122,
    "nome": "José Marques Mendes",
-   "anos": "",
+   "anos": "† 1808",
    "estado": "documentado",
    "aka": "José Marques",
    "lugar": "Cordinhã",
    "texto": [
     "[documentado] Natural da freguesia de Santo André de Cordinhã, Bispado de Coimbra, hoje concelho de Cantanhede. Casou em Apelação com Maria de São Pedro antes de 1795.",
     "[documentado] Filho de José(?) Marques Mendes e de Leonor(?) da Conceição, naturais de Santo André de Cordinhã (batismo da filha Gertrudes, 1795).",
-    "[documentado] Já tinha falecido em dezembro de 1836 (batismo do neto José)."
+    "[documentado] Morreu em Apelação a 29 de julho de 1808, casado com Maria de São Pedro, e foi sepultado na igreja, com o hábito de São Francisco."
    ]
   },
   {
@@ -459,7 +459,8 @@ window.DADOS = {
    "lugar": "Apelação",
    "texto": [
     "[documentado] Natural de Apelação, onde casou com José Marques Mendes antes de 1795. Em 1795 chama-se Maria de São Pedro; em 1827 e 1836, Maria Thereza de São Pedro.",
-    "[documentado] Filha de António Fernandes e de Thereza(?) de Jesus(?), moradores em Apelação em 1795 (batismo da filha Gertrudes)."
+    "[documentado] Filha de António Fernandes e de Thereza(?) de Jesus(?), moradores em Apelação em 1795 (batismo da filha Gertrudes).",
+    "[documentado] Viúva desde 1808. Filhos conhecidos: Felisardo(?), que morreu menino em 1806; Gertrudes Ignacia (1795); e Ventura José Marques, solteiro, assassinado em 1829. Ainda vivia em 1836?: o batismo do neto José nomeia o avô «já falecido» e não diz nada dela."
    ]
   },
   {
@@ -2073,6 +2074,54 @@ window.DADOS = {
    ]
   },
   {
+   "id": "r-felisardo",
+   "lado": "materno",
+   "ancora": [
+    "m61",
+    "m122",
+    "m123"
+   ],
+   "nome": "Felisardo(?)",
+   "relacao": "irmão de Gertrudes Ignacia",
+   "texto": "Morreu menino em Apelação a 22 de outubro de 1806, filho de José Marques e de Maria de São Pedro.",
+   "estado": "documentado",
+   "membros": [
+    {
+     "nome": "Felisardo(?)",
+     "anos": "† 1806",
+     "relacao": "irmão de Gertrudes Ignacia",
+     "docs": [
+      "m-1806-felisardo"
+     ],
+     "mesmosPais": true
+    }
+   ]
+  },
+  {
+   "id": "r-ventura-jose-marques",
+   "lado": "materno",
+   "ancora": [
+    "m61",
+    "m122",
+    "m123"
+   ],
+   "nome": "Ventura José Marques",
+   "relacao": "irmão de Gertrudes Ignacia",
+   "texto": "Natural de Apelação e solteiro; foi assassinado na noite de 22 de março de 1829 e sepultado em Apelação a 24.",
+   "estado": "documentado",
+   "membros": [
+    {
+     "nome": "Ventura José Marques",
+     "anos": "† 1829",
+     "relacao": "irmão de Gertrudes Ignacia",
+     "docs": [
+      "m-1829-ventura"
+     ],
+     "mesmosPais": true
+    }
+   ]
+  },
+  {
    "id": "r-gemeo-jose",
    "lado": "paterno",
    "ancora": [
@@ -3013,6 +3062,42 @@ window.DADOS = {
    "duvidas": "Leem-se com dúvida: o nome próprio do avô paterno («Jozé»?), o da avó paterna («Leonoria»?), o nome da avó materna («Thereza de Jezus»?), o apelido e a terra do padrinho e o fecho do assento. A data, os pais e Cordinhã leem-se bem."
   },
   {
+   "id": "m-1806-felisardo",
+   "lado": "materno",
+   "ano": 1806,
+   "tipo": "Óbito",
+   "titulo": "Óbito de Felisardo(?), irmão de Gertrudes Ignacia",
+   "data": "22 de outubro de 1806",
+   "local": "Apelação, Loures",
+   "cota": "PT/TT/PRQ/PLRS01/003/O2, 1806, imagem m0023",
+   "link": "https://digitarq.arquivos.pt/fileViewer/20e8214a67af4bd48b03778581570c0e?isRepresentation=false&selectedFile=26459706&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "felisardo1806-obito.jpg",
+     "legenda": "Recorte do assento"
+    },
+    {
+     "f": "plrs01-003-o2-m0023.jpg",
+     "legenda": "Páginas do livro (imagem m0023), com o assento à esquerda, a meio"
+    }
+   ],
+   "pessoas": [
+    "m122",
+    "m123"
+   ],
+   "parentes": [
+    "r-felisardo"
+   ],
+   "estado": "documentado",
+   "nota": "Menino, filho de José Marques e de Maria de São Pedro, os pais de Gertrudes Ignacia. A idade não é dita.",
+   "transcricao": [
+    "[Margem:] Felisardo(?)",
+    "Aos vinte e dous dias do mez de Outubro de mil [settecentos, riscado] oitto sentos e seis faleceo hum menino por nome Felisardo(?), filho de Jozé Marques e de sua mulher Maria de São Pedro, e está sepultado nesta Igreja, de que fiz este assento dia, mez e anno ut supra.",
+    "O Cura Vicente Fr.co dos Santos"
+   ],
+   "duvidas": "O nome do menino («Felisardo»?) lê-se com dúvida, na margem e no texto."
+  },
+  {
    "id": "p-1805-casamento",
    "lado": "paterno",
    "ano": 1805,
@@ -3151,6 +3236,40 @@ window.DADOS = {
     "O Cura Francisco M[art]iz(?)"
    ],
    "duvidas": "O apelido do padrinho («Moniz»?) lê-se com dúvida. Este é o «outro casal» com nomes parecidos: hipótese, fora da linha direta."
+  },
+  {
+   "id": "m-1808-jose-marques",
+   "lado": "materno",
+   "ano": 1808,
+   "tipo": "Óbito",
+   "titulo": "Óbito de José Marques",
+   "data": "29 de julho de 1808",
+   "local": "Apelação, Loures",
+   "cota": "PT/TT/PRQ/PLRS01/003/O2, 1808, imagem m0024",
+   "link": "https://digitarq.arquivos.pt/fileViewer/20e8214a67af4bd48b03778581570c0e?isRepresentation=false&selectedFile=26459709&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "jose-marques1808-obito.jpg",
+     "legenda": "Recorte do assento"
+    },
+    {
+     "f": "plrs01-003-o2-m0024.jpg",
+     "legenda": "Páginas do livro (imagem m0024), com o assento no alto, à esquerda"
+    }
+   ],
+   "pessoas": [
+    "m122",
+    "m123"
+   ],
+   "parentes": [],
+   "estado": "documentado",
+   "nota": "O assento não diz a idade nem a terra; o nome da mulher (Maria de São Pedro) e a freguesia ligam-no ao pai de Gertrudes Ignacia. Em 1829 o filho Ventura é dito filho de José Marques «já defunto».",
+   "transcricao": [
+    "[Margem:] Jozé Marques",
+    "Aos vinte e nove dias do mez de Julho de mil e outo sentos e outo faleceo Jozé Marques, cazado com Maria de São Pedro; recebeo só o sacramento da Unção; foi amortalhado no habito de São Francisco e sepultado nesta Igreja, de que fiz este assento dia, mez e anno ut supra.",
+    "O Cura Vicente Fr.co dos Santos"
+   ],
+   "duvidas": "A letra é muito corrida; o ano lê-se «mil e outo sentos e outo», como os assentos à volta (1806–1808)."
   },
   {
    "id": "p-1809-gemeos",
@@ -3392,6 +3511,42 @@ window.DADOS = {
     "Aos vinte e seis dias do mez de Fevereiro de mil oito centos e vinte e sete baptizei solemnemente a hum menino, a quem puz o nome de Manoel, que tinha nascido a seis do dito mez, filho legitimo de Manoel Ferreira, natural da freguezia da Villa Nova da Palhaça, Bispado d'Aveiro, e de Gertrudes Ignacia, natural desta freguezia de Nossa Senhora da Encarnação, onde forão recebidos e são moradores. Neto paterno de José Ferreira e de sua mulher Rosa Maria, naturaes do dito lugar e freguezia da Palhaça; neto materno de José Marques, natural da freguezia de Cordinhãa, Bispado de Coimbra, e de sua mulher Maria Thereza de São Pedro, natural desta freguezia d'Appellação. Foi padrinho Manoel Garrido(?), morador na cidade de Lisboa, e madrinha Margarida Rosa, solteira, moradora nesta freguezia; de que fiz este assento dia, mez e anno ut supra."
    ],
    "duvidas": "O apelido do padrinho («Garrido»?) lê-se com dúvida; a primeira linha tem riscos."
+  },
+  {
+   "id": "m-1829-ventura",
+   "lado": "materno",
+   "ano": 1829,
+   "tipo": "Óbito",
+   "titulo": "Óbito de Ventura José Marques, irmão de Gertrudes Ignacia",
+   "data": "22 de março de 1829 (sepultado a 24)",
+   "local": "Apelação, Loures",
+   "cota": "PT/TT/PRQ/PLRS01/003/O2, 1829, imagem m0042",
+   "link": "https://digitarq.arquivos.pt/fileViewer/20e8214a67af4bd48b03778581570c0e?isRepresentation=false&selectedFile=26459725&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "ventura1829-obito.jpg",
+     "legenda": "Recorte do assento"
+    },
+    {
+     "f": "plrs01-003-o2-m0042.jpg",
+     "legenda": "Páginas do livro (imagem m0042), com o assento à direita, a meio"
+    }
+   ],
+   "pessoas": [
+    "m122",
+    "m123"
+   ],
+   "parentes": [
+    "r-ventura-jose-marques"
+   ],
+   "estado": "documentado",
+   "nota": "Foi morto por outro homem; o juiz do crime mandou fazer corpo de delito antes do enterro. Um neto de Gertrudes Ignacia chamou-se também Ventura (Ventura Ferreira).",
+   "transcricao": [
+    "[Margem:] Ventura Jozé Marques, assassinado",
+    "Na noute do dia vinte e dois de Março de mil outo centos e vinte e nove foi assassinado por hum homem de Unhos(?) Ventura Jozé Marques, solteiro, natural desta freguezia, filho de Jozé Marques, já defunto, e de Maria de S. Pedro, e foi enterrado nesta igreja no dia vinte e quatro do dito mez, por ordem do Juiz do Crime do bairro de Andaluz, que mandou(?) nesse dia com o seu Escrivão fazer corpo de delicto, e me deo ordem para então o enterrar. Foi amortalhado em hum lençol, de que fiz este assento no dia vinte e cinco do dito mez.",
+    "O Cura João Manoel dos Santos"
+   ],
+   "duvidas": "Leem-se com dúvida: a terra do agressor («Unhos»?) e a palavra «mandou». A idade de Ventura não é dita."
   },
   {
    "id": "p-1831-joao",
@@ -4984,8 +5139,9 @@ window.DADOS = {
     "Batismos de Pedro João e Maria João (1994–1995) em Almargem do Bispo, provavelmente antes de 1655 (livro de 1637–1672 em linha).",
     "Óbito de Felipe João (3988), antes de novembro de 1674 (livro de óbitos de Almargem de 1637–1687 em linha).",
     "Casamento de Manuel Ferreira Sénior e Gertrudes Ignacia em Apelação (c. 1815–1826).",
-    "Casamento de José Marques Mendes e Maria de São Pedro em Apelação, antes de 1795, e outros filhos deles no livro de batismos de 1762–1821.",
-    "Batismos de José Marques Mendes em Santo André de Cordinhã (Cantanhede) e de Maria de São Pedro em Apelação."
+    "Batismos de José Marques Mendes em Santo André de Cordinhã (Cantanhede) e de Maria de São Pedro em Apelação.",
+    "Batismos de Felisardo(?) e de Ventura José Marques, irmãos de Gertrudes Ignacia, no livro de batismos de Apelação de 1762–1821; óbito de Maria de São Pedro depois de 1829 (livro de óbitos de 1784–1864).",
+    "Casamento de José Marques Mendes e Maria de São Pedro em Apelação, antes de 1795: não há livro de casamentos de Apelação em linha entre 1762 e 1860."
    ],
    "procuras": [
     [
@@ -5092,6 +5248,11 @@ window.DADOS = {
      "Batismo de Gertrudes Ignacia",
      "Batismos de Apelação 1762–1821 (margens de 1795 a 1810)",
      "Encontrado: 19 de setembro de 1795, imagens m0078–m0079. Três outras Gertrudes de 1809 eram filhas de outros pais."
+    ],
+    [
+     "Óbito de José Marques",
+     "Óbitos de Apelação 1784–1864 (margens de 1795 a 1840)",
+     "Encontrado: 29 de julho de 1808. No caminho apareceram os óbitos de dois filhos dele (1806 e 1829). Uma Gertrudes Ignacia solteira morta em 1825 e outra em 1833 não são a nossa."
     ]
    ],
    "livros": [
@@ -5114,6 +5275,11 @@ window.DADOS = {
      "Apelação",
      "Batismos 1762–1821, PT/TT/PRQ/PLRS01/001/B1",
      "c5af8cc656fa47c9a384d20c44f4bb31"
+    ],
+    [
+     "Apelação",
+     "Óbitos 1784–1864, PT/TT/PRQ/PLRS01/003/O2",
+     "20e8214a67af4bd48b03778581570c0e"
     ]
    ]
   },
