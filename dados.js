@@ -3585,13 +3585,13 @@ window.DADOS = {
    ],
    "parentes": [],
    "estado": "provável",
-   "nota": "É muito provavelmente o casamento dos pais de Manoel Pacheco (34). Os nomes dos noivos são os mesmos do casamento de 1789 e do de 1831. Li as margens de todos os casamentos do Marmelete de 1754 a 1770 (C3, imagens 58 a 97) e não há outro casal com estes nomes. O assento não diz o Val d'Horta, onde o casal morava em 1789: o noivo é do Val da Cerva(?) e a noiva da Rua Nova. Os dois casaram solteiros. As testemunhas eram de Odiáxere. O apelido Pacheca da noiva não vem dos pais, Manoel Dias e Maria Rodrigues.",
+   "nota": "É muito provavelmente o casamento dos pais de Manoel Pacheco (34). Os nomes dos noivos são os mesmos do casamento de 1789 e do de 1831. Li as margens de todos os casamentos do Marmelete de novembro de 1749 a 1770 (C3, imagens 50 a 97) e não há outro casal com estes nomes. O assento não diz o Val d'Horta, onde o casal morava em 1789: o noivo é do Val da Cerva(?) e a noiva da Rua Nova. Os dois casaram solteiros. As testemunhas eram de Odiáxere. O apelido Pacheca da noiva não vem dos pais, Manoel Dias e Maria Rodrigues.",
    "transcricao": [
     "[margem:] Bertm.eu Dias e M.a Pacheca",
     "Aos trinta dias do mez de Abril de mil settecentos e sincoenta e quatro annos, nesta Parochial Igreja de Nossa Senhora da Encarnação do lugar do Marmelete, na prezença de mim o Padre Domingos Coelho de Almeyda, Cura desta mesma Igreja, e das testemunhas Simão Rodriguez e Thomé Lourenço, ambos cazados e moradores na freguezia do Diaxere(?), celebrarão o Sacramento do Matrimonio por palavras de prezente na forma do Sagrado Concilio Tridentino e Constituiçoens deste Bispado Bertholameu Dias, solteyro, filho legitimo de João Rodriguez e de Joanna Maria, já defunta, do Val da Cerva(?), e Maria Pacheca, solteyra, filha legitima de Manoel Dias e de Maria Rodriguez, da Rua nova, freguezia deste lugar do Marmelete: de que fiz este termo, que comigo assignarão as ditas testemunhas, dia ut supra.",
     "[assinaturas:] O Cura Dom.os Coelho de Almeyda — Simão Roiz — [cruz da testemunha] Thomé Lour.ço"
    ],
-   "duvidas": "O nome do sítio do noivo lê-se «Val da Cerva», com dúvida («Corva»?). A freguesia das testemunhas está escrita «do Diaxere», que deve ser Odiáxere. A identidade com o casal de 1789 é provável e não certa: o assento não liga os noivos ao Val d'Horta. Os nomes dos noivos e dos quatro pais leem-se bem."
+   "duvidas": "O nome do sítio do noivo lê-se «Val da Cerva», com dúvida («Corva»?). A freguesia das testemunhas está escrita «do Diaxere», que deve ser Odiáxere. A identidade com o casal de 1789 é provável e não certa: o assento não liga os noivos ao Val d'Horta. Os nomes dos noivos e dos quatro pais leem-se bem. Havia outro Bartholomeu Dias no Marmelete: a 10 de novembro de 1749 casou um Bartholomeu Dias, viúvo, morador em «Val da Gorta»(?), talvez o Val d'Horta, com Anna de Santiago (C3, imagem 50, página da direita). Não é o noivo de 1754, que casou solteiro; pode ser parente dele."
   },
   {
    "id": "p-1756-casamento",
@@ -7902,7 +7902,7 @@ window.DADOS = {
     "Batismo de José Joaquim (16), nascido entre 1801 e 1804: não está no Marmelete de novembro de 1802 a abril de 1805 (B7, imagens 3–26); talvez numa página ilegível de Odiáxere ou noutra freguesia. Segundo casamento de Francisca Maria (33), entre 1804 e 1811: não está em Odiáxere C4 de 1805 a 1812; talvez em São Sebastião de Lagos, a freguesia do noivo.",
     "Assento de nascimento de Isabel Maria Alves (1), de 28 de dezembro de 1931: registo civil com menos de 100 anos, só por certidão de uma conservatória. Confirmaria onde nasceu (Olhão?).",
     "Batismo e data de nascimento de Teresa Joaquina (3) e os pais dela. Os livros de Bensafrim de 1906 a 1911 e o Registo Civil de Lagos não aparecem no DigitArq.",
-    "Batismos de Manoel Pacheco (34) e Ignácia Maria (35), antes de 1775 (casaram solteiros em 1789): Marmelete B4 (1756–1778). Batismos dos filhos André(?) e Manoel, entre 1790 e 1802: não estão em linha. Casamento dos pais de Ignácia Maria (70, 71), da Gurina, no Marmelete: não está no Marmelete de 1754 a 1770 (C3, imagens 58–97); falta o C3 antes de 1754 e Bensafrim. Batismos de Bartholomeu Dias (68) e Maria Pacheca (69), antes de 1736: Marmelete B1 a B3. Pais de 128 a 135: Marmelete e Montes Ruivos, em Odiáxere. Pais de 68 a 79: Marmelete, Bordeira, Lagos, Cercal, Odemira e Alvor.",
+    "Batismos de Manoel Pacheco (34) e Ignácia Maria (35), antes de 1775 (casaram solteiros em 1789): Marmelete B4 (1756–1778). Batismos dos filhos André(?) e Manoel, entre 1790 e 1802: não estão em linha. Casamento dos pais de Ignácia Maria (70, 71), da Gurina, no Marmelete: não está no Marmelete de novembro de 1749 a 1770 (C3, imagens 50–97); falta o C3 antes de 1749 e Bensafrim. Batismos de Bartholomeu Dias (68) e Maria Pacheca (69), antes de 1736: Marmelete B1 a B3. Pais de 128 a 135: Marmelete e Montes Ruivos, em Odiáxere. Pais de 68 a 79: Marmelete, Bordeira, Lagos, Cercal, Odemira e Alvor.",
     "Primeiro casamento de Jacinto d'Almeida (20). Batismos de Jacinto e de Joaquina Thereza (21). Pais de 40 a 43: livros de Aljezur, de Budens e de Bensafrim.",
     "Batismos de Domingos dos Reis (46) e Thereza de Jesus (47), por volta de 1770–1785, em Odiáxere e Lagos. Primeiro casamento de Thereza, com Ignacio Rodrigues. Pais de 184 a 187, de Odiáxere.",
     "Primeiro casamento de Joaquim José Barbudo, com Maria da Glória.",
@@ -8084,7 +8084,7 @@ window.DADOS = {
     ],
     [
      "Casamento de Bartholomeu Dias e Maria Pacheca (68, 69) e de José Fernandes e Maria Rodrigues (70, 71)",
-     "Marmelete C3, margens das imagens 58–97 (1754 a 1770)",
+     "Marmelete C3, margens das imagens 50–97 (novembro de 1749 a 1770)",
      "Encontrado o de Bartholomeu Dias e Maria Pacheca: 30-4-1754, imagem 59. O de José Fernandes e Maria Rodrigues não está nestes anos."
     ]
    ],
@@ -8097,7 +8097,8 @@ window.DADOS = {
     "No livro C7 de São Sebastião de Lagos casam três outras Thereza de Jesus: com Manoel Moreira (6-11-1809, filha de Francisco José e Apolonia Maria); com Antonio José Amores(?) (3-9-1810, filha de José dos Reis e Isabel Angelica); e com Francisco Pires de Sequeira(?), viúvo de Maria Paula (imagem 69). Nenhuma casa com Domingos dos Reis.",
     "Em São Sebastião de Lagos casa a 14-11-1803 outro Domingos dos Reis, natural de Lagos, filho de José dos Reis e Laurencia Maria, viúvo de Rosa Angelica, com Luiza Maria (C6, imagem 12). Não é o da linha direta, que é de Odiáxere e casa solteiro em 1804.",
     "No livro C6 de São Sebastião casam mais duas Thereza de Jesus solteiras: com Antonio Joaquim (outubro de 1802, imagem 11) e com José Manoel Pereira (imagem 23). Nenhuma é filha de Luís António.",
-    "Em Odiáxere casa a 4-3-1821 um José Joaquim, solteiro, filho de José Joaquim e Angelica Maria, com Francisca de Jesus, filha de André Serenho(?) e Anna Joaquina (C5, imagem 8). Não são os pais de Manuel Joaquim (8): os avós deste são Joaquim Duarte e Francisca Maria, e Manoel Pacheco e Ignacia Maria (1855)."
+    "Em Odiáxere casa a 4-3-1821 um José Joaquim, solteiro, filho de José Joaquim e Angelica Maria, com Francisca de Jesus, filha de André Serenho(?) e Anna Joaquina (C5, imagem 8). Não são os pais de Manuel Joaquim (8): os avós deste são Joaquim Duarte e Francisca Maria, e Manoel Pacheco e Ignacia Maria (1855).",
+    "Dois homens chamados Bartholomeu Dias casaram no Marmelete: um viúvo, morador em «Val da Gorta»(?), com Anna de Santiago, a 10-11-1749 (C3, imagem 50); e um solteiro, do Val da Cerva(?), com Maria Pacheca, a 30-4-1754 (C3, imagem 59). Só o segundo casou com Maria Pacheca, a mãe de Manoel Pacheco (34)."
    ],
    "livros": [
     [
