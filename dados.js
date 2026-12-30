@@ -695,7 +695,8 @@ window.DADOS = {
     "[provável] Também nomeada no casamento do filho Marcos, em Sacavém, em 1756.",
     "[provável] Casou com José Antunes em Sacavém, a 19-5-1726. Era natural e batizada em Sacavém, filha de Francisco George e de Antónia Baptista.",
     "[provável] O batismo do filho Marcos, em Sacavém, a 7-4-1737, repete os nomes e as terras do casamento de 1726.",
-    "[provável] Talvez batizada em Sacavém a 20-6-1712, como «Antónia, filha de Francisco George e de Antónia Baptista». Teria quase 14 anos ao casar."
+    "[provável] Talvez batizada em Sacavém a 20-6-1712, como «Antónia, filha de Francisco George e de Antónia Baptista». Teria quase 14 anos ao casar.",
+    "[provável] Irmã de Manuel George (casou em 1724), de Catarina Luísa e de Pedro de Almeida (casaram em 1728), todos filhos de Francisco George e de Antónia Baptista."
    ]
   },
   {
@@ -757,13 +758,14 @@ window.DADOS = {
    "lado": "materno",
    "sosa": 442,
    "nome": "Francisco George",
-   "anos": "",
+   "anos": "† antes de 1728",
    "estado": "provável",
    "aka": "",
-   "lugar": "Frielas(?)",
+   "lugar": "Frielas (São Julião)",
    "texto": [
     "[provável] Pai de Antónia Joaquina (221), pelo casamento dela em Sacavém, em 1726, onde se diz que foi batizado na freguesia de Frielas(?). Não sei mais nada.",
-    "[provável] Pais de uma Antónia batizada em Sacavém em 1712 e de Manuel George, que casou em Sacavém em 1724; este casamento repete as terras dos pais."
+    "[provável] Pais de uma Antónia batizada em Sacavém em 1712 e de Manuel George, que casou em Sacavém em 1724; este casamento repete as terras dos pais.",
+    "[provável] Já tinha morrido a 8-8-1728, quando a filha Catarina Luísa casou em Sacavém. Esse assento e o do filho Pedro de Almeida, no dia seguinte, dizem que era natural do lugar de Frielas, freguesia de São Julião."
    ]
   },
   {
@@ -777,7 +779,8 @@ window.DADOS = {
    "lugar": "Sacavém",
    "texto": [
     "[provável] Mulher de Francisco George e mãe de Antónia Joaquina (221), pelo casamento dela em Sacavém, em 1726, onde se diz que foi batizada em Sacavém. Não sei mais nada.",
-    "[provável] Pais de uma Antónia batizada em Sacavém em 1712 e de Manuel George, que casou em Sacavém em 1724; este casamento repete as terras dos pais."
+    "[provável] Pais de uma Antónia batizada em Sacavém em 1712 e de Manuel George, que casou em Sacavém em 1724; este casamento repete as terras dos pais.",
+    "[provável] Viúva em agosto de 1728, quando casaram em Sacavém os filhos Catarina Luísa e Pedro de Almeida."
    ]
   },
   {
@@ -11715,7 +11718,7 @@ window.DADOS = {
    ],
    "parentes": [],
    "estado": "hipótese",
-   "nota": "José da Silva, filho de José Luis e de Thereza Maria, já defunta, casou com Maria Thereza, filha de Simão Marques(?) e de Anna Maria da Silva, já defunta; os dois foram batizados em Sacavém e eram parentes em segundo e terceiro grau, com dispensa do Papa. Em 1733 este casal batizou um filho João em Sacavém (assento ao lado). Os nomes são os dos pais de João da Silva Campos (108), mas o índice do mesmo livro tem outro José da Silva casado com uma Maria Thereza de Jesus em 1750, cujo assento ainda não encontrei. Por isso a ligação fica como hipótese, e não junto à árvore os pais destes noivos.",
+   "nota": "José da Silva, filho de José Luis e de Thereza Maria, já defunta, casou com Maria Thereza, filha de Simão Marques(?) e de Anna Maria da Silva, já defunta; os dois foram batizados em Sacavém e eram parentes em segundo e terceiro grau, com dispensa do Papa. Em 1733 este casal batizou um filho João em Sacavém (assento ao lado). Os nomes são os dos pais de João da Silva Campos (108), e o índice do mesmo livro (1701–1762) não tem outro José da Silva casado com uma Maria Thereza. Mesmo assim, o batismo de 1773 não diz onde casaram nem de onde eram José da Silva e Maria Tereza, e podia haver outro casal com estes nomes casado antes de 1701 ou noutra freguesia. Por isso a ligação fica como hipótese, e não junto à árvore os pais destes noivos.",
    "transcricao": [
     "À margem: «Joseph da Sylva com M.ª Thereza».",
     "Aos vinte e dous dias do mes de Dezembro de mil settecentos vinte e tres, eu Prior abaixo assinado, nesta Igr.ª Matriz de N. Sr.ª da Purificação de Sacavem, termo de Lx.ª Or.al, por alvará do R.do D.or Manoel de Freitas …(?), Juiz dos Casam.tos, recebi á porta da d.ª Igr.ª em Matrimonio de prez.te na forma do Sagrado Conc. Trid. e Const. deste Arcebispado a Joseph da Sylva com M.ª Thereza; elle filho de Joseph Luis e de Thereza M.ª, já defunta, e o contrahente bap.do nesta Matriz de Sacavem, onde se desobrigou a quaresma passada; ella filha de Simão Marques(?) e de Anna M.ª da Sylva, já defunta, e a contrahente bap.da nesta Igr.ª Matriz de Sacavem, onde é m.ra e se desobrigou a quaresma passada, e outras muitas. O qual recebim.to fiz perante as testemunhas seg.tes: João Fran.co(?), Bento da Cunha, o Ben.do Phelippe Freire de Moura e outras m.tas pessoas. Os quais contrahentes forão dispensados por Sua Santidade no segundo e terceiro grao de consanguinidade, como me constou pella Bulla […(?)] e Sentença do Ill.mo Arcebispo de …(?), Juiz da dita Bulla, a qual Sentença ficou na mão e poder dos contrahentes; e por verdade fiz este termo que assinei no mesmo dia, mes e anno.",
@@ -11864,6 +11867,47 @@ window.DADOS = {
     "O Prior Luis Joseph da Sylva."
    ],
    "duvidas": "A imagem tem pouca resolução. O nome do pai do noivo está abreviado: leio «Fran.co», Francisco, mas não é certo. Leio que o noivo foi batizado no Lumiar, a terra da mãe, e que vivia em Sacavém. A terra do pai da noiva parece «Frielas», mas pode ser outra. Os nomes das testemunhas leem-se com dúvida. A folha do índice diz 52; o assento começa no verso da folha 52 e acaba na 53."
+  },
+  {
+   "id": "m-1728-casamentos-george",
+   "lado": "materno",
+   "ano": 1728,
+   "tipo": "Casamento",
+   "titulo": "Casamentos de Catarina Luísa e de Pedro de Almeida, filhos de Francisco George e de Antónia Baptista",
+   "data": "8 e 9 de agosto de 1728",
+   "local": "Igreja Matriz de Nossa Senhora da Purificação, Sacavém, Loures",
+   "cota": "PT/TT/PRQ/PLRS12/002/C2, imagem m0059 (fl. 58v–59)",
+   "link": "https://digitarq.arquivos.pt/fileViewer/bd15d45641d14810a1e76b6b68457cb8?isRepresentation=false&selectedFile=26518784&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "casamento1728-catarina-luiza.jpg",
+     "legenda": "Casamento de José dos Santos com Catarina Luísa, 8 de agosto de 1728 (imagem m0059, página da esquerda, em cima)"
+    },
+    {
+     "f": "casamento1728-pedro-almeida.jpg",
+     "legenda": "Casamento de Pedro de Almeida com Teresa de Jesus, 9 de agosto de 1728, que continua no alto da página da direita"
+    },
+    {
+     "f": "plrs12-002-c2-m0059.jpg",
+     "legenda": "As duas páginas do livro de casamentos de Sacavém de 1701–1762 (imagem m0059)"
+    }
+   ],
+   "pessoas": [
+    "m442",
+    "m443"
+   ],
+   "parentes": [],
+   "estado": "provável",
+   "nota": "Em dois dias seguidos casaram em Sacavém mais dois filhos de Francisco George, natural do lugar de Frielas (freguesia de São Julião), e de Antónia Baptista, natural de Sacavém: Catarina Luísa, a 8 de agosto de 1728, com José dos Santos, de São Julião do Tojal; e Pedro de Almeida, a 9 de agosto, com Teresa de Jesus. O primeiro assento diz que Francisco George já tinha morrido. Os pais e as terras são os do casamento de Antónia Joaquina em 1726, por isso Catarina Luísa e Pedro de Almeida são provavelmente irmãos dela. Não estão na árvore como caixas próprias.",
+   "transcricao": [
+    "À margem: «Joseph dos Santos com Cath.na Luiza».",
+    "Aos outto dias do mes de Agosto de mil settecentos vinte e outto, eu o Prior abaixo asinado, nesta Igr.ª Matriz de N. S.ra da Purificação de Sacavem, á porta da Igr.ª, de tarde, recebi em matrimonio de prezente, por Alvará do R.do D.or Manoel de Freitas Falleyro, Provisor, dispensadas(?) as denunciações(?), na forma do Sagrado Concilio Tridentino e Constituições deste Arcebispado, a Joseph dos Santos, bap.do em S. Julião do Tojal do Patriarchado, filho de Ant.º Gomes e de sua m.er Marianna da Conceição, já defuntos(?), todos do lugar de S. Julião do Tojal, com Catherina Luiza, bap.da nesta freg.ª, filha de Fran.co George, já defunto, n.al do lugar de Frielas, e de Antonia Baptista, n.al desta freg.ª de N. S.ra da Purificação de Sacavem, onde os contrahentes são moradores [...]. O qual recebimento foi perante as testemunhas seguintes: o R.do P.e Luis(?) Joseph Roiz da Costa e Pedro Fragozo(?) Pimenta, e outras muitas pessoas; e por verdade fiz este termo, que asinei, era ut supra.",
+    "O Prior Luis Joseph da Sylva.",
+    "À margem: «Pedro de Almeida com Thereza de Jesus».",
+    "Aos nove dias do mes de Agosto de mil settecentos vinte e outto, eu o Prior abaixo asinado, nesta Igr.ª Matriz de N. S.ra da Purificação de Sacavem, á porta da Igr.ª, de tarde, recebi em matrimonio de prezente, na forma do Sagrado Concilio Tridentino e Constituições deste Arcebispado, a Pedro de Almeida, bap.do nesta freg.ª, filho de Fran.co George, n.al do lugar de Frielas, freg.ª de S. Julião, e de sua m.er Ant.ª Baptista, n.al desta freg.ª, com Thereza de Jesus, filha de Ant.º Glz(?), n.al de S.to Antão do Tojal, Arcebispado de Lx.ª Occ.al, e de sua m.er M.ª da Costa(?), n.al desta freg.ª de N. S.ra da Purificação de Sacavem, onde os contrahentes forão baptizados e são moradores [...]. O qual recebimento foi perante as testemunhas seguintes: [...] da Veiga, Joseph Roiz da Costa e outras muitas pessoas; e por verdade fiz este termo, que asinei, era ut supra.",
+    "O Prior Luis Joseph da Sylva."
+   ],
+   "duvidas": "Algumas palavras estão gastas e ficaram marcadas com (?) ou [...]. O índice do mesmo livro mostra o casamento de Pedro de Almeida na folha 58v."
   },
   {
    "id": "m-1737-marcos",
@@ -17367,7 +17411,7 @@ window.DADOS = {
     "Batismo de Maria Adelaide de Campos, filha de José Ignacio e Lucia Maria. Já procurei nos índices de batismos de Sacavém de 1876, 1877, 1880, 1885 a 1887 e 1889 a 1902, e nas margens dos livros de junho de 1867 a 1876, 1878, 1879 e 1881 a 1884; antes de 1867 Lucia tinha menos de 13 anos (nasceu por volta de 1854). Falta também o batismo de Lucia Maria (c. 1853–1854; não está em Sacavém de abril de 1853 a outubro de 1854).",
     "Casamento civil de Luiz de Campos (n. 1886/87) com Mariana Fernandes em Loures (10-6-1911) e o óbito dele em Sacavém (24-8-1927, assento n.º 123).",
     "Batismo de José Antunes no Lumiar (antes de 1710); confirmar no livro de batismos de Sacavém de 1667–1705, sem índice, que não há outra Antónia de Francisco George e Antónia Baptista; casamento de Francisco George e Antónia Baptista (antes de 1701); primeiro casamento de José Antunes com Damiana da Cruz (índice de Sacavém, folha 43).",
-    "Confirmar os pais de João da Silva Campos: achar o casamento de José da Silva com Maria Thereza de Jesus (Sacavém, 1750, folha 129 do índice, que não está na folha 129) e a idade de João no óbito ou no casamento."
+    "Confirmar os pais de João da Silva Campos (108): o casamento dele com Jozefa Maria, antes de 1773, não está no índice de casamentos de Sacavém de 1701–1762 nem, que eu consiga ler, no de Santo Antão do Tojal de 1660–1813 (parte do índice está apagada); falta o livro de Sacavém depois de 1762, e a idade dele no óbito."
    ],
    "procuras": [
     [
@@ -17738,7 +17782,7 @@ window.DADOS = {
     [
      "Casamento de José da Silva e Maria Tereza",
      "Índice de noivos do livro de casamentos de Sacavém de 1701–1762",
-     "Há dois: 22 de dezembro de 1723 (imagem m0046, lido) e um com Maria Thereza de Jesus na folha 129 (1750), que não encontrei nas imagens m0129 a m0131."
+     "Só um: 22 de dezembro de 1723 (imagem m0046, lido). O casamento de 1750 na folha 129, que primeiro li como de José da Silva, é de João da Silva com Maria Thereza de Jesus."
     ],
     [
      "Batismo de Marcos Antunes",
@@ -17759,6 +17803,16 @@ window.DADOS = {
      "Casamento de Francisco George e Antónia Baptista",
      "Índice dos noivos do livro de casamentos de Sacavém de 1701–1762 (letra F)",
      "Não está; só aparece um Francisco Jorge casado com Teresa de Jesus. Devem ter casado antes de 1701."
+    ],
+    [
+     "Casamento de João da Silva e Jozefa Maria",
+     "Índices de noivos dos livros de casamentos de Sacavém de 1701–1762 (letra J) e de Santo Antão do Tojal de 1660–1813 (letra J)",
+     "Não encontrado. Há um João da Silva casado com Josefa Maria em Sacavém em 1728, mas o noivo era das Caldas e a noiva filha de Bento de Ataíde(?) e Inês da Silva: não são os nossos."
+    ],
+    [
+     "Irmãos de Antónia Joaquina",
+     "Livro de casamentos de Sacavém de 1701–1762, imagem m0059",
+     "Encontrados os casamentos de Catarina Luísa e de Pedro de Almeida, a 8 e 9 de agosto de 1728; o pai, Francisco George, já tinha morrido."
     ]
    ],
    "livros": [
