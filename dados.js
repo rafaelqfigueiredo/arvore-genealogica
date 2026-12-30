@@ -2190,9 +2190,9 @@ window.DADOS = {
     "m14",
     "m15"
    ],
-   "nome": "Avelino, Manoel, Joaquim, Luiz e Arthur",
+   "nome": "Avelino, Manoel, Joaquim, Hortência, Cezaltina, Luiz e Arthur",
    "relacao": "irmãos de Bebiana do Rosário",
-   "texto": "Todos batizados em Sacavém. Avelino nasceu a 26-1-1886 e foi batizado a 18-7-1886; padrinhos Ventura Ferreira e Felismina do Rosário, «tios maternos do baptizado»; nota à margem: «fallecido» em outubro de 1903 (provável). Manoel nasceu a 6-9-1888 e foi batizado a 25-12-1888, com os tios João José Vaz e Amélia Ferreira por padrinhos; segundo as notas à margem, casou em 1914(?) em Bucelas com Al…(?) Maria, de Arranhó, e morreu na freguesia de Bucelas antes de abril de 1967(?). Joaquim nasceu a 19-11-1890 e morreu a 12-8-1894, com três anos (nota à margem). Luiz nasceu a 9-9-1896; o padrinho foi o avô Manoel Ferreira, já viúvo. Arthur nasceu a 21-2-1901, quase dois anos depois da sobrinha Aurelina.",
+   "texto": "Todos batizados em Sacavém. Avelino nasceu a 26-1-1886 e foi batizado a 18-7-1886; padrinhos Ventura Ferreira e Felismina do Rosário, «tios maternos do baptizado»; nota à margem: «fallecido» em outubro de 1903 (provável). Manoel nasceu a 6-9-1888 e foi batizado a 25-12-1888, com os tios João José Vaz e Amélia Ferreira por padrinhos; segundo as notas à margem, casou em 1914(?) em Bucelas com Al…(?) Maria, de Arranhó, e morreu na freguesia de Bucelas antes de abril de 1967(?). Joaquim nasceu a 19-11-1890 e morreu a 12-8-1894, com três anos (nota à margem). As gémeas Hortência e Cezaltina nasceram a 19-11-1893 e foram batizadas a 24-12-1893; o padrinho de Hortência foi o tio Ventura Ferreira. Hortência casou em Lisboa, em 1917(?), com Américo Soares de Albuquerque, enviuvou e morreu a 17-3-1988 em Carnaxide, Oeiras (notas à margem). Luiz nasceu a 9-9-1896; o padrinho foi o avô Manoel Ferreira, já viúvo. Arthur nasceu a 21-2-1901, quase dois anos depois da sobrinha Aurelina.",
    "estado": "documentado",
    "membros": [
     {
@@ -2217,6 +2217,22 @@ window.DADOS = {
      "relacao": "irmão de Bebiana do Rosário",
      "docs": [
       "m-1891-joaquim"
+     ]
+    },
+    {
+     "nome": "Hortência",
+     "anos": "1893 – 1988",
+     "relacao": "irmã de Bebiana do Rosário",
+     "docs": [
+      "m-1893-gemeas"
+     ]
+    },
+    {
+     "nome": "Cezaltina",
+     "anos": "1893",
+     "relacao": "irmã de Bebiana do Rosário (gémea de Hortência)",
+     "docs": [
+      "m-1893-gemeas"
      ]
     },
     {
@@ -2256,6 +2272,7 @@ window.DADOS = {
      "relacao": "irmão de Victorina",
      "docs": [
       "m-1886-avelino",
+      "m-1893-gemeas",
       "m-1897-herminia",
       "m-1899-francisco"
      ]
@@ -5713,6 +5730,63 @@ window.DADOS = {
    "duvidas": "Parte da hora do nascimento lê-se mal. O apelido do avô materno lê-se «Aresta», como em 1886, com dúvida. A mãe aparece como «Victorina da Purificação»; o marido, os pais e a terra são os mesmos dos outros assentos."
   },
   {
+   "id": "m-1893-gemeas",
+   "lado": "materno",
+   "ano": 1893,
+   "tipo": "Batismo",
+   "titulo": "Batismo das gémeas Hortência e Cezaltina, irmãs de Bebiana do Rosário",
+   "data": "24 de dezembro de 1893 (nasceram a 19 de novembro, às oito e às oito e meia da noite)",
+   "local": "Sacavém, Loures",
+   "cota": "PT/TT/PRQ/PLRS12/001/00025, 1893, n.º 63 (fl. 31v, imagem m0066) e n.º 64 (fl. 32, imagem m0067)",
+   "link": "https://digitarq.arquivos.pt/fileViewer/e1349614bee841038f318910d4ee4837?isRepresentation=false&selectedFile=26520120&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "hortencia1893-batismo.jpg",
+     "legenda": "Assento n.º 63, de Hortência, com as três notas à margem (folha 31v, imagem m0066)"
+    },
+    {
+     "f": "cezaltina1893-batismo.jpg",
+     "legenda": "Assento n.º 64, de Cezaltina, a gémea (folha 32, imagem m0067)"
+    },
+    {
+     "f": "plrs12-001-00025-m0066.jpg",
+     "legenda": "Folha 31v do livro de 1893 (imagem m0066)"
+    },
+    {
+     "f": "plrs12-001-00025-m0067.jpg",
+     "legenda": "Folha 32 do livro de 1893 (imagem m0067)"
+    }
+   ],
+   "pessoas": [
+    "m14",
+    "m15",
+    "m28",
+    "m29",
+    "m30",
+    "m31"
+   ],
+   "parentes": [
+    "r-avelino",
+    "r-ventura"
+   ],
+   "estado": "documentado",
+   "nota": "Os mesmos pais e os mesmos quatro avós dos outros irmãos de Bebiana do Rosário. O padrinho de Hortência é o tio Ventura Ferreira, ainda solteiro e morador em Apelação. O índice de 1893 (imagens m0072–m0073) dá «Cezaltina — Bernardino Ferreira e Victorina do Rosario — 32» e «Hortencia — Bernardino Fer.ra e Victorina do Rosario — 31v». As notas à margem do assento de Hortência dizem que casou na 3.ª Conservatória de Lisboa com Américo Soares de Albuquerque, que ele morreu em Lisboa (nota de 1967?) e que ela morreu a 17 de março de 1988 em Carnaxide, Oeiras. O assento de Cezaltina não tem notas.",
+   "transcricao": [
+    "Assento n.º 63. À margem: «N.º 63 — Ortencia — 24 de Dezembro 1893».",
+    "Aos vinte e quatro dias do mez de Dezembro do anno de mil oito centos e noventa e trez, n'esta Egreja parochial de Nossa Senhora da Purificação de Sacavem, fóra de muros, Concelho de Loures, Diocese de Lisboa, baptizei solemnemente um individuo do sexo feminino, gemia, a quem dei o nome de Ortencia, primeira do nome, nascida em primeiro logar n'esta freguezia, entre muros, no primeiro Bairro de Lisboa, pelas oito horas da noite do dia desenove do mez de Novembro proximo passado, filha legitima de Bernardino Ferreira, trabalhador, natural d'esta freguezia, e de Victorina do Rozario, domestica, natural da freguezia d'Apelação, recebidos n'esta freguezia, aonde são moradores na parte que fica entre muros; neta paterna de Daniel Ferreira e de Anna de Jesus, e materna de Manuel Ferreira e de Luiza do Rozario. Foi padrinho Ventura Ferreira, solteiro, trabalhador, morador na freguezia d'Apelação, e madrinha Maria da Conceição, solteira, domestica, moradora n'esta freguezia entre muros, os quaes sei serem os proprios. E para constar lavrei em duplicado este assento, que depois de lido e conferido perante o pae e os padrinhos só com a madrinha assignei. Era ut supra.",
+    "Maria da Conceição",
+    "O Prior Adriano Joaquim Borges",
+    "Nota 1 à margem: «Averbamento. Casou na 3.ª Conservatória do Registo Civil de Lisboa, no dia 18 de Fevereiro corrente, com Américo Soares de Albuquerque, natural da freguesia de Santo Estêvão, concelho de Lisboa. Registo de casamento n.º 68 da dita Conservatória. Documento n.º 20, maço n.º 1(?). Loures(?), 25 de Fevereiro de 1917(?). Rasurei «com Américo». O Conservador, [assinatura]».",
+    "Nota 2 à margem: «O casamento referido no averbamento n.º 1 foi dissolvido por óbito do cônjuge Américo Soares de Albuquerque, falecido na freguesia de São Cristóvão e São Lourenço da cidade de Lisboa, no dia 23 de Abril. Boletim n.º 33(?), maço n.º 7. Em seis de Maio de mil novecentos e sessenta e sete(?). [assinatura]».",
+    "Nota 3 à margem: «N.º 3 — Faleceu no dia 17 do corrente na freguesia de Carnaxide, concelho de Oeiras. Assento de óbito n.º 162 da Conservatória de Oeiras. Boletim n.º 18, maço n.º 5, ano de 1988. Em 22 de Março de 1988. J. Pereira Gomes».",
+    "Assento n.º 64. À margem: «N.º 64 — Gemia — 24 de Dezembro 1893 — Cezaltina».",
+    "Aos vinte e quatro dias do mez de Dezembro do anno de mil oito centos e noventa e trez, n'esta Egreja parochial de Nossa Senhora da Purificação de Sacavem, fóra de muros, Concelho de Loures, Diocese de Lisboa, baptizei solemnemente um individuo do sexo feminino, gemia, a quem dei o nome de Cezaltina, primeira do nome, nascida n'esta freguezia, entre muros, pelas oito e meia horas da noite do dia desenove do mez de Novembro proximo passado, filha legitima de Bernardino Ferreira, trabalhador, natural d'esta freguezia, e de Victorina do Rozario, domestica, natural da freguezia d'Apelação, recebidos n'esta freguezia, sendo moradores na parte que fica entre muros; neta paterna de Daniel Ferreira e de Anna de Jesus, e materna de Manuel Ferreira e de Luiza do Rozario. Foi padrinho Albino Pinto, solteiro, oleiro, e madrinha Eliza Maria Joanna Pinto, solteira, domestica, moradores n'esta freguezia entre muros, os quaes sei serem os proprios. E para constar mandei por impossibilidade concluir(?) este assento, que com o padrinho assignei. Era ut supra.",
+    "Albino Pinto",
+    "O Prior Adriano Joaquim Borges"
+   ],
+   "duvidas": "As notas à margem de Hortência estão escritas muito pequenas: o ano do casamento (1917?), o número do maço e o ano da nota 2 (1967?) leem-se com dúvida. A nota 2 não escreve o ano da morte de Américo. Não sei se Hortência e Américo tiveram filhos."
+  },
+  {
    "id": "m-1896-luiz",
    "lado": "materno",
    "ano": 1896,
@@ -6285,7 +6359,7 @@ window.DADOS = {
     "Certidões de nascimento e de óbito de Bebiana Adosinda, pedidas a uma conservatória do registo civil.",
     "Onde nasceu Adelino Queirós e quem foram os pais.",
     "Óbitos de José Mendes (n. 1874) e de Bebiana do Rosário.",
-    "Batismos de Sacavém: índices de 1893 e 1894, e os livros de 1903 a 1905, que não têm índice, à procura de mais filhos de Bernardino e Victorina e de Amélia e João José Vaz.",
+    "Batismos de Sacavém: índice de 1894 e os livros de 1903 a 1905, que não têm índice, à procura de mais filhos de Bernardino e Victorina e de Amélia e João José Vaz.",
     "Batismo de Aurélio (n. 15-3-1901), talvez em Apelação, a terra da mãe.",
     "Se Ventura Ferreira e Carolina da Conceição casaram e tiveram mais filhos depois de 1899; batismos de Ventura e de Felismina do Rosário em Apelação.",
     "Se Bibiana (n. 1903) sobreviveu: o batismo não tem averbamentos.",
@@ -6306,7 +6380,8 @@ window.DADOS = {
     "Leitura certa da terra de António Fernandes Mariano(?) e Ana Gomes (492–493) e da freguesia de São Tiago onde foi batizado o filho António Fernandes (246); batismo de Thereza Maria de Jesus (247), talvez em São João da Talha.",
     "Casamento de José Marques Mendes e Maria de São Pedro em Apelação, antes de 1791: não há livro de casamentos de Apelação em linha entre 1762 e 1860.",
     "Óbito de Manuel Ferreira Sénior, entre 1836 e 1878.",
-    "Casamento de Manoel (n. 1888), filho de Bernardino, em Bucelas (1914?), e o óbito dele em Bucelas, no registo civil; filhos dele."
+    "Casamento de Manoel (n. 1888), filho de Bernardino, em Bucelas (1914?), e o óbito dele em Bucelas, no registo civil; filhos dele.",
+    "Se Cezaltina (n. 1893) sobreviveu; filhos de Hortência e Américo Soares de Albuquerque, já no registo civil de Lisboa."
    ],
    "procuras": [
     [
@@ -6456,8 +6531,8 @@ window.DADOS = {
     ],
     [
      "Mais filhos de Bernardino Ferreira e Victorina do Rosário",
-     "Índices dos batismos de Sacavém de 1888 e 1889 (imagens m0072–m0073 e m0124–m0125 do livro de 1888–1889)",
-     "Encontrado em 1888: Manoel, batizado a 25-12-1888 (n.º 60, no livro suplementar). Em 1889 não há filhos de Bernardino nem de João José Vaz."
+     "Índices dos batismos de Sacavém de 1888, 1889 e 1893 (livros de 1888–1889 e de 1893–1895)",
+     "Encontrados: Manoel, batizado a 25-12-1888 (n.º 60, no livro suplementar), e as gémeas Hortência e Cezaltina, batizadas a 24-12-1893 (n.os 63 e 64). Em 1889 não há filhos de Bernardino nem de João José Vaz; em 1893 também não há filhos de João José Vaz."
     ]
    ],
    "livros": [
