@@ -741,7 +741,8 @@ window.DADOS = {
    "texto": [
     "[provável] Pai de José Antunes (220), pelo casamento deste em Sacavém, em 1726, onde se diz que foi batizado na freguesia dos Santos Reis do Campo Grande. O nome próprio está abreviado e lê-se com dúvida. Não sei mais nada.",
     "[provável] O primeiro casamento do filho José, em Sacavém, a 16-11-1722, escreve o nome por inteiro: «Fran.co Antunes».",
-    "[provável] Pai de José, batizado no Lumiar a 5-12-1705."
+    "[provável] Pai de José, batizado no Lumiar a 5-12-1705.",
+    "[provável] Casou, já viúvo de Maria Antunes, com Maria da Conceição no Lumiar, a 14-2-1705. Era filho de Manuel Duarte e de Ana(?) Antunes, natural da freguesia dos Santos Reis (Campo Grande), onde vivia."
    ]
   },
   {
@@ -756,7 +757,8 @@ window.DADOS = {
    "texto": [
     "[provável] Mulher de Francisco(?) Antunes e mãe de José Antunes (220), pelo casamento deste em Sacavém, em 1726, onde se diz que foi batizada no Lumiar. Não sei mais nada.",
     "[provável] Também nomeada no primeiro casamento do filho José, em Sacavém, a 16-11-1722.",
-    "[provável] Mãe de José, batizado no Lumiar a 5-12-1705."
+    "[provável] Mãe de José, batizado no Lumiar a 5-12-1705.",
+    "[provável] Casou com Francisco Antunes no Lumiar, a 14-2-1705. Era filha de João Francisco e de Francisca da Costa, natural do Lumiar, onde vivia."
    ]
   },
   {
@@ -789,6 +791,58 @@ window.DADOS = {
     "[provável] Pais de uma Antónia batizada em Sacavém em 1712 e de Manuel George, que casou em Sacavém em 1724; este casamento repete as terras dos pais.",
     "[provável] Viúva em agosto de 1728, quando casaram em Sacavém os filhos Catarina Luísa e Pedro de Almeida.",
     "[provável] Casou em Sacavém a 25-4-1700 com Francisco George. Era filha de António Antunes e de Maria(?) Baptista, natural e moradora em Sacavém."
+   ]
+  },
+  {
+   "id": "m880",
+   "lado": "materno",
+   "sosa": 880,
+   "nome": "Manuel Duarte",
+   "anos": "",
+   "estado": "provável",
+   "aka": "",
+   "lugar": "Santos Reis, Campo Grande (Lisboa)",
+   "texto": [
+    "[provável] Pai de Francisco Antunes (440), pelo casamento deste no Lumiar, a 14-2-1705, que o diz natural e batizado na freguesia dos Santos Reis (Campo Grande). Não sei mais nada."
+   ]
+  },
+  {
+   "id": "m881",
+   "lado": "materno",
+   "sosa": 881,
+   "nome": "Ana(?) Antunes",
+   "anos": "",
+   "estado": "provável",
+   "aka": "",
+   "lugar": "Santos Reis, Campo Grande (Lisboa)",
+   "texto": [
+    "[provável] Mulher de Manuel Duarte (880) e mãe de Francisco Antunes (440), pelo casamento do filho no Lumiar, a 14-2-1705. O nome próprio lê-se «Anna» com alguma dúvida. Não sei mais nada."
+   ]
+  },
+  {
+   "id": "m882",
+   "lado": "materno",
+   "sosa": 882,
+   "nome": "João Francisco",
+   "anos": "",
+   "estado": "provável",
+   "aka": "",
+   "lugar": "Lumiar (Lisboa)",
+   "texto": [
+    "[provável] Pai de Maria da Conceição (441), pelo casamento dela no Lumiar, a 14-2-1705, que o diz natural e batizado na freguesia de São João Baptista do Lumiar. Não sei mais nada."
+   ]
+  },
+  {
+   "id": "m883",
+   "lado": "materno",
+   "sosa": 883,
+   "nome": "Francisca da Costa",
+   "anos": "",
+   "estado": "provável",
+   "aka": "",
+   "lugar": "Lumiar (Lisboa)",
+   "texto": [
+    "[provável] Mulher de João Francisco (882) e mãe de Maria da Conceição (441), pelo casamento da filha no Lumiar, a 14-2-1705. Não sei mais nada."
    ]
   },
   {
@@ -12147,6 +12201,44 @@ window.DADOS = {
    "duvidas": "A tinta está gasta. O nome da mãe da noiva lê-se «M.ª» com dúvida, e os nomes das testemunhas e do prior leem-se mal. Não se diz onde foi batizado o noivo; o assento diz só que a mãe dele (ou ele) era natural do lugar de Frielas."
   },
   {
+   "id": "m-1705-casamento-antunes",
+   "lado": "materno",
+   "ano": 1705,
+   "tipo": "Casamento",
+   "titulo": "Casamento de Francisco Antunes, viúvo, com Maria da Conceição, pais de José Antunes",
+   "data": "14 de fevereiro de 1705",
+   "local": "Igreja de São João Baptista do Lumiar, Lisboa",
+   "cota": "PT/TT/PRQ/PLSB18/002/C1, imagem m0984 (fl. 119v–120)",
+   "link": "https://digitarq.arquivos.pt/fileViewer/0b7aa59d63934c3daa75daf00b05fc2c?isRepresentation=false&selectedFile=26773150&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "casamento1705-francisco-antunes.jpg",
+     "legenda": "O assento: começa no fundo da página da esquerda e continua no alto da página da direita, com os nomes à margem (imagem m0984)"
+    },
+    {
+     "f": "plsb18-002-c1-m0984.jpg",
+     "legenda": "As duas páginas do livro de casamentos do Lumiar de 1665–1710 (imagem m0984)"
+    }
+   ],
+   "pessoas": [
+    "m440",
+    "m441",
+    "m880",
+    "m881",
+    "m882",
+    "m883"
+   ],
+   "parentes": [],
+   "estado": "provável",
+   "nota": "Francisco Antunes, viúvo de Maria Antunes, filho de Manuel Duarte e de Ana Antunes, naturais e batizados na freguesia dos Santos Reis (Campo Grande), onde ele vivia, casou no Lumiar a 14 de fevereiro de 1705 com Maria da Conceição, filha de João Francisco e de Francisca da Costa, naturais e batizados na freguesia de São João Baptista do Lumiar, onde ela vivia. São os nomes e as terras que os casamentos do filho José em Sacavém (1722 e 1726) dão aos pais dele, e o filho José foi batizado no Lumiar dez meses depois. Por isso ponho os pais dos noivos na árvore como «provável». Encontrei o assento pelo índice de noivos no princípio do livro («Fran.co Ant.es com M.ª da Conceição, 120»).",
+   "transcricao": [
+    "À margem: «Fr.co Antunes e Maria da Conceição».",
+    "Aos quatorze dias do mes de Fevereiro de mil setecentos e sinco annos, eu o P.e Ignacio Rebello do Amaral, Cura em esta Parochial Igreja de S. João Bap.ta do Lumear, em ella recebi in facie Ecclesiae, [folha seguinte] como manda a Santa Madre Igreja Romana e constituiçoens deste Arcebispado, na forma do Sagrado Concilio Trid.º, por marido e mulher a Francisco Antunes, veuvo que ficou de Maria Antunes, já defunta, filho de Manoel Duarte e de Anna Antunes, naturaes e baptizados na freguezia dos Santos Reis, donde elle contrahente se desobrigou a quaresma passada e nella morador; com Maria da Conceição, filha de João Francisco e de Francisca da Costa, naturaes e baptizados na freguezia de S. João Bap.ta do lugar do Lumear, termo da cidade de Lx.ª, donde ella contrahente se desobrigou a quaresma passada e nella mora; e os recebi prezentes as testemunhas Manoel Pereira de Brito, Paulo Nunes da Fonseca e João de Araujo e outras m.tas pessoas que prezentes estavão.",
+    "Assinaturas: Paulo Nunes da Fonseca, Manoel Pereira de Brito, João de Araujo(?) e o Cura Ignacio Rebello do Amaral."
+   ],
+   "duvidas": "A tinta passa de um lado para o outro da folha e mancha o texto. O nome da mãe do noivo lê-se «Anna Antunes» com alguma dúvida. Não sei se os pais dos noivos ainda eram vivos em 1705: o assento não o diz. Não li o primeiro casamento de Francisco Antunes, com Maria Antunes."
+  },
+  {
    "id": "m-1705-jose-antunes",
    "lado": "materno",
    "ano": 1705,
@@ -17867,7 +17959,7 @@ window.DADOS = {
     "Casamento civil de Luiz de Campos (n. 1886/87) com Mariana Fernandes em Loures (10-6-1911) e o óbito dele em Sacavém (24-8-1927, assento n.º 123).",
     "Confirmar no livro de batismos de Sacavém de 1667–1705, sem índice, que não há outra Antónia de Francisco George e Antónia Baptista entre 1700 e 1705; batismos de Francisco George (Frielas) e de Antónia Baptista (Sacavém), antes de 1685.",
     "Confirmar os pais de João da Silva Campos (108): o casamento dele com Jozefa Maria, antes de 1773, não está no índice de casamentos de Sacavém de 1701–1762 nem, que eu consiga ler, no de Santo Antão do Tojal de 1660–1813 (parte do índice está apagada); falta o livro de Sacavém depois de 1762, e a idade dele no óbito.",
-    "Casamento de Francisco Antunes e Maria da Conceição, pais de José Antunes (220), antes de 1705, talvez no Lumiar ou no Campo Grande."
+    "Batismos de Francisco Antunes (Santos Reis, Campo Grande) e de Maria da Conceição (Lumiar), antes de 1690; primeiro casamento de Francisco Antunes, com Maria Antunes."
    ],
    "procuras": [
     [
@@ -18284,6 +18376,11 @@ window.DADOS = {
      "Batismo de José Antunes",
      "Índices dos livros de batismos do Lumiar de 1674–1707 (letra J, inteira) e de 1704–1722 (letra J, até à folha 14)",
      "Encontrado: 5 de dezembro de 1705, folha 10v do livro de 1704–1722 (imagem m0192). Não há outro José destes pais."
+    ],
+    [
+     "Casamento de Francisco Antunes e Maria da Conceição",
+     "Índice de noivos do livro de casamentos do Lumiar de 1665–1710 (letra F)",
+     "Encontrado: 14 de fevereiro de 1705, folha 119v–120 (imagem m0984). Nomeia os pais dos dois noivos."
     ]
    ],
    "livros": [
