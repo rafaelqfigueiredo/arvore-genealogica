@@ -1,0 +1,4331 @@
+// Dados da árvore: pessoas, parentes, documentos (com legenda e transcrição) e estado da pesquisa.
+// Pode editar este ficheiro à mão; a página lê-o ao abrir.
+window.DADOS = {
+ "pessoas": [
+  {
+   "id": "m1",
+   "lado": "materno",
+   "sosa": 1,
+   "nome": "Bebiana Adosinda Mendes Queiroz",
+   "anos": "1931/32 – c. 2022",
+   "estado": "informação",
+   "aka": "",
+   "lugar": "Almada",
+   "texto": [
+    "[informação] Nasceu em 1931 ou 1932, mudou-se para Almada e morreu lá, por volta de 2022. Filha de Adelino Queirós e de Júlia Mendes. Fonte: memória da família, que confirmou os pais.",
+    "[bloqueado] O assento de nascimento e o de óbito não estão em linha: o registo civil do Porto em linha acaba em 1911. Para os confirmar é preciso pedir uma certidão a uma conservatória do registo civil (em pessoa ou pelo portal Civil Online)."
+   ]
+  },
+  {
+   "id": "m2",
+   "lado": "materno",
+   "sosa": 2,
+   "nome": "Adelino Queirós",
+   "anos": "† 1971",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "",
+   "texto": [
+    "[documentado] Casou com Júlia Mendes a 23 de novembro de 1970 (assento 656, averbado no batismo dela). O casamento terminou pela morte dele; o averbamento é de 13 de março de 1971.",
+    "[não sei] Onde nasceu e quem foram os pais. Não aparece no índice do GeneaPT."
+   ]
+  },
+  {
+   "id": "m3",
+   "lado": "materno",
+   "sosa": 3,
+   "nome": "Júlia Mendes (Queirós)",
+   "anos": "1905 – 1991",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Massarelos, Porto",
+   "texto": [
+    "[documentado] Nasceu a 14 de abril de 1905 e foi batizada a 25 de dezembro de 1905 em Massarelos, Porto. Casou com Adelino Queirós em 1970. Morreu a 25 de março de 1991 em Massarelos (assento 429/1991, averbado no batismo).",
+    "Irmãos, batizados em Massarelos (índice do GeneaPT, nível registo): Aurélio, nascido a 15-3-1901 em Sacavém e reconhecido no casamento dos pais em 1903 (documentado); Bibiana (n. 4-7-1903), Leopoldo (n. 30-10-1907) e Maria José (n. 21-11-1909), prováveis."
+   ]
+  },
+  {
+   "id": "m6",
+   "lado": "materno",
+   "sosa": 6,
+   "nome": "José Mendes",
+   "anos": "1874 – antes de 1962",
+   "estado": "documentado",
+   "aka": "José Mendes Júnior; José Mendes Oliveira",
+   "lugar": "Sacavém; Massarelos",
+   "texto": [
+    "[documentado] Nasceu a 3 de outubro de 1874 e foi batizado a 24 de outubro de 1875 em Nossa Senhora da Purificação de Sacavém. Padrinhos: Luiz Ignacio, pedreiro, avô materno, e Margarida Mendes, solteira.",
+    "[documentado] Casou a 9 de fevereiro de 1903 em Massarelos com Bebiana do Rosário; tinha 28 anos e era trabalhador. Aparece também como «José Mendes Júnior» (1901) e «José Mendes Oliveira» (1909).",
+    "[provável] Morreu antes de 1962, porque a mulher voltou a casar nesse ano. O óbito não foi lido."
+   ]
+  },
+  {
+   "id": "m7",
+   "lado": "materno",
+   "sosa": 7,
+   "nome": "Bebiana do Rosário",
+   "anos": "1881 – 196?",
+   "estado": "documentado",
+   "aka": "Bibiana do Rozario",
+   "lugar": "Apelação; Massarelos",
+   "texto": [
+    "[documentado] Nasceu a 12 de novembro de 1881 e foi batizada a 23 de janeiro de 1882 em Nossa Senhora da Encarnação de Apelação, filha natural (os pais ainda não estavam casados). Padrinhos: António Maria, fundidor, e Amélia do Rosário, de Sacavém.",
+    "[documentado] Foi legitimada no casamento dos pais, a 8 de junho de 1884, em Sacavém.",
+    "[documentado] Casou em 1903 com José Mendes, em Massarelos. Voltou a casar em Miragaia com António Francisco dos Santos (nota de 31 de janeiro de 1962). Morreu em Massarelos a 12 de maio de 196? — o último algarismo do ano não se lê."
+   ]
+  },
+  {
+   "id": "m12",
+   "lado": "materno",
+   "sosa": 12,
+   "nome": "José Mendes",
+   "anos": "c. 1844",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Sobral, Oleiros; Sacavém",
+   "texto": [
+    "[documentado] Casou a 21 de outubro de 1872 em Sacavém com Maria José. Tinha 28 anos (nascido por volta de 1844), era solteiro e trabalhador, natural e batizado em S. João Baptista do Sobral, concelho de Oleiros, «filho natural de Maria de Jesus».",
+    "[hipótese] Em Sobral, a 17 de março de 1844, nasceu um José, filho legítimo de Manuel Mendes e de Justina de Jesus. Batem o nome, a freguesia e o ano; não batem o nome da mãe nem a filiação. Não se juntam os dois sem outro documento."
+   ]
+  },
+  {
+   "id": "m13",
+   "lado": "materno",
+   "sosa": 13,
+   "nome": "Maria José",
+   "anos": "1853",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Sacavém",
+   "texto": [
+    "[documentado] No casamento de 1872 tinha 19 anos, era doméstica, natural e batizada em Sacavém, filha legítima de Luiz Ignacio e de Maximiana Maria da Conceição, moradora no largo do Bispo.",
+    "[provável] Batismo: a 10 de abril de 1853, em Sacavém, foi batizada uma Maria, nascida a 4 de fevereiro de 1853, filha de Luiz Ignacio, natural de Santa Iria de Azóia, e de Maximiana Maria da Conceição. Batem os pais, a freguesia e a idade; fica provável porque o assento diz só «Maria»."
+   ]
+  },
+  {
+   "id": "m14",
+   "lado": "materno",
+   "sosa": 14,
+   "nome": "Bernardino Ferreira Rasteiro",
+   "anos": "1857",
+   "estado": "documentado",
+   "aka": "Bernardino Ferreira; «Bernardino Teixeira» (1905)",
+   "lugar": "Sacavém",
+   "texto": [
+    "[documentado] Nasceu a 1 de maio de 1857 e foi batizado a 7 de junho de 1857 em Sacavém, filho de Daniel Rasteiro e Anna de Jesus, naturais de «Tentugal» (leitura provável), Bispado de Coimbra.",
+    "[documentado] Casou a 8 de junho de 1884 em Sacavém com Victorina do Rosário: 27 anos, solteiro, carroceiro. No mesmo ato legitimaram a filha Bebiana, nascida em 1881.",
+    "Em 1881 era fabricante. O batismo da neta Júlia (1905) chama-lhe «Bernardino Teixeira»; lê-se Ferreira por estar em dois assentos."
+   ]
+  },
+  {
+   "id": "m15",
+   "lado": "materno",
+   "sosa": 15,
+   "nome": "Victorina do Rosário",
+   "anos": "1863",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Apelação; Sacavém",
+   "texto": [
+    "[documentado] Nasceu a 4 de maio de 1863, às sete da tarde, e foi batizada a 29 de junho de 1863 em Nossa Senhora da Encarnação de Apelação, filha legítima de Manuel Ferreira Júnior, trabalhador, e de Luiza do Rosário, doméstica. Moravam no sítio do Bico (leitura provável).",
+    "[documentado] Casou a 8 de junho de 1884 em Sacavém com Bernardino Ferreira Rasteiro, com «vinte e dois anos principiados». Tinha 18 anos quando nasceu a filha Bebiana."
+   ]
+  },
+  {
+   "id": "m24",
+   "lado": "materno",
+   "sosa": 24,
+   "nome": "Pai incógnito",
+   "anos": "",
+   "estado": "não sei",
+   "aka": "",
+   "lugar": "",
+   "texto": [
+    "José Mendes (12) era «filho natural de Maria de Jesus»; o pai não é nomeado."
+   ]
+  },
+  {
+   "id": "m25",
+   "lado": "materno",
+   "sosa": 25,
+   "nome": "Maria de Jesus",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Sobral, Oleiros",
+   "texto": [
+    "[documentado] Mãe de José Mendes, de Sobral, Oleiros (casamento de 1872). Não se sabe mais nada dela."
+   ]
+  },
+  {
+   "id": "m26",
+   "lado": "materno",
+   "sosa": 26,
+   "nome": "Luiz Ignacio",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Santa Iria de Azóia; Sacavém",
+   "texto": [
+    "[documentado] Pedreiro, casado em 1875, morador no largo do Bispo, em Sacavém. Padrinho do neto José Mendes em 1875.",
+    "[provável] Natural de Santa Iria de Azóia, filho de Manuel Ignacio e de Rosa Rita (batismo de 1853)."
+   ]
+  },
+  {
+   "id": "m27",
+   "lado": "materno",
+   "sosa": 27,
+   "nome": "Maximiana Maria da Conceição",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "Maxeminiana Maria",
+   "lugar": "Sacavém",
+   "texto": [
+    "[documentado] De Sacavém. [provável] Filha de «Jozé dos Passos Campos» (leitura incerta) e de Maria da Conceição (batismo de 1853)."
+   ]
+  },
+  {
+   "id": "m28",
+   "lado": "materno",
+   "sosa": 28,
+   "nome": "Daniel Ferreira Rasteiro",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "Daniel Rasteiro; Daniel Ferreira",
+   "lugar": "Tentúgal (provável); Sacavém",
+   "texto": [
+    "[documentado] Pai de Bernardino; natural da freguesia de Santa Maria do «Moirão», Bispado de Coimbra, e morador em Sacavém (casamentos de 1884).",
+    "[provável] A terra é Tentúgal (Montemor-o-Velho): o batismo de 1857 diz «naturaes de Tentugal» e a igreja matriz de Tentúgal chama-se Santa Maria do Mourão.",
+    "[hipótese] No casamento da filha Amélia (1884) só a mãe deu consentimento; Daniel podia já ter morrido, mas o batismo de 1885 não o diz."
+   ]
+  },
+  {
+   "id": "m29",
+   "lado": "materno",
+   "sosa": 29,
+   "nome": "Anna de Jesus",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "Ana Ferreira (1882)",
+   "lugar": "Tentúgal (provável); Sacavém",
+   "texto": [
+    "[documentado] Mãe de Bernardino. Aparece como «Ana Ferreira» em 1882 e como «Anna de Jesus» em 1884, 1885 e 1886; fica Anna de Jesus, que está em três assentos."
+   ]
+  },
+  {
+   "id": "m30",
+   "lado": "materno",
+   "sosa": 30,
+   "nome": "Manuel Ferreira Júnior",
+   "anos": "1827",
+   "estado": "documentado",
+   "aka": "Manuel Ferreira «Aresta»(?)",
+   "lugar": "Apelação",
+   "texto": [
+    "[documentado] Nasceu a 6 de fevereiro de 1827 e foi batizado a 26 de fevereiro de 1827 em Apelação, filho legítimo de Manuel Ferreira, natural de Vila Nova da Palhaça (Bispado de Aveiro), e de Gertrudes Ignacia, de Apelação.",
+    "Trabalhador (1863). Aparece como Manuel Ferreira «Aresta»(?) em 1884 e 1886. Tinha 36 anos quando nasceu a filha Victorina."
+   ]
+  },
+  {
+   "id": "m31",
+   "lado": "materno",
+   "sosa": 31,
+   "nome": "Luísa do Rosário",
+   "anos": "1836",
+   "estado": "provável",
+   "aka": "Luiza do Rosário",
+   "lugar": "Apelação",
+   "texto": [
+    "[documentado] Mãe de Victorina, natural de Apelação (batismo de 1863).",
+    "[provável] Batismo: a 19 de setembro de 1836, em Apelação, foi batizada uma Luiza, nascida a 3 de setembro, filha de Joaquim José, de Camarate, e de Maria do Rosário, do Milharado. Batem os pais e a freguesia; fica provável porque havia outro Joaquim José de Sequeira de Apelação na mesma época."
+   ]
+  },
+  {
+   "id": "m52",
+   "lado": "materno",
+   "sosa": 52,
+   "nome": "Manuel Ignacio",
+   "anos": "",
+   "estado": "provável",
+   "aka": "",
+   "lugar": "",
+   "texto": [
+    "[provável] Pai de Luiz Ignacio, pelo batismo de 1853."
+   ]
+  },
+  {
+   "id": "m53",
+   "lado": "materno",
+   "sosa": 53,
+   "nome": "Rosa Rita",
+   "anos": "",
+   "estado": "provável",
+   "aka": "",
+   "lugar": "",
+   "texto": [
+    "[provável] Mãe de Luiz Ignacio, pelo batismo de 1853."
+   ]
+  },
+  {
+   "id": "m54",
+   "lado": "materno",
+   "sosa": 54,
+   "nome": "José(?) dos Passos Campos(?)",
+   "anos": "",
+   "estado": "provável",
+   "aka": "",
+   "lugar": "",
+   "texto": [
+    "[provável] Pai de Maximiana, pelo batismo de 1853; o nome lê-se com dúvida."
+   ]
+  },
+  {
+   "id": "m55",
+   "lado": "materno",
+   "sosa": 55,
+   "nome": "Maria da Conceição",
+   "anos": "",
+   "estado": "provável",
+   "aka": "",
+   "lugar": "",
+   "texto": [
+    "[provável] Mãe de Maximiana, pelo batismo de 1853."
+   ]
+  },
+  {
+   "id": "m56",
+   "lado": "materno",
+   "sosa": 56,
+   "nome": "António Rasteiro",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "",
+   "texto": [
+    "[documentado] Avô paterno de Bernardino (batismo de 1857). Bispado de Coimbra; não se sabe mais."
+   ]
+  },
+  {
+   "id": "m57",
+   "lado": "materno",
+   "sosa": 57,
+   "nome": "Maria de São Pedro",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "",
+   "texto": [
+    "[documentado] Avó paterna de Bernardino (batismo de 1857)."
+   ]
+  },
+  {
+   "id": "m58",
+   "lado": "materno",
+   "sosa": 58,
+   "nome": "Manoel S…(?)",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "",
+   "texto": [
+    "[documentado] Avô materno de Bernardino (batismo de 1857). O apelido está emendado e não se lê."
+   ]
+  },
+  {
+   "id": "m59",
+   "lado": "materno",
+   "sosa": 59,
+   "nome": "Anna …(?)",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "",
+   "texto": [
+    "[documentado] Avó materna de Bernardino (batismo de 1857). Só se lê o primeiro nome."
+   ]
+  },
+  {
+   "id": "m60",
+   "lado": "materno",
+   "sosa": 60,
+   "nome": "Manuel Ferreira Sénior",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Palhaça (Bispado de Aveiro); Apelação",
+   "texto": [
+    "[documentado] Natural de Vila Nova da Palhaça, Bispado de Aveiro; casou e morava em Apelação (batismos de 1827 e 1836). Filho de José Ferreira e Rosa Maria.",
+    "[hipótese] «Vila Nova da Palhaça» deve ser o lugar de Vila Nova, freguesia da Palhaça (hoje Oliveira do Bairro). Os batismos da Palhaça em linha começam em 1804, depois do nascimento dele."
+   ]
+  },
+  {
+   "id": "m61",
+   "lado": "materno",
+   "sosa": 61,
+   "nome": "Gertrudes Ignacia",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Apelação",
+   "texto": [
+    "[documentado] Natural de Apelação, filha de José Marques, de Cordinhã (Bispado de Coimbra), e de Maria Thereza de São Pedro, de Apelação."
+   ]
+  },
+  {
+   "id": "m62",
+   "lado": "materno",
+   "sosa": 62,
+   "nome": "Joaquim José de Sequeira",
+   "anos": "1808",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Camarate; Apelação",
+   "texto": [
+    "[documentado] Nasceu a 6 de outubro de 1808 e foi batizado a 23 de outubro em Santiago de Camarate, filho de José Tiburcio, batizado em Apelação, e de Gertrudes Magna, de Camarate.",
+    "[documentado] Avô materno de Victorina (batismo de 1863). O avô dele chamava-se José de Sequeira, o que explica o apelido.",
+    "[hipótese] Havia outro Joaquim José de Sequeira de Apelação, casado com outra Gertrudes Magna, que batizou um Joaquim em Camarate em 1808. Os avós são outros: não é o mesmo casal."
+   ]
+  },
+  {
+   "id": "m63",
+   "lado": "materno",
+   "sosa": 63,
+   "nome": "Maria do Rosário",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Milharado",
+   "texto": [
+    "[documentado] Avó materna de Victorina (batismo de 1863). [provável] Natural de S. Miguel do Milharado, filha de Francisco dos Reis e de Francisca do Rosário (batismo de 1836). Irmãos prováveis: José dos Reis e Luiza do Rosário, do Milharado."
+   ]
+  },
+  {
+   "id": "m120",
+   "lado": "materno",
+   "sosa": 120,
+   "nome": "José Ferreira",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Palhaça",
+   "texto": [
+    "[documentado] Avô paterno de Manuel Ferreira Júnior, da Palhaça, Bispado de Aveiro (batismo de 1827)."
+   ]
+  },
+  {
+   "id": "m121",
+   "lado": "materno",
+   "sosa": 121,
+   "nome": "Rosa Maria",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Palhaça",
+   "texto": [
+    "[documentado] Avó paterna de Manuel Ferreira Júnior, da Palhaça (batismo de 1827)."
+   ]
+  },
+  {
+   "id": "m122",
+   "lado": "materno",
+   "sosa": 122,
+   "nome": "José Marques",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Cordinhã",
+   "texto": [
+    "[documentado] Avô materno de Manuel Ferreira Júnior, natural de Cordinhã, Bispado de Coimbra, hoje concelho de Cantanhede (batismo de 1827)."
+   ]
+  },
+  {
+   "id": "m123",
+   "lado": "materno",
+   "sosa": 123,
+   "nome": "Maria Thereza de São Pedro",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Apelação",
+   "texto": [
+    "[documentado] Avó materna de Manuel Ferreira Júnior, natural de Apelação (batismo de 1827)."
+   ]
+  },
+  {
+   "id": "m124",
+   "lado": "materno",
+   "sosa": 124,
+   "nome": "José Tiburcio",
+   "anos": "1773 – antes de 1833",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Apelação; Camarate",
+   "texto": [
+    "[documentado] Batizado em Apelação, filho de José de Sequeira e de Elena Maria. Casou com Gertrudes Magna antes de outubro de 1808 e morava em Camarate em 1808 e 1810. Já tinha morrido em agosto de 1833.",
+    "[provável] Batismo: a 9 de maio de 1773, em Apelação, foi batizado Joseph, filho de Joseph de Sequeira e de Elena Maria. O assento diz só «Joseph»; batem os pais, a freguesia e a irmã Constança, madrinha «tia do batizado» em 1808. É o único José do casal entre 1762 e 1800."
+   ]
+  },
+  {
+   "id": "m125",
+   "lado": "materno",
+   "sosa": 125,
+   "nome": "Gertrudes Magna",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Camarate; Apelação",
+   "texto": [
+    "[documentado] Batizada em Camarate, filha de Mathias de Sousa e de Maria do Nascimento. Morava em Apelação em 1836."
+   ]
+  },
+  {
+   "id": "m126",
+   "lado": "materno",
+   "sosa": 126,
+   "nome": "Francisco dos Reis",
+   "anos": "",
+   "estado": "provável",
+   "aka": "",
+   "lugar": "Milharado",
+   "texto": [
+    "[provável] Pai de Maria do Rosário, do Milharado (batismo de 1836)."
+   ]
+  },
+  {
+   "id": "m127",
+   "lado": "materno",
+   "sosa": 127,
+   "nome": "Francisca do Rosário",
+   "anos": "",
+   "estado": "provável",
+   "aka": "",
+   "lugar": "Milharado",
+   "texto": [
+    "[provável] Mãe de Maria do Rosário, do Milharado (batismo de 1836)."
+   ]
+  },
+  {
+   "id": "m248",
+   "lado": "materno",
+   "sosa": 248,
+   "nome": "José de Sequeira",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Apelação",
+   "texto": [
+    "[documentado] Pai de José Tiburcio, natural de Apelação (batismos de 1808 e 1810). Casou com Elena Maria em Apelação antes de 1773.",
+    "Filhos encontrados em Apelação: Joseph (1773, o provável José Tiburcio), Joaquim (n. 4-12-1774) e Constança (n. 29-12-1780)."
+   ]
+  },
+  {
+   "id": "m249",
+   "lado": "materno",
+   "sosa": 249,
+   "nome": "Elena Maria",
+   "anos": "1747",
+   "estado": "provável",
+   "aka": "Helena",
+   "lugar": "Rio de Mouro; Apelação",
+   "texto": [
+    "[documentado] Mãe de José Tiburcio, natural de Rio de Mouro (Sintra).",
+    "[provável] É a Helena batizada a 23 de julho de 1747 em Rio de Mouro, filha de João Simões e Isabel Maria, do lugar do Cassém. Batem os pais e a terra; não há outra Helena do casal entre 1742 e 1757."
+   ]
+  },
+  {
+   "id": "m250",
+   "lado": "materno",
+   "sosa": 250,
+   "nome": "Mathias de Sousa",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "",
+   "texto": [
+    "[documentado] Avô materno de Joaquim (1808) e Fortunato (1810), pai de Gertrudes Magna. Não se sabe mais."
+   ]
+  },
+  {
+   "id": "m251",
+   "lado": "materno",
+   "sosa": 251,
+   "nome": "Maria do Nascimento",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "",
+   "texto": [
+    "[documentado] Avó materna de Joaquim (1808) e Fortunato (1810), mãe de Gertrudes Magna."
+   ]
+  },
+  {
+   "id": "m496",
+   "lado": "materno",
+   "sosa": 496,
+   "nome": "José de Sequeira",
+   "anos": "",
+   "estado": "provável",
+   "aka": "",
+   "lugar": "Apelação",
+   "texto": [
+    "[provável] Avô paterno nos batismos de 1773, 1774 e 1781 em Apelação, onde morava."
+   ]
+  },
+  {
+   "id": "m497",
+   "lado": "materno",
+   "sosa": 497,
+   "nome": "Micaela da Rosa",
+   "anos": "",
+   "estado": "provável",
+   "aka": "",
+   "lugar": "Apelação",
+   "texto": [
+    "[provável] Avó paterna nos batismos de 1773, 1774 e 1781 em Apelação."
+   ]
+  },
+  {
+   "id": "m498",
+   "lado": "materno",
+   "sosa": 498,
+   "nome": "João Simões",
+   "anos": "1720",
+   "estado": "provável",
+   "aka": "",
+   "lugar": "Negrais (Almargem do Bispo); Rio de Mouro",
+   "texto": [
+    "[documentado] Casou a 17 de novembro de 1743 em Rio de Mouro com Isabel Maria, viúva. Era filho de Domingos João e de Domingas João, já defunta, do lugar dos Negrais, Almargem do Bispo, onde foi batizado.",
+    "[provável] É o João batizado a 15 de agosto de 1720 em Almargem do Bispo, filho de Domingos João e Domingas João; o apelido Simões deve vir do padrinho, João Simões.",
+    "Filhas batizadas em Rio de Mouro: Domingas (1745), Helena (1747), Maxima (1749) e Maria (1752)."
+   ]
+  },
+  {
+   "id": "m499",
+   "lado": "materno",
+   "sosa": 499,
+   "nome": "Isabel Maria",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Cassém, Rio de Mouro",
+   "texto": [
+    "[documentado] Filha de João Dias e de Domingas Hieronyma, do lugar do Cassém, onde foi batizada. Viúva de Pedro Gonçalves, que morreu no Hospital Real de Todos os Santos, em Lisboa, em 1743. Casou com João Simões a 17 de novembro de 1743."
+   ]
+  },
+  {
+   "id": "m996",
+   "lado": "materno",
+   "sosa": 996,
+   "nome": "Domingos João",
+   "anos": "",
+   "estado": "provável",
+   "aka": "",
+   "lugar": "Negrais, Almargem do Bispo",
+   "texto": [
+    "[documentado] Casou a 26 de outubro de 1711 em Almargem do Bispo com Domingas João. Filho de António Ribeiro(?), já defunto, e de Isabel Domingues, da Pilroeira(?), freguesia de Santa Maria Madalena do Parcifal(?) — lugares que se leem mal.",
+    "[documentado] Do lugar dos Negrais em 1743 (casamento do filho João)."
+   ]
+  },
+  {
+   "id": "m997",
+   "lado": "materno",
+   "sosa": 997,
+   "nome": "Domingas João",
+   "anos": "1685 – antes de 1743",
+   "estado": "provável",
+   "aka": "",
+   "lugar": "Negrais, Almargem do Bispo",
+   "texto": [
+    "[documentado] Filha de Pedro João e Maria João, do lugar dos Negrais, onde foi batizada (casamento de 1711). Já tinha morrido em novembro de 1743.",
+    "[provável] Batismo a 28 de outubro(?) de 1685 em Almargem do Bispo, filha de Pedro João e Maria João, dos Negrais. Não há outra Domingas destes pais entre 1681 e 1696."
+   ]
+  },
+  {
+   "id": "m998",
+   "lado": "materno",
+   "sosa": 998,
+   "nome": "João Dias",
+   "anos": "",
+   "estado": "provável",
+   "aka": "",
+   "lugar": "Braga; Cassém",
+   "texto": [
+    "[provável] Natural de Valbemfeito(?), freguesia de Santa Maria, Arcebispado de Braga. Pai de Isabel Maria (casamento de 1743)."
+   ]
+  },
+  {
+   "id": "m999",
+   "lado": "materno",
+   "sosa": 999,
+   "nome": "Domingas Hieronyma",
+   "anos": "",
+   "estado": "provável",
+   "aka": "",
+   "lugar": "Cassém, Rio de Mouro",
+   "texto": [
+    "[provável] Natural de Rio de Mouro, do lugar do Cassém. Mãe de Isabel Maria (casamento de 1743)."
+   ]
+  },
+  {
+   "id": "m1992",
+   "lado": "materno",
+   "sosa": 1992,
+   "nome": "António Ribeiro(?)",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "",
+   "texto": [
+    "[documentado] Pai de Domingos João, já defunto em 1711. O apelido lê-se com dúvida."
+   ]
+  },
+  {
+   "id": "m1993",
+   "lado": "materno",
+   "sosa": 1993,
+   "nome": "Isabel Domingues",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "",
+   "texto": [
+    "[documentado] Mãe de Domingos João (casamento de 1711)."
+   ]
+  },
+  {
+   "id": "m1994",
+   "lado": "materno",
+   "sosa": 1994,
+   "nome": "Pedro João",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Negrais, Almargem do Bispo",
+   "texto": [
+    "[documentado] Casou a 4 de novembro de 1674 em Almargem do Bispo com Maria João; ambos batizados nessa igreja. Filho de Felipe João, já defunto, e de Isabel Simões, do lugar dos Negrais.",
+    "[hipótese] Havia outro Pedro João nos Negrais, casado em 1685 com Maria Henriques."
+   ]
+  },
+  {
+   "id": "m1995",
+   "lado": "materno",
+   "sosa": 1995,
+   "nome": "Maria João",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Negrais, Almargem do Bispo",
+   "texto": [
+    "[documentado] Filha de Pedro Simões e de Maria João, moradores nos Negrais (casamento de 1674)."
+   ]
+  },
+  {
+   "id": "m3988",
+   "lado": "materno",
+   "sosa": 3988,
+   "nome": "Felipe João",
+   "anos": "† antes de 1674",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Negrais",
+   "texto": [
+    "[documentado] Dos Negrais; já tinha morrido em novembro de 1674."
+   ]
+  },
+  {
+   "id": "m3989",
+   "lado": "materno",
+   "sosa": 3989,
+   "nome": "Isabel Simões",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Negrais",
+   "texto": [
+    "[documentado] Dos Negrais (casamento do filho, 1674)."
+   ]
+  },
+  {
+   "id": "m3990",
+   "lado": "materno",
+   "sosa": 3990,
+   "nome": "Pedro Simões",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Negrais",
+   "texto": [
+    "[documentado] Morador nos Negrais em 1674."
+   ]
+  },
+  {
+   "id": "m3991",
+   "lado": "materno",
+   "sosa": 3991,
+   "nome": "Maria João",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Negrais",
+   "texto": [
+    "[documentado] Moradora nos Negrais em 1674."
+   ]
+  },
+  {
+   "id": "p1",
+   "lado": "paterno",
+   "sosa": 1,
+   "nome": "Avó paterna",
+   "anos": "",
+   "estado": "omitido",
+   "aka": "",
+   "lugar": "",
+   "texto": [
+    "Pessoa viva: fica fora deste documento."
+   ]
+  },
+  {
+   "id": "p2",
+   "lado": "paterno",
+   "sosa": 2,
+   "nome": "Joaquim (Vitorino)",
+   "anos": "1903 – 1980",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Bensafrim; Lagos",
+   "texto": [
+    "[documentado] Nasceu a 4 de janeiro de 1903, às quatro da tarde, e foi batizado a 21 de maio de 1903 em São Bartolomeu de Bensafrim, filho legítimo de José Victorino, trabalhador, de Odiáxere, e de Maria Theresa, de Bensafrim, moradores no sítio do Cotifo (leitura incerta). Padrinho: Joaquim Victorino, solteiro, lavrador.",
+    "[documentado] Pela margem do batismo: casou a 28 de junho de 1956 na igreja de Bensafrim com Teresa Joaquina, natural de Bensafrim; o casamento foi dissolvido por óbito da mulher; morreu a 29 de setembro de 1980 na freguesia de Santa Maria, Lagos.",
+    "[provável] Que este Joaquim é o bisavô: a família confirmou que bate certo. O nome «Vitorino» deve vir do pai.",
+    "[hipótese] O casamento de 1956 é o religioso; pode ter havido antes um casamento só civil, que não foi visto."
+   ]
+  },
+  {
+   "id": "p3",
+   "lado": "paterno",
+   "sosa": 3,
+   "nome": "Teresa Joaquina",
+   "anos": "† antes de 1980",
+   "estado": "não sei",
+   "aka": "",
+   "lugar": "Bensafrim",
+   "texto": [
+    "[documentado] Natural de Bensafrim, pela margem do batismo de Joaquim. Morreu antes dele.",
+    "[não sei] Nascimento e pais. Das 13 Teresas batizadas em Bensafrim de 1900 a 1905, onze casaram com outro homem ou morreram noutra data. Duas sem nota na margem ficam como hipótese fraca: 1901 n.º 4 (filha de Manuel Francisco Serrão e Catarina da Costa) e 1902 n.º 11 (filha de José Domingos Pacheco e Isabel de Jesus)."
+   ]
+  },
+  {
+   "id": "p4",
+   "lado": "paterno",
+   "sosa": 4,
+   "nome": "José Victorino",
+   "anos": "1867",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Odiáxere; Bensafrim",
+   "texto": [
+    "[documentado] Nasceu a 27 de fevereiro de 1867 e foi batizado a 24 de março de 1867 em Odiáxere, «segundo do nome», filho de Manoel Joaquim e Victorina Maria, trabalhadores, do sítio do Monte Ruivo.",
+    "[documentado] Casou em Bensafrim a 6 de setembro de 1898 com Maria Theresa; tinha 31 anos, era trabalhador e solteiro."
+   ]
+  },
+  {
+   "id": "p5",
+   "lado": "paterno",
+   "sosa": 5,
+   "nome": "Maria Theresa",
+   "anos": "1874",
+   "estado": "documentado",
+   "aka": "batizada só «Maria»",
+   "lugar": "Bensafrim",
+   "texto": [
+    "[documentado] Nasceu a 28 de dezembro de 1874 e foi batizada a 31 de dezembro de 1874 em Bensafrim, filha do segundo casamento de Miguel José Correia d'Almeida, lavrador, e do primeiro de Theresa de Jesus. Padrinhos: o avô Manuel Barbudo e «sua mulher» Luiza(?) Maria, do Cotifo.",
+    "[não sei] Porque a madrinha, mulher de Manuel Barbudo, se chama Luiza(?) Maria e não Ignácia: pode ser má leitura ou um segundo casamento dele. Tinha 23 anos no casamento de 1898."
+   ]
+  },
+  {
+   "id": "p8",
+   "lado": "paterno",
+   "sosa": 8,
+   "nome": "Manuel Joaquim",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Odiáxere (Monte Ruivo)",
+   "texto": [
+    "[documentado] Casou em Odiáxere a 16(?) de outubro de 1855 com Victorina Maria, ambos solteiros. Filho de José Joaquim e Francisca Maria. Trabalhador, morador no Monte Ruivo em 1867.",
+    "[não sei] As naturalidades divergem entre assentos: em 1898 ele é de Odiáxere e ela do Marmelete; em 1867 é ao contrário. Os batismos de ambos não foram lidos."
+   ]
+  },
+  {
+   "id": "p9",
+   "lado": "paterno",
+   "sosa": 9,
+   "nome": "Victorina Maria",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Odiáxere",
+   "texto": [
+    "[documentado] Filha de José Duarte (Netto) e de Maria Victorina, de Odiáxere (casamento de 1855).",
+    "Irmã: Thereza Maria, que casou a 10-1-1860 em Odiáxere com António de Jesus, viúvo; testemunhas António Joaquim Barbudo e José Joaquim Barbudo, do Cotifo."
+   ]
+  },
+  {
+   "id": "p10",
+   "lado": "paterno",
+   "sosa": 10,
+   "nome": "Miguel José Correia d'Almeida",
+   "anos": "c. 1831",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Bensafrim",
+   "texto": [
+    "[documentado] Casou em Bensafrim a 3 de setembro de 1867 com Theresa de Jesus: tinha 36 anos, natural de Bensafrim, viúvo de Rosa de Jesus, filho de Jacinto d'Almeida e Joaquina Theresa. Lavrador (1874)."
+   ]
+  },
+  {
+   "id": "p11",
+   "lado": "paterno",
+   "sosa": 11,
+   "nome": "Theresa de Jesus",
+   "anos": "1847",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Bensafrim (Cotifo)",
+   "texto": [
+    "[documentado] Nasceu a 5 de maio de 1847 no Cotifo e foi batizada a 16 de maio de 1847 em Bensafrim, filha de Manuel Rodrigues e Ignácia Maria. Padrinho: o tio António Joaquim.",
+    "[documentado] Casou com 20 anos, solteira, a 3 de setembro de 1867, com consentimento do pai."
+   ]
+  },
+  {
+   "id": "p16",
+   "lado": "paterno",
+   "sosa": 16,
+   "nome": "José Joaquim",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Marmelete ou Odiáxere",
+   "texto": [
+    "[documentado] Pai de Manuel Joaquim. Do Marmelete (1855) ou de Odiáxere (1867): os assentos divergem."
+   ]
+  },
+  {
+   "id": "p17",
+   "lado": "paterno",
+   "sosa": 17,
+   "nome": "Francisca Maria",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Marmelete",
+   "texto": [
+    "[documentado] Mãe de Manuel Joaquim, do Marmelete (1855 e 1867)."
+   ]
+  },
+  {
+   "id": "p18",
+   "lado": "paterno",
+   "sosa": 18,
+   "nome": "José Duarte Netto",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "José Duarte",
+   "lugar": "Odiáxere",
+   "texto": [
+    "[documentado] Pai de Victorina Maria, de Odiáxere (1855, 1860 e 1867)."
+   ]
+  },
+  {
+   "id": "p19",
+   "lado": "paterno",
+   "sosa": 19,
+   "nome": "Maria Victorina",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Odiáxere ou Alvor",
+   "texto": [
+    "[documentado] Mãe de Victorina Maria; de Odiáxere em 1855 e de Alvor em 1867."
+   ]
+  },
+  {
+   "id": "p20",
+   "lado": "paterno",
+   "sosa": 20,
+   "nome": "Jacinto d'Almeida",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Alferce(?)",
+   "texto": [
+    "[documentado] Pai de Miguel (casamento de 1867, batismo de 1874). Pais por procurar."
+   ]
+  },
+  {
+   "id": "p21",
+   "lado": "paterno",
+   "sosa": 21,
+   "nome": "Joaquina Theresa",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "",
+   "texto": [
+    "[documentado] Mãe de Miguel (casamento de 1867, batismo de 1874). Pais por procurar."
+   ]
+  },
+  {
+   "id": "p22",
+   "lado": "paterno",
+   "sosa": 22,
+   "nome": "Manuel Rodrigues Barbudo",
+   "anos": "1809",
+   "estado": "documentado",
+   "aka": "Manoel Rodrigues; Manoel Rodrigues Pacheco; Manuel Barbudo",
+   "lugar": "Bensafrim (Cotifo)",
+   "texto": [
+    "[documentado] Batismo de «José e Manoel gemeos», nascidos a 1 de setembro de 1809 e batizados a 17 de setembro em Bensafrim, filhos de Joaquim da Conceição Barbudo e de Thereza Maria Pacheca, moradores no Cotifo. [provável, forte] Que o gémeo Manoel é ele.",
+    "[documentado] Padrinho a 31-7-1831, solteiro, com a irmã Helena(?). Casou em Odiáxere a 29 de agosto de 1837 com Ignácia Maria, com licença do Prior de São Sebastião de Lagos. Padrinho com a mulher a 15-10-1843.",
+    "Filhos, em Bensafrim, moradores no Cotifo: Carolina (n. 17-2-1841), Maria (n. 16-5-1844), Thereza (n. 5-5-1847, a linha direta) e António (bat. 28-10-1849, provável). Nenhum filho nos batismos de Bensafrim de 1832 a 1840."
+   ]
+  },
+  {
+   "id": "p23",
+   "lado": "paterno",
+   "sosa": 23,
+   "nome": "Ignácia Maria",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "Ignácia da Conceição; Ignácia de Jesus",
+   "lugar": "São Sebastião de Lagos (Saragaçal)",
+   "texto": [
+    "[documentado] Da freguesia de São Sebastião de Lagos, do Saragaçal (1844). Filha legítima de Domingos dos Reis, de Odiáxere, e de Thereza de Jesus, de Lagos (casamento de 1837). Batismo por procurar."
+   ]
+  },
+  {
+   "id": "p32",
+   "lado": "paterno",
+   "sosa": 32,
+   "nome": "Joaquim Duarte",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Odiáxere",
+   "texto": [
+    "[documentado] Avô paterno de Manuel Joaquim (casamento de 1855)."
+   ]
+  },
+  {
+   "id": "p33",
+   "lado": "paterno",
+   "sosa": 33,
+   "nome": "Francisca Maria",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Marmelete",
+   "texto": [
+    "[documentado] Avó paterna de Manuel Joaquim (casamento de 1855)."
+   ]
+  },
+  {
+   "id": "p34",
+   "lado": "paterno",
+   "sosa": 34,
+   "nome": "Manuel Pacheco",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Marmelete",
+   "texto": [
+    "[documentado] Avô materno de Manuel Joaquim (casamento de 1855)."
+   ]
+  },
+  {
+   "id": "p35",
+   "lado": "paterno",
+   "sosa": 35,
+   "nome": "Ignácia Maria",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Marmelete",
+   "texto": [
+    "[documentado] Avó materna de Manuel Joaquim (casamento de 1855)."
+   ]
+  },
+  {
+   "id": "p36",
+   "lado": "paterno",
+   "sosa": 36,
+   "nome": "José Duarte",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "São Sebastião de Lagos",
+   "texto": [
+    "[documentado] Avô paterno de Victorina Maria (casamento de 1855)."
+   ]
+  },
+  {
+   "id": "p37",
+   "lado": "paterno",
+   "sosa": 37,
+   "nome": "Catharina Maria",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Odiáxere",
+   "texto": [
+    "[documentado] Avó paterna de Victorina Maria (casamento de 1855)."
+   ]
+  },
+  {
+   "id": "p38",
+   "lado": "paterno",
+   "sosa": 38,
+   "nome": "Manuel da Conceição",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Vila Nova de Portimão",
+   "texto": [
+    "[documentado] Avô materno de Victorina Maria (casamento de 1855)."
+   ]
+  },
+  {
+   "id": "p39",
+   "lado": "paterno",
+   "sosa": 39,
+   "nome": "Victorina Maria",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Alvor",
+   "texto": [
+    "[documentado] Avó materna de Victorina Maria (casamento de 1855)."
+   ]
+  },
+  {
+   "id": "p44",
+   "lado": "paterno",
+   "sosa": 44,
+   "nome": "Joaquim José Barbudo",
+   "anos": "1772",
+   "estado": "documentado",
+   "aka": "Joaquim da Conceição Barbudo; Joaquim Barbudo",
+   "lugar": "Bensafrim (Cotifo)",
+   "texto": [
+    "[documentado] Nasceu a 23 de novembro de 1772 e foi batizado a 30 de novembro em Bensafrim, filho de José da Conceição Barbudo e Francisca da Conceição. [provável] Que é ele: o assento diz só «Joaquim».",
+    "[documentado] Segundo casamento a 19 de fevereiro de 1805 no Marmelete com Thereza Maria Pacheca; ele viúvo, morador no monte do Cotifo. O primeiro casamento, com Maria da Glória, não foi lido.",
+    "Filhos do segundo casamento, em Bensafrim: Maria (1806), Maria, «segunda deste nome» (1807), os gémeos José e Manoel (1809), Maria (1813), António (1817), Joaquina (1820); e ainda Francisca Thereza (casou em 1835) e Elena Joaquina (casou em 1837)."
+   ]
+  },
+  {
+   "id": "p45",
+   "lado": "paterno",
+   "sosa": 45,
+   "nome": "Thereza Maria Pacheca",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "Thereza de Jesus; Thereza Pacheca",
+   "lugar": "Marmelete; Bensafrim",
+   "texto": [
+    "[documentado] Do Marmelete, solteira em 1805, filha de Manoel Rodrigues e Maria Vicência, moradores no monte do Pocil.",
+    "[não sei] Nasceu depois de fevereiro de 1780; os batismos do Marmelete de 1779 a 1801 não estão em linha. De onde vem o apelido Pacheca."
+   ]
+  },
+  {
+   "id": "p46",
+   "lado": "paterno",
+   "sosa": 46,
+   "nome": "Domingos dos Reis",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Odiáxere",
+   "texto": [
+    "[documentado] De Odiáxere, filho de José Gonçalves, da Mexilhoeira, e de Ignácia Maria, de Odiáxere (casamento da filha, 1837)."
+   ]
+  },
+  {
+   "id": "p47",
+   "lado": "paterno",
+   "sosa": 47,
+   "nome": "Thereza de Jesus",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Lagos",
+   "texto": [
+    "[documentado] De Lagos, filha de Luís António, de Lagos, e de Maria da Conceição, da Bordeira (casamento da filha, 1837)."
+   ]
+  },
+  {
+   "id": "p88",
+   "lado": "paterno",
+   "sosa": 88,
+   "nome": "José da Conceição Barbudo",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Bensafrim",
+   "texto": [
+    "[documentado] Casou em Bensafrim a 1 de dezembro de 1759 com Francisca da Conceição. Filho de António de Barbudo e de Maria Caxeda(?) — que pode ser Paxeca, isto é, Pacheca —, moradores no sítio de Valdelarros(?).",
+    "[provável] Uma filha, Brízida Joaquina, casou com José Rodrigues, filho de Manoel Rodrigues e Maria Vicência. Outra filha casou com Vicente António."
+   ]
+  },
+  {
+   "id": "p89",
+   "lado": "paterno",
+   "sosa": 89,
+   "nome": "Francisca da Conceição",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Bensafrim",
+   "texto": [
+    "[documentado] «Francisca da Conceição de Jezus(?)», filha de António de Carvalho e Maria Fernandes, já defuntos em 1759, da Corte do Ripo(?)."
+   ]
+  },
+  {
+   "id": "p90",
+   "lado": "paterno",
+   "sosa": 90,
+   "nome": "Manoel Rodrigues",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Marmelete (Pocil)",
+   "texto": [
+    "[documentado] Casou no Marmelete a 7 de fevereiro de 1780 com Maria Vicência. Filho de Ponciano da Costa, já defunto, e de Francisca Duarte."
+   ]
+  },
+  {
+   "id": "p91",
+   "lado": "paterno",
+   "sosa": 91,
+   "nome": "Maria Vicência",
+   "anos": "1757",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Marmelete (Rua Nova)",
+   "texto": [
+    "[documentado] Batismo de Maria, nascida a 9 de setembro de 1757 no Marmelete, filha de José Rodrigues Andrez e de Vicência de Jesus Maria, da Rua Nova. [provável, forte] Que é ela: única filha Maria de José entre 1752 e 1768; 22 anos em 1780.",
+    "Irmãos: Ignacio (1753, da primeira mulher do pai), Claudina (1760), Daniel (1765) e Manoel (1768)."
+   ]
+  },
+  {
+   "id": "p92",
+   "lado": "paterno",
+   "sosa": 92,
+   "nome": "José Gonçalves",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Mexilhoeira",
+   "texto": [
+    "[documentado] Avô paterno de Ignácia Maria (casamento de 1837)."
+   ]
+  },
+  {
+   "id": "p93",
+   "lado": "paterno",
+   "sosa": 93,
+   "nome": "Ignácia Maria",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Odiáxere",
+   "texto": [
+    "[documentado] Avó paterna de Ignácia Maria (casamento de 1837)."
+   ]
+  },
+  {
+   "id": "p94",
+   "lado": "paterno",
+   "sosa": 94,
+   "nome": "Luís António",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Lagos",
+   "texto": [
+    "[documentado] Avô materno de Ignácia Maria (casamento de 1837)."
+   ]
+  },
+  {
+   "id": "p95",
+   "lado": "paterno",
+   "sosa": 95,
+   "nome": "Maria da Conceição",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Bordeira",
+   "texto": [
+    "[documentado] Avó materna de Ignácia Maria (casamento de 1837)."
+   ]
+  },
+  {
+   "id": "p176",
+   "lado": "paterno",
+   "sosa": 176,
+   "nome": "António de Barbudo",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "",
+   "texto": [
+    "[documentado] Pai de José da Conceição Barbudo (casamento de 1759). No batismo de 1772 aparece como «Antonio … Barbud(?)»."
+   ]
+  },
+  {
+   "id": "p177",
+   "lado": "paterno",
+   "sosa": 177,
+   "nome": "Maria Caxeda ou Paxeca(?)",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "",
+   "texto": [
+    "[documentado] Mãe de José da Conceição Barbudo; o apelido lê-se com dúvida e pode ser Pacheca. No batismo de 1772: «Maria Pacheca(?)»."
+   ]
+  },
+  {
+   "id": "p178",
+   "lado": "paterno",
+   "sosa": 178,
+   "nome": "António de Carvalho",
+   "anos": "† antes de 1759",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "",
+   "texto": [
+    "[documentado] Pai de Francisca da Conceição, já defunto em 1759. O batismo de 1772 escreve «Antonio de Travassos(?)», que o casamento corrige."
+   ]
+  },
+  {
+   "id": "p179",
+   "lado": "paterno",
+   "sosa": 179,
+   "nome": "Maria Fernandes",
+   "anos": "† antes de 1759",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "",
+   "texto": [
+    "[documentado] Mãe de Francisca da Conceição, já defunta em 1759."
+   ]
+  },
+  {
+   "id": "p180",
+   "lado": "paterno",
+   "sosa": 180,
+   "nome": "Ponciano da Costa",
+   "anos": "† antes de 1780",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Marmelete",
+   "texto": [
+    "[documentado] Casou no Marmelete a 9 de junho de 1750 com Francisca Duarte. Filho de Manoel Luiz(?) e Catherina da Costa, do Pacil. Já defunto em 1780."
+   ]
+  },
+  {
+   "id": "p181",
+   "lado": "paterno",
+   "sosa": 181,
+   "nome": "Francisca Duarte",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Marmelete",
+   "texto": [
+    "[documentado] Filha de Francisco Rodrigues e Margarida Lopes, do Pé de Frio (casamento de 1750)."
+   ]
+  },
+  {
+   "id": "p182",
+   "lado": "paterno",
+   "sosa": 182,
+   "nome": "José Rodrigues Andrez",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Marmelete (Rua Nova)",
+   "texto": [
+    "[documentado] Primeiro casamento a 24 de janeiro de 1752 com Maria Vicente, filha de Domingos Vicente e Catherina Pacheca. Segundo casamento a 3 de fevereiro de 1756, viúvo, com Vicência de Jesus. Filho de Lourenço Rodrigues Andrez e Izabel de Souza.",
+    "[provável, forte] Que é o avô materno de Thereza Maria Pacheca. O batismo de Maria Vicência (1757) mostra que a mãe é a segunda mulher; Catherina Pacheca fica fora da linha direta."
+   ]
+  },
+  {
+   "id": "p183",
+   "lado": "paterno",
+   "sosa": 183,
+   "nome": "Vicência de Jesus (Maria)",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "Vicência Maria; Vicência de Jesus Maria",
+   "lugar": "Marmelete",
+   "texto": [
+    "[documentado] Segunda mulher de José Rodrigues Andrez (1756), filha de Domingos Pires e Francisca de Jesus."
+   ]
+  },
+  {
+   "id": "p360",
+   "lado": "paterno",
+   "sosa": 360,
+   "nome": "Manoel Luiz(?)",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Pacil",
+   "texto": [
+    "[documentado] Pai de Ponciano da Costa (casamento de 1750); o nome lê-se com dúvida."
+   ]
+  },
+  {
+   "id": "p361",
+   "lado": "paterno",
+   "sosa": 361,
+   "nome": "Catherina da Costa",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Pacil",
+   "texto": [
+    "[documentado] Mãe de Ponciano da Costa (casamento de 1750)."
+   ]
+  },
+  {
+   "id": "p362",
+   "lado": "paterno",
+   "sosa": 362,
+   "nome": "Francisco Rodrigues",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Pé de Frio",
+   "texto": [
+    "[documentado] Pai de Francisca Duarte (casamento de 1750)."
+   ]
+  },
+  {
+   "id": "p363",
+   "lado": "paterno",
+   "sosa": 363,
+   "nome": "Margarida Lopes",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Pé de Frio",
+   "texto": [
+    "[documentado] Mãe de Francisca Duarte (casamento de 1750)."
+   ]
+  },
+  {
+   "id": "p364",
+   "lado": "paterno",
+   "sosa": 364,
+   "nome": "Lourenço Rodrigues Andrez",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "",
+   "texto": [
+    "[documentado] Pai de José Rodrigues Andrez (batismo de 1757)."
+   ]
+  },
+  {
+   "id": "p365",
+   "lado": "paterno",
+   "sosa": 365,
+   "nome": "Izabel de Souza",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "",
+   "texto": [
+    "[documentado] Mãe de José Rodrigues Andrez (batismo de 1757)."
+   ]
+  },
+  {
+   "id": "p366",
+   "lado": "paterno",
+   "sosa": 366,
+   "nome": "Domingos Pires",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "",
+   "texto": [
+    "[documentado] Pai de Vicência de Jesus (casamento de 1756, batismo de 1757)."
+   ]
+  },
+  {
+   "id": "p367",
+   "lado": "paterno",
+   "sosa": 367,
+   "nome": "Francisca de Jesus",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "",
+   "texto": [
+    "[documentado] Mãe de Vicência de Jesus (casamento de 1756, batismo de 1757)."
+   ]
+  }
+ ],
+ "parentes": [
+  {
+   "id": "r-aurelio",
+   "lado": "materno",
+   "ancora": [
+    "m3"
+   ],
+   "nome": "Aurélio, Bibiana, Leopoldo e Maria José",
+   "relacao": "irmãos de Júlia",
+   "texto": "Aurélio (n. 1901, Sacavém, reconhecido no casamento de 1903 — documentado); Bibiana (1903), Leopoldo (1907) e Maria José (1909), batizados em Massarelos — prováveis, pelo índice do GeneaPT.",
+   "estado": "provável"
+  },
+  {
+   "id": "r-margarida",
+   "lado": "materno",
+   "ancora": [
+    "m6",
+    "m12",
+    "m13"
+   ],
+   "nome": "Margarida",
+   "relacao": "irmã de José Mendes (1874)",
+   "texto": "Nasceu em novembro de 1872 (dia provável 17) e foi batizada a 2 de janeiro de 1873 em Sacavém. Não se encontraram outros filhos de José Mendes e Maria José nos batismos de Sacavém de 1875 a 1881.",
+   "estado": "documentado"
+  },
+  {
+   "id": "r-avelino",
+   "lado": "materno",
+   "ancora": [
+    "m7",
+    "m14",
+    "m15"
+   ],
+   "nome": "Avelino",
+   "relacao": "irmão de Bebiana do Rosário",
+   "texto": "Nasceu a 26 de janeiro de 1886 em Sacavém e foi batizado a 18 de julho de 1886. Padrinhos: Ventura Ferreira e Felismina do Rosário, «tios maternos do baptizado». Nota à margem: «fallecido» em outubro de 1903 (provável).",
+   "estado": "documentado"
+  },
+  {
+   "id": "r-ventura",
+   "lado": "materno",
+   "ancora": [
+    "m15",
+    "m30",
+    "m31"
+   ],
+   "nome": "Ventura Ferreira e Felismina do Rosário",
+   "relacao": "irmãos de Victorina",
+   "texto": "Solteiros, moradores em Apelação em 1886. O batismo do Avelino chama-lhes tios maternos.",
+   "estado": "documentado"
+  },
+  {
+   "id": "r-amelia",
+   "lado": "materno",
+   "ancora": [
+    "m14",
+    "m28",
+    "m29"
+   ],
+   "nome": "Amélia Ferreira",
+   "relacao": "irmã de Bernardino",
+   "texto": "Casou a 1 de junho de 1884 em Sacavém com João José Braz(?), trabalhador. Tinha 19 anos e era filha de Daniel Ferreira Rasteiro e Anna de Jesus. Mesma testemunha do casamento do irmão, uma semana depois.",
+   "estado": "documentado"
+  },
+  {
+   "id": "r-rasteiros",
+   "lado": "materno",
+   "ancora": [
+    "m14",
+    "m28",
+    "m29"
+   ],
+   "nome": "José Ferreira Rasteiro e Maria de Jesus Rasteiro",
+   "relacao": "prováveis irmãos de Bernardino",
+   "texto": "Solteiros, de Sacavém; padrinhos do Daniel (1885), filho da Amélia. O assento não diz que são tios.",
+   "estado": "provável"
+  },
+  {
+   "id": "r-manuel-rasteiro",
+   "lado": "materno",
+   "ancora": [
+    "m14"
+   ],
+   "nome": "Manuel Rasteiro",
+   "relacao": "parente de Bernardino (hipótese)",
+   "texto": "Casado, trabalhador, testemunha do casamento de Bernardino em 1884. Pode ser irmão ou outro parente.",
+   "estado": "hipótese"
+  },
+  {
+   "id": "r-daniel",
+   "lado": "materno",
+   "ancora": [
+    "m7",
+    "m28",
+    "m29"
+   ],
+   "nome": "Daniel",
+   "relacao": "primo direito de Bebiana do Rosário",
+   "texto": "Filho de João José Braz(?) e de Amélia Ferreira. Nasceu a 8 de março de 1885 em Sacavém e foi batizado a 24 de maio de 1885.",
+   "estado": "documentado"
+  },
+  {
+   "id": "r-jose-1836",
+   "lado": "materno",
+   "ancora": [
+    "m30",
+    "m60",
+    "m61"
+   ],
+   "nome": "José",
+   "relacao": "irmão de Manuel Ferreira Júnior",
+   "texto": "Nasceu a 18 de novembro de 1836 e foi batizado a 26 de dezembro de 1836 em Apelação.",
+   "estado": "documentado"
+  },
+  {
+   "id": "r-joao-ferreira",
+   "lado": "materno",
+   "ancora": [
+    "m30",
+    "m60",
+    "m61"
+   ],
+   "nome": "João Ferreira",
+   "relacao": "provável irmão de Manuel Ferreira Júnior",
+   "texto": "Casou em Apelação a 26 de janeiro de 1863, com 43 anos, com Joaquina da Encarnação, viúva. O pai era natural do Bispado de Aveiro e a mãe de Apelação.",
+   "estado": "provável"
+  },
+  {
+   "id": "r-fortunato",
+   "lado": "materno",
+   "ancora": [
+    "m62",
+    "m124",
+    "m125"
+   ],
+   "nome": "Fortunato José",
+   "relacao": "irmão de Joaquim José de Sequeira",
+   "texto": "Nasceu a 25 de fevereiro de 1810 e foi batizado a 25 de março de 1810 em Camarate. Casou a 19(?) de agosto de 1833 no Milharado com Catharina da Conceição.",
+   "estado": "documentado"
+  },
+  {
+   "id": "r-outro-joaquim",
+   "lado": "materno",
+   "ancora": [
+    "m62",
+    "m496",
+    "m497"
+   ],
+   "nome": "Outro Joaquim de Camarate (1807)",
+   "relacao": "outro casal com nomes parecidos",
+   "texto": "Filho de Joaquim José de Sequeira, de Apelação, e de Gertrudes Magna do Amor Divino, com avós José de Sequeira e Micaela Rosa. Os avós são outros, por isso não é o mesmo casal; o pai pode ser irmão mais novo de José de Sequeira (248).",
+   "estado": "hipótese"
+  },
+  {
+   "id": "r-joaquim-1774",
+   "lado": "materno",
+   "ancora": [
+    "m124",
+    "m248",
+    "m249"
+   ],
+   "nome": "Joaquim e Constança",
+   "relacao": "irmãos de José Tiburcio",
+   "texto": "Joaquim, nascido a 4 de dezembro de 1774; Constança, nascida a 29 de dezembro de 1780 e batizada a 11 de janeiro de 1781, madrinha do sobrinho Joaquim em 1808. Ambos batizados em Apelação.",
+   "estado": "provável"
+  },
+  {
+   "id": "r-irmas-helena",
+   "lado": "materno",
+   "ancora": [
+    "m249",
+    "m498",
+    "m499"
+   ],
+   "nome": "Domingas, Maxima e Maria",
+   "relacao": "irmãs de Elena Maria",
+   "texto": "Batizadas em Rio de Mouro: Domingas (16-5-1745), Maxima (29-5-1749) e Maria (9-2-1752). Os quatro batismos dão os mesmos avós.",
+   "estado": "provável"
+  },
+  {
+   "id": "r-domingos-1717",
+   "lado": "materno",
+   "ancora": [
+    "m498",
+    "m996",
+    "m997"
+   ],
+   "nome": "Domingos",
+   "relacao": "possível irmão de João Simões",
+   "texto": "Batizado a 28 de novembro de 1717 em Almargem do Bispo, filho de Domingos João e Domingas João, dos Negrais. O nome do pai está escrito de forma estranha.",
+   "estado": "hipótese"
+  },
+  {
+   "id": "r-gemeo-jose",
+   "lado": "paterno",
+   "ancora": [
+    "p22",
+    "p44",
+    "p45"
+   ],
+   "nome": "José Barbudo",
+   "relacao": "irmão gémeo de Manuel",
+   "texto": "Casou em Odiáxere a 12-4-1836 com Brittes Maria. Filhos no Cotifo: Maria (1837), Joaquim (1839), Francisco (1842) e Francisca (1845).",
+   "estado": "documentado"
+  },
+  {
+   "id": "r-elena",
+   "lado": "paterno",
+   "ancora": [
+    "p22",
+    "p44",
+    "p45"
+   ],
+   "nome": "Elena Joaquina",
+   "relacao": "irmã de Manuel",
+   "texto": "Madrinha em 1831. Casou em Odiáxere a 29-8-1837, no mesmo dia que Manuel, com Manoel do Nascimento.",
+   "estado": "documentado"
+  },
+  {
+   "id": "r-francisca-thereza",
+   "lado": "paterno",
+   "ancora": [
+    "p22",
+    "p44",
+    "p45"
+   ],
+   "nome": "Francisca Thereza",
+   "relacao": "irmã de Manuel",
+   "texto": "Casou em São Sebastião de Lagos a 28-4-1835 com Manoel Dias.",
+   "estado": "documentado"
+  },
+  {
+   "id": "r-irmaos-barbudo",
+   "lado": "paterno",
+   "ancora": [
+    "p22",
+    "p44",
+    "p45"
+   ],
+   "nome": "Maria (1806), Maria (1807), Maria (1813), António (1817) e Joaquina (1820)",
+   "relacao": "irmãos de Manuel",
+   "texto": "Batizados em Bensafrim. António Joaquim Barbudo, «do Cotifo», testemunha em 1860 e 1867 e padrinho da sobrinha Thereza em 1847, é provavelmente o António de 1817.",
+   "estado": "documentado"
+  },
+  {
+   "id": "r-filhos-manuel",
+   "lado": "paterno",
+   "ancora": [
+    "p11",
+    "p22",
+    "p23"
+   ],
+   "nome": "Carolina (1841), Maria (1844) e António (1849)",
+   "relacao": "irmãos de Theresa de Jesus",
+   "texto": "Batizados em Bensafrim, moradores no Cotifo. António, batizado a 28-10-1849, fica provável.",
+   "estado": "documentado"
+  },
+  {
+   "id": "r-thereza-maria",
+   "lado": "paterno",
+   "ancora": [
+    "p9",
+    "p18",
+    "p19"
+   ],
+   "nome": "Thereza Maria",
+   "relacao": "irmã de Victorina Maria",
+   "texto": "Casou a 10-1-1860 em Odiáxere com António de Jesus, viúvo, como filha de «José Duarte Netto» e Maria Victorina.",
+   "estado": "documentado"
+  },
+  {
+   "id": "r-irmaos-vicencia",
+   "lado": "paterno",
+   "ancora": [
+    "p91",
+    "p182",
+    "p183"
+   ],
+   "nome": "Ignacio, Claudina, Daniel e Manoel",
+   "relacao": "irmãos de Maria Vicência",
+   "texto": "Ignacio (n. 1-3-1753, da primeira mulher do pai), Claudina (n. 10-1-1760), Daniel (n. 3-5-1765) e Manoel (n. 24-1-1768), batizados no Marmelete.",
+   "estado": "documentado"
+  },
+  {
+   "id": "r-brizida",
+   "lado": "paterno",
+   "ancora": [
+    "p88",
+    "p89",
+    "p90",
+    "p91"
+   ],
+   "nome": "Brízida Joaquina",
+   "relacao": "filha de José da Conceição Barbudo",
+   "texto": "Casou com José Rodrigues, filho de Manoel Rodrigues e Maria Vicência: as duas famílias cruzaram-se duas vezes.",
+   "estado": "provável"
+  }
+ ],
+ "documentos": [
+  {
+   "id": "m-1674-casamento",
+   "lado": "materno",
+   "ano": 1674,
+   "tipo": "Casamento",
+   "titulo": "Casamento de Pedro João e Maria João",
+   "data": "4 de novembro de 1674",
+   "local": "Almargem do Bispo, Sintra",
+   "cota": "PT/TT/PRQ/PSNT03/002/0001, imagem 35, página da esquerda",
+   "link": "https://digitarq.arquivos.pt/fileViewer/eb0c381ec8194ac8952e30ccae238e7f?isRepresentation=false&selectedFile=27829095&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "casamento1674-pedro-maria.jpg",
+     "legenda": "Recorte do assento"
+    }
+   ],
+   "pessoas": [
+    "m1994",
+    "m1995",
+    "m3988",
+    "m3989",
+    "m3990",
+    "m3991"
+   ],
+   "parentes": [],
+   "estado": "documentado",
+   "nota": "",
+   "transcricao": [
+    "[Margem:] Pedro João, Maria João",
+    "Aos quatro dias do mes de Novembro de mil e seiscentos e setenta e quatro annos, em presença de mim João Simões, digo, nesta Igreja de São Pedro de Almargem do Bispo, em presença de mim João Simões, Cura da ditta Igreja, e sendo presentes por testemunhas Pedro Cabral(?) e Pedro da Costa, moradores neste lugar de Almargem, se casarão por palavras de presente Pedro João, filho de Felippe João, já defunto, e de Isabel Simões, moradores que forão no lugar dos Negrais, com Maria João, filha de Pedro Simões e de Maria João, moradores no mesmo lugar, e eles contrahentes baptizados nesta Igreja de São Pedro de Almargem do Bispo; de que fiz este assento e o assignei com as dittas testemunhas."
+   ],
+   "duvidas": "O apelido da primeira testemunha («Cabral»?) lê-se com dúvida."
+  },
+  {
+   "id": "m-1685-domingas",
+   "lado": "materno",
+   "ano": 1685,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Domingas (provável Domingas João)",
+   "data": "28 de outubro(?) de 1685",
+   "local": "Almargem do Bispo, Sintra",
+   "cota": "PT/TT/PRQ/PSNT03/001/0004, imagem 85",
+   "link": "https://digitarq.arquivos.pt/fileViewer/d66be5a8a66c4b7c90409a1693d3c109?isRepresentation=false&selectedFile=27826680&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "batismo1685-domingas.jpg",
+     "legenda": "Recorte do assento, que começa no fim da página da esquerda"
+    }
+   ],
+   "pessoas": [
+    "m997",
+    "m1994",
+    "m1995"
+   ],
+   "parentes": [],
+   "estado": "provável",
+   "nota": "",
+   "transcricao": [
+    "[Margem:] D.as (Domingas)",
+    "Aos vinte e oito dias do mes de Outubro(?) de mil e seis centos e oitenta e sinquo annos baptizei a Domingas, filha de Pedro João e de sua mulher Maria João, moradores no lugar, no lugar dos Negraes. Forão padrinhos Antonio Jorge e Domingas Pereira(?).",
+    "O Cura João(?) Simões(?)"
+   ],
+   "duvidas": "O mês («Outubro»?), o apelido da madrinha e o nome do cura leem-se com dúvida; a palavra «lugar» está repetida no original."
+  },
+  {
+   "id": "m-1711-casamento",
+   "lado": "materno",
+   "ano": 1711,
+   "tipo": "Casamento",
+   "titulo": "Casamento de Domingos João e Domingas João",
+   "data": "26 de outubro de 1711",
+   "local": "Almargem do Bispo, Sintra",
+   "cota": "PT/TT/PRQ/PSNT03/002/0002, imagem 65, página da esquerda",
+   "link": "https://digitarq.arquivos.pt/fileViewer/ff8a6229006540079eb7716d64d2ce50?isRepresentation=false&selectedFile=27829897&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "casamento1711-pais-joao.jpg",
+     "legenda": "Recorte do assento"
+    }
+   ],
+   "pessoas": [
+    "m996",
+    "m997",
+    "m1992",
+    "m1993",
+    "m1994",
+    "m1995"
+   ],
+   "parentes": [],
+   "estado": "documentado",
+   "nota": "",
+   "transcricao": [
+    "[Margem:] Domingos João e Domingas João",
+    "Aos vinte e seis dias do mes de Outubro de mil sette centos e onze annos, nesta Igreja de São Pedro de Almargem do Bispo, em prezença de mim Manoel Simões, Cura da ditta Igreja, e sendo prezentes por testemunhas Domingos Francisco, morador no lugar dos Negrais, e Gaspar Simões Carneiro, morador neste lugar do Almargem, se cazarão por palavras de prezente Domingos João, filho de Antonio Ribeiro, já defuncto, e de sua molher Izabel Domingues, moradores na Ribroeira(?), freguezia de Santa Maria Magdalena do Pacigal(?), aonde o contrahente foy baptizado, com Domingas João, filha de Pedro João e de sua molher Maria João, moradores no lugar dos Negrais desta freguezia, aonde a contrahente foy baptizada, e ambos nella moradores, aonde se dezobrigarão a quaresma passada; de que fiz este termo e assignei com as testemunhas.",
+    "O Cura Manoel Simões"
+   ],
+   "duvidas": "O lugar e a freguesia do noivo («Ribroeira», «Pacigal»?) e o apelido do pai («Ribeiro»?) leem-se com dúvida."
+  },
+  {
+   "id": "m-1720-joao",
+   "lado": "materno",
+   "ano": 1720,
+   "tipo": "Batismo",
+   "titulo": "Batismo de João (provável João Simões)",
+   "data": "15 de agosto de 1720",
+   "local": "Almargem do Bispo, Sintra",
+   "cota": "PT/TT/PRQ/PSNT03/001/0005, imagem 129, página da esquerda",
+   "link": "https://digitarq.arquivos.pt/fileViewer/b92d798dc7c340e0881b8c3789067927?isRepresentation=false&selectedFile=27828231&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "joao1720-batismo.jpg",
+     "legenda": "Recorte do assento"
+    }
+   ],
+   "pessoas": [
+    "m498",
+    "m996",
+    "m997"
+   ],
+   "parentes": [],
+   "estado": "provável",
+   "nota": "",
+   "transcricao": [
+    "[Margem:] João",
+    "Aos quinze dias do Mes de Agosto do anno de mil e sette centos e vinte baptizei João, filho de Domingos João e de sua mulher Domingas João, do lugar dos Negrais(?), [que] naceo em quatro(?) de Agosto do mesmo anno. Forão padrinhos João Simões e Maria Simões, do lugar dos Negrais(?), desta freguezia; de que fiz este termo e assignei dia, mes e anno ut supra.",
+    "O Cura João de Almeida(?) […]"
+   ],
+   "duvidas": "O nome do lugar («Negrais»?), o dia do nascimento e o nome do cura leem-se com dúvida. A ligação a João Simões (498) é provável."
+  },
+  {
+   "id": "m-1743-casamento",
+   "lado": "materno",
+   "ano": 1743,
+   "tipo": "Casamento",
+   "titulo": "Casamento de João Simões e Isabel Maria",
+   "data": "17 de novembro de 1743",
+   "local": "Rio de Mouro, Sintra",
+   "cota": "PT/TT/PRQ/PSNT08/002/C1, imagem m0054, página da direita",
+   "link": "https://digitarq.arquivos.pt/fileViewer/aa79905e95ec49e394c20bd94ee4cd63?isRepresentation=false&selectedFile=27893093&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "casamento1743-simoes.jpg",
+     "legenda": "Recorte do assento"
+    }
+   ],
+   "pessoas": [
+    "m498",
+    "m499",
+    "m996",
+    "m997",
+    "m998",
+    "m999"
+   ],
+   "parentes": [],
+   "estado": "documentado",
+   "nota": "",
+   "transcricao": [
+    "[Margem:] João Simões, Izabel Maria — Cassem",
+    "Aos dezassete dias do Mez de Novembro do anno de mil sette centos quarenta e tres, de manhan, sete e meya(?), em esta Parochial Igreja de Nossa Senhora de Bellem do lugar de Rio de Mouro, em prezença do Padre Leandro Coelho, Cura, e das testemunhas abaixo nomeadas, se receberão por palavras de prezente in facie Ecclesiae, e na forma que manda a Santa Madre Igreja de Roma, João Simões e Izabel Maria, viuva que ficou de Pedro Gonçalves, que falleceo no Hospital de Todos os Santos da cidade de Lisboa em vinte e nove de Março deste prezente anno de mil sette centos quarenta e tres, como consta da certidão dos assentos da Casa […] do Hospital Real. Elle contrahente filho legitimo de Domingos João e de sua molher Domingas João, já defunta, do lugar dos […](?), da freguezia de São Pedro de Almargem do Bispo, aonde elle contrahente foi baptizado; ella contrahente filha de João Dias e de Domingas Hieronyma, do lugar do Cassem desta freguezia, aonde ella contrahente foi baptizada. Sendo a tudo prezentes por testemunhas Joseph […], do lugar do Cassem, e Joseph Pires(?), do lugar de […], freguezia de São Julião(?), e Joseph […], do lugar de […], e outras mais pessoas; e por verdade fiz este termo que commigo assignarão dia, mes e anno ut supra.",
+    "O Padre Leandro Coelho [e assinaturas das testemunhas]"
+   ],
+   "duvidas": "A hora, a data da morte do primeiro marido (29 de março?), os lugares e os nomes das testemunhas leem-se mal."
+  },
+  {
+   "id": "m-1747-helena",
+   "lado": "materno",
+   "ano": 1747,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Helena (provável Elena Maria)",
+   "data": "23 de julho de 1747",
+   "local": "Rio de Mouro, Sintra",
+   "cota": "PT/TT/PRQ/PSNT08/001/B1, imagem m0168",
+   "link": "https://digitarq.arquivos.pt/fileViewer/af448b204b9945d89a005c9aef92b295?isRepresentation=false&selectedFile=27896308&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "helena1747-batismo.jpg",
+     "legenda": "Recorte do assento"
+    }
+   ],
+   "pessoas": [
+    "m249",
+    "m498",
+    "m499",
+    "m996",
+    "m997",
+    "m998",
+    "m999"
+   ],
+   "parentes": [],
+   "estado": "provável",
+   "nota": "",
+   "transcricao": [
+    "[Margem:] Helena — Cassem",
+    "Aos vinte e tres do Mez de Julho do anno de mil sette centos quarenta e sette, eu Leandro Coelho, Cura na Igreja de Nossa Senhora de Bellem do lugar de Rio de Mouro, baptizei e puz os santos oleos a Helena, filha legitima de João Simões e de sua molher Izabel Maria, moradores no lugar do Cassem desta freguezia, aonde os dittos pais forão recebidos. Forão padrinhos Domingos João e sua molher Maria Hieronyma, moradores no lugar de […](?), freguezia de Nossa Senhora da Misericordia da Villa de Bellas. Netta pella via paterna de Domingos João, do lugar da Abrunheira(?), freguezia de São Martinho(?), e de Domingas João, do lugar da […](?), freguezia de São Marcos(?) do Bispo; e pella materna de João Dias, natural do lugar de […] da freguezia de Santa Maria de […], Arcebispado de Braga, e de Domingas Hieronyma, do lugar do Cassem desta freguezia.",
+    "O Cura Leandro Coelho"
+   ],
+   "duvidas": "Os nomes dos lugares e freguesias dos avós leem-se mal. O assento não dá a data de nascimento. A ligação a Elena Maria é provável."
+  },
+  {
+   "id": "p-1750-casamento",
+   "lado": "paterno",
+   "ano": 1750,
+   "tipo": "Casamento",
+   "titulo": "Casamento de Ponciano da Costa e Francisca Duarte",
+   "data": "9 de junho de 1750",
+   "local": "Marmelete, Monchique",
+   "cota": "PT/TT/PRQ/PMCQ02/002/C3, imagem 52, página da esquerda, segundo assento",
+   "link": "https://digitarq.arquivos.pt/details?id=332b2cf0d7d9497b9711543764c299e0",
+   "imagens": [
+    {
+     "f": "1750-casamento-ponciano-costa-francisca-duarte-marmelete-c3-img52.jpg",
+     "legenda": "Recorte do assento"
+    }
+   ],
+   "pessoas": [
+    "p180",
+    "p181",
+    "p360",
+    "p361",
+    "p362",
+    "p363"
+   ],
+   "parentes": [],
+   "estado": "documentado",
+   "nota": "",
+   "transcricao": [
+    "[Margem:] Ponciano da Costa / Fr.ca Duarte",
+    "Aos nove dias do mez de Junho de mil e sette centos e sincoenta annos, nesta Parochial Igreja de N. Snra da Encarnação do Marmelete em prezença de mim o P.e Francisco Joze Furtado Coadjutor nesta mesma Igreja, e das testemunhas abaixo asignadas contrahirão o sacramento do Matrimonio por palavras de prezente na forma do Sagrado Concilio Tridentino e Constituições deste Bispado Ponciano da Costa solteyro filho de Manoel Luiz(?) e de Catherina da Costa moradores no Pacil e Francisca Duarte solteyra filha de Francisco Rodrigues e de Margarida Lopes moradores no Pé de Frio, todos desta freguezia de q. fiz este termo q. asignei com as testemunhas Lourenço Roiz do Cortino(?) e Manoel Roiz Dias do Bejeyro(?) limite desta freguezia dia ut supra. O Coadjutor Francisco Joze Furtado"
+   ],
+   "duvidas": "Leituras com dúvida: «Luiz», «Cortino» e «Bejeyro», que pode ser o lugar que outra leitura deu «… do Besteiro(?)» em 1780."
+  },
+  {
+   "id": "p-1752-casamento",
+   "lado": "paterno",
+   "ano": 1752,
+   "tipo": "Casamento",
+   "titulo": "Primeiro casamento de José Rodrigues Andrez, com Maria Vicente",
+   "data": "24 de janeiro de 1752",
+   "local": "Marmelete, Monchique",
+   "cota": "PT/TT/PRQ/PMCQ02/002/C3, imagem 55, página da esquerda",
+   "link": "https://digitarq.arquivos.pt/details?id=332b2cf0d7d9497b9711543764c299e0",
+   "imagens": [
+    {
+     "f": "1752-casamento-jose-rodrigues-andrez-maria-vicente-marmelete-c3-img55.jpg",
+     "legenda": "Recorte do assento"
+    },
+    {
+     "f": "1752-casamento-releitura-catherina-pacheca-marmelete-c3-img55.jpg",
+     "legenda": "Recorte ampliado de «Catherina Pacheca»"
+    }
+   ],
+   "pessoas": [
+    "p182",
+    "p364",
+    "p365"
+   ],
+   "parentes": [],
+   "estado": "documentado",
+   "nota": "Maria Vicente, a primeira mulher, não é antepassada direta: a mãe de Maria Vicência é a segunda mulher.",
+   "transcricao": [
+    "[Margem:] Jozé Roiz Andrez, e Mª Vte",
+    "Aos vinte e quatro dias do mez de Janeyro de mil sette centos e sincoenta e dous annos nesta Parochial Igreja de Nossa Senhora da Encarnação do Marmelete, em prezença de mim o Padre Domingos Coelho de Almeyda Cura desta mesma Igreja, e das testemunhas Manoel Dias cazado e morador na rua nova, e Antonio Duarte cazado e morador no Brandão: Celebrárão o sacramento do Matrimonio por palavras de prezente na forma do Sagrado Concilio Tridentino e Constituições deste Bispado Jozé Rodrigues Andrez solteyro filho legitimo de Lourenço Rodrigues Andrez e de Izabel de Souza, e Maria Vicente solteyra filha legitima de Domingos Vicente e de Catherina Pa-checa(?), todos moradores na Rua nova limite desta mesma freguezia: de que fiz este termo, que comigo asignárão as ditas testemunhas dia ut supra. O Cura Domingos Coelho de Almeyda"
+   ],
+   "duvidas": "Leitura com dúvida: «Pa-checa» está partido no fim da linha; a primeira letra pode ser P ou B."
+  },
+  {
+   "id": "p-1753-ignacio",
+   "lado": "paterno",
+   "ano": 1753,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Ignacio, meio-irmão de Maria Vicência",
+   "data": "1753 (nasceu a 1 de março)",
+   "local": "Marmelete, Monchique",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B3, imagem 228, página da direita",
+   "link": "https://digitarq.arquivos.pt/details?id=c8d30e7165fb4115add4844098f73634",
+   "imagens": [
+    {
+     "f": "1753-batismo-ignacio-meio-irmao-marmelete-b3-img228.jpg",
+     "legenda": "Recorte do assento"
+    }
+   ],
+   "pessoas": [
+    "p182",
+    "p364",
+    "p365"
+   ],
+   "parentes": [
+    "r-irmaos-vicencia"
+   ],
+   "estado": "documentado",
+   "nota": "",
+   "transcricao": [
+    "[Margem:] Ignacio",
+    "Ignacio, filho de José Rodrigues Andrez e de sua legitima mulher Maria Vicente, moradores na Rua Nova, limitte desta freguezia do Marmelete, netto pela parte paterna de Lourenço Rodrigues Andrez e de Izabel de Souza, e pela materna de Domingos Vicente e de Maria Pacheca, todos do mesmo sitio da Rua Nova; nasceo em o primeyro dia do mez de Março de mil sette centos e cincoenta e tres annos, e foy baptizado por mim o Padre Domingos Coelho de Almeyda, Cura desta Igreja de Nossa Senhora da Encarnação, Parochial de Seus Pays, e lhe puz os Santos Oleos aos outo dias do dito mez e era assima. Foram padrinhos Antonio Duarte e sua mulher Marianna Farias, do Brandão, desta freguezia; de que fiz este termo, que assigney dia ut supra.",
+    "O Padre Domingos Coelho de Almeyda"
+   ],
+   "duvidas": "As notas a lápis na margem direita são do arquivo, não do assento."
+  },
+  {
+   "id": "p-1756-casamento",
+   "lado": "paterno",
+   "ano": 1756,
+   "tipo": "Casamento",
+   "titulo": "Segundo casamento de José Rodrigues Andrez, com Vicência de Jesus",
+   "data": "3 de fevereiro de 1756",
+   "local": "Marmelete, Monchique",
+   "cota": "PT/TT/PRQ/PMCQ02/002/C3, imagem 68, página da esquerda",
+   "link": "https://digitarq.arquivos.pt/details?id=332b2cf0d7d9497b9711543764c299e0",
+   "imagens": [
+    {
+     "f": "1756-casamento-jose-rodrigues-andrez-vicencia-jesus-marmelete-c3-img68.jpg",
+     "legenda": "Recorte do assento"
+    }
+   ],
+   "pessoas": [
+    "p182",
+    "p183",
+    "p364",
+    "p365",
+    "p366",
+    "p367"
+   ],
+   "parentes": [],
+   "estado": "documentado",
+   "nota": "",
+   "transcricao": [
+    "[Margem:] Joze Roiz Andrez e Vicencia de Jezus",
+    "Aos tres dias do mez de Fevereyro de mil sette centos e sincoenta e seis annos nesta Parochial Igreja de Nossa Senhora da Encarnação deste Lugar do Marmelete, na prezença de mim o Padre Domingos Coelho de Almeyda Cura desta mesma Igreja, e das testemunhas Antonio Duarte cazado e morador no Brandão, e Jozé Rodrigues viuvo e morador na Malhada Velha(?): celebrárão o Sacramento do Matrimonio por palavras de prezente na forma do Sagrado Concilio Tridentino, e Constituições deste Bispado Jozé Rodrigues Andrez viuvo de Maria Vicente morador na Rua nova, e Vicencia de Jezus solteyra filha legitima de Domingos Pires(?) e de Francisca de Jezus moradora neste mesmo lugar do Marmelete: de que fiz este termo, que comigo asignárão as ditas testemunhas dia ut supra. O Cura Domingos Coelho de Almeyda"
+   ],
+   "duvidas": "Leituras com dúvida: «Pires» e «Malhada Velha»."
+  },
+  {
+   "id": "p-1757-maria",
+   "lado": "paterno",
+   "ano": 1757,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Maria (Maria Vicência)",
+   "data": "1757 (nasceu a 9 de setembro)",
+   "local": "Marmelete, Monchique",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B4, imagem 10, página da direita, segundo assento",
+   "link": "https://digitarq.arquivos.pt/details?id=21d4b04cf3834d848bf996fc720c27e4",
+   "imagens": [
+    {
+     "f": "1757-batismo-maria-vicencia-marmelete-b4-img10.jpg",
+     "legenda": "Recorte do assento"
+    }
+   ],
+   "pessoas": [
+    "p91",
+    "p182",
+    "p183",
+    "p364",
+    "p365",
+    "p366",
+    "p367"
+   ],
+   "parentes": [],
+   "estado": "provável",
+   "nota": "Única filha Maria de José Rodrigues Andrez entre 1752 e 1768; teria 22 anos em 1780.",
+   "transcricao": [
+    "[Margem:] Maria",
+    "Maria filha de Jozé Rodrigues Andrez, e de sua legitima mulher Vicencia de Jezus Maria moradores na Rua nova limitte desta freguezia do Marmelete, netta pela parte paterna de Lourenço Rodrigues Andrez, e de Izabel de Souza do mesmo sitio, e pela materna de Domingos Pires, e de Francisca de Jezus deste Lugar: nasceo aos nove dias do mez de Setembro de mil, sette centos e sincoenta e sette annos; e foy baptizada por mim o Padre Domingos Coelho de Almeyda Cura desta Igreja de Nossa Senhora da Encarnação Parochial destes Pays, e lhe puz os Santos oleos aos quinze dias do dito mez e era assima. Foraõ padrinhos Elias(?) Pires(?) Vianna solteyro filho de Domingos Pires, e de Francisca de Jezus, e Izabel Fernandes viuva de Pedro Vicente da Rua nova: de que fiz este termo, que assigney dia ut supra. O Cura Domingos Coelho de Almeyda"
+   ],
+   "duvidas": "Leituras com dúvida: o nome do padrinho. Seja qual for, é filho de Domingos Pires e de Francisca de Jesus, ou seja, irmão da mãe. O apelido «Pires» do pai de Vicência, que se leu com dúvida no casamento de 1756, aparece claro aqui e nos batismos de Claudina, Daniel e Manoel."
+  },
+  {
+   "id": "p-1759-casamento",
+   "lado": "paterno",
+   "ano": 1759,
+   "tipo": "Casamento",
+   "titulo": "Casamento de José da Conceição Barbudo e Francisca da Conceição",
+   "data": "1 de dezembro de 1759",
+   "local": "Bensafrim, Lagos",
+   "cota": "PT/TT/PRQ/PLGS02/004/M4, imagem 241, página da direita, segundo assento",
+   "link": "https://digitarq.arquivos.pt/details?id=ddb9ac82dd024046a181b7728ab5b397",
+   "imagens": [
+    {
+     "f": "1759-casamento-jose-conceicao-barbudo-francisca-bensafrim-m4-img241.jpg",
+     "legenda": "Recorte do assento"
+    }
+   ],
+   "pessoas": [
+    "p88",
+    "p89",
+    "p176",
+    "p177",
+    "p178",
+    "p179"
+   ],
+   "parentes": [],
+   "estado": "documentado",
+   "nota": "",
+   "transcricao": [
+    "[Margem:] Jozé da Conceição de Barbudo com Fran.ca da Conceição de Jezus(?)",
+    "Ao primeiro dia do mes de Dezembro da Era de mil e settecentos e sincoenta e [sincoenta] e nove annos na minha presença e das testemunhas abaixo assignadas se receberam por palavras de presente na forma do Sagrado Concílio Trid. e Const. deste Bisp.do Jozé da Conceição de Barbudo filho de Antonio de Barbudo e de Maria Caxeda(?) moradores no sítio(?) de Valdelarros(?), com Francisca da Conceição de Jezus(?) filha de Ant.o de Carvalho já defunto e de Maria Fernandes já defunta moradores que foram na Corte do Ripo(?) desta freguezia de Bemsafrim; foram testemunhas presentes o Alferes Theodózio Bravo, o Alferes Pedro da Costa Duarte e o Alferes Greg.o Lour.ço todos moradores neste lugar, de que fiz este termo que assignei dia mes e Era ut supra. O Cura Lour.ço Dias de Abreu(?)"
+   ],
+   "duvidas": "O padre escreveu «sincoenta» duas vezes no ano. O assento anterior, de 14-11-1759, e o seguinte na imagem 242, de 21-01-1760, confirmam 1759. Leituras com dúvida: «Caxeda», que pode ser «Paxeca», isto é, Pacheca; «sítio de Valdelarros»; «Ripo»; «de Jezus»; o apelido do cura."
+  },
+  {
+   "id": "p-1760-claudina",
+   "lado": "paterno",
+   "ano": 1760,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Claudina, irmã de Maria Vicência",
+   "data": "1760 (nasceu a 10 de janeiro)",
+   "local": "Marmelete, Monchique",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B4, imagem 25, página da esquerda",
+   "link": "https://digitarq.arquivos.pt/details?id=21d4b04cf3834d848bf996fc720c27e4",
+   "imagens": [
+    {
+     "f": "1760-batismo-claudina-irma-marmelete-b4-img25.jpg",
+     "legenda": "Recorte do assento"
+    }
+   ],
+   "pessoas": [
+    "p182",
+    "p183",
+    "p364",
+    "p365",
+    "p366",
+    "p367"
+   ],
+   "parentes": [
+    "r-irmaos-vicencia"
+   ],
+   "estado": "documentado",
+   "nota": "",
+   "transcricao": [
+    "[Margem:] Claudina",
+    "Claudina, filha de José Rodrigues Andrez e de sua legitima mulher Vicencia de Jesus Maria, moradores na Rua Nova, limite desta freguezia do Marmelete, netta pela parte paterna de Lourenço Rodrigues Andrez e de Izabel de Souza, do mesmo sitio, e pela materna de Domingos Pires e de Francisca de Jesus, deste lugar; nasceo aos dez dias do mez de Janeyro de mil sette centos e sessenta annos, e foy baptizada por mim o Padre Domingos Coelho de Almeyda, Cura desta Igreja de Nossa Senhora da Encarnação, Parochial de seus pays, e lhe puz os Santos Oleos aos dezasette dias do dito mez e era assima. Foram padrinhos Manoel Dias, casado, e sua filha Angelica Maria, solteyra, moradores na Rua Nova desta freguezia; de que fiz este termo, que assigney dia ut supra.",
+    "O Padre Domingos Coelho de Almeyda"
+   ],
+   "duvidas": "nenhuma de relevo."
+  },
+  {
+   "id": "p-1765-daniel",
+   "lado": "paterno",
+   "ano": 1765,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Daniel, irmão de Maria Vicência",
+   "data": "1765 (nasceu a 3 de maio)",
+   "local": "Marmelete, Monchique",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B4, imagem 58, página da direita",
+   "link": "https://digitarq.arquivos.pt/details?id=21d4b04cf3834d848bf996fc720c27e4",
+   "imagens": [
+    {
+     "f": "1765-batismo-daniel-irmao-marmelete-b4-img58.jpg",
+     "legenda": "Recorte do assento"
+    }
+   ],
+   "pessoas": [
+    "p182",
+    "p183",
+    "p364",
+    "p365",
+    "p366",
+    "p367"
+   ],
+   "parentes": [
+    "r-irmaos-vicencia"
+   ],
+   "estado": "documentado",
+   "nota": "",
+   "transcricao": [
+    "[Margem:] Daniel",
+    "Daniel, filho de José Rodrigues Andrez e de sua legitima mulher Vicencia de Jesus Maria, moradores na Rua Nova, limite desta freguezia do Marmelete, netto pela parte paterna de Lourenço Rodrigues Andrez e de Izabel de Souza, do mesmo sittio, e pela materna de Domingos Pires e de Francisca de Jesus, deste lugar; nasceo aos tres dias do mez de Mayo de mil sete centos e sessenta e cinco annos, e foy baptizado por mim o Padre Domingos Coelho de Almeyda, Cura desta Igreja de Nossa Senhora da Encarnação, Paroquial de seus Pays, e lhe puz os Santos Oleos aos nove dias do dito mez e era assima. Foram padrinhos Antonio Duarte e sua mulher Marianna Faria, moradores no Brandão, limite desta mesma freguezia; de que fiz este termo, que assigney dia ut supra.",
+    "O Cura Domingos Coelho de Almeyda"
+   ],
+   "duvidas": "nenhuma de relevo."
+  },
+  {
+   "id": "p-1768-manoel",
+   "lado": "paterno",
+   "ano": 1768,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Manoel, irmão de Maria Vicência",
+   "data": "1768 (nasceu a 24 de janeiro)",
+   "local": "Marmelete, Monchique",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B4, imagem 76, página da direita",
+   "link": "https://digitarq.arquivos.pt/details?id=21d4b04cf3834d848bf996fc720c27e4",
+   "imagens": [
+    {
+     "f": "1768-batismo-manoel-irmao-marmelete-b4-img76.jpg",
+     "legenda": "Recorte do assento"
+    }
+   ],
+   "pessoas": [
+    "p182",
+    "p183",
+    "p364",
+    "p365",
+    "p366",
+    "p367"
+   ],
+   "parentes": [
+    "r-irmaos-vicencia"
+   ],
+   "estado": "documentado",
+   "nota": "",
+   "transcricao": [
+    "[Margem:] Manoel",
+    "Manoel, filho de José Rodrigues Andrez e de sua legitima mulher Vicencia de Jesus Maria, moradores na Rua Nova, limite desta freguezia do Marmelete, netto pela parte paterna de Lourenço Rodrigues Andrez e de Izabel de Souza, do mesmo sittio, e pela materna de Domingos Pires e de Francisca de Jesus, deste lugar; nasceo aos vinte e quatro dias do mez de Janeyro de mil sete centos e sessenta e oito annos, e foy baptizado por mim o Padre Domingos Coelho de Almeyda, Cura desta Igreja de Nossa Senhora da Encarnação, Paroquial de seus Pays, e lhe puz os Santos Oleos aos vinte e oito dias do dito mez e era assima. Foram padrinhos Manoel Fernandes e sua mulher Marianna de Jesus, moradores no Moinho(?) de Cima; de que fiz este termo, que assigney dia ut supra.",
+    "O Cura Domingos Coelho de Almeyda"
+   ],
+   "duvidas": "O lugar dos padrinhos lê-se com dúvida («Moinho de Cima»)."
+  },
+  {
+   "id": "p-1772-joaquim",
+   "lado": "paterno",
+   "ano": 1772,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Joaquim (Joaquim José Barbudo)",
+   "data": "30 de novembro de 1772 (nasceu a 23 de novembro)",
+   "local": "Bensafrim, Lagos",
+   "cota": "PT/TT/PRQ/PLGS02/001/B1, imagem 8, página da esquerda, segundo assento",
+   "link": "https://digitarq.arquivos.pt/details?id=85eb2635e9c44cbaa9e69dd90a7d1cf5",
+   "imagens": [
+    {
+     "f": "1772-batismo-joaquim-jose-barbudo-bensafrim-b1-img8.jpg",
+     "legenda": "Recorte do assento"
+    }
+   ],
+   "pessoas": [
+    "p44",
+    "p88",
+    "p89",
+    "p176",
+    "p177",
+    "p178",
+    "p179"
+   ],
+   "parentes": [],
+   "estado": "provável",
+   "nota": "O assento diz só «Joaquim»; os pais batem com os do casamento de 1805.",
+   "transcricao": [
+    "Joaquim filho legitimo de Jozé da Conceição Barbud(o?), e de sua mulher Francisca da Conceição, netos pella parte paterna de Antonio … Barbud(?) e de Maria Pacheca(?), e pella parte materna de Antonio de Travassos(?) e de Maria Fernandes(?), todos moradores na Corte(?) desta freguezia; nasceo aos vinte e tres dias do mes de Novembro de mil e setecentos e setenta e dois annos; foi baptizado e posto os santos oleos pello R.do P.e Jozé Ferreira da Fonceca, cura de Barão de S. João, por legitimo impedimento meu, em os trinta dias do sobredito mes, em esta parochial Igreja de S. Bartholomeu de Bemsafrim, aonde seus pais são freguezes; e foi padrinho Antonio Gonçalves, deste lugar, e madrinha M. … da Conceição; de que fiz este termo hoje quatro dias de Dezembro da Era supra. O cura Jozé Antonio Curtado(?)"
+   ],
+   "duvidas": "Leituras com dúvida: o apelido do avô paterno, coberto por uma mancha de tinta; «Pacheca»; «Travassos»; «Fernandes»; o lugar «Corte»; o nome da madrinha, abreviado; o apelido do cura."
+  },
+  {
+   "id": "m-1773-jose",
+   "lado": "materno",
+   "ano": 1773,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Joseph (provável José Tiburcio)",
+   "data": "9 de maio de 1773",
+   "local": "Apelação, Loures",
+   "cota": "PT/TT/PRQ/PLRS01/001/B1, fl. 35–35 v.º, imagens m0037 e m0038",
+   "link": "https://digitarq.arquivos.pt/fileViewer/c5af8cc656fa47c9a384d20c44f4bb31?isRepresentation=false&selectedFile=26458560&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "jose1773-batismo.jpg",
+     "legenda": "Recorte do assento, que passa de uma página para a outra"
+    }
+   ],
+   "pessoas": [
+    "m124",
+    "m248",
+    "m249",
+    "m496",
+    "m497",
+    "m498",
+    "m499"
+   ],
+   "parentes": [],
+   "estado": "provável",
+   "nota": "O assento diz só «Joseph», sem «Tiburcio».",
+   "transcricao": [
+    "Aos nove dias do mes de Mayo do anno de mil e sette centos e settenta e tres, nesta Igreja de Nossa Senhora da Incarnação do Lugar da Appellação, termo e Patriarcado de Lisboa Oriental, [nova página:] eu Pedro de Oliveira, Cura nesta dita Igreja, baptizei solemnemente e puz os santos oleos a hum menino a que puz o nome Joseph, que nasceo a [dia mal legível] de Abril deste dito anno, filho de Joseph de Siqueira, natural deste lugar, e de sua mulher Elena Maria, natural da freguezia de Rio de Mouro, termo de Cintra(?), receb[idos] e moradores nesta freguezia onde forão baptizados(?). Netto pella parte paterna de Joseph de Siqueira e de Michaela da Roza, moradores nesta freguezia, e pela materna de João Simões e de sua mulher Isabel Maria, moradores que forão em Rio de Mouro. Foy Padrinho Joseph [de] Souza(?) Rodrigues e Madrinha sua mulher [D.] Thereza(?) […] de São Joseph Rosa(?) de Novaes(?), moradores neste Lugar da Appellação; de que fiz este assento dia, mez e anno ut supra.",
+    "O Cura Pedro de Oliveira"
+   ],
+   "duvidas": "O dia do nascimento, o termo da freguesia, os nomes dos padrinhos e várias palavras leem-se mal. A ligação a José Tiburcio é provável."
+  },
+  {
+   "id": "p-1780-casamento",
+   "lado": "paterno",
+   "ano": 1780,
+   "tipo": "Casamento",
+   "titulo": "Casamento de Manoel Rodrigues e Maria Vicência",
+   "data": "7 de fevereiro de 1780",
+   "local": "Marmelete, Monchique",
+   "cota": "PT/TT/PRQ/PMCQ02/002/C3, imagem 123, página da esquerda, segundo assento",
+   "link": "https://digitarq.arquivos.pt/details?id=332b2cf0d7d9497b9711543764c299e0",
+   "imagens": [
+    {
+     "f": "1780-casamento-manoel-rodrigues-maria-vicencia-marmelete-c3-img123.jpg",
+     "legenda": "Recorte do assento"
+    }
+   ],
+   "pessoas": [
+    "p90",
+    "p91",
+    "p180",
+    "p181",
+    "p182",
+    "p183"
+   ],
+   "parentes": [],
+   "estado": "documentado",
+   "nota": "",
+   "transcricao": [
+    "[Margem:] Manoel Roiz / Mª Vicencia / solt.os",
+    "Aos sete dias do mes de Fevereiro de mil sete centos, oitenta annos na prezença de mim o Padre Manoel Gomes de Oliveira e Sá com licença do … Reverendo Parocho desta freguezia o Padre Salvador Fernandes Agoas, e das testemunhas ao fim deste assignadas se receberão por palavras de prezente na forma do Direito Manoel Rodrigues solteiro filho de Ponciano da Costa já defunto e de Francisca Duarte moradores na …(?) do Besteiro(?) desta freguezia e Maria Vicencia solteira filha de Joze Rodrigues e de Vicencia Maria da Rua Nova(?) desta freguezia: assistirão como testemunhas Lucas de Mello(?) deste lugar, e Joze Rodrigues da …(?) do Besteiro(?) desta freguezia: de que fiz este termo que comigo assignarão as referidas testemunhas dia mes e era ut supra. O P.e Man.el Gomes de Oliv.ra e Sá"
+   ],
+   "duvidas": "Assinam: «Lucas de Me…(?)» e «Joze Roiz». O ano está por extenso, «mil sete centos, oitenta»; li-o em zoom. Leituras com dúvida: o nome do lugar antes de «do Besteiro», escrito abreviado; «Rua Nova»; o apelido de Lucas; uma palavra riscada antes de «Reverendo»."
+  },
+  {
+   "id": "m-1781-constanca",
+   "lado": "materno",
+   "ano": 1781,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Constança, irmã de José Tiburcio",
+   "data": "11 de janeiro de 1781 (nasceu a 29 de dezembro de 1780)",
+   "local": "Apelação, Loures",
+   "cota": "PT/TT/PRQ/PLRS01/001/B1, fl. 48 v.º, imagem m0051",
+   "link": "https://digitarq.arquivos.pt/fileViewer/c5af8cc656fa47c9a384d20c44f4bb31?isRepresentation=false&selectedFile=26458575&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "constanca1781-batismo.jpg",
+     "legenda": "Recorte do assento"
+    }
+   ],
+   "pessoas": [
+    "m248",
+    "m249",
+    "m496",
+    "m497",
+    "m498",
+    "m499"
+   ],
+   "parentes": [
+    "r-joaquim-1774"
+   ],
+   "estado": "documentado",
+   "nota": "",
+   "transcricao": [
+    "[Margem:] 1781 — Constança",
+    "Aos onze dias do mes de Janeiro do anno de mil e sette centos e oitenta e hum, eu o Padre Pedro de Oliveira, Cura nesta Igreja de Nossa Senhora da Incarnação do Lugar da Appellação, termo da cidade de Lisboa, baptizei e puz os santos oleos a huma menina que nasceo a vinte e nove dias do mes de Dezembro do anno passado de mil e sette centos e oitenta, a que se poz o nome Constança, filha de Joseph de Siqueira, natural desta freguezia, e de sua mulher Elena Maria, natural de Rio de Mouro, deste Patriarcado, e moradores neste lugar onde forão recebidos. Netta pela parte paterna de Joseph de Siqueira e de sua mulher Michaela da Roza, moradores neste mesmo lugar, e pela materna netta de João Simões e de sua mulher Isabel Maria, moradores em Rio de Mouro. Foy Padrinho Bento(?) Gonçalves Pereira, morador neste lugar; de que fiz este assento. Appellação, dia, mes e anno ut supra.",
+    "O Cura Pedro de Oliveira"
+   ],
+   "duvidas": "O nome do padrinho («Bento»?) lê-se com dúvida."
+  },
+  {
+   "id": "p-1805-casamento",
+   "lado": "paterno",
+   "ano": 1805,
+   "tipo": "Casamento",
+   "titulo": "Casamento de Joaquim José Barbudo e Thereza Maria Pacheca",
+   "data": "19 de fevereiro de 1805",
+   "local": "Marmelete, Monchique",
+   "cota": "PT/TT/PRQ/PMCQ02/002/C5, imagem 11, página da esquerda",
+   "link": "https://digitarq.arquivos.pt/details?id=1194dd71daeb44d09ce2c477bcf5e260",
+   "imagens": [
+    {
+     "f": "1805-casamento-joaquim-jose-barbudo-thereza-pacheca-marmelete-c5-img11.jpg",
+     "legenda": "Recorte do assento"
+    },
+    {
+     "f": "1805-casamento-releitura-linha-dos-avos-marmelete-c5-img11.jpg",
+     "legenda": "Recorte ampliado da linha dos avós («Andrez»)"
+    }
+   ],
+   "pessoas": [
+    "p44",
+    "p45",
+    "p88",
+    "p89",
+    "p90",
+    "p91",
+    "p182"
+   ],
+   "parentes": [],
+   "estado": "documentado",
+   "nota": "",
+   "transcricao": [
+    "[Margem:] Joachim José Barbudo com Thereza Maria",
+    "Aos dezanove dias do mez de Fevereiro de mil oito centos e cinco, na minha presença e das testemunhas abaixo declaradas, na Igreja Parochial de N. Sr.ª da Encarnação do Marmelete, se receberam por palavras de presente, conforme o determinado no Sagrado Concilio e Constituições deste Bispado, Joachim José Barbudo, viuvo de Maria da Gloria, morador no monte do Cotifo, freguezia de Bensafrim, com Thereza Maria Pacheca, solteira, filha de Manoel Rodrigues e de Maria Vicencia, moradores no monte do Pocil, neta paterna de Ponciano da Costa e Francisca Duarte, e materna de José Rodrigues Andrez(?), todos da freguezia do Marmelete; por corridos os banhos e feitas as mais diligencias do estilo, não resultou impedimento algum, em tudo se guardou a forma determinada pela Igreja; e os papeis se acham(?) guardados no Cartorio(?) desta Igreja. Foram testemunhas presentes o Capitão Manoel Machado, da Cidade de Lagos, e o Capitão Antonio Gonçalves Marreiros(?), de Bensafrim; e para constar fiz este termo, que assignei. [Assinaturas cortadas na imagem.]"
+   ],
+   "duvidas": "Letra muito apagada; várias palavras do meio leem-se com dúvida. «Andrez» é o apelido do avô materno (releitura); o assento não dá o nome da avó materna. O nome do padre que celebrou não é legível com segurança."
+  },
+  {
+   "id": "p-1806-maria",
+   "lado": "paterno",
+   "ano": 1806,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Maria, irmã de Manuel",
+   "data": "1806 (nasceu a 11 de agosto)",
+   "local": "Bensafrim, Lagos",
+   "cota": "PT/TT/PRQ/PLGS02/001/B2, imagem 50, página da esquerda",
+   "link": "https://digitarq.arquivos.pt/details?id=905d11a3a8eb4e4795e66459dc964ca7",
+   "imagens": [
+    {
+     "f": "1806-batismo-maria-irma-de-manuel-bensafrim-b2-img50.jpg",
+     "legenda": "Recorte do assento"
+    }
+   ],
+   "pessoas": [
+    "p44",
+    "p45",
+    "p88",
+    "p89",
+    "p90",
+    "p91"
+   ],
+   "parentes": [
+    "r-irmaos-barbudo"
+   ],
+   "estado": "documentado",
+   "nota": "",
+   "transcricao": [
+    "[Margem:] Maria",
+    "Maria, primeira deste nome, filha legitima do segundo matrimonio de Joaquim José Barbudo e do primeiro de sua mulher Thereza Maria, lavradores e moradores no Cotifo, desta freguezia de São Bartholomeu de Bensafrim; neta paterna de José da Conceição Barbudo e de Francisca da Conceição, moradores no Lugar(?), ambos desta freguezia, e materna de Manoel Rodrigues e Maria Vicencia, moradores no Pocil, freguezia do Marmelete, e ambos naturaes da mesma freguezia do Marmelete; nasceo aos onze dias do mez de Agosto de mil oito centos e seis, e por mim o P.e Salvador Pereira d'Almeida, cura desta freguezia de Bensafrim, [com licença do] Reverendo Prior(?) [...], foi baptizada [...] dias do mez de Agosto de dito anno; e foi padrinho [...] José do Sacramento(?) Duarte, morador na freguezia e Villa de Lagos; de que para constar fiz o presente termo, que assignei dia, mez e era ut supra.",
+    "O Padre Salvador Pereira d'Almeida"
+   ],
+   "duvidas": "Letra muito difícil; a transcrição é aproximada e tem lacunas. O primeiro assento da página (um Joaquim, de outros pais) não é da família."
+  },
+  {
+   "id": "m-1808-joaquim",
+   "lado": "materno",
+   "ano": 1808,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Joaquim (Joaquim José de Sequeira)",
+   "data": "23 de outubro de 1808 (nasceu a 6 de outubro)",
+   "local": "Camarate, Loures",
+   "cota": "PT/TT/PRQ/PLRS03/001/B1, fl. 92 v.º, imagem m0093",
+   "link": "https://digitarq.arquivos.pt/fileViewer/3ae603de32694bbc92fcd922b3d4d8df?isRepresentation=false&selectedFile=26470989&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "joaquim1808-batismo.jpg",
+     "legenda": "Recorte do assento"
+    }
+   ],
+   "pessoas": [
+    "m62",
+    "m124",
+    "m125",
+    "m248",
+    "m249",
+    "m250",
+    "m251"
+   ],
+   "parentes": [],
+   "estado": "documentado",
+   "nota": "",
+   "transcricao": [
+    "[Margem:] Joaquim",
+    "Aos vinte e tres dias do mez de Outubro de mil oito centos e oito, nesta Parochial Igreja de Sant-Iago de Camarate, baptizei e puz os Santos Oleos a Joaquim, que nasceo em seis do prezente mez e anno, filho de José Tiburcio, baptizado na Freguezia da Appelação, e de Gertrudes Magna, baptizada nesta de Camarate, onde se receberão e são moradores. Neto paterno de José de Siquira e Elena Maria; materno de Mathias de Souza e Maria do Nascimento. Foi Padrinho Joaquim Simões, assistente em Alcantara, Madrinha Constança Roza, Tia do Baptizado, moradora na Appelação; e por verdade de todo o referido fiz lavrar este assento, que assignei.",
+    "O Cura Francisco M[art]iz(?)"
+   ],
+   "duvidas": "Leitura segura; o apelido do cura está abreviado."
+  },
+  {
+   "id": "m-1808-joaquim-outro",
+   "lado": "materno",
+   "ano": 1808,
+   "tipo": "Batismo",
+   "titulo": "Batismo de outro Joaquim de Camarate (outro casal)",
+   "data": "10 de janeiro de 1808 (nasceu a 19 de novembro de 1807)",
+   "local": "Camarate, Loures",
+   "cota": "PT/TT/PRQ/PLRS03/001/B1, fl. 87, imagem m0087",
+   "link": "https://digitarq.arquivos.pt/fileViewer/3ae603de32694bbc92fcd922b3d4d8df?isRepresentation=false&selectedFile=26470980&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "joaquim1807-outro-casal.jpg",
+     "legenda": "Recorte do assento"
+    }
+   ],
+   "pessoas": [
+    "m62"
+   ],
+   "parentes": [
+    "r-outro-joaquim"
+   ],
+   "estado": "hipótese",
+   "nota": "Lido para excluir uma confusão: os avós são outros, por isso não é o casal da linha direta.",
+   "transcricao": [
+    "[Margem:] Joaquim",
+    "Aos dez dias do mez de Janeiro de mil oito centos e oito, nesta Parochial Igreja de Sant-Iago de Camarate, baptizei e puz os Santos Oleos a Joaquim, que nasceu em dezanove de Novembro de mil oito centos e oito, digo: oito centos e sete, filho de Joaquim José de Siqueira, baptizado na Freguezia d'Appelação, e de Gertrudes Magna do Amor Divino, baptizada nesta mesma Freguezia, onde forão recebidos e são moradores. Neto paterno de José de Siqueira e Micaela Roza; materno de Manoel do Nascimento e Antonia Maria. Foi somente Padrinho José Joaquim Moniz(?) Ferreira de Abreu, e tocou por elle Antonio de Araujo, Tio do Baptizado, ambos moradores em Lisboa; e por ser verdade me assignei.",
+    "O Cura Francisco M[art]iz(?)"
+   ],
+   "duvidas": "O apelido do padrinho («Moniz»?) lê-se com dúvida. Este é o «outro casal» com nomes parecidos: hipótese, fora da linha direta."
+  },
+  {
+   "id": "p-1809-gemeos",
+   "lado": "paterno",
+   "ano": 1809,
+   "tipo": "Batismo",
+   "titulo": "Batismo dos gémeos José e Manoel",
+   "data": "17 de setembro de 1809 (nasceram a 1 de setembro)",
+   "local": "Bensafrim, Lagos",
+   "cota": "PT/TT/PRQ/PLGS02/001/B2, imagem 72, página da esquerda",
+   "link": "https://digitarq.arquivos.pt/details?id=905d11a3a8eb4e4795e66459dc964ca7",
+   "imagens": [
+    {
+     "f": "1809-batismo-manuel-e-jose-gemeos-bensafrim-b2-img72.jpg",
+     "legenda": "Recorte do assento"
+    }
+   ],
+   "pessoas": [
+    "p22",
+    "p44",
+    "p45",
+    "p88",
+    "p89",
+    "p90",
+    "p91"
+   ],
+   "parentes": [
+    "r-gemeo-jose"
+   ],
+   "estado": "documentado",
+   "nota": "",
+   "transcricao": [
+    "[Margem:] José e Manoel gemeos",
+    "Aos dezassete dias do mez de Setembro de mil oito centos e nove baptizei eu o P.e Salvador Pereira d'Almeida, Parocho desta freguezia e annexa(?) Barão de S. João, e pus os S.tos Oleos em José e Manoel gemeos, que nasceram em primeiro dia deste mez, legitimos filhos do segundo matrimonio de Joaquim da Conceição Barbudo desta freguezia, e do primeiro de sua m.er Thereza Maria Pac.ca(?) do Marmelete, e de presente moradores no Cotifo(?), netos paternos de José da Conceição Barbudo e Francisca da Conceição desta freguezia, e maternos de Manoel Rodrigues e Maria Vicencia ambos do Marmelete; [emenda entre linhas e à margem:] por padrinhos de Francisco Ignacio de Gueima(?) e de Manoel(?) … Duarte …; … no mesmo dia, mez e anno ut supra. O Parocho Salvador Pereira d'Almeida"
+   ],
+   "duvidas": "Leituras com dúvida: o apelido da mãe, escrito abreviado («Pac.ca»), que leio Pacheca; e os padrinhos, numa emenda apertada."
+  },
+  {
+   "id": "m-1810-fortunato",
+   "lado": "materno",
+   "ano": 1810,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Fortunato José, irmão de Joaquim",
+   "data": "25 de março de 1810 (nasceu a 25 de fevereiro)",
+   "local": "Camarate, Loures",
+   "cota": "PT/TT/PRQ/PLRS03/001/B1, fl. 101, imagem m0101",
+   "link": "https://digitarq.arquivos.pt/fileViewer/3ae603de32694bbc92fcd922b3d4d8df?isRepresentation=false&selectedFile=26470997&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "fortunato1810-batismo.jpg",
+     "legenda": "Recorte do assento"
+    }
+   ],
+   "pessoas": [
+    "m124",
+    "m125",
+    "m248",
+    "m249",
+    "m250",
+    "m251"
+   ],
+   "parentes": [
+    "r-fortunato"
+   ],
+   "estado": "documentado",
+   "nota": "",
+   "transcricao": [
+    "[Margem:] Fortunato",
+    "Aos vinte e cinco dias do mez de Março de mil oito centos e dez, nesta Parochial Igreja de Sant-Iago de Camarate, baptizei e puz os Santos Oleos a Fortunato, que nasceo em vinte e cinco de Fevereiro do prezente anno, filho de José Tiburcio, baptizado na Freguezia da Appelação, e de Gertrudes Magna, baptizada nesta de Camarate, onde se receberão e são moradores. Neto paterno de José de Siqueira e Elena Maria; materno de Mathias de Souza e Maria do Nascimento. Foi somente Padrinho Francisco Alberto Pereira Garcez, meu Parochiano; e por verdade assignei este assento.",
+    "O Cura Francisco M[art]iz(?)"
+   ],
+   "duvidas": "Leitura segura."
+  },
+  {
+   "id": "p-1813-maria",
+   "lado": "paterno",
+   "ano": 1813,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Maria, irmã de Manuel",
+   "data": "1813 (nasceu a 19(?) de abril)",
+   "local": "Bensafrim, Lagos",
+   "cota": "PT/TT/PRQ/PLGS02/001/B2, imagem 90, página da esquerda",
+   "link": "https://digitarq.arquivos.pt/details?id=905d11a3a8eb4e4795e66459dc964ca7",
+   "imagens": [
+    {
+     "f": "1813-batismo-maria-irma-de-manuel-bensafrim-b2-img90.jpg",
+     "legenda": "Recorte do assento"
+    }
+   ],
+   "pessoas": [
+    "p44",
+    "p45"
+   ],
+   "parentes": [
+    "r-irmaos-barbudo"
+   ],
+   "estado": "documentado",
+   "nota": "",
+   "transcricao": [
+    "[Margem:] Mena(?)",
+    "Mena(?), primeira do nome, filha legitima do segundo matrimonio de Joaquim José Barbudo e primeiro de sua mulher Thereza de Jesus(?), lavradores e moradores no Cotifo, elle natural desta freguezia e ella do Marmelete; neta paterna de José Barbudo e de Francisca da Conceição, ambos desta freguezia, e materna de Manoel Rodrigues e Maria Vicencia, do Marmelete; nasceo aos dezanove(?) dias do mez de Abril de mil oito centos e treze, e aos vinte e cinco(?) do dito mez e anno foi baptizada solemnemente por mim o P.e Salvador Pereira d'Almeida, cura desta freguezia, [com licença] do Reverendo Prior; padrinhos Francisco Duarte, de Lagos(?), e Maria Joaquina(?) [...]; e para constar fiz este termo, dia, mez e era ut supra.",
+    "O Padre Salvador Pereira d'Almeida"
+   ],
+   "duvidas": "A pesquisa leu o nome como Maria; na imagem a margem e o início parecem «Mena», que poderia ser Elena (Helena, a irmã madrinha em 1831). Não sei qual é. Datas e padrinhos com dúvida."
+  },
+  {
+   "id": "p-1817-antonio",
+   "lado": "paterno",
+   "ano": 1817,
+   "tipo": "Batismo",
+   "titulo": "Batismo de António, irmão de Manuel",
+   "data": "1817 (nasceu a 2 de dezembro)",
+   "local": "Bensafrim, Lagos",
+   "cota": "PT/TT/PRQ/PLGS02/001/B2, imagem 114, página da esquerda",
+   "link": "https://digitarq.arquivos.pt/details?id=905d11a3a8eb4e4795e66459dc964ca7",
+   "imagens": [
+    {
+     "f": "1817-batismo-antonio-irmao-de-manuel-bensafrim-b2-img114.jpg",
+     "legenda": "Recorte do assento"
+    }
+   ],
+   "pessoas": [
+    "p44",
+    "p45"
+   ],
+   "parentes": [
+    "r-irmaos-barbudo"
+   ],
+   "estado": "documentado",
+   "nota": "",
+   "transcricao": [
+    "[Margem:] Ant.º",
+    "Antonio, primeiro filho deste nome do segundo matrimonio de Joaquim Barbudo, lavrador desta freguezia, e do primeiro de Thereza Maria Pacheca, do Marmelete, moradores no Cotifo desta freguezia; neto paterno de José da Conceição Barbudo e de Francisca da Conceição, desta freguezia, e materno de Manoel Rodrigues e Maria Vicencia, do dito Marmelete, onde são moradores; nasceo aos dous dias do mez de Dezembro de mil oito centos e dezasete, e aos oito dias do mesmo mez e anno eu o Parocho nesta Igreja o baptizei e lhe puz os Santos Oleos, sendo padrinhos Francisco da Gloria, solteiro, e sua mãe Francisca Joaquina, viuva, moradores neste Povo; e para constar fiz este termo, que assignei dia, mez e era ut supra.",
+    "O Parocho Beneficiado Mariano Antonio da Graça Amado(?)"
+   ],
+   "duvidas": "O apelido do pároco lê-se com dúvida."
+  },
+  {
+   "id": "p-1820-joaquina",
+   "lado": "paterno",
+   "ano": 1820,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Joaquina, irmã de Manuel",
+   "data": "1820 (nasceu a 26 de outubro)",
+   "local": "Bensafrim, Lagos",
+   "cota": "PT/TT/PRQ/PLGS02/001/B2, imagem 126, página da esquerda",
+   "link": "https://digitarq.arquivos.pt/details?id=905d11a3a8eb4e4795e66459dc964ca7",
+   "imagens": [
+    {
+     "f": "1820-batismo-joaquina-irma-de-manuel-bensafrim-b2-img126.jpg",
+     "legenda": "Recorte do assento"
+    }
+   ],
+   "pessoas": [
+    "p44",
+    "p45"
+   ],
+   "parentes": [
+    "r-irmaos-barbudo"
+   ],
+   "estado": "documentado",
+   "nota": "",
+   "transcricao": [
+    "[Margem:] Joaquina",
+    "Joaquina, primeira filha deste nome de Joaquim Barbudo, lavrador, com segundo matrimonio, e de Thereza Maria Pacheca com primeiro; elle desta Freguezia, ella do Marmelete, moradores no Cotifo; neta paterna de José da Conceição Barbudo e Francisca da Conceição, desta Freguezia; materna de Manoel Rodrigues e Maria Vicencia, do dito Marmelete; nasceo aos vinte e seis dias do mez de Outubro de mil oito centos e vinte annos; e aos cinco dias do mez de Novembro do mesmo anno eu o Parocho desta Freguezia abaixo assignado a baptizei e lhe puz os Santos Oleos nesta Igreja de Bensafrim, sendo padrinhos João Gonçalves e sua irmã D. Joaquina Lucia(?) Rozada, filhos do Capitão Antonio Gonçalves, deste Povo; e para constar fiz este termo, que assignei no dia, mez e anno ante ditos.",
+    "O Parocho Francisco Silvestre Rocha"
+   ],
+   "duvidas": "O segundo nome da madrinha lê-se com dúvida."
+  },
+  {
+   "id": "m-1827-manuel",
+   "lado": "materno",
+   "ano": 1827,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Manuel Ferreira Júnior",
+   "data": "26 de fevereiro de 1827 (nasceu a 6 de fevereiro)",
+   "local": "Apelação, Loures",
+   "cota": "PT/TT/PRQ/PLRS01/001/B2, 1827, fl. 15, imagem m0018",
+   "link": "https://digitarq.arquivos.pt/fileViewer/e4694c04ae324221b1ce6544fa54b42b?isRepresentation=false&selectedFile=26458694&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "manuel1827-batismo.jpg",
+     "legenda": "Recorte do assento"
+    },
+    {
+     "f": "plrs01-001-b2-m0018.jpg",
+     "legenda": "Página do livro (imagem m0018)"
+    }
+   ],
+   "pessoas": [
+    "m30",
+    "m60",
+    "m61",
+    "m120",
+    "m121",
+    "m122",
+    "m123"
+   ],
+   "parentes": [],
+   "estado": "documentado",
+   "nota": "",
+   "transcricao": [
+    "[Margem:] Manoel",
+    "Aos vinte e seis dias do mez de Fevereiro de mil oito centos e vinte e sete baptizei solemnemente a hum menino, a quem puz o nome de Manoel, que tinha nascido a seis do dito mez, filho legitimo de Manoel Ferreira, natural da freguezia da Villa Nova da Palhaça, Bispado d'Aveiro, e de Gertrudes Ignacia, natural desta freguezia de Nossa Senhora da Encarnação, onde forão recebidos e são moradores. Neto paterno de José Ferreira e de sua mulher Rosa Maria, naturaes do dito lugar e freguezia da Palhaça; neto materno de José Marques, natural da freguezia de Cordinhãa, Bispado de Coimbra, e de sua mulher Maria Thereza de São Pedro, natural desta freguezia d'Appellação. Foi padrinho Manoel Garrido(?), morador na cidade de Lisboa, e madrinha Margarida Rosa, solteira, moradora nesta freguezia; de que fiz este assento dia, mez e anno ut supra."
+   ],
+   "duvidas": "O apelido do padrinho («Garrido»?) lê-se com dúvida; a primeira linha tem riscos."
+  },
+  {
+   "id": "p-1831-joao",
+   "lado": "paterno",
+   "ano": 1831,
+   "tipo": "Batismo",
+   "titulo": "Manuel Rodrigues Barbudo, padrinho em 1831",
+   "data": "31 de julho de 1831",
+   "local": "Bensafrim, Lagos",
+   "cota": "PT/TT/PRQ/PLGS02/001/B2, imagem 197, página da direita",
+   "link": "https://digitarq.arquivos.pt/details?id=905d11a3a8eb4e4795e66459dc964ca7",
+   "imagens": [
+    {
+     "f": "1831-manuel-rodrigues-barbudo-padrinho-bensafrim-b2-img197.jpg",
+     "legenda": "Recorte do assento em que Manuel e a irmã são padrinhos"
+    }
+   ],
+   "pessoas": [
+    "p22",
+    "p44"
+   ],
+   "parentes": [
+    "r-elena"
+   ],
+   "estado": "documentado",
+   "nota": "",
+   "transcricao": [
+    "João, segundo filho deste nome do primeiro matrimonio de Manuel Vicente e Maria Thereza, moradores neste Povo de Bensafrim, neto paterno de Francisco Marreiro natural desta freguezia e Isabel Vicente natural de Bordeira, e materno de José dos Santos e Anna Joaquina, ambos naturaes desta freguezia de Bensafrim; nasceo a vinte e quatro de Julho de mil oito centos e trinta e hum, e eu Joaquim Verissimo dos Reis Almeida Parocho desta Igreja o baptizei e lhe puz os Santos Oleos a trinta e hum do ditto mez e era. Foram padrinhos Manoel Rodrigues Barbudo e sua irmã Helena(?) ambos solteiros, filhos de Joaquim José Barbudo, moradores no monte do Cotifo desta freguezia, de que fiz este termo, que assignei dia, mez e anno ut supra. O Parocho Joaquim Verissimo dos Reis Almeida"
+   ],
+   "duvidas": "nenhuma de relevo."
+  },
+  {
+   "id": "m-1833-fortunato",
+   "lado": "materno",
+   "ano": 1833,
+   "tipo": "Casamento",
+   "titulo": "Casamento de Fortunato José",
+   "data": "19(?) de agosto de 1833",
+   "local": "Milharado, Mafra",
+   "cota": "PT/TT/PRQ/PMFR11/002/C4, fl. 14, imagem m0016",
+   "link": "https://digitarq.arquivos.pt/fileViewer/93dc006871d247d3851a70bb006b6a80?isRepresentation=false&selectedFile=27482692&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "fortunato1833-casamento.jpg",
+     "legenda": "Recorte do assento"
+    }
+   ],
+   "pessoas": [
+    "m124",
+    "m125"
+   ],
+   "parentes": [
+    "r-fortunato"
+   ],
+   "estado": "documentado",
+   "nota": "",
+   "transcricao": [
+    "[Margem:] Logar da Appellação — Fortunato José e Catharina da Conceição",
+    "Em os dezanove(?) dias do mes de Agosto do anno de mil oito centos trinta e tres, de tarde, nesta Parochial Igreja de São Miguel do Milharado, na minha presença e das testemunhas abaixo assignadas, se recebeerão in facie Ecclesiae por palavras de prezente por marido e mulher Fortunato José, filho legitimo de José Tiburcio, já fallecido, e Gertrudes Magna, baptizado na freguezia de Santiago de Camarate e morador na freguezia de Nossa Senhora da Encarnação do Logar da Appellação, onde tem as Denunciações do Estillo, com Catharina da Conceição, filha legitima de Manoel Martins e Maria da Conceição, já fallecidos, baptizada na freguezia de São Miguel do Milharado, aonde he moradora, e tem as Denunciações do Estillo na freguezia de Nossa Senhora da Encarnação do Logar da Appellação. Forão testemunhas, que commigo assignarão, Joaquim José, do Logar da Appellação, freguezia de Nossa Senhora da Encarnação, e Manoel Francisco, do Logar da Roçada(?), desta freguezia do Milharado; de que fiz este assento.",
+    "O Prior(?) Joaquim Franco Tenente(?) Pacheco",
+    "[Sinais:] Joaquim José (de cruz), Manoel Francisco"
+   ],
+   "duvidas": "O dia (19?), o nome do lugar das testemunhas e o nome do pároco leem-se com dúvida."
+  },
+  {
+   "id": "p-1835-casamento",
+   "lado": "paterno",
+   "ano": 1835,
+   "tipo": "Casamento",
+   "titulo": "Casamento de Francisca Thereza, irmã de Manuel",
+   "data": "28 de abril de 1835",
+   "local": "São Sebastião, Lagos",
+   "cota": "PT/TT/PRQ/PLGS06/002/C10, imagens 78 (direita, fundo) e 79 (esquerda, topo)",
+   "link": "https://digitarq.arquivos.pt/details?id=9969b72decee4f449a56c418cf583314",
+   "imagens": [
+    {
+     "f": "1835-casamento-francisca-thereza-sao-sebastiao-c10-img78.jpg",
+     "legenda": "Início do assento (imagem 78)"
+    },
+    {
+     "f": "1835-casamento-francisca-thereza-sao-sebastiao-c10-img79.jpg",
+     "legenda": "Fim do assento (imagem 79)"
+    }
+   ],
+   "pessoas": [
+    "p44",
+    "p45",
+    "p88",
+    "p89",
+    "p90",
+    "p91"
+   ],
+   "parentes": [
+    "r-francisca-thereza"
+   ],
+   "estado": "documentado",
+   "nota": "",
+   "transcricao": [
+    "[Margem:] Manoel Dias e Fran.ca Thereza solt.os",
+    "Aos vinte oito dias do mês de Abril de mil oitocentos trinta e cinco annos, nesta Collegiada de São Sebastião de Lagos em presença de mim João Antonio da Silva Prior na dita Igreja, das testemunhas aqui nomeadas, e abaixo assignadas João Xavier da Costa, e Eugenio Martins, ambos desta cidade de Lagos, se receberão por palavras de presente na forma do Sagrado Concilio Tridentino e Constituiçoens deste Bispado Manoel Dias solteiro, desta cidade, e freguesia, filho legitimo de Bento d'Azevedo, e de Maria Victoria desta cidade neto paterno de Francisco José natural de Lagos, e de Innocencia Maria de Lagos, e materno de Manoel Dias Figueiras, e de Eufrasia(?) Maria, de Lagos: e Francisca Thereza solteira, baptizada na freguesia de Bensafrim, filha legitima de Joaquim José Barbudo natural de Bensafrim, e de Thereza Maria Pacheca, de Marmelete, neta paterna de José da Conceição, e de Francisca da Conceição de Bensafrim, e materna de Manoel Rodrigues, e Maria Vicencia de Marmelete: por quanto corridos os banhos aonde lhe competião, e feitas as mais deligencias do estilo lhes não resultou impedimento algum ao matrimonio, que intentavão celebrar de que fiz este termo que assignei com as testemunhas ditas dia, mês, e era ut supra. O Prior João Antonio da Silva. [cruz] de Eugenio Martins; João Xavier da Costa."
+   ],
+   "duvidas": "Leituras com dúvida: «Eufrasia(?)», avó de Manoel Dias. Os nomes da família Barbudo leem-se sem dúvida."
+  },
+  {
+   "id": "m-1836-jose",
+   "lado": "materno",
+   "ano": 1836,
+   "tipo": "Batismo",
+   "titulo": "Batismo de José, irmão de Manuel Ferreira Júnior",
+   "data": "26 de dezembro de 1836 (nasceu a 18 de novembro)",
+   "local": "Apelação, Loures",
+   "cota": "PT/TT/PRQ/PLRS01/001/B2, 1836, imagem m0040",
+   "link": "https://digitarq.arquivos.pt/fileViewer/e4694c04ae324221b1ce6544fa54b42b?isRepresentation=false&selectedFile=26458720&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "plrs01-001-b2-m0040.jpg",
+     "legenda": "Página do livro (imagem m0040), com o assento de José"
+    }
+   ],
+   "pessoas": [
+    "m60",
+    "m61"
+   ],
+   "parentes": [
+    "r-jose-1836"
+   ],
+   "estado": "documentado",
+   "nota": "",
+   "transcricao": [
+    "[Margem:] José",
+    "Aos vinte e seis dias do mez de Dezembro de mil oito centos e trinta e seis baptizei solemnemente a hum menino a quem puz o nome de José, e tinha nascido aos dezoito dias do mez de Novembro do dito anno, filho legitimo de Manoel Ferreira, natural de Ville Nova de Palhaça, bispado d'Aveiro, e de Gertrudes Ignacia, natural desta freguezia, onde forão recebidos e são moradores. Neto paterno de José Ferreira e de Roza Maria, naturaes de Ville Nova de Palhaça; neto materno de José Marques, natural de Cordinhã, bispado de Coimbra, já fallecido, e de Maria Thereza de São Pedro, natural desta freguezia. Foi padrinho Manoel Martins, moço solteiro, morador entre muros, freguezia de São Mamede(?) da Cidade de Lisboa, e madrinha D. Hermelinda Candida de Ornellas(?), moradora nesta freguezia, moça solteira; de que fiz este assento dia, mez e anno ut supra.",
+    "O Parocho Antonio Pereira"
+   ],
+   "duvidas": "A freguesia do padrinho e o apelido da madrinha leem-se com dúvida."
+  },
+  {
+   "id": "m-1836-luiza",
+   "lado": "materno",
+   "ano": 1836,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Luiza (provável Luísa do Rosário)",
+   "data": "19 de setembro de 1836 (nasceu a 3 de setembro)",
+   "local": "Apelação, Loures",
+   "cota": "PT/TT/PRQ/PLRS01/001/B2, 1836, imagem m0040",
+   "link": "https://digitarq.arquivos.pt/fileViewer/e4694c04ae324221b1ce6544fa54b42b?isRepresentation=false&selectedFile=26458720&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "luiza1836-batismo.jpg",
+     "legenda": "Recorte do assento"
+    },
+    {
+     "f": "plrs01-001-b2-m0040.jpg",
+     "legenda": "Página do livro (imagem m0040)"
+    }
+   ],
+   "pessoas": [
+    "m31",
+    "m62",
+    "m63",
+    "m124",
+    "m125",
+    "m126",
+    "m127"
+   ],
+   "parentes": [],
+   "estado": "provável",
+   "nota": "O assento diz só «Joaquim José», sem «de Sequeira»; havia outro Joaquim José de Sequeira de Apelação na mesma época.",
+   "transcricao": [
+    "[Margem:] Luiza",
+    "Aos dezanove dias do mez de Setembro de mil oito centos e trinta e seis baptizei solemnemente a huma menina a quem puz o nome de Luiza, e tinha nascido aos tres dias do mez de Setembro do dito anno, filha legitima de Joaquim José, natural e baptizado na freguezia de Santiago de Camarate, e de Maria do Rozario, natural e baptizada na freguezia de São Miguel do Milharado, e de prezente moradores nesta freguezia. Neta paterna de José Tiburcio, já fallecido, e de Gertrudes Magna, moradora nesta freguezia; neta materna de Francisco dos Reis e de Francisca do Rozario, do lugar do Milharado. Foi padrinho José dos Reis, tio da baptizada, e madrinha Luiza do Rozario, tia da baptizada, moradores no Milharado; de que fiz este assento dia, mez e anno ut supra.",
+    "[Assinatura do pároco, na linha seguinte.]"
+   ],
+   "duvidas": "Leitura segura. A ligação a Luiza do Rosário, mãe de Victorina, é provável."
+  },
+  {
+   "id": "p-1836-jose",
+   "lado": "paterno",
+   "ano": 1836,
+   "tipo": "Casamento",
+   "titulo": "Casamento de José Barbudo, gémeo de Manuel",
+   "data": "12 de abril de 1836",
+   "local": "Odiáxere, Lagos",
+   "cota": "PT/TT/PRQ/PLGS04/002/C5, imagens 40 (direita, fundo) e 41 (esquerda, topo)",
+   "link": "https://digitarq.arquivos.pt/details?id=d344a115d3e34f399dc18e1aafd57175",
+   "imagens": [
+    {
+     "f": "1836-casamento-jose-barbudo-gemeo-odiaxere-c5-img40-41.jpg",
+     "legenda": "Assento entre as imagens 40 e 41"
+    }
+   ],
+   "pessoas": [
+    "p44",
+    "p45",
+    "p88",
+    "p89",
+    "p90",
+    "p91"
+   ],
+   "parentes": [
+    "r-gemeo-jose"
+   ],
+   "estado": "documentado",
+   "nota": "",
+   "transcricao": [
+    "[Margem:] José Barbudo e Brittes solteiros",
+    "Aos doze dias do mez de Abril de mil oito centos e trinta e seis annos, nesta Parochial Igreja de N. Sr.ª da Conceição do Logar de Odeaxere, em minha presença e das testemunhas abaixo assignadas, se receberão por palavras de presente na forma do Sagrado Concilio Tridentino e Constituições deste Bispado do Algarve = José Barbudo, filho legitimo de Joaquim da Conceição Barbudo, natural de Bensafrim, e de Thereza Maria Pacheca, de Marmelete, neto paterno de José da Conceição Barbudo e de Fran.ca da Conceição, de Bensafrim, e materno de Manoel Rodrigues e Maria Vicencia, ambos de Marmelete = e Brittes Maria, f.ª de Joaquim Rodrigues Callado, desta freguezia, e de Ignez Maria, natural de Estombar, neta paterna de João Gonçalves, de Odeaxere, e Isabel Joaquina(?), de São Sebastião de Lagos, e materna de Lourenço(?) Gonçalves, de Estombar, e de Margarida Thereza, da Mexilhoeira(?) = por quanto corridos os banhos e feitos os mais diligencias do estillo, não resultou impedimento algum canonico ao matrimonio que contrahirão á face da Igreja. Assist[irão como testemunhas …]"
+   ],
+   "duvidas": "O fim do assento (testemunhas e assinaturas) não está na imagem guardada. Os avós da noiva leem-se com dúvida; não são da linha direta."
+  },
+  {
+   "id": "p-1837-casamento",
+   "lado": "paterno",
+   "ano": 1837,
+   "tipo": "Casamento",
+   "titulo": "Casamento de Manuel Rodrigues e Ignácia Maria",
+   "data": "29 de agosto de 1837",
+   "local": "Odiáxere, Lagos",
+   "cota": "PT/TT/PRQ/PLGS04/002/C5, imagem 48, página da esquerda (segundo assento) e topo da direita",
+   "link": "https://digitarq.arquivos.pt/details?id=d344a115d3e34f399dc18e1aafd57175",
+   "imagens": [
+    {
+     "f": "1837-casamento-manuel-rodrigues-ignacia-maria-odiaxere-c5-img48.jpg",
+     "legenda": "Imagem 48 do livro de casamentos de Odiáxere"
+    }
+   ],
+   "pessoas": [
+    "p22",
+    "p23",
+    "p44",
+    "p45",
+    "p46",
+    "p47",
+    "p92",
+    "p93",
+    "p94",
+    "p95"
+   ],
+   "parentes": [],
+   "estado": "documentado",
+   "nota": "",
+   "transcricao": [
+    "[Margem:] Manoel Rodrigues solt.º, Ignacia Maria solt.ra",
+    "Aos vinte e nove dias do mez de Agosto de mil oito centos e trinta e sete annos em minha presença e das testemunhas abaixo assignadas se receberão por palavras de presente na forma que manda o Sagrado Concilio Tridentino e Constituições deste Bispado, precedendo licença in scriptis do M.to R.do […] Prior de São Sebastião de Lagos = Manoel Rodrigues solt.º, filho de Joaquim Barbudo natural de Bensafrim, e de Thereza Maria natural de Marmelete, neto paterno de José da Conceição Barbudo, e de Fran.ca da Conceição de Bensafrim, e materno de Manoel Rodrigues, e Maria Vicencia ambos de Marmelete = e Ignacia Maria solteira, filha legitima de Domingos dos Reis, e de Thereza de Jesus, aquelle de Odeaxere, esta de Lagos, neta paterna de José Gonçalves de Mexilhoeira e Ignacia Maria de Odeaxere, e materna de Luis Antonio, e de Maria da Conceição da Bordeira, aquelle de Lagos = por quanto corridos os banhos, e feitas as mais diligencias do costume lhes não resultou impedimento algum canonico ao matrimonio que contrahirão à face da Igreja: assistirão como testemunhas Ignacio José e Francisco Ignacio da Torre de […], de que fiz este termo que assignei com as ditas testemunhas. O Parocho Antonio João da Silva."
+   ],
+   "duvidas": "Leituras com dúvida: a palavra antes de «Prior» e o lugar das testemunhas. O nome «Vicencia» começa com uma letra que parece «Fl»; o mesmo pároco escreve assim o V de «Vicente» na página ao lado. Leio «Vicência»."
+  },
+  {
+   "id": "p-1837-elena",
+   "lado": "paterno",
+   "ano": 1837,
+   "tipo": "Casamento",
+   "titulo": "Casamento de Elena Joaquina, irmã de Manuel",
+   "data": "29 de agosto de 1837",
+   "local": "Odiáxere, Lagos",
+   "cota": "PT/TT/PRQ/PLGS04/002/C5, imagens 47 (direita, fundo) e 48 (esquerda, topo)",
+   "link": "https://digitarq.arquivos.pt/details?id=d344a115d3e34f399dc18e1aafd57175",
+   "imagens": [
+    {
+     "f": "1837-casamento-elena-joaquina-irma-odiaxere-c5-img47-48.jpg",
+     "legenda": "Assento entre as imagens 47 e 48"
+    }
+   ],
+   "pessoas": [
+    "p44",
+    "p45",
+    "p88",
+    "p89",
+    "p90",
+    "p91"
+   ],
+   "parentes": [
+    "r-elena"
+   ],
+   "estado": "documentado",
+   "nota": "",
+   "transcricao": [
+    "[Margem:] Manoel do Nascimento solt.º e Elena Joaquina solt.ra",
+    "Aos vinte e nove dias do mez de Agosto de mil oito centos e trinta e sete annos, em minha presença e das testemunhas abaixo assignadas, se receberão por palavras de presente na forma que manda o Sagrado Concilio Tridentino e Constituições deste Bispado do Algarve = Manoel do Nascimento, solt.º, filho de João Gonçalves e de Marianna de Jesus, naturaes desta freguezia, neto paterno de José Gonçalves, da freguezia da Mexilhoeira Grande, e de Ignacia Maria, desta freguezia, e materno de João Rodrigues Holhado(?), desta freguezia, e de Maria Angelica, natural de Budens(?) = e Elena Joaquina, filha de Joaquim José Barbudo e de Thereza de Jesus, elle natural de Bensafrim, ella de Marmelete, neta paterna de José Barbudo e Francisca da Conceição, ambos de Bensafrim, e materna de Manoel Rodrigues e Maria Vicencia, de Marmelete = por quanto corridos os Banhos e feitas as mais deligencias do estillo, não resultou impedimento algum canonico ao matrimo[nio …]"
+   ],
+   "duvidas": "O fim do assento não está na imagem guardada. A mãe aparece aqui como «Thereza de Jesus», não «Thereza Maria»; os avós são os mesmos, por isso é a mesma família. O apelido do avô materno do noivo e a terra da avó leem-se com dúvida."
+  },
+  {
+   "id": "p-1841-carolina",
+   "lado": "paterno",
+   "ano": 1841,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Carolina, irmã de Theresa de Jesus",
+   "data": "1841 (nasceu a 17 de fevereiro)",
+   "local": "Bensafrim, Lagos",
+   "cota": "PT/ADFAR/PRQ/LGS02/001/0007, imagem 34, página da direita",
+   "link": "https://digitarq.arquivos.pt/details?id=08128c18936d406d832f43e29666cfbb",
+   "imagens": [
+    {
+     "f": "1841-batismo-carolina-filha-de-manuel-bensafrim-0007-img34.jpg",
+     "legenda": "Assento de Carolina"
+    }
+   ],
+   "pessoas": [
+    "p22",
+    "p23"
+   ],
+   "parentes": [
+    "r-filhos-manuel"
+   ],
+   "estado": "documentado",
+   "nota": "",
+   "transcricao": [
+    "[Margem:] Carolina",
+    "Carolina, primeira do nome e primeiro matrimonio, filha legitima de Manoel Rodrigues, e de Ignacia Maria, elle desta freguezia, ella da freguezia de S. Sebastião de Lagos, moradores no Cotifo. Neta paterna de Joaquim Joze Barbudo, e de Thereza Maria Pacheca lavradores, materna de Domingos dos Reis e de Thereza de Jesus da freguezia de S. Sebastião de Lagos. Nasceo aos dezassete dias do mez de Fevereiro de mil oitocentos e quarenta e hum anno, e aos trinta do mesmo mez e anno foi baptizada solemnemente e postos os Santos Oleos nesta parochial de Bensafrim, sendo padrinhos Ignacio Joze lavrador morador no monte do Alimo, e sua mulher Maria de Jesus, de que fiz este termo, que assignei dia, mez, e anno ante ditos."
+   ],
+   "duvidas": "Leituras com dúvida: «trinta» do mesmo mês, impossível em fevereiro; pelos assentos vizinhos o batismo foi entre o fim de fevereiro e 29-3-1841. «Alimo» lê-se mal. Assina o coadjutor Alexandre Alves da Cruz."
+  },
+  {
+   "id": "p-1843-padrinhos",
+   "lado": "paterno",
+   "ano": 1843,
+   "tipo": "Batismo",
+   "titulo": "Manuel e Ignácia, padrinhos num batismo de 1843",
+   "data": "15 de outubro de 1843",
+   "local": "Bensafrim, Lagos",
+   "cota": "PT/ADFAR/PRQ/LGS02/001/0007, imagem 49, página da direita",
+   "link": "https://digitarq.arquivos.pt/details?id=08128c18936d406d832f43e29666cfbb",
+   "imagens": [
+    {
+     "f": "1843-manuel-e-ignacia-padrinhos-bensafrim-0007-img49.jpg",
+     "legenda": "Assento em que «Manoel Rodrigues Pacheco e sua mulher Ignacia da Conceição» são padrinhos"
+    }
+   ],
+   "pessoas": [
+    "p22",
+    "p23"
+   ],
+   "parentes": [],
+   "estado": "documentado",
+   "nota": "",
+   "transcricao": [
+    "Foi Padrinho Manoel Rodrigues Pacheco e sua mulher Ignacia da Conceição madrinha moradores no Cotifo desta freguezia."
+   ],
+   "duvidas": "Leituras com dúvida: «no Cotifo» lê-se mal; os nomes leem-se bem."
+  },
+  {
+   "id": "m-1844-jose-sobral",
+   "lado": "materno",
+   "ano": 1844,
+   "tipo": "Batismo",
+   "titulo": "Batismo de um José em Sobral, Oleiros (hipótese)",
+   "data": "nasceu a 17 de março de 1844",
+   "local": "Sobral, Oleiros",
+   "cota": "PT/TT/PRQ/POLR11/001/B1, imagens m0168–m0169",
+   "link": "https://digitarq.arquivos.pt/fileViewer/fe025fca29d445f38bc2ae5a7a334338?isRepresentation=false&selectedFile=27599526&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "polr11-001-b1-m0168.jpg",
+     "legenda": "Página da esquerda (imagem m0168)"
+    },
+    {
+     "f": "polr11-001-b1-m0169.jpg",
+     "legenda": "Página seguinte (imagem m0169)"
+    }
+   ],
+   "pessoas": [
+    "m12"
+   ],
+   "parentes": [],
+   "estado": "hipótese",
+   "nota": "Este José é filho legítimo de Manuel Mendes e Justina de Jesus; o José Mendes de 1872 diz ser filho natural de Maria de Jesus. Não se juntam os dois sem outro documento.",
+   "transcricao": [
+    "[Margem:] Sobral — José, filho de Manuel Mendes e de Justina de Jesus",
+    "Aos dezasete dias do mez de Março do anno de mil oito centos quarenta e quatro nasceo José, no lugar de […](?), freguezia de São João Baptista do Sobral, filho legitimo do primeiro matrimonio de Manuel Mendes, natural do dito lugar […] [continua na imagem seguinte, m0169].",
+    "[Transcrição parcial: a página está muito manchada («tinta transpassada»). Segundo a leitura da pesquisa, o assento continua com a mãe, Justina de Jesus, e os avós José Mendes e Faustina Barata (paternos) e Manuel Alves e Christina Maria (maternos).]"
+   ],
+   "duvidas": "Transcrição só do início do assento; o nome do lugar não se lê. É uma hipótese: a mãe chama-se Justina, não Maria, e o filho é legítimo, não natural."
+  },
+  {
+   "id": "p-1844-maria",
+   "lado": "paterno",
+   "ano": 1844,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Maria, irmã de Theresa de Jesus",
+   "data": "2 de junho de 1844 (nasceu a 16 de maio)",
+   "local": "Bensafrim, Lagos",
+   "cota": "PT/ADFAR/PRQ/LGS02/001/0007, imagens 53 e 54",
+   "link": "https://digitarq.arquivos.pt/details?id=08128c18936d406d832f43e29666cfbb",
+   "imagens": [
+    {
+     "f": "1844-batismo-maria-filha-de-manuel-bensafrim-0007-img53-54.jpg",
+     "legenda": "Assento entre as imagens 53 e 54"
+    }
+   ],
+   "pessoas": [
+    "p22",
+    "p23",
+    "p46",
+    "p47"
+   ],
+   "parentes": [
+    "r-filhos-manuel"
+   ],
+   "estado": "documentado",
+   "nota": "",
+   "transcricao": [
+    "[Margem:] Maria 1.ª Cotifo",
+    "Aos dous dias do mez de Junho de mil oito centos quarenta e quatro annos, nesta Parochial Igreja de São Bartholameo de Bensafrim, baptizei solemnemente, e puz os Santos Oleos a Maria, primeira do nome e do primeiro matrimonio de ambos, filha legitima de Manoel Rodrigues Pacheco e de Ignacia da Conceição, elle do Cotifo, ella do Saragaçal freguezia de São Sebastião da Cidade de Lagos: neta paterna de Joaquim Joze Barbudo, e de Thereza Pacheca, elle desta freguezia, e ella de Marmelete: materna de Domingos dos Reis e Thereza de Jesus, elle da freguezia de Odiaxere, e ella da Cidade: nasceo no dia dezaseis de Maio. Forão padrinhos João Gonçalves, e sua mulher Anna Joaquina da freguezia de Odiaxere. Em fé do que fiz este termo que assigno no mesmo dia, mez, e anno ut supra. O Parocho Eugenio Francisco da Costa Pires."
+   ],
+   "duvidas": "Leituras com dúvida: «Saragaçal», talvez o Sargaçal de hoje; não confirmei."
+  },
+  {
+   "id": "p-1847-thereza",
+   "lado": "paterno",
+   "ano": 1847,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Theresa de Jesus",
+   "data": "16 de maio de 1847 (nasceu a 5 de maio)",
+   "local": "Bensafrim, Lagos",
+   "cota": "PT/ADFAR/PRQ/LGS02/001/0007, imagem 82, página da esquerda",
+   "link": "https://digitarq.arquivos.pt/details?id=08128c18936d406d832f43e29666cfbb",
+   "imagens": [
+    {
+     "f": "1847-batismo-thereza-bensafrim-0007-img82.jpg",
+     "legenda": "Recorte do assento"
+    }
+   ],
+   "pessoas": [
+    "p11",
+    "p22",
+    "p23",
+    "p44",
+    "p45",
+    "p46",
+    "p47"
+   ],
+   "parentes": [],
+   "estado": "documentado",
+   "nota": "",
+   "transcricao": [
+    "[Margem:] Thereza, f.ª, Cotifo — Nota: Elhe forão postos os Santos Oleos no dia 29 de Junho 1847. O Prior Pires",
+    "Aos dezaseis dias do mez de Maio de mil oito centos quarenta e sete annos, nesta Parochial Igreja de São Bartholameu de Bensafrim, baptizei solemnemente a Thereza, primeira do nome e do primeiro matrimonio de ambos, filha legitima de Manoel Rodrigues e de Ignacia Maria, naturaes elle desta freguezia, ella de São Sebastião de Lagos, e moradores no Cotifo; neta paterna de Joaquim José Barbudo e de Thereza Maria Pacheca, naturaes elle desta freguezia e ella de Marmelete; materna de Domingos dos Reis e de Thereza de Jesus, naturaes da freguezia de São Sebastião de Lagos. Nasceo no dia cinco do dito mez e anno. Forão padrinhos Antonio Joaquim e a madrinha Maria José, solteiros, irmãos e tios paternos da baptizada. E para constar fiz este termo, que assigno no mesmo dia, mez e anno ut supra.",
+    "O Prior Eugenio Francisco da Costa Pires"
+   ],
+   "duvidas": "«Primeira do nome e do primeiro matrimónio de ambos» é leitura provável."
+  },
+  {
+   "id": "m-1853-maria",
+   "lado": "materno",
+   "ano": 1853,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Maria, filha de Luiz Ignacio (provável Maria José)",
+   "data": "10 de abril de 1853 (nasceu a 4 de fevereiro)",
+   "local": "Sacavém, Loures",
+   "cota": "PT/TT/PRQ/PLRS12/001/B7, fl. 161, imagem m0162",
+   "link": "https://digitarq.arquivos.pt/fileViewer/7005f5b816a446e9bd99b93b4194c70d?isRepresentation=false&selectedFile=26516870&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "maria-jose1853-batismo.jpg",
+     "legenda": "Recorte do assento"
+    },
+    {
+     "f": "plrs12-001-b7-m0162.jpg",
+     "legenda": "Página do livro (imagem m0162)"
+    }
+   ],
+   "pessoas": [
+    "m13",
+    "m26",
+    "m27",
+    "m52",
+    "m53",
+    "m54",
+    "m55"
+   ],
+   "parentes": [],
+   "estado": "provável",
+   "nota": "O assento diz só «Maria»; batem os pais, a freguesia e a idade.",
+   "transcricao": [
+    "[Margem:] Maria, filha de Luiz Ignacio e Maxeminiana Maria",
+    "Aos dez(?) d'Abril de mil oito centos e cincoenta e tres baptizei solemnemente e puz os santos oleos a Maria, que nasceo a quatro de Fevereiro do dito anno, filha legitima de Luiz Ignacio e Maxeminiana Maria da Conceição, moradores; elle da freguezia de Santa Iria d'Azoia, ella desta freguezia; neta paterna de Manoel Ignacio e Rosa Rita, e materna de José dos Passos Campos(?) e Maria da Conceição. Foi Padrinho José Maria Pereira, caseiro na Quinta d'[…] de […] (?), freguezia dos Olivaes, e Madrinha Nossa Senhora da Purificação; de que fiz este assento dia, mez, era ut supra.",
+    "O Prior — […]"
+   ],
+   "duvidas": "O dia (10?), o nome do avô materno e o nome da quinta leem-se com dúvida. O assento diz só «Maria»; a ligação a Maria José é provável."
+  },
+  {
+   "id": "p-1855-casamento",
+   "lado": "paterno",
+   "ano": 1855,
+   "tipo": "Casamento",
+   "titulo": "Casamento de Manuel Joaquim e Victorina Maria",
+   "data": "16(?) de outubro de 1855",
+   "local": "Odiáxere, Lagos",
+   "cota": "PT/ADFAR/PRQ/LGS04/002/0009, fl. 67, imagem 67, página da direita",
+   "link": "https://digitarq.arquivos.pt/details?id=0fc112fed014498dbea8ab2aba97e8b0",
+   "imagens": [
+    {
+     "f": "1855-casamento-manuel-joaquim-victorina-odiaxere-0009-img67.jpg",
+     "legenda": "Recorte do assento"
+    }
+   ],
+   "pessoas": [
+    "p8",
+    "p9",
+    "p16",
+    "p17",
+    "p18",
+    "p19",
+    "p32",
+    "p33",
+    "p34",
+    "p35",
+    "p36",
+    "p37",
+    "p38",
+    "p39"
+   ],
+   "parentes": [],
+   "estado": "documentado",
+   "nota": "",
+   "transcricao": [
+    "[Margem:] Manoel Joaquim e Victorina Maria, solteiros",
+    "Aos dezaseis(?) dias do mez de Outubro de mil oito centos cincoenta e cinco, em minha presença e das testemunhas abaixo assignadas, se receberão por palavras de presente na forma que manda o Sagrado Concilio Tridentino e Constituições deste Bispado do Algarve = Manoel Joaquim, solteiro, filho legitimo de José Joaquim e de Francisca Maria, naturaes de Marmelete, neto paterno de Joaquim Duarte e de Francisca Maria, elle de Odeaxere, ella de Marmelete, e materno de Manoel Pacheco e de Ignacia Maria, de Marmelete = e Victorina Maria, solteira, filha legitima de José Duarte e de Maria Victorina, de Odeaxere, neta paterna de José Duarte, de São Sebastião de Lagos, e de Catherina Maria, de Odeaxere, e materna de Manoel da Conceição, de Villa Nova de Portimão, e Victorina Maria, de Alvor = porquanto corridos os Banhos e feitas as mais deligencias do estillo não lhes resultou impedimento algum Canonico ao matrimonio que contrahirão á face da Igreja: forão testemunhas Francisco José, morador na Barbusa(?), freguezia de Bensafrim, e Henrique José, morador na Cidade de Lagos; de que fiz este termo que assignei com as ditas testemunhas.",
+    "O Prior Antonio João da Silva — Francisco José — Henrique José (de cruz)"
+   ],
+   "duvidas": "O dia (16?) e o lugar da primeira testemunha leem-se com dúvida. Este assento diz José Joaquim e Francisca Maria «naturais de Marmelete»; o batismo de 1867 dá José Joaquim de Odiáxere."
+  },
+  {
+   "id": "m-1857-bernardino",
+   "lado": "materno",
+   "ano": 1857,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Bernardino Ferreira Rasteiro",
+   "data": "7 de junho de 1857 (nasceu a 1 de maio)",
+   "local": "Sacavém, Loures",
+   "cota": "PT/TT/PRQ/PLRS12/001/B7, 1857, imagem m0190",
+   "link": "https://digitarq.arquivos.pt/fileViewer/7005f5b816a446e9bd99b93b4194c70d?isRepresentation=false&selectedFile=26516898&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "bernardino1857-batismo.jpg",
+     "legenda": "Recorte do assento"
+    },
+    {
+     "f": "tentugal1857.jpg",
+     "legenda": "Recorte ampliado de «naturaes de Tentugal»"
+    },
+    {
+     "f": "plrs12-001-b7-m0190.jpg",
+     "legenda": "Página do livro (imagem m0190)"
+    }
+   ],
+   "pessoas": [
+    "m14",
+    "m28",
+    "m29",
+    "m56",
+    "m57",
+    "m58",
+    "m59"
+   ],
+   "parentes": [],
+   "estado": "documentado",
+   "nota": "",
+   "transcricao": [
+    "[Margem:] Bernardino, filho de Daniel Rasteiro",
+    "Aos sete(?) de Junho de mil oito centos e cincoenta e sete baptizei solemnemente e puz os santos oleos a Bernardino, que nasceo no primeiro de Maio do dito anno, filho de Daniel Rasteiro e Anna de Jesus, ambos naturaes de Tentugal(?), Bispado de Coimbra; neto paterno d'Antonio Rasteiro e Maria de São Pedro, materno de Manoel S[…](?) e Anna […] (palavra emendada). Foi padrinho Bernardino Francisco, natural de Castro d'Aire(?), madrinha Maria de Jesus; de que fiz este assento dia, mez, era ut supra.",
+    "O Prior José Antonio Soares(?)"
+   ],
+   "duvidas": "O dia do batismo, o nome de Tentúgal, os avós maternos e a terra do padrinho leem-se com dúvida. O assento não diz «legítimo»."
+  },
+  {
+   "id": "m-1863-joao-ferreira",
+   "lado": "materno",
+   "ano": 1863,
+   "tipo": "Casamento",
+   "titulo": "Casamento de João Ferreira, provável irmão de Manuel Ferreira Júnior",
+   "data": "26 de janeiro de 1863",
+   "local": "Apelação, Loures",
+   "cota": "PT/TT/PRQ/PLRS01/002/C3, 1863, n.º 1, imagem m0001",
+   "link": "https://digitarq.arquivos.pt/fileViewer/1162e227fe594af09092406b886bb1d6?isRepresentation=false&selectedFile=26458847&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "joao-ferreira1863-casamento.jpg",
+     "legenda": "Recorte do assento n.º 1"
+    }
+   ],
+   "pessoas": [
+    "m60",
+    "m61"
+   ],
+   "parentes": [
+    "r-joao-ferreira"
+   ],
+   "estado": "provável",
+   "nota": "",
+   "transcricao": [
+    "N.º 1 — João Ferreira e Joaquina da Encarnação — Dia 26 Janeiro, Anno de 1863 — Documentos maço n.º 8(?)",
+    "Aos vinte e seis dias do mez de Janeiro do anno de mil oitocentos sessenta e tres, n'esta Parochial Egreja de Nossa Senhora da Encarnação do Logar d'Appellação, Concelho dos Olivaes, Diocese do Patriarchado de Lisboa, na minha presença compareceram os Nubentes João Ferreira e Joaquina da Encarnação, os quaes sei serem os proprios, com todos os papeis correntes, e sem impedimento algum canonico ou civil para o casamento: elle de idade de quarenta e tres annos, solteiro, trabalhador, natural, baptizado e morador n'esta mesma freguezia, filho legitimo de Manoel Ferreira e de Gertrudes Ignacia, sendo elle natural do Bispado d'Aveiro e ella d'esta freguezia d'Appellação; e ella Nubente de idade de sessenta annos, viuva de José Simão(?), que falleceu n'esta Freguezia, onde he moradora, natural e baptizada, de profissão domestica, filha legitima de José Antonio, natural […] [o resto do assento não está no recorte guardado]."
+   ],
+   "duvidas": "O apelido do primeiro marido da noiva lê-se com dúvida. Recorte parcial."
+  },
+  {
+   "id": "m-1863-victorina",
+   "lado": "materno",
+   "ano": 1863,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Victorina do Rosário",
+   "data": "29 de junho de 1863 (nasceu a 4 de maio)",
+   "local": "Apelação, Loures",
+   "cota": "PT/TT/PRQ/PLRS01/001/B2, 1863, n.º 7, imagem m0130",
+   "link": "https://digitarq.arquivos.pt/fileViewer/e4694c04ae324221b1ce6544fa54b42b?isRepresentation=false&selectedFile=26458806&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "victorina1863-batismo.jpg",
+     "legenda": "Recorte do assento n.º 7"
+    }
+   ],
+   "pessoas": [
+    "m15",
+    "m30",
+    "m31",
+    "m60",
+    "m61",
+    "m62",
+    "m63"
+   ],
+   "parentes": [],
+   "estado": "documentado",
+   "nota": "",
+   "transcricao": [
+    "N.º 7 — Victorina — Dia 29 Junho, anno de 1863",
+    "Aos vinte e nove dias do mez de Junho do anno de mil oitocentos sessenta e tres, n'esta Igreja Parochial de Nossa Senhora da Encarnação do Logar d'Appellação, Concelho dos Olivaes, Diocese de Lisboa, baptizei solemnemente um individuo do sexo feminino, a quem dei o nome de Victorina, e que nasceu n'esta freguezia ás sete horas da tarde do dia quatro de Maio deste dito anno, filha legitima, primeira do nome, de Manoel Ferreira Junior, trabalhador, e de Luiza do Rosario, de profissão domestica, naturaes desta freguezia, onde foram recebidos e são parochianos, moradores no sitio do Bico(?); neta paterna de Manoel Ferreira Senior e Gertrudes Ignacia, e materna de Joaquim José de Sequeira e Maria do Rosario. Foram padrinhos Antonio João, de occupação estampador(?), e Victorina Ignacia, ambos solteiros e moradores em Lisboa, os quaes todos sei por informação serem os proprios. E para constar lavrei em duplicado este Assento de Baptismo, que depois de ser lido e conferido perante os pa[drinhos …] [o fim do assento não está no recorte guardado]."
+   ],
+   "duvidas": "O nome do sítio («Bico»?) e o ofício do padrinho leem-se com dúvida; o fecho do assento não foi guardado."
+  },
+  {
+   "id": "p-1867-casamento",
+   "lado": "paterno",
+   "ano": 1867,
+   "tipo": "Casamento",
+   "titulo": "Casamento de Miguel José Correia d'Almeida e Theresa de Jesus",
+   "data": "3 de setembro de 1867",
+   "local": "Bensafrim, Lagos",
+   "cota": "PT/ADFAR/PRQ/LGS02/002/0013, n.º 7, fl. 27v–28, imagem 6",
+   "link": "",
+   "imagens": [
+    {
+     "f": "1867-casamento-miguel-almeida-theresa-jesus-bensafrim-n7-a.jpg",
+     "legenda": "Primeira parte do assento n.º 7"
+    },
+    {
+     "f": "1867-casamento-miguel-almeida-theresa-jesus-bensafrim-n7-b.jpg",
+     "legenda": "Segunda parte do assento n.º 7"
+    }
+   ],
+   "pessoas": [
+    "p10",
+    "p11",
+    "p20",
+    "p21",
+    "p22",
+    "p23"
+   ],
+   "parentes": [],
+   "estado": "documentado",
+   "nota": "",
+   "transcricao": [
+    "[Margem:] N.º 7 — Miguel José Corrêa d'Almeida, viuvo — Thereza de Jesus, solteira",
+    "Aos tres dias do mez de Setembro do anno de mil oito centos sessenta e sete, nesta Egreja Parochial de São Bartholomeu de Bensafrim, Concelho de Lagos, Diocese do Algarve, na minha presença compareceram os nubentes Miguel José Corrêa d'Almeida e Thereza de Jesus, os quaes sei serem os proprios, com todos os papeis do estylo correntes, sem impedimento algum canonico ou civil para o casamento: elle de idade de trinta e seis annos, natural e baptizado nesta freguezia, onde é morador, viuvo de Rosa de Jesus, que falleceu nesta Parochia, filho legitimo de Jacinto d'Almeida e de Joaquina Thereza; ella de idade de vinte annos, natural desta freguezia, onde foi baptizada e é moradora, solteira, filha legitima de Manoel Rodrigues Barbudo e de Ignacia Maria; os quaes nubentes, havido o consentimento paterno da nubente, se receberam por marido e mulher e os uni em matrimonio, procedendo em todo este acto conforme o rito da Santa Madre Egreja Catholica Apostolica Romana. Foram testemunhas presentes, que sei serem os proprios, Manoel Francisco, casado, proprietario, morador na Torre da Gueina(?), e Antonio Joaquim Barbudo, casado, proprietario, morador no Cotifo(?), sitios desta freguezia. E para constar lavrei em duplicado este assento, que depois de ser li[do …]"
+   ],
+   "duvidas": "O fim do assento (leitura e assinaturas) não está nos recortes guardados. Os nomes dos sítios das testemunhas leem-se com dúvida."
+  },
+  {
+   "id": "p-1867-jose-victorino",
+   "lado": "paterno",
+   "ano": 1867,
+   "tipo": "Batismo",
+   "titulo": "Batismo de José Victorino",
+   "data": "24 de março de 1867 (nasceu a 27 de fevereiro)",
+   "local": "Odiáxere, Lagos",
+   "cota": "PT/ADFAR/PRQ/LGS04/001/0020, n.º 14, fl. 7v, imagem 11",
+   "link": "",
+   "imagens": [
+    {
+     "f": "1867-batismo-jose-victorino-odiaxere-n14.jpg",
+     "legenda": "Recorte do assento n.º 14"
+    }
+   ],
+   "pessoas": [
+    "p4",
+    "p8",
+    "p9",
+    "p16",
+    "p17",
+    "p18",
+    "p19"
+   ],
+   "parentes": [],
+   "estado": "documentado",
+   "nota": "",
+   "transcricao": [
+    "N.º 14 — Dia 24 de Março, Anno de 1867 — José",
+    "Aos vinte e quatro dias do mez de Março do anno de mil oito centos sessenta e sete, pelo meio dia, nesta Igreja de Odeaxere, concelho de Lagos, Diocese do Algarve, eu o Presbitero Antonio João da Silva, Prior collado na mesma Igreja, baptizei solemnemente e puz os santos oleos a um individuo do sexo masculino a quem dei o nome de José, que nasceo no dia vinte e sete do mez de Fevereiro do anno de mil oito centos sessenta e sete, pela meia noite, segundo do nome e do primeiro matrimonio de seus Pais, filho legitimo de Manoel Joaquim e de Victorina Maria, cazados, trabalhadores, naturaes e baptizados, elle na Igreja de Marmelete(?), concelho de Monchique, ella na Igreja de Odeaxere(?), recebidos nesta mesma Igreja de Odeaxere, seus Parochianos e moradores no sitio do Monte Ruivo; neto paterno de José Joaquim e de Francisca Maria, elle de Odeaxere, ella de Marmelete, e materno de José Duarte Netto, de Odeaxere, e de Maria Victorina, de Alvor. Forão padrinhos, que sei serem os proprios, Joaquim Guerreiro(?) e sua mulher Francisca Maria, cazados, lavradores e moradores no sitio do Monte Ruivo desta freguezia de Odeaxere. E para constar lavrei em duplicado [este assento …] [o fecho não está no recorte guardado]."
+   ],
+   "duvidas": "A frase sobre onde nasceram os pais parece trocar as terras: o casamento de 1898 diz Manuel Joaquim de Odiáxere e Victorina Maria do Marmelete. O apelido do padrinho lê-se com dúvida."
+  },
+  {
+   "id": "m-1872-casamento",
+   "lado": "materno",
+   "ano": 1872,
+   "tipo": "Casamento",
+   "titulo": "Casamento de José Mendes e Maria José",
+   "data": "21 de outubro de 1872",
+   "local": "Sacavém, Loures",
+   "cota": "PT/TT/PRQ/PLRS12/002/C6, 1872, n.º 4, imagens m0003–m0004",
+   "link": "https://digitarq.arquivos.pt/fileViewer/9c211e6a60ec4495b6768c48704b1ff6?isRepresentation=false&selectedFile=26519203&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "pais-jose-mendes1872-casamento.jpg",
+     "legenda": "Recorte do assento n.º 4"
+    },
+    {
+     "f": "plrs12-002-c6-m0003.jpg",
+     "legenda": "Primeira página (imagem m0003)"
+    },
+    {
+     "f": "plrs12-002-c6-m0004.jpg",
+     "legenda": "Segunda página (imagem m0004)"
+    }
+   ],
+   "pessoas": [
+    "m12",
+    "m13",
+    "m25",
+    "m26",
+    "m27"
+   ],
+   "parentes": [],
+   "estado": "documentado",
+   "nota": "",
+   "transcricao": [
+    "N.º 4 — José Mendes e Maria José",
+    "Aos vinte e hum dias do mez d'Outubro do anno de mil oito centos setenta e dois, pelas dez horas da tarde(?), n'esta Parochial Igreja de Nossa Senhora da Purificação de Sacavem, Concelho dos Olivaes, Diocese de Lisboa, na minha presença compareceram os nubentes, os quaes reconheço pelos proprios, José Mendes, solteiro, e Maria José, tambem solteira, com todos os documentos do estylo correntes, sem impedimento algum canonico ou civil para o matrimonio; elle de idade de vinte e oito annos, trabalhador, natural e baptizado na freguezia de São João Baptista do Sobral, Concelho d'Oleiros, Diocese de Lisboa(?), filho natural de Maria de Jesus; ella de idade de dezanove annos, domestica, natural e baptizada n'esta freguezia de Sacavem, filha legitima de Luiz Ignacio e Maximiana Maria da Conceição, residentes n'esta freguezia no Largo dos Bispos; os quaes nubentes se receberam por marido e mulher e os uni em matrimonio, procedendo em todo este acto conforme manda o Santo Madre Igreja Catholica Apostolica Romana. Foram testemunhas presentes, os quaes sei serem os proprios, Manoel Pedro, casado, official de pedreiro, morador na freguezia dos Anjos, em Lisboa, rua da Bemposta(?), numero cento e quarenta e tres, e João Gomes, casado, official de pedreiro, morador na dita freguezia, em […] dos Anjos(?), numero noventa e dois. E para constar lavrei em duplicado este assento, que depois de ser lido e conferido perante os conjuges e testemunhas e pae da nubente, que estava presente dando o seu consentimento para este casamento, o assignaram commigo os testemunhas, por os mais não saberem escrever, assignando a rogo do pae Francisco da Silva Bellas, solteiro, carpinteiro, morador em Lisboa. Era ut supra.",
+    "A rogo do Pae da Nubente — Francisco da Silva Bellas. Testemunhas — Manoel Pedro, João Gomes. O Prior — […]"
+   ],
+   "duvidas": "A hora, a diocese do Sobral (escrita «Lisboa»?) e as moradas das testemunhas leem-se com dúvida."
+  },
+  {
+   "id": "m-1873-margarida",
+   "lado": "materno",
+   "ano": 1873,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Margarida, irmã de José Mendes",
+   "data": "2 de janeiro de 1873 (nasceu em novembro de 1872)",
+   "local": "Sacavém, Loures",
+   "cota": "PT/TT/PRQ/PLRS12/001/B8, n.º 8, fl. 3v, imagem m0171",
+   "link": "https://digitarq.arquivos.pt/fileViewer/f74af7416bfe4fcf8e450655ec6720a8?isRepresentation=false&selectedFile=26515942&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "plrs12-001-b8-m0171.jpg",
+     "legenda": "Página do livro com o assento n.º 8 (imagem m0171)"
+    }
+   ],
+   "pessoas": [
+    "m12",
+    "m13"
+   ],
+   "parentes": [
+    "r-margarida"
+   ],
+   "estado": "documentado",
+   "nota": "",
+   "transcricao": [
+    "N.º 8 — Margarida, filha legítima de José Mendes",
+    "Aos dois dias do mez de Janeiro do anno de mil oito centos e setenta e tres, n'esta Parochial Igreja de Nossa Senhora da Purificação de Sacavem, Concelho dos Olivaes, Diocese de Lisboa, baptizei solemnemente um individuo do sexo feminino a quem dei o nome de Margarida, que nasceu a dezasete(?) de Novembro do anno proximo preterito, pelas duas horas da manhã, n'esta freguezia, filha legitima (primeira d'este nome) de José Mendes, trabalhador, natural e baptizado na freguezia de São João Baptista do Sobral, Concelho d'Oleiros, Diocese de Portalegre(?), e de Maria José, domestica, natural e baptizada n'esta freguezia de Sacavem, onde foram recebidos e são parochianos, sendo moradores no Largo dos Bispos; neta paterna de pae incognito e materna de Luiz Ignacio e Maximiana Maria da Conceição. Foram padrinhos, os quaes sei serem os proprios, Antonio Lourenço, solteiro, [ofício?], morador na freguezia d'Alverca(?), e Margarida d'Assumpção, solteira, vivendo com seus paes no Largo da Saude(?), d'esta freguezia. E para constar lavrei em duplicado este assento, que depois de ser lido e conferido perante os padrinhos, só assignou commigo a segunda, por o outro não saber. Era ut supra.",
+    "A Madrinha — Margarida da Assumpção. O Prior — […]"
+   ],
+   "duvidas": "O dia do nascimento (17?), a diocese, o ofício e a terra do padrinho e o nome do largo leem-se com dúvida."
+  },
+  {
+   "id": "p-1874-maria-theresa",
+   "lado": "paterno",
+   "ano": 1874,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Maria Theresa",
+   "data": "31 de dezembro de 1874 (nasceu a 28 de dezembro)",
+   "local": "Bensafrim, Lagos",
+   "cota": "PT/ADFAR/PRQ/LGS02/001/0023 (PBLGS/001/Lv017), n.º 61, imagens 19 e 20",
+   "link": "",
+   "imagens": [
+    {
+     "f": "1874-batismo-maria-theresa-bensafrim-n61.jpg",
+     "legenda": "Recorte do assento n.º 61"
+    }
+   ],
+   "pessoas": [
+    "p5",
+    "p10",
+    "p11",
+    "p20",
+    "p21",
+    "p22",
+    "p23"
+   ],
+   "parentes": [],
+   "estado": "documentado",
+   "nota": "",
+   "transcricao": [
+    "[Início do assento n.º 61 na imagem 19, não guardada: batismo de Maria Theresa, 31 de Dezembro de 1874, nascida a 28 de Dezembro, filha de Miguel José …]",
+    "[…] Correia d'Almeida, lavrador, e do primeiro de Theresa de Jesus, nascidos e recebidos n'esta freguezia, de que são parochianos, moradores na rua do [Ce]vil(?) d'este Povo; neta paterna de Jacinto d'Almeida, d'Alferce, e de Joaquina Thereza, daqui; materna de Manoel Barbudo, daqui, e Ignacia de Jesus, de São Sebastião de Lagos. Foi padrinho o avô materno, Manoel Barbudo, lavrador, e madrinha sua mulher, Luiza(?) Maria, moradores no sitio do Cotifo d'esta freguezia. E para constar lavrei em duplicado este assento que, depois de ser lido e conferido perante os padrinhos, não assignam por não saberem escrever. Era ut supra.",
+    "O Prior Manoel José de Barros"
+   ],
+   "duvidas": "O nome da rua e o nome da madrinha («Luiza»?) leem-se com dúvida. Se for Luiza, Manuel Barbudo teria então outra mulher; não está provado. O início do assento não foi guardado."
+  },
+  {
+   "id": "m-1875-jose-mendes",
+   "lado": "materno",
+   "ano": 1875,
+   "tipo": "Batismo",
+   "titulo": "Batismo de José Mendes",
+   "data": "24 de outubro de 1875 (nasceu a 3 de outubro de 1874)",
+   "local": "Sacavém, Loures",
+   "cota": "PT/TT/PRQ/PLRS12/001/B9, n.º 24, imagem m0012",
+   "link": "https://digitarq.arquivos.pt/fileViewer/3a844feeaca44e4fa62bc512aa094fb5?isRepresentation=false&selectedFile=26517078&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "jose1874-batismo.jpg",
+     "legenda": "Recorte do assento n.º 24"
+    },
+    {
+     "f": "plrs12-001-b9-m0012.jpg",
+     "legenda": "Página do livro (imagem m0012)"
+    }
+   ],
+   "pessoas": [
+    "m6",
+    "m12",
+    "m13",
+    "m26"
+   ],
+   "parentes": [],
+   "estado": "documentado",
+   "nota": "",
+   "transcricao": [
+    "N.º 24 — José, filho legítimo de José Mendes",
+    "Aos vinte e quatro dias do mez d'Outubro do anno de mil oito centos e setenta e cinco, n'esta Parochial Igreja de Nossa Senhora da Purificação de Sacavem, Concelho dos Olivaes, Diocese de Lisboa, baptizei solemnemente um individuo do sexo masculino, a quem dei o nome de José, que nasceu no dia tres d'Outubro do anno preterito de mil oito centos e setenta e quatro, pelas onze horas da noite, n'esta freguezia, filho legitimo (primeiro d'este nome) de José Mendes, trabalhador, natural e baptizado na freguezia de São João Baptista do Sobral, Concelho d'Oleiros, d'este Patriarchado(?), e de Maria José, domestica, natural e baptizada n'esta freguezia de Sacavem, onde foram recebidos e são parochianos, sendo moradores no Largo dos Bispos(?); neto paterno de pae incognito e materno de Luiz Ignacio e Maximiana Maria da Conceição. Foram padrinhos, os quaes sei serem os proprios, Luiz Ignacio, casado, pedreiro, avô materno do baptizado, e Margarida Mendes, solteira, domestica, ambos moradores n'esta freguezia no dito Largo dos Bispos(?). E para constar lavrei em duplicado este assento, que depois de ser lido e conferido perante os padrinhos, não assignam elles commigo por não saberem. Era ut supra.",
+    "O Prior — […]"
+   ],
+   "duvidas": "«Patriarchado» e o nome do largo leem-se com dúvida. O nome do pároco foi omitido."
+  },
+  {
+   "id": "m-1882-bebiana",
+   "lado": "materno",
+   "ano": 1882,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Bebiana do Rosário",
+   "data": "23 de janeiro de 1882 (nasceu a 12 de novembro de 1881)",
+   "local": "Apelação, Loures",
+   "cota": "PT/TT/PRQ/PLRS01/005/dB15, 1882, n.º 1, imagem m0010",
+   "link": "https://digitarq.arquivos.pt/fileViewer/30122af1d5dc4c0589652f4fd0ed99f8?isRepresentation=false&selectedFile=26460295&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "bebiana1882-batismo.jpg",
+     "legenda": "Recorte do assento n.º 1 de 1882"
+    },
+    {
+     "f": "bebiana1882-nota-obito.jpg",
+     "legenda": "Recorte da nota de óbito à margem"
+    },
+    {
+     "f": "plrs01-005-db15-m0010.jpg",
+     "legenda": "Página do livro (imagem m0010)"
+    }
+   ],
+   "pessoas": [
+    "m7",
+    "m14",
+    "m15"
+   ],
+   "parentes": [],
+   "estado": "documentado",
+   "nota": "",
+   "transcricao": [
+    "Anno de 1882 — N.º 1 — Bebiana",
+    "Aos vinte e tres dias do mez de janeiro do anno de mil oito centos e oitenta e dois, nesta Igreja parochial de Nossa Senhora da Encarnação do logar de Appellação, Concelho dos Olivaes, Patriarchado de Lisboa, baptizei solemnemente um individuo do sexo feminino, a quem dei o nome de Bebiana, e que nasceu nesta freguezia ás quatro horas da tarde do dia doze de Novembro preterito, filha natural e primeira do nome de Bernardino Ferreira, solteiro, de profissão fabricante, natural de Sacavem, e de Victorina do Rozario, tambem solteira, de profissão domestica, natural desta freguezia de Appellação, elle parochiano e morador em Sacavem, ella parochiana e moradora nesta freguezia de Appellação; neta paterna de Daniel Ferreira e Anna Ferreira, de Sacavem, e materna de Manoel Ferreira Aresta(?) e de Luiza do Rozario, desta freguezia de Appellação. Foi padrinho Antonio Maria, solteiro, fundidor, natural de Sacavem, e madrinha Amelia do Rozario, solteira, de profissão domestica, tambem de Sacavem; os quaes todos sei serem os proprios. E para constar lavrei em duplicado este assento, que depois de ser lido e conferido perante os padrinhos, comigo não assignaram o pae da baptizada e os padrinhos por não saberem escrever, mas o dito pae rogou a Victorino [Romão](?), solteiro, sacristão desta freguezia, e a Francisco Romão(?), solteiro, trabalhador, ambos desta freguezia de Appellação, que por elle assignassem. Era ut supra.",
+    "[Assinaturas a rogo e do pároco; selo fiscal.]",
+    "[Averbamento 1, margem:] Casou em 27 do corrente, na Igreja de Miragaia, Porto, com António Francisco dos Santos. Reg. 39 da 2.ª Cons. do Porto, […] Lisboa, 31 de Janeiro de 1962.",
+    "[Averbamento 2, margem:] Faleceu na freguezia de Massarellos, Porto, no dia 12 de Maio [de 196…]. Boletim n.º 1076(?), maço 71. Em 9 de Junho de 196[…]."
+   ],
+   "duvidas": "O apelido do avô materno («Aresta»?) e os apelidos de quem assinou a rogo leem-se mal. O ano do óbito no averbamento está cortado. Nomes dos funcionários do século XX omitidos."
+  },
+  {
+   "id": "m-1884-amelia",
+   "lado": "materno",
+   "ano": 1884,
+   "tipo": "Casamento",
+   "titulo": "Casamento de Amélia Ferreira, irmã de Bernardino",
+   "data": "1 de junho de 1884",
+   "local": "Sacavém, Loures",
+   "cota": "PT/TT/PRQ/PLRS12/002/C18, 1884, n.º 5, imagem m0004",
+   "link": "https://digitarq.arquivos.pt/fileViewer/de1fe1490e634eb0a41997498cc3095f?isRepresentation=false&selectedFile=26518670&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "amelia1884-casamento.jpg",
+     "legenda": "Recorte do assento n.º 5"
+    },
+    {
+     "f": "plrs12-002-c18-m0004.jpg",
+     "legenda": "Página do livro (imagem m0004)"
+    }
+   ],
+   "pessoas": [
+    "m28",
+    "m29"
+   ],
+   "parentes": [
+    "r-amelia"
+   ],
+   "estado": "documentado",
+   "nota": "",
+   "transcricao": [
+    "N.º 5 — João José Braz e Amelia Ferreira — 1 de Junho de 1884",
+    "No dia um do mez de Junho do anno de mil oito centos e oitenta e quatro, n'esta Igreja Parochial de Nossa Senhora da Purificação de Sacavem, Concelho dos Olivaes, Diocese de Lisboa, perante mim o Presbytero Adriano Joaquim Borges, Prior collado da sobredita Igreja, compareceram os nubentes João José Braz(?) e Amelia Ferreira, os quaes sei serem os proprios, com todos os papeis do estilo correntes, sem algum impedimento canonico ou civil para o casamento; elle de edade de vinte e seis annos, solteiro, de profissão trabalhador, nascido, baptisado e morador n'esta freguezia de Sacavem, filho legitimo de Manoel Loureiro, já fallecido, natural da freguezia de São Simão de Mamarrosa, Bispado de Coimbra, e de Gertrudes da Conceição, natural d'esta freguezia de Sacavem; e ella de edade de dezanove annos, solteira, de profissão domestica, nascida, baptisada e moradora n'esta freguezia de Sacavem, filha legitima de Daniel Ferreira Rasteiro e de Anna de Jesus, naturaes da freguezia de Santa Maria do Moirão(?), Bispado de Coimbra; os quaes nubentes se receberam por marido e mulher e os uni em matrimonio, procedendo em todo este acto conforme o rito da Santa Madre Igreja Catholica Apostolica Romana, tendo dado a mãe da nubente o seu consentimento na minha presença e na das testemunhas em seguida nomeadas, Manoel Martins, casado, de profissão vendedor de leite, e José Ferreira, solteiro, de profissão trabalhador, ambos moradores n'esta freguezia de Sacavem, os quaes sei serem os proprios. E para constar lavrei em duplicado este assento, que, depois de ser lido e conferido perante os conjuges, testemunhas e mãe da conjuge, só eu assignei em razão de todos elles não saberem escrever. O Prior Adriano [Joaquim Borges]"
+   ],
+   "duvidas": "O apelido do noivo («Braz»?) e «Moirão» leem-se com dúvida."
+  },
+  {
+   "id": "m-1884-casamento",
+   "lado": "materno",
+   "ano": 1884,
+   "tipo": "Casamento",
+   "titulo": "Casamento de Bernardino Ferreira Rasteiro e Victorina do Rosário",
+   "data": "8 de junho de 1884",
+   "local": "Sacavém, Loures",
+   "cota": "PT/TT/PRQ/PLRS12/002/C18, 1884, n.º 6, imagens m0004–m0005",
+   "link": "https://digitarq.arquivos.pt/fileViewer/de1fe1490e634eb0a41997498cc3095f?isRepresentation=false&selectedFile=26518669&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "casamento1884-noivos.jpg",
+     "legenda": "Recorte com os noivos e os pais"
+    },
+    {
+     "f": "casamento1884-legitimacao.jpg",
+     "legenda": "Recorte da legitimação da filha Bibiana"
+    },
+    {
+     "f": "moirao1884.jpg",
+     "legenda": "Recorte da palavra «Moirão», partida entre linhas"
+    },
+    {
+     "f": "plrs12-002-c18-m0004.jpg",
+     "legenda": "Página com o início do assento (imagem m0004)"
+    },
+    {
+     "f": "plrs12-002-c18-m0005.jpg",
+     "legenda": "Página seguinte (imagem m0005)"
+    }
+   ],
+   "pessoas": [
+    "m7",
+    "m14",
+    "m15",
+    "m28",
+    "m29",
+    "m30",
+    "m31"
+   ],
+   "parentes": [],
+   "estado": "documentado",
+   "nota": "",
+   "transcricao": [
+    "N.º 6 — Bernardino Ferreira Rasteiro e Victorina do Rozario — 8 de Junho de 1884",
+    "No dia oito do mez de Junho do anno de mil oito centos e oitenta e quatro, n'esta Igreja Parochial de Nossa Senhora da Purificação de Sacavem, Concelho dos Olivaes, Diocese de Lisboa, perante mim o Presbytero Adriano Joaquim Borges, Prior collado da sobredita Igreja, compareceram os nubentes Bernardino Ferreira Rasteiro e Victorina do Rozario, os quaes sei serem os proprios, com todos os papeis do estilo correntes, sem algum impedimento canonico ou civil para o casamento; elle de edade de vinte e sete annos, solteiro, de profissão carroceiro, nascido, baptizado e morador n'esta freguezia de Sacavem, filho legitimo de Daniel Ferreira Rasteiro e de Anna de Jesus, naturaes da freguezia de Santa Maria do Moirão(?), Bispado de Coimbra; e ella de edade de vinte e dois annos principiados, solteira, de profissão domestica, nascida e baptizada na freguezia de Nossa Senhora da Encarnação de Appellação, d'este concelho e Patriarchado, e actualmente moradora n'esta freguezia de Sacavem, filha legitima de Manoel Ferreira Aresta(?) e de Luiza do Rozario, naturaes da sobredita freguezia de Nossa Senhora da Encarnação de Appellação; os quaes nubentes se receberam por marido e mulher e os uni em matrimonio conforme o rito da Santa Madre Igreja Catholica Apostolica Romana, sendo testemunhas presentes Manoel Martins, casado, de profissão vendedor de leite, e Manoel Rasteiro, casado, de profissão trabalhador, ambos moradores n'esta freguezia de Sacavem, os quaes sei serem os proprios. E em seguida os mesmos nubentes, na minha presença e na das testemunhas acima nomeadas, reconheceram por seu verdadeiro e legitimo filho um individuo do sexo feminino, por nome Bibiana, nascida na sobredita freguezia de Nossa Senhora da Encarnação de Appellação no dia doze do mez de Novembro do anno de mil oito centos e oitenta e um e baptisada no dia vinte e tres de Janeiro do anno de mil oito centos e oitenta e dois, como consta da certidão junta. E para constar e por me ser pedido pelos mesmos nubentes, fiz esta declaração em additamento ao assento supra, que lavrei em duplicado e que, depois de lido e conferido perante os conjuges e testemunhas, só eu assignei, em razão d'elles não saberem escrever. Era ut supra.",
+    "O Prior Adriano Joaquim Borges"
+   ],
+   "duvidas": "«Moirão» (talvez Tentúgal, Montemor-o-Velho) e o apelido «Aresta» do pai de Victorina leem-se com dúvida."
+  },
+  {
+   "id": "m-1885-daniel",
+   "lado": "materno",
+   "ano": 1885,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Daniel, primo de Bebiana do Rosário",
+   "data": "24 de maio de 1885 (nasceu a 8 de março)",
+   "local": "Sacavém, Loures",
+   "cota": "PT/TT/PRQ/PLRS12/001/B19, 1885, n.º 25, fl. 11, imagem m0011",
+   "link": "https://digitarq.arquivos.pt/fileViewer/85a33fcd872a4061ab7fe7936dc2fbcd?isRepresentation=false&selectedFile=26518681&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "daniel1885-batismo.jpg",
+     "legenda": "Recorte do assento"
+    },
+    {
+     "f": "plrs12-001-b19-m0011.jpg",
+     "legenda": "Página do livro (imagem m0011)"
+    }
+   ],
+   "pessoas": [
+    "m28",
+    "m29"
+   ],
+   "parentes": [
+    "r-daniel",
+    "r-rasteiros"
+   ],
+   "estado": "documentado",
+   "nota": "",
+   "transcricao": [
+    "N.º 25 — Daniel — 24 de Maio de 1885",
+    "Aos vinte e quatro dias do mez de Maio do anno de mil e oito centos e oitenta e cinco, n'esta Igreja Parochial de Nossa Senhora da Purificação de Sacavem, Concelho dos Olivaes, Diocese de Lisboa, baptizei solemnemente um individuo do sexo masculino, a quem dei o nome de Daniel, primeiro do nome, nascido n'esta freguezia pelas oito horas da noite do dia oito do mez de Março proximo passado, filho legitimo de João José Braz(?), de profissão trabalhador, e de Amelia Ferreira, de profissão domestica, ambos nascidos, baptizados, recebidos e moradores n'esta freguezia; neto paterno de Manoel Simão(?) Loureiro e de Gertrudes da Conceição, e materno de Daniel Ferreira Rasteiro e de Anna de Jesus. Foi padrinho José Ferreira Rasteiro, solteiro, de profissão trabalhador, e madrinha Maria de Jesus Rasteiro, solteira, de profissão domestica, ambos moradores n'esta freguezia de Sacavem, os quaes sei serem os proprios. E para constar lavrei em duplicado este assento, que, depois de ser lido e conferido perante o pae e os padrinhos, só eu e a madrinha assignámos. Era ut supra.",
+    "Maria de Jesus Rasteiro. O Prior Adriano Joaquim Borges.",
+    "[Averbamento, margem, 1937:] Casou no posto do Registo Civil de Sacavém […] com [nome omitido], natural de Lisboa […]. Registo de casamento n.º 42 […], 1937."
+   ],
+   "duvidas": "O apelido do pai («Braz»?) e do avô paterno («Simão»?) e o averbamento de 1937 leem-se com dúvida; omiti os nomes dos funcionários do registo civil e o nome da noiva de 1937, nascida no século XX, de quem não se leu o óbito."
+  },
+  {
+   "id": "m-1886-avelino",
+   "lado": "materno",
+   "ano": 1886,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Avelino, irmão de Bebiana do Rosário",
+   "data": "18 de julho de 1886 (nasceu a 26 de janeiro)",
+   "local": "Sacavém, Loures",
+   "cota": "PT/TT/PRQ/PLRS12/001/B19, 1886, n.º 27, fl. 11v–12, imagem m0037",
+   "link": "https://digitarq.arquivos.pt/fileViewer/85a33fcd872a4061ab7fe7936dc2fbcd?isRepresentation=false&selectedFile=26518712&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "avelino1886-batismo.jpg",
+     "legenda": "Recorte do assento"
+    },
+    {
+     "f": "plrs12-001-b19-m0037.jpg",
+     "legenda": "Página do livro (imagem m0037)"
+    }
+   ],
+   "pessoas": [
+    "m14",
+    "m15",
+    "m28",
+    "m29",
+    "m30",
+    "m31"
+   ],
+   "parentes": [
+    "r-avelino",
+    "r-ventura"
+   ],
+   "estado": "documentado",
+   "nota": "",
+   "transcricao": [
+    "[Início do assento na página anterior, não guardado: n.º 27, batismo de Avelino, 18 de Julho de 1886, Sacavém.]",
+    "[…] pelas quatro horas da manhã do dia dezoito, digo, do dia vinte e seis do mez de Janeiro proximo passado, filho legitimo de Bernardino Ferreira, de profissão carroceiro, nascido e baptisado n'esta freguezia de Sacavem, e de Victorina do Rosario, de profissão domestica, nascida e baptisada na freguezia de Appellação, d'este Concelho e Patriarchado, ambos moradores n'esta freguezia de Sacavem, onde foram recebidos; neto paterno de Daniel Ferreira e de Anna de Jesus, e materno de Manoel Ferreira Aresta(?) e de Luiza do Rosario. Foi padrinho Ventura Ferreira, solteiro, de profissão trabalhador, e madrinha Felismina do Rosario, solteira, de profissão domestica, tios maternos do baptisado e moradores na sobredita freguezia de Appellação, os quaes sei serem os proprios. E para constar lavrei em duplicado este assento, que depois de ser lido e conferido perante o pae e os padrinhos, só eu assignei em razão de não saberem escrever. Era ut supra.",
+    "O Prior Adriano Joaquim Borges"
+   ],
+   "duvidas": "O apelido «Aresta» lê-se com dúvida. O início do assento (data do batismo e nome) está na página anterior."
+  },
+  {
+   "id": "p-1898-casamento",
+   "lado": "paterno",
+   "ano": 1898,
+   "tipo": "Casamento",
+   "titulo": "Casamento de José Victorino e Maria Theresa",
+   "data": "6 de setembro de 1898",
+   "local": "Bensafrim, Lagos",
+   "cota": "PT/ADFAR/PRQ/LGS02/002/0044 (PBLGS/001/Lv041), n.º 12, fl. 56–56v, imagens 9 e 10",
+   "link": "",
+   "imagens": [
+    {
+     "f": "1898-casamento-jose-victorino-maria-theresa-bensafrim-n12-a.jpg",
+     "legenda": "Primeira parte do assento n.º 12 (imagem 9)"
+    },
+    {
+     "f": "1898-casamento-jose-victorino-maria-theresa-bensafrim-n12-b.jpg",
+     "legenda": "Segunda parte do assento n.º 12 (imagem 10)"
+    }
+   ],
+   "pessoas": [
+    "p4",
+    "p5",
+    "p8",
+    "p9",
+    "p10",
+    "p11"
+   ],
+   "parentes": [],
+   "estado": "documentado",
+   "nota": "",
+   "transcricao": [
+    "N.º 12 — José Victorino e Maria Theresa, solteiros — 1 documento",
+    "Aos seis dias do mez de Septembro do anno de mil oito centos noventa e oito, n'esta Egreja parochial de São Bartholomeu de Bensafrim, concelho de Lagos, Diocese do Algarve, na minha presença compareceram os nubentes José Victorino e Maria Theresa, os quaes sei serem os proprios, com um Mandado de recebimento do Excellentissimo Governador d'este Bispado, com datta de vinte de Agosto d'este corrente anno, por terem todos os papeis do estylo correntes e sem impedimento algum canonico ou civil para o casamento: elle de edade de trinta e um annos, solteiro, trabalhador, natural, morador e baptisado na freguezia de Odeaxere, d'este concelho e diocese, filho legitimo de Manuel Joaquim, natural da freguezia de Odeaxere, e de Victorina Maria, do Marmelete, concelho de Monchique, d'esta Diocese; ella de edade de vinte tres annos, solteira, de occupação domestica, natural, moradora e baptisada n'esta freguezia, filha legitima de Miguel José Correia de Almeida e de Theresa de Jesus, naturaes d'esta mesma freguezia: os quaes nubentes se receberam por marido e mulher e os uni em matrimonio, procedendo em todo este acto conforme [o rito da Santa Madre Igreja Catholica Apostolica Romana …] [o fim do assento não está nos recortes guardados]."
+   ],
+   "duvidas": "Recortes até ao rito; as testemunhas e as assinaturas ficaram por transcrever. Leitura segura no resto."
+  },
+  {
+   "id": "m-1903-casamento",
+   "lado": "materno",
+   "ano": 1903,
+   "tipo": "Casamento",
+   "titulo": "Casamento de José Mendes e Bebiana do Rosário",
+   "data": "9 de fevereiro de 1903",
+   "local": "Massarelos, Porto",
+   "cota": "PT/ADPRT/PRQ/PPRT07/002/0034, n.º 5, imagens m0055–m0056",
+   "link": "https://digitarq.arquivos.pt/fileViewer/3fb69e760ed4473ab6d9a68b311c5445?isRepresentation=false&selectedFile=61919270&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "casamento1903-inicio.jpg",
+     "legenda": "Recorte do início do assento n.º 5"
+    },
+    {
+     "f": "casamento1903-pais.jpg",
+     "legenda": "Recorte com os pais dos noivos"
+    },
+    {
+     "f": "pprt07-002-0034-m0055.jpg",
+     "legenda": "Página da esquerda (imagem m0055)"
+    },
+    {
+     "f": "pprt07-002-0034-m0056.jpg",
+     "legenda": "Página seguinte (imagem m0056)"
+    }
+   ],
+   "pessoas": [
+    "m6",
+    "m7",
+    "m12",
+    "m13",
+    "m14",
+    "m15"
+   ],
+   "parentes": [
+    "r-aurelio"
+   ],
+   "estado": "documentado",
+   "nota": "",
+   "transcricao": [
+    "N.º 5 — [margem:] José Mendes e Bibiana do Rozario — Documento n.º 5",
+    "Aos nove dias do mez de Fevereiro do anno de mil novecentos e tres, n'esta Egreja parochial de Massarellos, bairro occidental, cidade e diocese do Porto, perante mim [o abade desta freguesia], compareceram os nubentes José Mendes e Bibiana do Rozario, os quaes sei serem os proprios, com dispensa d'alguns proclamas e com os mais papeis do estylo correntes e sem impedimento algum canonico ou civil para o casamento; elle de idade de vinte e oito annos, solteiro, trabalhador, natural e baptizado na freguezia de Sacavem, concelho de Loures, diocese de Lisboa, morador na rua da Praia, d'esta de Massarellos, filho legitimo de José Mendes, natural do Sobral, concelho de Oleiros, diocese de Portalegre, e de Maria José, natural da dita de Sacavem;",
+    "e ella de idade de vinte e um annos completos, solteira, domestica, natural e baptizada na freguezia d'Appellação, concelho de Loures, diocese de Lisboa, moradora na referida rua da Praia, filha illegitima de Bernardino Ferreira, natural da mencionada de Sacavem, e de Victorina do Rozario, natural da dita d'Appellação;",
+    "os quaes nubentes se receberam por marido e mulher, e os uni em matrimonio, procedendo em todo este acto conforme o rito da Santa Madre Egreja Catholica Apostolica Romana. Foram testemunhas presentes, que sei serem os proprios, Francisco dos Reis, cazado, negociante, e Manoel Ambrosio Vieira, cazado, sacristão, moradores na rua da Restauração, d'esta freguezia.",
+    "E para constar lavrou-se em duplicado este assento que, depois de ser lido e conferido perante os conjuges e testemunhas, commigo o assignaram, menos a conjuge por não saber escrever. N'este acto declararam os ditos conjuges, na minha presença e das testemunhas, que reconheciam por seu verdadeiro e legitimo filho a um individuo do sexo masculino, nascido na referida freguezia de Sacavem em quinze de março de mil novecentos e um, e baptizado com o nome de Aurelio(?), […] em […](?) de Setembro do mesmo anno, como filho de José Mendes Junior e de Balbina da Conceição, nomes porque tambem são conhecidos os conjuges, e actualmente na companhia dos mesmos. Era ut supra.",
+    "[Assinaturas: José Mendes, Francisco dos Reis, Manoel Ambrosio Vieira e o abade.]"
+   ],
+   "duvidas": "A data e o local do batismo de Aurélio na declaração final leem-se mal («neto de Manuel…»?). O nome do abade foi omitido por ser um oficial do século XX."
+  },
+  {
+   "id": "p-1903-joaquim",
+   "lado": "paterno",
+   "ano": 1903,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Joaquim (Vitorino)",
+   "data": "21 de maio de 1903 (nasceu a 4 de janeiro)",
+   "local": "Bensafrim, Lagos",
+   "cota": "PT/ADFAR/PRQ/LGS02/001/0052 (PBLGS/001/Lv046), n.º 35, fl. 14v, imagem 17 de 36",
+   "link": "",
+   "imagens": [
+    {
+     "f": "1903-batismo-joaquim-bensafrim-lgs02-001-0052-fl14v-15.jpg",
+     "legenda": "Página dupla do livro de batismos de Bensafrim de 1903 (fl. 14v–15)"
+    },
+    {
+     "f": "1903-batismo-joaquim-margem-casamento-obito.jpg",
+     "legenda": "Recorte da margem com os averbamentos de casamento e óbito"
+    },
+    {
+     "f": "1903-batismo-joaquim-recorte-1.jpg",
+     "legenda": "Recorte do início do assento"
+    },
+    {
+     "f": "1903-batismo-joaquim-recorte-2.jpg",
+     "legenda": "Recorte com os pais e os avós"
+    },
+    {
+     "f": "1903-batismo-joaquim-recorte-3.jpg",
+     "legenda": "Recorte do fim do assento e da margem direita"
+    },
+    {
+     "f": "1903-batismo-joaquim-recorte-4.jpg",
+     "legenda": "Recorte da margem esquerda: averbamento de óbito"
+    },
+    {
+     "f": "1903-batismo-joaquim-recorte-5.jpg",
+     "legenda": "Recorte da margem: «Casou no dia vinte e oito de Junho corrente…»"
+    },
+    {
+     "f": "1903-batismo-joaquim-recorte-6.jpg",
+     "legenda": "Recorte da margem: «Transcrição n.º 46, Lagos, 30 de Junho de 1956»"
+    },
+    {
+     "f": "1903-batismo-joaquim-recorte-7.jpg",
+     "legenda": "Recorte da margem: averbamento n.º 2, casamento dissolvido"
+    }
+   ],
+   "pessoas": [
+    "p2",
+    "p3",
+    "p4",
+    "p5",
+    "p8",
+    "p9",
+    "p10",
+    "p11"
+   ],
+   "parentes": [],
+   "estado": "documentado",
+   "nota": "",
+   "transcricao": [
+    "N.º 35 — Joaquim, 1.º do nome",
+    "Aos vinte um dias do mez de Maio do anno de mil nove centos e tres, n'esta Egreja parochial de São Bartholomeu de Bensafrim, concelho de Lagos, Diocese do Algarve, com previa authorisação do Excellentissimo e Reverendissimo Senhor Arcebispo-Bispo d'esta diocese, baptisei solemnemente um individuo do sexo masculino, a quem dei o nome de Joaquim, e que nasceu n'esta freguezia ás quatro horas da tarde do dia quatro do mez de Janeiro d'este corrente anno, filho legitimo, primeiro do nome, de José Victorino, trabalhador, natural d'esta freguezia, digo, natural da freguezia de Odeaxere, concelho de Lagos, d'esta Diocese, e de Maria Theresa, governante de sua casa, natural d'esta freguezia, onde foram recebidos, n'ella parochianos, moradores no sitio do Cotifo; neto paterno de Manuel Joaquim e Victorina Maria, materno de Miguel José Correia d'Almeida e Theresa de Jesus. Foi padrinho Joaquim Victorino, solteiro, lavrador; os quaes todos sei serem os proprios. E para constar lavrei em duplicado este assento, que, depois de ser lido e conferido perante o padrinho, commigo o não assigna por não saber escrever. Collei e inutilisei no livro competente dois sellos no valor de cem reis. Era ut supra.",
+    "O Prior [assinatura]",
+    "[Averbamento n.º 1, margem:] Casou no dia vinte e oito de Junho corrente, na Igreja de Bensafrim d'este concelho, com Teresa Joaquina, natural de Bensafrim. Transcrição n.º 46. Lagos, 30 de Junho de 1956. O Conservador […]",
+    "[Averbamento n.º 2, margem:] O casamento averbado sob o n.º 1 foi dissolvido por óbito da mulher […]. Averbamento n.º 1 ao assento de casamento n.º 46(?) de 1956 […].",
+    "[Averbamento n.º 3, margem:] Faleceu na freguezia de Santa Maria d'este concelho no dia 29 de Setembro corrente, conforme assento n.º 35(?) […] de 1980. […]"
+   ],
+   "duvidas": "As datas e números dos averbamentos 2 e 3 leem-se com dúvida (a data da morte, 29-9-1980, foi lida pela pesquisa no recorte da margem). Omiti os nomes do prior e dos conservadores do século XX."
+  },
+  {
+   "id": "m-1905-julia",
+   "lado": "materno",
+   "ano": 1905,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Júlia Mendes",
+   "data": "25 de dezembro de 1905 (nasceu a 14 de abril)",
+   "local": "Massarelos, Porto",
+   "cota": "PT/ADPRT/PRQ/PPRT07/001/0051, fl. 118, n.º 235, imagem m0119",
+   "link": "https://digitarq.arquivos.pt/fileViewer/b5489501196b45fcb2c339ab4f972181?isRepresentation=false&selectedFile=61921635&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "pprt07-001-0051-m0119.jpg",
+     "legenda": "Página do livro de batismos de Massarelos de 1905, com o assento n.º 235"
+    },
+    {
+     "f": "assento235-texto.jpg",
+     "legenda": "Recorte do texto do assento n.º 235"
+    },
+    {
+     "f": "assento235-nota-casamento.jpg",
+     "legenda": "Recorte dos averbamentos de casamento (1970) e da morte do marido (1971)"
+    },
+    {
+     "f": "assento235-nota-obito.jpg",
+     "legenda": "Recorte do averbamento de óbito (1991)"
+    }
+   ],
+   "pessoas": [
+    "m3",
+    "m2",
+    "m6",
+    "m7",
+    "m12",
+    "m13",
+    "m14",
+    "m15"
+   ],
+   "parentes": [],
+   "estado": "documentado",
+   "nota": "",
+   "transcricao": [
+    "À margem: «N.º 235 — Julia».",
+    "Aos vinte e cinco dias do mez de dezembro do anno de mil novecentos e cinco n'esta Egreja parochial de Massarellos, bairro occidental, cidade e diocese do Porto, baptizei solemnemente um individuo do sexo feminino a quem dei o nome de Julia, que nasceu n'esta freguezia às cinco horas da manhã do dia quatorze do mez de abril do anno de mil novecentos e cinco, filha legitima de José Mendes, trabalhador, e de Bibiana do Rozario, domestica, naturaes elle da freguezia de Sacavem e ella da de Appellação, ambas do concelho de Loures, diocese de Lisboa, recebidos e parochianos d'esta de Massarellos, moradores na rua da Fonte(?); neta paterna de José Mendes e de Maria José, e materna de Bernardino Teixeira e de Victorina do Rozario. Foi padrinho Americo Candido dos Santos, solteiro, serralheiro(?), morador na rua do Outeiro(?), e madrinha Julia da Conceição, solteira, moradora na rua de […] de Pedro(?), ambos d'esta freguezia, os quaes todos sei serem os proprios. E para constar lavrei em duplicado este assento que, depois de ser lido e conferido perante os padrinhos, comigo só assignou o padrinho por a madrinha não saber escrever. Era ut supra.",
+    "Assinam: Americo Garrido(?) dos Santos; o coadjutor Joaquim […] Pinto.",
+    "Averbamentos à margem (século XX; omito as assinaturas dos funcionários):",
+    "1 — Casou com Adelino Queirós, nesta Conservatória, em 23, e mudou o nome para «Julia Mendes Queirós» por efeito do casamento. Assento n.º 656 de hoje. Em 23 de Novembro de 1970.",
+    "2 — Casou catolicamente com o cônjuge referido no averbamento n.º 1 […]. Averbamento n.º 1, ao casamento 656, de 1970.",
+    "3 — O casamento averbado sob os n.os 1 e 2 foi dissolvido por óbito do cônjuge marido, em quatro […]. Em 13 de Março de 1971.",
+    "4 — Faleceu em 25 de Março de 1991, na freguesia de Massarelos, Porto. Assento n.º 429 do ano de 1991. Em 26 de Março de 1991."
+   ],
+   "duvidas": "o nome da rua dos pais e as moradas dos padrinhos; o apelido do coadjutor; parte do averbamento n.º 2 e o mês da morte do marido no n.º 3. O assento chama ao avô materno «Bernardino Teixeira»; os outros dois assentos dizem Ferreira."
+  }
+ ],
+ "pesquisa": {
+  "materno": {
+   "falta": [
+    "Certidões de nascimento e de óbito de Bebiana Adosinda, pedidas a uma conservatória do registo civil.",
+    "Onde nasceu Adelino Queirós e quem foram os pais.",
+    "Óbitos de José Mendes (n. 1874) e de Bebiana do Rosário.",
+    "Batismos de Sacavém de 1887 em diante, à procura de mais filhos de Bernardino e Victorina, de Amélia e João José, e de José Mendes e Maria José.",
+    "Batismo de José Mendes (pai, c. 1844) fora dos anos já lidos, ou noutra freguesia de Oleiros.",
+    "Batismos de Ventura Ferreira e Felismina do Rosário em Apelação.",
+    "Batismos de Daniel Rasteiro e Anna de Jesus em Tentúgal, quando o catálogo do Arquivo da Universidade de Coimbra voltar a funcionar.",
+    "Casamento de Manuel Ferreira Sénior e Gertrudes Ignacia em Apelação (c. 1815–1826) e batismo dela no livro de 1762–1821.",
+    "Casamento de Joaquim José de Sequeira e Maria do Rosário, antes de 1836; batismo de Maria do Rosário no Milharado (livro de 1786–1820, sem índice).",
+    "Batismo de José de Sequeira (248) e casamento dele com Elena Maria, em Apelação, antes de 1773: os livros em linha começam depois.",
+    "Batismo de um Joaquim filho de José de Sequeira e Micaela Rosa em Apelação, depois de 1762, que confirmaria a hipótese do tio de José Tiburcio.",
+    "Batismo de Isabel Maria em Rio de Mouro (c. 1710–1725), o primeiro casamento dela com Pedro Gonçalves, e o casamento de João Dias e Domingas Hieronyma.",
+    "Leitura certa do lugar de João Dias (998), no Arcebispado de Braga, e da freguesia «Santa Maria Madalena do Parcifal(?)» de Domingos João (996).",
+    "Filhos de Domingos João e Domingas João entre 1712 e 1727, e irmãos de Domingas João (997) entre 1675 e 1700.",
+    "Batismos de Pedro João e Maria João (1994–1995) em Almargem do Bispo, provavelmente antes de 1655 (livro de 1637–1672 em linha).",
+    "Óbito de Felipe João (3988), antes de novembro de 1674 (livro de óbitos de Almargem de 1637–1687 em linha)."
+   ],
+   "procuras": [
+    [
+     "José, filho natural de Maria de Jesus, nascido c. 1843–1844",
+     "Batismos de Sobral, Oleiros, setembro de 1842 a meados de 1845 (POLR11/001/B1, imagens 161–174)",
+     "Não encontrado. Há vários José, todos legítimos."
+    ],
+    [
+     "Casamento de Bernardino Ferreira e Victorina do Rosário",
+     "Casamentos de Apelação 1879–1881 e de Sacavém 1879–1883",
+     "Não está nesses anos. Encontrado depois, em Sacavém, a 8 de junho de 1884."
+    ],
+    [
+     "Nascimento e óbito de Bebiana Adosinda",
+     "Pesquisa na web pelo nome completo; registo civil do Porto em linha",
+     "Bloqueado: o registo civil em linha acaba em 1911."
+    ],
+    [
+     "Irmãos de José Mendes (n. 1874)",
+     "Batismos de Sacavém: margens de 1875–1881; índices de 1876, 1877, 1880, 1885 e 1886",
+     "Só Margarida (1872). 1882–1884 e 1887 em diante por ler."
+    ],
+    [
+     "Outros filhos de Bernardino e Victorina",
+     "Índices de batismos de Sacavém de 1885 e 1886",
+     "Só o Avelino (1886). 1887 em diante por ler."
+    ],
+    [
+     "Casamento de Manuel Ferreira Júnior e Luiza do Rosário",
+     "Casamentos de Apelação 1861, 1862 e 1863",
+     "Não está; casaram antes de 1861 e não há em linha um livro de casamentos de Apelação anterior."
+    ],
+    [
+     "Casamento de Joaquim José e Maria do Rosário",
+     "Casamentos do Milharado, margens de 1827 a 1836; índice de noivos de Camarate 1807–1882",
+     "Não encontrado."
+    ],
+    [
+     "Casamento de José Tiburcio e Gertrudes Magna",
+     "Índice de noivos de Camarate (começa em 1807)",
+     "Não está; deve ser anterior a 1807."
+    ],
+    [
+     "Outro José filho de José de Sequeira e Elena Maria",
+     "Batismos de Apelação 1762–1800, margens e todos os assentos de «José»",
+     "Só o de 1773."
+    ],
+    [
+     "Outra Helena filha de João Simões e Isabel Maria",
+     "Batismos de Rio de Mouro 1742–1757, margens e todos os assentos do Cassém",
+     "Só a de 1747."
+    ],
+    [
+     "Outro João filho de Domingos João e Domingas João",
+     "Batismos de Almargem do Bispo 1706–1727, margens e o começo de todos os «João»",
+     "Só o de 1720."
+    ],
+    [
+     "Batismo de Domingas João (997)",
+     "Batismos de Almargem do Bispo 1681–1696",
+     "Encontrado em 1685. Descartadas: Domingas de 1686, filha de António João; Domingas de novembro de 1685, filha de Domingos João."
+    ],
+    [
+     "Casamento de Pedro João e Maria João",
+     "Casamentos de Almargem do Bispo 1666–1686",
+     "Encontrado em 1674. Há outro Pedro João dos Negrais, casado em 1685 com Maria Henriques."
+    ],
+    [
+     "Livros de Tentúgal",
+     "Catálogo do Arquivo da Universidade de Coimbra",
+     "Bloqueado: catálogo em manutenção a 30 de dezembro de 2026."
+    ],
+    [
+     "Victorina do Rosário e Adelino Queirós no índice do GeneaPT",
+     "paroquiais.genea.pt",
+     "Só homónimas da Madeira; Adelino não aparece."
+    ]
+   ],
+   "livros": [
+    [
+     "Almargem do Bispo",
+     "Batismos 1637–1672, PT/TT/PRQ/PSNT03/001/0003 (próximo passo)",
+     "cca24affeee44d659bacef8cb450d32b"
+    ],
+    [
+     "Almargem do Bispo",
+     "Óbitos 1637–1687, PT/TT/PRQ/PSNT03/003/0002 (próximo passo)",
+     "9d8f8bafc03042d285380aa39d9180eb"
+    ],
+    [
+     "Rio de Mouro",
+     "Batismos 1703–1757, PT/TT/PRQ/PSNT08/001/B1",
+     "af448b204b9945d89a005c9aef92b295"
+    ]
+   ]
+  },
+  "paterno": {
+   "falta": [
+    "Batismo e data de nascimento de Teresa Joaquina (3) e os pais dela. Os livros de Bensafrim de 1906 a 1911 e o Registo Civil de Lagos não aparecem no DigitArq.",
+    "Batismos de Manuel Joaquim (8) e Victorina Maria (9); casamentos dos pais deles (16 a 19).",
+    "Pais de Jacinto d'Almeida (20) e Joaquina Theresa (21); batismo de Miguel (10).",
+    "Batismo de Ignácia (23); casamento e batismos de Domingos dos Reis (46) e Thereza de Jesus (47); os avós de Ignácia (92 a 95).",
+    "Primeiro casamento de Joaquim José Barbudo, com Maria da Glória.",
+    "Pais de António de Barbudo e Maria Caxeda/Paxeca (176, 177) e de António de Carvalho e Maria Fernandes (178, 179): antes de 1738 Bensafrim não tem livros em linha.",
+    "Bisavós de Thereza Maria Pacheca (pais de 360 a 367), no livro C2 do Marmelete.",
+    "De onde vem o apelido Pacheca de Thereza. Pistas: Manuel Pacheco (34), do Marmelete; Maria Pacheca (177, leitura com dúvida); Manoel Pacheco, do Madronhal, padrinho em 1819; José Rodrigues Pacheco, talvez irmão de Thereza.",
+    "Óbitos: nenhum lido neste lado."
+   ],
+   "procuras": [
+    [
+     "Batismo de Teresa Joaquina (3)",
+     "Bensafrim, índices de batismos 1900–1905 e margens das 13 Teresas",
+     "Não encontrado."
+    ],
+    [
+     "Outros casamentos de José Victorino",
+     "Margens dos casamentos de Bensafrim 1898–1902",
+     "Nenhum."
+    ],
+    [
+     "Outros candidatos a pais de Joaquim",
+     "—",
+     "Descartados: Joaquim, filho de Joaquim Victorino e Marianna da Conceição, n. 1896 na Luz, morto em Matosinhos em 1956; Vitorino António e Rosa Inácia, sem nenhum Joaquim."
+    ],
+    [
+     "Casamento de Manuel Joaquim e Victorina (8, 9)",
+     "Odiáxere, casamentos 1855–1866",
+     "Só o de 1855. Descartados outros três Manoel Joaquim / Victoria."
+    ],
+    [
+     "Outro casamento de Miguel e Theresa",
+     "Bensafrim, casamentos 1868–1874",
+     "Nenhum."
+    ],
+    [
+     "Batismo de Maria Theresa (5)",
+     "Bensafrim, batismos 1874 e 1875",
+     "Encontrada a n.º 61 de 1874; descartada a Maria n.º 46 de 1875."
+    ],
+    [
+     "Batismo de José Victorino (4)",
+     "Odiáxere, batismos 1866–1867",
+     "Encontrado o de 1867; descartado o José n.º 23 de 1866."
+    ],
+    [
+     "Casamento de Manuel e Ignácia (22, 23)",
+     "Bensafrim 1834–1847; São Sebastião de Lagos 1831–1847; Santa Maria de Lagos 1831–1838; Odiáxere 1831–1842",
+     "Encontrado em Odiáxere (1837). Mais de quinze homónimos descartados."
+    ],
+    [
+     "Batismo de Manuel (22)",
+     "Bensafrim B2, imagens 41–202",
+     "Encontrado o dos gémeos (1809); descartados sete outros Manoel."
+    ],
+    [
+     "Batismo de Joaquim José (44)",
+     "Bensafrim B1, margens 1771–1786",
+     "Encontrado (1772); descartados sete outros Joaquim."
+    ],
+    [
+     "Casamento de José da Conceição Barbudo (88)",
+     "Bensafrim M4, casamentos 1759–1770",
+     "Encontrado (1759)."
+    ],
+    [
+     "Casamento de Manoel Rodrigues e Maria Vicência (90, 91)",
+     "Marmelete C4 inteiro (1788–1803) e C3",
+     "Encontrado (1780)."
+    ],
+    [
+     "Casamentos dos avós de Thereza (180–183)",
+     "Marmelete C3, margens das 141 imagens",
+     "Encontrados os três."
+    ],
+    [
+     "Batismo de Maria Vicência (91)",
+     "Marmelete B3 (1751–1756) e B4 (1756–1769)",
+     "Encontrado (1757); descartadas três outras Marias."
+    ],
+    [
+     "Filhos de Manuel e Ignácia",
+     "Bensafrim, batismos março de 1832 a julho de 1847",
+     "Carolina 1841, Maria 1844, Thereza 1847. Faltam páginas de setembro de 1835 a janeiro de 1836."
+    ]
+   ],
+   "armadilhas": [
+    "Um casal mais velho Manoel Rodrigues e Ignácia Maria, avós em 1827 e 1842, da Carrapateira e do Lagarinho: não é o da linha direta.",
+    "Domingos dos Reis, filho de Joaquim dos Reis e Apolonia Joaquina, casou em Odiáxere em 1836: homónimo mais novo.",
+    "Em São Sebastião, a 1-8-1836, casa «Ignacia Maria viúva de Domingos dos Reis»; o Domingos da linha direta não aparece como defunto em 1837.",
+    "Joaquim António Barbudo (Bensafrim, 1843) é filho de António Vicente e Maria Theresa: não é irmão de Manuel."
+   ],
+   "livros": [
+    [
+     "Bensafrim",
+     "Batismos 1771–1798, PT/TT/PRQ/PLGS02/001/B1",
+     "85eb2635e9c44cbaa9e69dd90a7d1cf5"
+    ],
+    [
+     "Bensafrim",
+     "Batismos 1798–1832, PT/TT/PRQ/PLGS02/001/B2",
+     "905d11a3a8eb4e4795e66459dc964ca7"
+    ],
+    [
+     "Bensafrim",
+     "Mistos 1703–1771, PT/TT/PRQ/PLGS02/004/M4",
+     "ddb9ac82dd024046a181b7728ab5b397"
+    ],
+    [
+     "Bensafrim",
+     "Batismos 1832–1859, PT/ADFAR/PRQ/LGS02/001/0007",
+     "08128c18936d406d832f43e29666cfbb"
+    ],
+    [
+     "Bensafrim",
+     "Batismos 1874 (LGS02/001/0023) e 1903 (LGS02/001/0052); casamentos 1834–1847 (LGS02/002/0005), 1867 (0013), 1898 (0044)",
+     ""
+    ],
+    [
+     "Odiáxere",
+     "Casamentos 1818–1838, PT/TT/PRQ/PLGS04/002/C5",
+     "d344a115d3e34f399dc18e1aafd57175"
+    ],
+    [
+     "Odiáxere",
+     "Casamentos 1838–1860, PT/ADFAR/PRQ/LGS04/002/0009",
+     "0fc112fed014498dbea8ab2aba97e8b0"
+    ],
+    [
+     "Odiáxere",
+     "Batismos 1867, PT/ADFAR/PRQ/LGS04/001/0020",
+     ""
+    ],
+    [
+     "Marmelete",
+     "Batismos 1719–1756, PT/TT/PRQ/PMCQ02/001/B3",
+     "c8d30e7165fb4115add4844098f73634"
+    ],
+    [
+     "Marmelete",
+     "Batismos 1756–1778, PT/TT/PRQ/PMCQ02/001/B4",
+     "21d4b04cf3834d848bf996fc720c27e4"
+    ],
+    [
+     "Marmelete",
+     "Casamentos 1733–1787, PT/TT/PRQ/PMCQ02/002/C3",
+     "332b2cf0d7d9497b9711543764c299e0"
+    ],
+    [
+     "Marmelete",
+     "Casamentos 1788–1803, PT/TT/PRQ/PMCQ02/002/C4",
+     "953e390bfb464696a2b4dbfe8f59306b"
+    ],
+    [
+     "Marmelete",
+     "Casamentos 1803–1816, PT/TT/PRQ/PMCQ02/002/C5",
+     "1194dd71daeb44d09ce2c477bcf5e260"
+    ],
+    [
+     "São Sebastião de Lagos",
+     "Casamentos 1829–1836, PT/TT/PRQ/PLGS06/002/C10",
+     "9969b72decee4f449a56c418cf583314"
+    ],
+    [
+     "São Sebastião de Lagos",
+     "Casamentos 1837–1846, PT/TT/PRQ/PLGS06/002/C11",
+     "02df7f6eee7a4fc79af562ec376e1455"
+    ],
+    [
+     "Santa Maria de Lagos",
+     "Casamentos até 1838, PT/TT/PRQ/PLGS05/002/C11",
+     ""
+    ],
+    [
+     "Luz (Lagos)",
+     "Batismos 1896, PT/ADFAR/PRQ/LGS03/001/0037",
+     ""
+    ]
+   ]
+  }
+ },
+ "atualizado": "30 de dezembro de 2026"
+};
