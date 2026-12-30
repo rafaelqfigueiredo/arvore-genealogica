@@ -41,7 +41,7 @@ window.DADOS = {
    "lugar": "Massarelos, Porto",
    "texto": [
     "[documentado] Nasceu a 14 de abril de 1905 e foi batizada a 25 de dezembro de 1905 em Massarelos, Porto. Casou com Adelino Queirós em 1970. Morreu a 25 de março de 1991 em Massarelos (assento 429/1991, averbado no batismo).",
-    "[documentado] Irmãos, todos com o assento lido: Aurelina (n. 16-6-1899) e Aurélio (n. 15-3-1901), nascidos em Sacavém antes do casamento dos pais; Bibiana (n. 4-7-1903), Leopoldo (n. 30-10-1907) e Maria José (n. 21-11-1909), batizados em Massarelos. A Júlia foi a quarta de seis filhos conhecidos.",
+    "[documentado] Irmãos, todos com o assento lido: Aurelina (16-6-1899 – 12-6-1900) e Aurélio (n. 15-3-1901), nascidos em Sacavém antes do casamento dos pais; Bibiana (n. 4-7-1903), Leopoldo (n. 30-10-1907) e Maria José (n. 21-11-1909), batizados em Massarelos. A Júlia foi a quarta de seis filhos conhecidos.",
     "[documentado] Os dois casamentos averbados no batismo são o civil e o católico com o mesmo marido, Adelino Queirós; fica afastada a hipótese de um primeiro marido."
    ]
   },
@@ -74,7 +74,7 @@ window.DADOS = {
     "[documentado] Nasceu a 12 de novembro de 1881 e foi batizada a 23 de janeiro de 1882 em Nossa Senhora da Encarnação de Apelação, filha natural (os pais ainda não estavam casados). Padrinhos: António Maria, fundidor, e Amélia do Rosário, de Sacavém.",
     "[documentado] Foi legitimada no casamento dos pais, a 8 de junho de 1884, em Sacavém.",
     "[documentado] Casou em 1903 com José Mendes, em Massarelos. Voltou a casar em Miragaia com António Francisco dos Santos (nota de 31 de janeiro de 1962). Morreu em Massarelos a 12 de maio de 196? — o último algarismo do ano não se lê.",
-    "[documentado] Filhos conhecidos: Aurelina (1899) e Aurélio (1901), nascidos em Sacavém antes do casamento; Bibiana (1903), Júlia (1905), Leopoldo (1907) e Maria José (1909), nascidos em Massarelos."
+    "[documentado] Filhos conhecidos: Aurelina (1899 – 1900) e Aurélio (1901), nascidos em Sacavém antes do casamento; Bibiana (1903), Júlia (1905), Leopoldo (1907) e Maria José (1909), nascidos em Massarelos."
    ]
   },
   {
@@ -2380,15 +2380,16 @@ window.DADOS = {
    ],
    "nome": "Aurelina, Aurélio, Bibiana, Leopoldo e Maria José",
    "relacao": "irmãos de Júlia",
-   "texto": "Aurelina nasceu a 16-6-1899 em Sacavém e foi batizada lá a 15-4-1900; os pais reconheceram-na no batismo. Aurélio nasceu a 15-3-1901 em Sacavém e foi reconhecido no casamento dos pais, em 1903. Bibiana nasceu a 4-7-1903 e foi batizada em perigo de vida; não se sabe se sobreviveu. Leopoldo (30-10-1907 – 11-10-1990, Matosinhos) casou em 1928 com Laurinda da Silva Rodrigues, que morreu em 1970. Maria José (21-11-1909 – 6-12-1960, São Nicolau, Porto) casou em 1927 com um homem de apelido Fernandes da Costa, natural de Touguinhó, Vila do Conde. Bibiana, Leopoldo e Maria José foram batizados em Massarelos. O índice do GeneaPT não mostra outros filhos do casal em Massarelos entre 1901 e 1910.",
+   "texto": "Aurelina nasceu a 16-6-1899 em Sacavém e foi batizada lá a 15-4-1900; os pais reconheceram-na no batismo. Morreu a 12-6-1900, com quase um ano, na Rua Direita, em Sacavém. Aurélio nasceu a 15-3-1901 em Sacavém e foi reconhecido no casamento dos pais, em 1903. Bibiana nasceu a 4-7-1903 e foi batizada em perigo de vida; não se sabe se sobreviveu. Leopoldo (30-10-1907 – 11-10-1990, Matosinhos) casou em 1928 com Laurinda da Silva Rodrigues, que morreu em 1970. Maria José (21-11-1909 – 6-12-1960, São Nicolau, Porto) casou em 1927 com um homem de apelido Fernandes da Costa, natural de Touguinhó, Vila do Conde. Bibiana, Leopoldo e Maria José foram batizados em Massarelos. O índice do GeneaPT não mostra outros filhos do casal em Massarelos entre 1901 e 1910.",
    "estado": "documentado",
    "membros": [
     {
      "nome": "Aurelina",
-     "anos": "1899",
+     "anos": "1899 – 1900",
      "relacao": "irmã de Júlia",
      "docs": [
-      "m-1900-aurelina"
+      "m-1900-aurelina",
+      "m-1900-aurelina-obito"
      ]
     },
     {
@@ -2708,16 +2709,17 @@ window.DADOS = {
    ],
    "nome": "Hermínia, Francisco, Domingos, Ilda e Diogo",
    "relacao": "primos direitos de Bebiana do Rosário",
-   "texto": "Filhos de Ventura Ferreira e de Carolina da Conceição (ou da Purificação). Os dois primeiros nasceram em Sacavém com os pais solteiros, e o pai reconheceu-os nos assentos; os pais casaram depois em Sacavém e em 1903 moravam em Apelação. Hermínia nasceu a 4-11-1896 e foi batizada a 14-2-1897; a madrinha, Bibiana Ferreira, operária na fábrica de louça, pode ser a prima Bebiana do Rosário (hipótese). Francisco nasceu a 17-9-1898, foi batizado a 4-9-1899, com a irmã Hermínia por madrinha, e morreu a 23-7-1900, com 22 meses, na Rua José Luiz de Moraes, em Sacavém. Domingos nasceu a 4-3-1901 em Benfica, Lisboa, e foi batizado em Apelação a 16-8-1903; as notas à margem dizem que casou (1929?) e morreu em Lisboa. Ilda nasceu a 23-1-1903, foi batizada em Apelação a 18-2-1904 e morreu lá a 7-3-1904, com um ano. Diogo nasceu em Apelação a 20-1-1905, foi batizado lá a 23-7-1905 e morreu lá a 24-3-1906, com um ano e dois meses, no Beco da Oliveira.",
+   "texto": "Filhos de Ventura Ferreira e de Carolina da Conceição (ou da Purificação). Os dois primeiros nasceram em Sacavém com os pais solteiros, e o pai reconheceu-os nos assentos; os pais casaram depois em Sacavém e em 1903 moravam em Apelação. Hermínia nasceu a 4-11-1896 e foi batizada a 14-2-1897 e morreu a 3-8-1900, com quatro anos, na Rua José Luiz de Moraes, em Sacavém, onze dias depois do irmão Francisco; a madrinha, Bibiana Ferreira, operária na fábrica de louça, pode ser a prima Bebiana do Rosário (hipótese). Francisco nasceu a 17-9-1898, foi batizado a 4-9-1899, com a irmã Hermínia por madrinha, e morreu a 23-7-1900, com 22 meses, na Rua José Luiz de Moraes, em Sacavém. Domingos nasceu a 4-3-1901 em Benfica, Lisboa, e foi batizado em Apelação a 16-8-1903; as notas à margem dizem que casou (1929?) e morreu em Lisboa. Ilda nasceu a 23-1-1903, foi batizada em Apelação a 18-2-1904 e morreu lá a 7-3-1904, com um ano. Diogo nasceu em Apelação a 20-1-1905, foi batizado lá a 23-7-1905 e morreu lá a 24-3-1906, com um ano e dois meses, no Beco da Oliveira.",
    "estado": "documentado",
    "membros": [
     {
      "nome": "Hermínia da Conceição Ferreira",
-     "anos": "1896",
+     "anos": "1896 – 1900",
      "relacao": "prima direita de Bebiana do Rosário",
      "docs": [
       "m-1897-herminia",
-      "m-1899-francisco"
+      "m-1899-francisco",
+      "m-1900-herminia"
      ]
     },
     {
@@ -7957,6 +7959,43 @@ window.DADOS = {
    "duvidas": "A profissão do pai lê-se com dúvida («oleiro»?). Não se copiou o nome do prior, como nos outros assentos do século XX."
   },
   {
+   "id": "m-1900-aurelina-obito",
+   "lado": "materno",
+   "ano": 1900,
+   "tipo": "Óbito",
+   "titulo": "Óbito de Aurelina, filha de José Mendes e Bibiana do Rosário, com um ano",
+   "data": "12 de junho de 1900, às nove da noite",
+   "local": "Rua Direita, Sacavém, Loures",
+   "cota": "PT/TT/PRQ/PLRS12/003/00024, 1900, folha 8, n.º 24, imagem m0021",
+   "link": "https://digitarq.arquivos.pt/fileViewer/f7572d45a2ab4548ae50152f8b680189?isRepresentation=false&selectedFile=26522062&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "aurelina1900-obito.jpg",
+     "legenda": "Recorte do assento n.º 24 (imagem m0021)"
+    },
+    {
+     "f": "plrs12-003-00024-m0021.jpg",
+     "legenda": "Folha 8 do livro de óbitos de Sacavém de 1900 (imagem m0021)"
+    }
+   ],
+   "pessoas": [
+    "m6",
+    "m7",
+    "m3"
+   ],
+   "parentes": [
+    "r-aurelio"
+   ],
+   "estado": "documentado",
+   "nota": "Aurelina morreu dois meses depois de ser batizada e quatro dias antes de fazer um ano. O assento ainda lhe chama «filha ilegítima», porque os pais só casaram em 1903. Encontrei-o pelo índice do livro, que diz «Aurelina — José Mendes e Bebiana do Rosario — fl. 8».",
+   "transcricao": [
+    "À margem: «N.º 24 — Aurelina».",
+    "Aos doze dias do mez de Junho do anno de mil e nove centos, pelas nove horas da noite, na rua Direita d'esta freguezia de Nossa Senhora da Purificação de Sacavem, concelho de Loures, Patriarchado de Lisboa, falleceu um individuo do sexo feminino por nome = Aurelina = de um anno d'edade, natural d'esta freguezia onde era parochiana e moradora, filha illegitima de José Mendes, natural d'esta freguezia, e de Bibiana do Rosario, natural da freguezia d'Appelação, a qual foi sepultada no cemiterio publico d'esta freguezia. E para constar lavrei em duplicado este assento que assigno. Era ut supra.",
+    "O Prior Porphyrio da Cruz Quintella."
+   ],
+   "duvidas": "Lê-se bem."
+  },
+  {
    "id": "m-1897-herminia",
    "lado": "materno",
    "ano": 1897,
@@ -8108,6 +8147,40 @@ window.DADOS = {
     "À margem: «N.º 36 — Francisco».",
     "Aos vinte e tres dias do mez de Julho do anno de mil nove centos, pelas duas horas da manhã, na rua José Luiz de Moraes, d'esta freguezia de Nossa Senhora da Purificação de Sacavem, concelho de Loures, Patriarchado de Lisboa, falleceu um individuo do sexo masculino por nome Francisco, de vinte e dois mezes d'edade, natural d'esta freguezia onde era parochiano e morador, filho legitimo de Ventura Ferreira, natural da freguezia d'Appelação, e de Carolina da Purificação, natural d'esta freguezia, o qual foi sepultado no cemiterio publico d'esta freguezia. E para constar lavrei em duplicado este assento que assigno. Era ut supra.",
     "O Prior Porphyrio da Cruz Quintella"
+   ],
+   "duvidas": "Lê-se bem."
+  },
+  {
+   "id": "m-1900-herminia",
+   "lado": "materno",
+   "ano": 1900,
+   "tipo": "Óbito",
+   "titulo": "Óbito de Hermínia, filha de Ventura Ferreira, com quatro anos",
+   "data": "3 de agosto de 1900, às três da tarde",
+   "local": "Rua José Luiz de Moraes, Sacavém, Loures",
+   "cota": "PT/TT/PRQ/PLRS12/003/00024, 1900, folha 12v, n.º 39, imagem m0030",
+   "link": "https://digitarq.arquivos.pt/fileViewer/f7572d45a2ab4548ae50152f8b680189?isRepresentation=false&selectedFile=26522071&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "herminia1900-obito.jpg",
+     "legenda": "Recorte do assento n.º 39 (imagem m0030)"
+    },
+    {
+     "f": "plrs12-003-00024-m0030.jpg",
+     "legenda": "Folha 12v do livro de óbitos de Sacavém de 1900 (imagem m0030)"
+    }
+   ],
+   "pessoas": [],
+   "parentes": [
+    "r-filhos-ventura",
+    "r-ventura"
+   ],
+   "estado": "documentado",
+   "nota": "O assento escreve «Ermina». Morreu onze dias depois do irmão Francisco, na mesma rua. Encontrei-o pelo índice do livro, que diz «Erminia — Ventura Ferreira e Carolina da Purificação — fl. 12v».",
+   "transcricao": [
+    "À margem: «N.º 39 — Ermina».",
+    "Aos tres dias do mez d'Agosto do anno de mil e nove centos, pelas tres horas da tarde, na rua José Luiz de Moraes d'esta freguezia de Nossa Senhora da Purificação de Sacavem, concelho de Loures, Patriarchado de Lisboa, falleceu um individuo do sexo feminino por nome = Ermina = de quatro annos d'edade, natural d'esta freguezia onde era parochiana e moradora, filha legitima de Ventura Ferreira, natural da freguezia d'Appelação, e de Carolina da Purificação, natural d'esta freguezia, a qual foi sepultada no cemiterio publico d'esta freguezia. E para constar lavrei em duplicado este assento que assigno. Era ut supra.",
+    "O Prior Porphyrio da Cruz Quintella."
    ],
    "duvidas": "Lê-se bem."
   },
@@ -9481,8 +9554,8 @@ window.DADOS = {
     ],
     [
      "Óbito de Manuel Ferreira Aresta e de mais filhos de Bernardino e Victorina em Sacavém",
-     "Óbitos de Sacavém de 1897 a 1899 (índices no fim de cada livro)",
-     "Em 1899 há um filho de Bernardino e Victorina, sem nome, com quatro meses (n.º 24). Manuel Ferreira Aresta não está."
+     "Óbitos de Sacavém de 1897 a 1900 (índices no fim de cada livro)",
+     "Em 1899 há um filho de Bernardino e Victorina, sem nome, com quatro meses (n.º 24); em 1900, Aurelina, filha de José Mendes e Bebiana, e Hermínia, filha de Ventura. Manuel Ferreira Aresta não está."
     ]
    ],
    "livros": [
