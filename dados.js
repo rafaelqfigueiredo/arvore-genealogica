@@ -2549,12 +2549,12 @@ window.DADOS = {
    ],
    "nome": "Vitor Manuel da Costa e Silva e a mãe, Gabriela Costa e Silva",
    "relacao": "marido de Bebiana Adosinda, e a mãe dele",
-   "texto": "Vitor Manuel da Costa e Silva casou com Bebiana Adosinda Mendes Queiroz. A mãe dele chamava-se, pelo que a família julga, Gabriela Costa e Silva, e seria de Setúbal. Fonte: informação da família, sem assento lido. Não sei quando e onde nasceram, quando casaram, nem quem era o pai de Vitor.",
+   "texto": "Vitor Manuel da Costa e Silva casou com Bebiana Adosinda Mendes Queiroz. Nasceu em 1938 e morreu por volta de 2007. A mãe dele chamava-se, pelo que a família julga, Gabriela Costa e Silva, e seria de Setúbal. Fonte: informação da família, sem assento lido. Não sei onde Vitor nasceu, quando casou, nem quem era o pai dele; não sei quando nasceu Gabriela.",
    "estado": "informação",
    "membros": [
     {
      "nome": "Vitor Manuel da Costa e Silva",
-     "anos": "",
+     "anos": "1938 – c. 2007",
      "relacao": "marido de Bebiana Adosinda",
      "docs": []
     },
@@ -10096,7 +10096,7 @@ window.DADOS = {
  "pesquisa": {
   "materno": {
    "falta": [
-    "Vitor Manuel da Costa e Silva, marido de Bebiana Adosinda: nascimento, pais e casamento. A mãe, Gabriela Costa e Silva, seria de Setúbal («supostamente», diz a família).",
+    "Vitor Manuel da Costa e Silva (1938 – c. 2007), marido de Bebiana Adosinda: terra de nascimento, pai e casamento. A mãe, Gabriela Costa e Silva, seria de Setúbal («supostamente», diz a família); não sei quando nasceu. O registo de nascimento de 1938 e o óbito de 2007 ainda não são públicos.",
     "Certidões de nascimento e de óbito de Bebiana Adosinda, pedidas a uma conservatória do registo civil.",
     "Onde nasceu Adelino Queirós e quem foram os pais.",
     "Óbitos de José Mendes (n. 1874) e de Bebiana do Rosário.",
