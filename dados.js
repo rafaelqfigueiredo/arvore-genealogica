@@ -224,11 +224,11 @@ window.DADOS = {
    "nome": "Manuel Ferreira Júnior",
    "anos": "1827",
    "estado": "documentado",
-   "aka": "Manuel Ferreira «Aresta»(?)",
+   "aka": "Manuel Ferreira Aresta",
    "lugar": "Apelação",
    "texto": [
     "[documentado] Nasceu a 6 de fevereiro de 1827 e foi batizado a 26 de fevereiro de 1827 em Apelação, filho legítimo de Manuel Ferreira, natural de Vila Nova da Palhaça (Bispado de Aveiro), e de Gertrudes Ignacia, de Apelação.",
-    "Trabalhador (1863). Aparece como Manuel Ferreira «Aresta»(?) em 1884 e 1886. Tinha 36 anos quando nasceu a filha Victorina.",
+    "Trabalhador (1863). Aparece como Manuel Ferreira «Aresta»(?) em 1884 e 1886; em 1899 lê-se com clareza «Manoel Ferreira Aresta». Tinha 36 anos quando nasceu a filha Victorina.",
     "[documentado] Viúvo e morador em Apelação a 25 de dezembro de 1896, quando foi padrinho do neto Luiz em Sacavém."
    ]
   },
@@ -2010,7 +2010,7 @@ window.DADOS = {
    ],
    "nome": "Ventura Ferreira e Felismina do Rosário",
    "relacao": "irmãos de Victorina",
-   "texto": "Solteiros, moradores em Apelação em 1886. O batismo do Avelino chama-lhes tios maternos.",
+   "texto": "Solteiros, moradores em Apelação em 1886. O batismo do Avelino chama-lhes tios maternos. Em 1899 Ventura era carroceiro e morava em Sacavém, solteiro, com Carolina da Conceição, natural de Sacavém, filha de Carlos de Campos e de Felismina da Conceição; o batismo do filho Francisco dá-lhe os mesmos pais de Victorina.",
    "estado": "documentado",
    "membros": [
     {
@@ -2018,7 +2018,8 @@ window.DADOS = {
      "anos": "",
      "relacao": "irmão de Victorina",
      "docs": [
-      "m-1886-avelino"
+      "m-1886-avelino",
+      "m-1899-francisco"
      ]
     },
     {
@@ -2160,21 +2161,25 @@ window.DADOS = {
     "m31"
    ],
    "nome": "Hermínia e Francisco",
-   "relacao": "possíveis primos direitos de Bebiana do Rosário",
-   "texto": "Filhos de Ventura Ferreira e de Carolina da Conceição, batizados em Sacavém: Hermínia em 1897 e Francisco em 1899. Só se leu o índice dos livros, não os assentos; que este Ventura seja o irmão de Victorina fica por confirmar.",
-   "estado": "hipótese",
+   "relacao": "primos direitos de Bebiana do Rosário",
+   "texto": "Filhos de Ventura Ferreira e de Carolina da Conceição, em Sacavém. Francisco nasceu a 17-9-1898, foi batizado a 4-9-1899 e morreu a 23-7-1900 (nota à margem); os pais, solteiros, reconheceram-no no assento. A madrinha foi a irmã, Hermínia da Conceição Ferreira, solteira; o índice de 1897 tem um batismo de Hermínia destes pais, mas a folha do índice está rasgada e o assento ainda não foi lido.",
+   "estado": "documentado",
    "membros": [
     {
-     "nome": "Hermínia",
+     "nome": "Hermínia da Conceição Ferreira",
      "anos": "bat. 1897",
-     "relacao": "possível prima direita de Bebiana do Rosário",
-     "docs": []
+     "relacao": "prima direita de Bebiana do Rosário",
+     "docs": [
+      "m-1899-francisco"
+     ]
     },
     {
      "nome": "Francisco",
-     "anos": "bat. 1899",
-     "relacao": "possível primo direito de Bebiana do Rosário",
-     "docs": []
+     "anos": "1898 – 1900",
+     "relacao": "primo direito de Bebiana do Rosário",
+     "docs": [
+      "m-1899-francisco"
+     ]
     }
    ]
   },
@@ -5367,6 +5372,48 @@ window.DADOS = {
    "duvidas": "A profissão do pai lê-se com dúvida («oleiro»?). Não se copiou o nome do prior, como nos outros assentos do século XX."
   },
   {
+   "id": "m-1899-francisco",
+   "lado": "materno",
+   "ano": 1899,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Francisco, filho de Ventura Ferreira e Carolina da Conceição",
+   "data": "4 de setembro de 1899 (nasceu a 17 de setembro de 1898, às sete da tarde)",
+   "local": "Sacavém, Loures",
+   "cota": "PT/TT/PRQ/PLRS12/001/00029, 1899, n.º 50, fl. 21v–22, imagens m0048–m0049",
+   "link": "https://digitarq.arquivos.pt/fileViewer/10c158deaead414da554288713f9b1d0?isRepresentation=false&selectedFile=26517148&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "francisco1899-batismo.jpg",
+     "legenda": "Recorte do assento n.º 50: começa no fundo da folha 21v (imagem m0048) e continua no alto da folha 22 (imagem m0049)"
+    },
+    {
+     "f": "plrs12-001-00029-m0048.jpg",
+     "legenda": "Folha 21v do livro (imagem m0048)"
+    },
+    {
+     "f": "plrs12-001-00029-m0049.jpg",
+     "legenda": "Folha 22 do livro (imagem m0049)"
+    }
+   ],
+   "pessoas": [
+    "m30",
+    "m31"
+   ],
+   "parentes": [
+    "r-ventura",
+    "r-filhos-ventura"
+   ],
+   "estado": "documentado",
+   "nota": "Os avós paternos são Manoel Ferreira Aresta e Luiza do Rosário, os mesmos pais de Victorina, e Ventura é natural de Apelação: é o Ventura Ferreira irmão de Victorina, já chamado tio materno no batismo do Avelino (1886). Os pais eram solteiros e reconheceram o filho no próprio assento. A madrinha, Hermínia da Conceição Ferreira, solteira, é dada como irmã do batizado. A nota à margem diz que Francisco morreu em Sacavém a 23-7-1900.",
+   "transcricao": [
+    "À margem: «N.º 50 — Francisco — Falleceu [em] Sacavem 23-7-900 (fl. 11 v.)».",
+    "Aos quatro dias do mez de Setembro do anno de mil oito centos noventa e nove, n'esta Egreja Parochial de Nossa Senhora da Purificação de Sacavem, Concelho de Loures, Patriarchado de Lisboa, baptizei solemnemente um individuo do sexo masculino a quem dei o nome de Francisco, que nasceu n'esta freguezia no dia desasete de Setembro do anno de mil oito centos noventa e oito, pelas sete horas da tarde, filho illegitimo de Ventura Ferreira, carroceiro, natural da freguezia d'Appelação d'este concelho, e de Carolina da Conceição, domestica, natural d'esta freguezia de Sacavem, solteiros, parochianos e moradores n'esta freguezia; neto paterno de Manoel Ferreira Aresta e Luiza do Rosario, e materno de Carlos de Campos e de Felismina da Conceição. Foi padrinho Francisco da Silva, casado, oleiro, e madrinha Herminia da Conceição Ferreira, solteira, irmã do baptizado, moradores n'esta freguezia, os quaes sei serem os proprios por informação. E para constar lavrei em duplicado este assento que foi lido e conferido perante os paes que reconhecem o baptizado por seu filho para todos os effeitos legaes e perante Francisco da Silva, casado, e Angelo Augusto Pereira, casado, moradores em Sacavem, testemunhas d'este reconhecimento, assignando só comigo a segunda testemunha, não assignando os demais por não saberem escrever. Era ut supra.",
+    "Angelo Augusto Pereira",
+    "O Prior Porphyrio da Cruz Quintella"
+   ],
+   "duvidas": "Lê-se bem. «filho il-legitimo» está partido entre duas linhas; os pais eram solteiros, por isso é «illegitimo»."
+  },
+  {
    "id": "m-1901-arthur",
    "lado": "materno",
    "ano": 1901,
@@ -5712,7 +5759,7 @@ window.DADOS = {
     "Óbitos de José Mendes (n. 1874) e de Bebiana do Rosário.",
     "Batismos de Sacavém: índices de 1888, 1893 e 1894, e os livros de 1903 a 1905, que não têm índice, à procura de mais filhos de Bernardino e Victorina e de Amélia e João José Vaz.",
     "Batismo de Aurélio (n. 15-3-1901), talvez em Apelação, a terra da mãe.",
-    "Assentos de Hermínia (1897) e Francisco (1899), filhos de Ventura Ferreira e Carolina da Conceição: só se leu o índice.",
+    "Batismo de Hermínia (1897), filha de Ventura Ferreira e Carolina da Conceição: a folha do índice está rasgada. Óbito de Francisco em Sacavém (23-7-1900).",
     "Se Bibiana (n. 1903) sobreviveu: o batismo não tem averbamentos.",
     "Nome próprio do marido de Maria José (casamento n.º 274 de 1927, no Porto); filhos dela e de Leopoldo, já no registo civil.",
     "Se Maria Fernanda e Perfeito de Jesus Monteiro tiveram filhos, e os nomes: só a família o sabe.",
@@ -5868,6 +5915,11 @@ window.DADOS = {
      "Óbito de Gertrudes Ignacia",
      "Óbitos de Apelação 1784–1864 (margens de 1836 a 1864) e 1865–1884 (margens de todo o livro)",
      "Encontrado: 12 de outubro de 1878, imagem m0030 do livro de 1865–1884, com os pais e o marido. Outras Gertrudes desses livros (1833, 1857, 1859, 1871) tinham outros pais ou maridos."
+    ],
+    [
+     "Batismos dos filhos de Ventura Ferreira",
+     "Batismos de Sacavém de 1897 (índice) e 1899 (índice e assento n.º 50)",
+     "Encontrado: Francisco, batizado a 4-9-1899, neto paterno de Manoel Ferreira Aresta e Luiza do Rosário, o que confirma que Ventura é irmão de Victorina. O assento de Hermínia (1897) ainda não apareceu nas margens lidas."
     ]
    ],
    "livros": [
