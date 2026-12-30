@@ -2647,7 +2647,8 @@ window.DADOS = {
     "[provável] Mãe de Catherina Fella (141) (casamento da filha, 27 de julho de 1711). A neta Izabel Fernandes de Freitas, que casou em 1739, usa o apelido dela.",
     "[provável] Em outubro de 1719 a filha Maria de Freitas casou no Marmelete com Gregório Lourenço, viúvo de Izabel Dias. O assento não diz se os pais eram vivos.",
     "[provável] Em junho(?) de 1725 outra filha, Izabel de Freitas (131), casou no Marmelete com António Pires da Costa. Por isso aparece também como 263.",
-    "[provável] Casou no Marmelete a 11 de setembro de 1684 com Domingos Alvares; o assento dá-a como filha de Braz de Freitas e de Catherina Fella (566, 567). Daí vêm o apelido de Freitas e o nome Catherina Fella das filhas."
+    "[provável] Casou no Marmelete a 11 de setembro de 1684 com Domingos Alvares; o assento dá-a como filha de Braz de Freitas e de Catherina Fella (566, 567). Daí vêm o apelido de Freitas e o nome Catherina Fella das filhas.",
+    "[provável] Em novembro de 1685 Barbara Fella, viúva de Francisco Vicente, filha dos mesmos Braz de Freytas e Catherina Fella, casou no Marmelete com Vicente Jorge; deve ser irmã dela."
    ]
   },
   {
@@ -2846,7 +2847,8 @@ window.DADOS = {
    "aka": "",
    "lugar": "Marmelete",
    "texto": [
-    "[provável] Pai de Maria de Freitas (283), pelo casamento da filha com Domingos Alvares, no Marmelete, a 11 de setembro de 1684. O apelido passou à filha e às netas Maria e Izabel de Freitas."
+    "[provável] Pai de Maria de Freitas (283), pelo casamento da filha com Domingos Alvares, no Marmelete, a 11 de setembro de 1684. O apelido passou à filha e às netas Maria e Izabel de Freitas.",
+    "[provável] Pai também de Barbara Fella, viúva de Francisco Vicente, que casou no Marmelete com Vicente Jorge a 26 de novembro de 1685."
    ]
   },
   {
@@ -2859,7 +2861,8 @@ window.DADOS = {
    "aka": "",
    "lugar": "Marmelete",
    "texto": [
-    "[provável] Mãe de Maria de Freitas (283), pelo casamento da filha, no Marmelete, a 11 de setembro de 1684. A neta Catherina Fella (141), que casou em 1711, tem o nome dela."
+    "[provável] Mãe de Maria de Freitas (283), pelo casamento da filha, no Marmelete, a 11 de setembro de 1684. A neta Catherina Fella (141), que casou em 1711, tem o nome dela.",
+    "[provável] Mãe também de Barbara Fella, que casou no Marmelete com Vicente Jorge a 26 de novembro de 1685; a filha usa o nome Fella, como ela."
    ]
   },
   {
@@ -4557,6 +4560,30 @@ window.DADOS = {
    ]
   },
   {
+   "id": "r-barbara-fella",
+   "lado": "paterno",
+   "ancora": [
+    "p283",
+    "p566",
+    "p567"
+   ],
+   "nome": "Barbara Fella",
+   "relacao": "irmã provável de Maria de Freitas",
+   "texto": "Filha de Braz de Freytas e de Catherina Fella, da freguesia do Marmelete. Viúva de Francisco Vicente, casou outra vez a 26 de novembro de 1685 com Vicente Jorge, viúvo de Maria Vaz, filho de Luis Jorge e de Vicencia da Costa.",
+   "estado": "provável",
+   "membros": [
+    {
+     "nome": "Barbara Fella",
+     "anos": "",
+     "relacao": "irmã provável de Maria de Freitas",
+     "docs": [
+      "p-1685-casamento-vicente-jorge-barbara-fella"
+     ],
+     "mesmosPais": true
+    }
+   ]
+  },
+  {
    "id": "r-campos",
    "lado": "materno",
    "ancora": [
@@ -4788,6 +4815,39 @@ window.DADOS = {
     "O Cura João(?) Simões(?)"
    ],
    "duvidas": "O mês («Outubro»?), o apelido da madrinha e o nome do cura leem-se com dúvida; a palavra «lugar» está repetida no original."
+  },
+  {
+   "id": "p-1685-casamento-vicente-jorge-barbara-fella",
+   "lado": "paterno",
+   "ano": 1685,
+   "tipo": "Casamento",
+   "titulo": "Casamento de Barbara Fella, filha de Braz de Freitas e Catherina Fella, com Vicente Jorge",
+   "data": "26 de novembro de 1685",
+   "local": "Marmelete, Monchique",
+   "cota": "PT/TT/PRQ/PMCQ02/002/C1, imagem 27, fundo da página da direita, e imagem 28, alto da página da esquerda",
+   "link": "https://digitarq.arquivos.pt/details?id=2c38ca3acf16450181b99e38acfcf7f2",
+   "imagens": [
+    {
+     "f": "1685-casamento-vicente-jorge-barbara-fella-marmelete-c1-img27-28.jpg",
+     "legenda": "Em cima, o começo do assento, no fundo da página da direita da imagem 27; em baixo, o resto, no alto da página da esquerda da imagem 28. Na margem da imagem 27 não há nota com os nomes."
+    }
+   ],
+   "pessoas": [
+    "p283",
+    "p566",
+    "p567"
+   ],
+   "parentes": [
+    "r-barbara-fella"
+   ],
+   "estado": "provável",
+   "nota": "Barbara Fella, viúva de Francisco Vicente, filha de Braz de Freytas e de Catherina Fella, todos da freguesia, casou com Vicente Jorge, viúvo de Maria Vaz, filho de Luis Jorge e de Vicencia da Costa. Os pais dela são os mesmos de Maria de Freitas (283) no casamento de 1684 (566, 567); Barbara deve ser irmã de Maria. O nome Fella, da mãe, volta nas filhas de 283.",
+   "transcricao": [
+    "Aos vinte e seis dias do mez de Novembro da era de mil e seiscentos e outenta e sinco annos, em presença de mim [mudança de página] o Padre Manoel Luis Rebello, Cura nesta Igreja da Senhora da Encarnação, freguesia do Marmelete, e de Antonio Duarte e de Antonio Frz, testemunhas que presentes estavão, contrahirão matrimonio por palavras de presente em face da Igreja Vicente Jorge, viuvo de Maria Vaz, filho de Luis Jorge e de Vicencia da Costa, e Barbara Fella, viuva de Francisco Vicente, filha de Bras de Freytas e de Catherina Fella, todos desta freguesia. E por verdade fiz este termo em que me assiney com as testemunhas acima, dia, mes e era ut supra.",
+    "O Cura Manoel Luis Rebello",
+    "De Antonio [cruz] Duarte. De Antonio [cruz] Frz."
+   ],
+   "duvidas": "O ano lê-se «outenta e sinco» no fundo da imagem 27; o assento seguinte é de janeiro de 1686. Não li o batismo de Barbara nem o primeiro casamento dela, com Francisco Vicente."
   },
   {
    "id": "m-1711-casamento",
@@ -11642,7 +11702,7 @@ window.DADOS = {
     [
      "Casamentos de 256 a 287 e de 360 e 361, anteriores a 1710",
      "Marmelete C1 (1679 a 1710), página a página a partir da imagem 4",
-     "Em curso (imagens 4 a 24 lidas, de 1679 a janeiro de 1685). Na imagem 24 está o casamento de Phelippe Lourenço e Margarida Lourenço (280, 281), a 13-11-1684, com os pais de ambos (560 a 563) (documento publicado). Na imagem 22 está o casamento de Domingos Alvares e Maria de Freitas (282, 283, os mesmos que 262 e 263), a 11-9-1684, com os pais de ambos (564 a 567) (documento publicado). Na imagem 17 está o casamento de Manoel Rodrigues e Beatris da Costa (256, 257), a 30-8-1683, com os pais de ambos (512 a 515) (documento publicado). Pistas sem documento próprio: em outubro de 1680 casou uma Briatis Luis, filha de António Justo e de Margarida Andrez; pode ser da família de António Justo (276), da geração anterior; em agosto de 1684 casou um Luis, filho do mesmo António Justo e de Margarida [Andrez](?). Em agosto de 1681 casou Valentim Cardozo de Souza, de Portimão, com Maria Fernandes, dos Grelhos; pode ser da família de Francisco(?) de Souza (730), dos Grelhos. Em maio de 1684 aparecem uma Catherina Fella e uma Maria Camacha, nomes da família de 141 e de 285; não sei se há ligação."
+     "Em curso (imagens 4 a 28 lidas, de 1679 a janeiro de 1686). Nas imagens 27 e 28 está o casamento de Barbara Fella, irmã provável de Maria de Freitas (283), a 26-11-1685 (documento publicado). Na imagem 24 está o casamento de Phelippe Lourenço e Margarida Lourenço (280, 281), a 13-11-1684, com os pais de ambos (560 a 563) (documento publicado). Na imagem 22 está o casamento de Domingos Alvares e Maria de Freitas (282, 283, os mesmos que 262 e 263), a 11-9-1684, com os pais de ambos (564 a 567) (documento publicado). Na imagem 17 está o casamento de Manoel Rodrigues e Beatris da Costa (256, 257), a 30-8-1683, com os pais de ambos (512 a 515) (documento publicado). Pistas sem documento próprio: em outubro de 1680 casou uma Briatis Luis, filha de António Justo e de Margarida Andrez; pode ser da família de António Justo (276), da geração anterior; em agosto de 1684 casou um Luis, filho do mesmo António Justo e de Margarida [Andrez](?). Em agosto de 1681 casou Valentim Cardozo de Souza, de Portimão, com Maria Fernandes, dos Grelhos; pode ser da família de Francisco(?) de Souza (730), dos Grelhos. Em maio de 1684 aparecem uma Catherina Fella e uma Maria Camacha, nomes da família de 141 e de 285; não sei se há ligação."
     ]
    ],
    "armadilhas": [
