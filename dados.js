@@ -175,8 +175,9 @@ window.DADOS = {
    "aka": "",
    "lugar": "Santa Iria de Azóia; Sacavém",
    "texto": [
+    "[documentado] Casou em Sacavém a 26-3-1838 com Maximiana Maria da Conceição; era solteiro, batizado em Santa Iria(?) e morava em Sacavém. O assento parece dizer que os noivos tiveram dispensa de parentesco por consanguinidade (eram primos).",
     "[documentado] Pedreiro, casado em 1875, morador no largo do Bispo, em Sacavém. Padrinho do neto José Mendes em 1875.",
-    "[provável] Natural de Santa Iria de Azóia, filho de Manuel Ignacio e de Rosa Rita (batismo de 1853).",
+    "[documentado] Natural de Santa Iria de Azóia, filho de Manuel Ignacio e de Luiza Rita (batismos de 1842, 1843 e 1853; casamento de 1838).",
     "[documentado] Pai de Domingos (n. 1842) e de Leocadia (n. 1843), batizados em Sacavém; a nota à margem do batismo de Domingos diz também que era natural de Santa Iria de Azóia. Em 1908 o óbito do filho chama-lhe Luiz Ignacio de Campos, trabalhador. O óbito do filho José (1909) chama-lhe o mesmo."
    ]
   },
@@ -190,6 +191,7 @@ window.DADOS = {
    "aka": "Maxeminiana Maria; Maximiana de Campos",
    "lugar": "Sacavém",
    "texto": [
+    "[documentado] Casou em Sacavém a 26-3-1838 com Luiz Ignacio. Batizada em Sacavém. Os pais, José de Campos e Maria da Conceição, já tinham morrido.",
     "[documentado] De Sacavém. Mãe de Domingos (n. 1842) e de Leocadia (n. 1843). Filha de José de Campos e de Maria da Conceição: assim o dizem os batismos de 1842 e 1843; o de 1853 parece dizer «Jozé dos Passos Campos». Em 1908 o óbito do filho chama-lhe Maximiana de Campos."
    ]
   },
@@ -263,20 +265,21 @@ window.DADOS = {
    "aka": "",
    "lugar": "",
    "texto": [
-    "[documentado] Pai de Luiz Ignacio, avô paterno de Domingos (1842), Leocadia (1843) e Maria (1853)."
+    "[documentado] Pai de Luiz Ignacio, avô paterno de Domingos (1842), Leocadia (1843) e Maria (1853).",
+    "[documentado] O casamento do filho em 1838 nomeia-o sem dizer que morreu, ao contrário da mulher. Uma das testemunhas chama-se Manoel Ignacio: talvez fosse ele, mas o assento não o diz."
    ]
   },
   {
    "id": "m53",
    "lado": "materno",
    "sosa": 53,
-   "nome": "Rosa Rita",
+   "nome": "Luiza Rita",
    "anos": "",
-   "estado": "provável",
-   "aka": "Luiza(?) Rita",
+   "estado": "documentado",
+   "aka": "Rosa Rita",
    "lugar": "",
    "texto": [
-    "[provável] Mãe de Luiz Ignacio. O batismo de 1853 diz «Rosa Rita»; os de 1842 e 1843 parecem dizer «Luiza Rita». Fica a dúvida sobre o primeiro nome."
+    "[documentado] Mãe de Luiz Ignacio. O casamento do filho, a 26-3-1838, diz «Luiza Ritta, já defunta»; os batismos de 1842 e 1843 dizem também «Luiza Rita». Só o batismo de 1853 diz «Rosa Rita». Morreu antes de março de 1838."
    ]
   },
   {
@@ -289,7 +292,8 @@ window.DADOS = {
    "aka": "Jozé dos Passos Campos(?)",
    "lugar": "",
    "texto": [
-    "[documentado] Pai de Maximiana, avô materno de Domingos (1842) e de Leocadia (1843): os dois batismos dizem claramente «José de Campos». No de 1853 o nome parece «José dos Passos Campos». Os netos usaram depois o apelido Campos."
+    "[documentado] Pai de Maximiana, avô materno de Domingos (1842) e de Leocadia (1843): os dois batismos dizem claramente «José de Campos». No de 1853 o nome parece «José dos Passos Campos». Os netos usaram depois o apelido Campos.",
+    "[documentado] Já tinha morrido em março de 1838, quando a filha casou; o casamento parece chamar-lhe «Jozé do(s) S.… Campos»."
    ]
   },
   {
@@ -302,7 +306,8 @@ window.DADOS = {
    "aka": "",
    "lugar": "",
    "texto": [
-    "[documentado] Mulher de José de Campos e mãe de Maximiana, pelos batismos de 1842, 1843 e 1853."
+    "[documentado] Mulher de José de Campos e mãe de Maximiana, pelos batismos de 1842, 1843 e 1853.",
+    "[documentado] Já tinha morrido em março de 1838, quando a filha casou."
    ]
   },
   {
@@ -7208,6 +7213,46 @@ window.DADOS = {
    "duvidas": "Leituras com dúvida: «no Cotifo» lê-se mal; os nomes leem-se bem."
   },
   {
+   "id": "m-1838-casamento",
+   "lado": "materno",
+   "ano": 1838,
+   "tipo": "Casamento",
+   "titulo": "Casamento de Luiz Ignacio e Maximiana Maria da Conceição, pais de Maria José",
+   "data": "26 de março de 1838, de manhã",
+   "local": "Ermida de Nossa Senhora da Saúde(?), que servia de igreja paroquial de Sacavém, Loures",
+   "cota": "PT/TT/PRQ/PLRS12/002/C5, imagem m0180 (página da direita)",
+   "link": "https://digitarq.arquivos.pt/fileViewer/62140f288e2b401ca57593c50f882fdc?isRepresentation=false&selectedFile=26516164&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "casamento1838-luiz-maximiana.jpg",
+     "legenda": "Recorte do assento, com os nomes à margem (imagem m0180)"
+    },
+    {
+     "f": "plrs12-002-c5-m0180.jpg",
+     "legenda": "As duas páginas do livro de casamentos de Sacavém de 1792–1871 (imagem m0180)"
+    }
+   ],
+   "pessoas": [
+    "m26",
+    "m27",
+    "m52",
+    "m53",
+    "m54",
+    "m55"
+   ],
+   "parentes": [
+    "r-campos"
+   ],
+   "estado": "documentado",
+   "nota": "É o casamento dos pais de Maria José, quatro anos antes do primeiro filho, Domingos (1842). Confirma os quatro avós dos batismos: Manuel Ignacio e Luiza Rita, José de Campos e Maria da Conceição. Diz que a mãe de Luiz e os dois pais de Maximiana já tinham morrido em 1838. Os noivos parecem ter tido dispensa de parentesco por consanguinidade, o que quer dizer que eram primos; a frase está muito apagada e não consigo ler o grau com certeza. Encontrei-o pelos nomes à margem do livro, que não tem índice.",
+   "transcricao": [
+    "À margem: «Luiz Ignacio com Maximiana M.ª da Conc.ão».",
+    "Aos vinte e seis de Março de mil oitocentos e trinta e oito, de manhã, nesta Ermida de N.ª Senhora da Saude(?), servindo de Parochial de Nossa Senhora da Purificação deste Lugar de Sacavem, […] pelo Em.mo Cardeal Patriarcha […] dispensados do Parentesco de 3.º e 4.º(?) grau de consanguinidade, […] conforme determina o Sagrado Concilio Tridentino e Constituições deste Patriarchado, na minha presença e das testemunhas abaixo nomeadas, se receberão por marido e mulher Luiz Ignacio, solteiro, filho de Manoel Ignacio e de Luiza Ritta, já defunta, baptizado no Lugar(?) de S.ta Iria e assistente nesta de Sacavem, e Maximiana M.ª da Conceição, filha de Jozé do(s) S.(?) Campos e M.ª da Conceição, já defuntos, baptizada nesta freguezia. Forão testemunhas Manoel Ignacio e Dionisio Ant.º, assistentes nesta freguezia, de que fiz este termo dia, mez, era ut supra.",
+    "O Prior Encomendado José Ant.º […]. Assinaturas das testemunhas."
+   ],
+   "duvidas": "A folha está manchada e a tinta passou para o outro lado. Leem-se bem a data, os nomes dos noivos, dos pais e das testemunhas. Leio com dúvida o nome da ermida, a terra de batismo do noivo (Santa Iria) e o meio do nome do pai da noiva (José do(s) S.… Campos; em 1853 «José dos Passos Campos»). A frase da dispensa de parentesco está quase toda apagada: leio «Parentesco» e «consanguinidade», mas não o grau."
+  },
+  {
    "id": "m-1842-domingos",
    "lado": "materno",
    "ano": 1842,
@@ -9802,7 +9847,7 @@ window.DADOS = {
     "Batismo de Leopoldina do Rosário em Apelação, ou o casamento dela com Francisco dos Santos (não está nos casamentos de Apelação de 1897 a 1902), para confirmar que é irmã de Victorina; mais filhos dela depois de 1909.",
     "Óbito de Manuel Ferreira Aresta, viúvo em 1896: não está nos óbitos de Apelação de 1897 a 1905 nem nos de Sacavém de 1897 a 1910; talvez tenha morrido noutra freguesia.",
     "Casamento de Domingos Ignacio de Campos e Joanna da Conceição(?) Campos, e os batismos dos quatro filhos (menores em 1908), em Sacavém.",
-    "Que foi feito de Leocadia (n. 1843); mais filhos de Luiz Ignacio e Maximiana nos batismos de Sacavém de 1836 a 1859; casamento deles (c. 1835–1841) e batismo de Maximiana em Sacavém.",
+    "Que foi feito de Leocadia (n. 1843); mais filhos de Luiz Ignacio e Maximiana nos batismos de Sacavém de 1838 a 1859; batismo de Maximiana em Sacavém e de Luiz Ignacio em Santa Iria de Azóia; o parentesco entre os dois (dispensa de consanguinidade em 1838).",
     "Batismo de José Ignacio de Campos (c. 1847–1848) em Sacavém, e o casamento dele com Lucia(?) Maria.",
     "Óbito de Luiza do Rosário, antes de dezembro de 1896: não está nos óbitos de Apelação de 1885 a 1896; talvez tenha morrido antes de 1885 ou noutra freguesia."
    ],
@@ -10006,6 +10051,11 @@ window.DADOS = {
      "Mulher de Manoel (n. 1888): «Al…(?) Maria», 17 anos em 1914, de Arranhó, filha de António Alves da Silva e Maria Inácia",
      "Registo civil de Loures no DigitArq; batismos de Arranhó de 1896 e do começo de 1897 (nomes à margem)",
      "Não está. O registo civil de Loures de 1914 não está em linha. Em Arranhó não há nenhuma filha de António Alves da Silva e Maria Inácia nesses anos; talvez a idade ou a terra da nota estejam erradas."
+    ],
+    [
+     "Casamento de Luiz Ignacio e Maximiana Maria da Conceição",
+     "Casamentos de Sacavém de 1835 a 1838 (livro de 1792–1871, nomes à margem)",
+     "Encontrado: casaram a 26-3-1838 (imagem m0180). Os quatro avós de Maria José batem com os batismos; a mãe de Luiz chamava-se Luiza Rita."
     ]
    ],
    "livros": [
