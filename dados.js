@@ -453,7 +453,7 @@ window.DADOS = {
    "lado": "materno",
    "sosa": 123,
    "nome": "Maria Thereza de São Pedro",
-   "anos": "1767?",
+   "anos": "1767? – 1843?",
    "estado": "documentado",
    "aka": "Maria de São Pedro",
    "lugar": "Apelação",
@@ -461,7 +461,8 @@ window.DADOS = {
     "[documentado] Natural de Apelação, onde casou com José Marques Mendes antes de 1791. Em 1795 chama-se Maria de São Pedro; em 1827 e 1836, Maria Thereza de São Pedro.",
     "[provável] Batizada em Apelação a 1 de novembro de 1767 com o nome Maria, filha de António Fernandes e de Thereza Maria de Jesus. Os pais e o apelido do avô batem com os batismos dos filhos; o assento não diz «de São Pedro».",
     "[documentado] Filha de António Fernandes e de Thereza de Jesus, moradores em Apelação (batismos dos filhos Ventura, 1791, Gertrudes, 1795, e Felisardo, 1803).",
-    "[documentado] Viúva desde 1808. Filhos conhecidos: Ventura José Marques (1791), solteiro, assassinado em 1829; Gertrudes Ignacia (1795); e Felisardo (1803), que morreu menino em 1806. Vivia ainda em março de 1829: o assento do filho diz o pai «já defunto» e não diz o mesmo dela."
+    "[documentado] Viúva desde 1808. Filhos conhecidos: Ventura José Marques (1791), solteiro, assassinado em 1829; Gertrudes Ignacia (1795); e Felisardo (1803), que morreu menino em 1806.",
+    "[provável] Morreu viúva em Apelação a 19 de julho de 1843, como Maria de São Pedro. O assento não diz a idade nem o nome do marido; se nasceu em 1767, tinha 75 anos."
    ]
   },
   {
@@ -4157,6 +4158,39 @@ window.DADOS = {
    "duvidas": "Leituras com dúvida: «no Cotifo» lê-se mal; os nomes leem-se bem."
   },
   {
+   "id": "m-1843-maria-sao-pedro",
+   "lado": "materno",
+   "ano": 1843,
+   "tipo": "Óbito",
+   "titulo": "Óbito de Maria de São Pedro, viúva, mãe de Gertrudes Ignacia",
+   "data": "19 de julho de 1843 (sepultada no mesmo dia)",
+   "local": "Apelação, Loures",
+   "cota": "PT/TT/PRQ/PLRS01/003/O2, 1843, imagem m0056 (página da direita, no alto)",
+   "link": "https://digitarq.arquivos.pt/fileViewer/20e8214a67af4bd48b03778581570c0e?isRepresentation=false&selectedFile=26459737&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "mariasaopedro1843-obito.jpg",
+     "legenda": "Recorte do assento, com o nome na margem direita"
+    },
+    {
+     "f": "plrs01-003-o2-m0056.jpg",
+     "legenda": "Páginas do livro (imagem m0056), com o assento no alto da página da direita"
+    }
+   ],
+   "pessoas": [
+    "m123"
+   ],
+   "parentes": [],
+   "estado": "provável",
+   "nota": "O assento é curto: dá o nome, Maria de São Pedro, e diz que era viúva, mas não diz a idade, a terra nem o nome do marido. Bate com a mãe de Gertrudes Ignacia, que era de Apelação, usava este nome e ficou viúva em 1808. Nas margens deste livro de 1829 a 1849 não aparece outra Maria de São Pedro. Fica como provável porque o assento não a liga ao marido nem aos filhos.",
+   "transcricao": [
+    "[Margem:] Maria de São Pedro",
+    "Aos dezanove dias do mez de Julho de mil oito centos e quarenta e trez, faleceo nesta freguezia Maria de São Pedro, viuva, recebeu todos os Sacramentos, foi sepultada nesta Igreja no dito dia por ordem do Regedor, de que fiz este assento dia, mez e anno ut supra.",
+    "O Parocho Antonio Pereira"
+   ],
+   "duvidas": "Lê-se bem. Falta só o que o padre não escreveu: idade, marido e filhos."
+  },
+  {
    "id": "m-1844-jose-sobral",
    "lado": "materno",
    "ano": 1844,
@@ -5410,7 +5444,6 @@ window.DADOS = {
     "Casamento de Manuel Ferreira Sénior e Gertrudes Ignacia em Apelação (c. 1815–1826).",
     "Batismo de José Marques Mendes em Santo André de Cordinhã (Cantanhede).",
     "Leitura certa da terra de António Fernandes Mariano(?) e Ana Gomes (492–493) e da freguesia de São Tiago onde foi batizado o filho António Fernandes (246); batismo de Thereza Maria de Jesus (247), talvez em São João da Talha.",
-    "Óbito de Maria de São Pedro depois de 1829 (livro de óbitos de 1784–1864).",
     "Casamento de José Marques Mendes e Maria de São Pedro em Apelação, antes de 1791: não há livro de casamentos de Apelação em linha entre 1762 e 1860."
    ],
    "procuras": [
@@ -5538,6 +5571,11 @@ window.DADOS = {
      "Batismo de Maria de São Pedro, mãe de Gertrudes Ignacia",
      "Batismos de Apelação 1762–1821 (as meninas Maria, pelas margens de 1762 a 1777)",
      "Provável: 1 de novembro de 1767, imagem m0023, filha de António Fernandes e Thereza Maria de Jesus. As outras oito meninas Maria encontradas nessas margens têm outros pais."
+    ],
+    [
+     "Óbito de Maria de São Pedro, mãe de Gertrudes Ignacia",
+     "Óbitos de Apelação 1784–1864 (margens de 1829 a 1849)",
+     "Provável: 19 de julho de 1843, imagem m0056, «Maria de São Pedro, viúva». É a única com este nome nessas margens."
     ]
    ],
    "livros": [
