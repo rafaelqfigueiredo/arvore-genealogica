@@ -29,13 +29,16 @@
         <input id="procura-pessoa" type="search" list="lista-pessoas" placeholder="Procurar pessoa…" autocomplete="off">
         <datalist id="lista-pessoas"></datalist>
       </label>
+      <div class="segmento" role="group" aria-label="Orientação da árvore">
+        <button type="button" data-orient="horizontal" aria-pressed="true">Horizontal</button>
+        <button type="button" data-orient="vertical" aria-pressed="false">Vertical</button>
+      </div>
       <div class="zoom" role="group" aria-label="Zoom">
         <button type="button" data-zoom="mais" title="Aproximar" aria-label="Aproximar">+</button>
         <button type="button" data-zoom="menos" title="Afastar" aria-label="Afastar">−</button>
         <button type="button" data-zoom="ajustar" title="Ver a árvore inteira">Ver tudo</button>
       </div>
     </div>
-    <p class="raiz-nota" id="raiz-nota"></p>
     <ul class="legenda-estados" id="legenda-estados" aria-label="Cores dos rótulos"></ul>
     <div class="palco">
       <svg id="arvore" role="tree" aria-label="Árvore genealógica"></svg>

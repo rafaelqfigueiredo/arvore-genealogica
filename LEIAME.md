@@ -15,11 +15,14 @@ a imagem como evidência, uma legenda e a transcrição em texto. Funciona sem s
 
 ## O que há em cada parte
 
-- **Árvore**: uma só vista, vertical, com os dois lados: o materno (a partir da avó materna) à esquerda e o paterno (a partir da avó paterna, viva, que
-  fica fora) à direita, com as gerações a subir. Roda do rato para subir e descer, Ctrl + roda ou dois dedos para o zoom, arrastar para mover, clicar numa pessoa para a ficha.
+- **Árvore**: uma só vista com os dois lados, o materno (a partir da avó materna) e o paterno (a partir da avó paterna).
+  Abre na horizontal, da esquerda para a direita, com o lado materno por cima do paterno; o botão **Vertical** mostra-a
+  de baixo para cima, com os dois lados lado a lado, e a escolha fica guardada no navegador. Também se abre por endereço:
+  `#/arvore/horizontal` ou `#/arvore/vertical`. Roda do rato para percorrer, Ctrl + roda ou dois dedos para o zoom,
+  arrastar para mover, clicar numa pessoa para a ficha.
 - **Documentos**: todos os assentos lidos, filtráveis por lado, tipo e texto da transcrição.
 - **Pesquisa**: o que falta, onde já se procurou sem resultado e os livros consultados.
-- **Sobre**: rótulos (documentado, provável, hipótese, informação, não sei), privacidade e fontes.
+- **Sobre**: rótulos (documentado, provável, hipótese, informação, não sei), pessoas vivas e fontes.
 
 Cada pessoa tem o número de Sosa do seu lado: o pai de n é 2n e a mãe 2n+1.
 
@@ -30,10 +33,11 @@ As imagens estão em `imagens/` (tamanho para web) e `imagens/mini/` (miniaturas
 Para acrescentar um documento: juntar a imagem às duas pastas e uma entrada em `documentos`
 com o mesmo formato das outras; as pessoas citadas vão pelo `id` (por exemplo `m6`, `p12`).
 
-## Privacidade e imagens
+## Pessoas vivas e imagens
 
-- Pessoas vivas não aparecem, nem dados delas. Nas transcrições do século XX omitem-se os nomes de
-  funcionários do registo civil e de pessoas nascidas há menos de 110 anos sem óbito lido.
+- As pessoas vivas aparecem. O que se sabe delas vem da família e está marcado como informação, porque os
+  registos civis com menos de 100 anos não estão em linha. Nas transcrições não se copiaram os nomes de
+  alguns párocos e funcionários do registo civil.
 - As imagens são reproduções de livros paroquiais do Arquivo Nacional da Torre do Tombo e dos
   Arquivos Distritais do Porto e de Faro, consultados no DigitArq. A reutilização está sujeita às
   condições desses arquivos (Despacho n.º 6852/2015); para uso privado e de estudo não há custo,

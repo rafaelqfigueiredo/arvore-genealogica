@@ -8,14 +8,13 @@
     ['provável', 'provavel', 'os dados batem, mas o assento não o diz por inteiro'],
     ['hipótese', 'hipotese', 'pista por confirmar'],
     ['informação', 'informacao', 'memória da família, sem assento lido'],
-    ['não sei', 'naosei', 'por encontrar'],
-    ['omitido', 'omitido', 'pessoa viva, fora deste documento']
+    ['não sei', 'naosei', 'por encontrar']
   ];
   var CLASSE = {};
   ESTADOS.forEach(function (e) { CLASSE[e[0]] = e[1]; });
   CLASSE['bloqueado'] = 'bloqueado';
   CLASSE['descartado'] = 'descartado';
-  var COR = { documentado: '#2f7d4f', provavel: '#2b62a8', hipotese: '#b0700a', informacao: '#7a3fa0', naosei: '#7d7d7d', omitido: '#b8b0a4' };
+  var COR = { documentado: '#2f7d4f', provavel: '#2b62a8', hipotese: '#b0700a', informacao: '#7a3fa0', naosei: '#7d7d7d' };
 
   var pessoas = {}, porLado = { materno: {}, paterno: {} };
   D.pessoas.forEach(function (p) { pessoas[p.id] = p; porLado[p.lado][p.sosa] = p; });
@@ -57,7 +56,9 @@
   function imagem(f, mini) { return 'imagens/' + (mini ? 'mini/' : '') + f; }
 
   // ---------------- Navegação por endereço (#/…) ----------------
-  var estado = { sel: null };
+  var ORIENTACOES = ['horizontal', 'vertical'];
+  var estado = { sel: null, orient: 'horizontal' };
+  try { if (ORIENTACOES.indexOf(localStorage.getItem('arvore-orientacao')) >= 0) estado.orient = localStorage.getItem('arvore-orientacao'); } catch (e) {}
   function ir(h) { if (location.hash !== h) location.hash = h; else rota(); }
   window.addEventListener('hashchange', rota);
 
@@ -74,6 +75,7 @@
     var r = partes[0] || 'arvore';
     if (r !== 'doc') fecharVisor(true);
     if (r === 'arvore') {
+      if (ORIENTACOES.indexOf(partes[1]) >= 0) estado.orient = partes[1];
       estado.sel = null;
       mostrarVista('arvore'); desenharArvore(true); fecharPainel();
       vistaAnterior = location.hash;
@@ -101,7 +103,10 @@
   }
 
   // ---------------- Árvore ----------------
-  var LARG = 156, ALT = 62, FILA = 120, LINHA = LARG + 12, MARGEM = 40, TOPO = 40, ESPACO = 120;
+  // LINHA é o afastamento mínimo entre irmãos no eixo em que a geração se espalha: na horizontal é a altura
+  // de uma linha; na vertical, a largura de um nó mais a folga.
+  var GEOMETRIA = { horizontal: { larg: 212, alt: 52, linha: 62 }, vertical: { larg: 156, alt: 62, linha: 168 } };
+  var LARG, ALT, LINHA, FILA = 120, COL = 252, MARGEM = 40, TOPO = 40, ESPACO = 120, ESPACO_H = 90;
   var svg = $('#arvore');
   var camada, vista = { x: 0, y: 0, k: 1 }, limites = null, posicoes = {}, arvoreDesenhada = false;
   var TITULOS = ['avó', 'bisavós', 'trisavós', 'tetravós', 'pentavós', 'hexavós', 'heptavós', 'octavós', 'eneavós', 'decavós', 'undecavós', 'duodecavós'];
@@ -134,6 +139,8 @@
   var LADOS = ['materno', 'paterno'];
 
   function desenharArvore(reajustar) {
+    var horiz = estado.orient === 'horizontal', geo = GEOMETRIA[estado.orient];
+    LARG = geo.larg; ALT = geo.alt; LINHA = geo.linha;
     posicoes = {};
     var maxG = 0, blocos = [], base = TOPO;
     // Disposição compacta (Reingold–Tilford): cada geração tem a sua coluna, por isso um ramo curto pode
@@ -160,11 +167,26 @@
         r.baixo[k] = k in r.baixo ? Math.max(r.baixo[k], sub.baixo[k] + dy) : sub.baixo[k] + dy;
       });
     }
+    // Árvore horizontal: cada geração é uma coluna, com as avós à esquerda e os antepassados para a direita;
+    // o lado materno fica em cima e o paterno por baixo.
+    if (horiz) {
+      var topoBloco = TOPO + 34;
+      LADOS.forEach(function (lado) {
+        var mapa = porLado[lado], tudo = ramo(1, mapa);
+        var cima = Math.min.apply(null, tudo.nos.map(function (x) { return x[1]; }));
+        var baixo = Math.max.apply(null, tudo.nos.map(function (x) { return x[1]; }));
+        tudo.nos.forEach(function (x) {
+          posicoes[mapa[x[0]].id] = { x: MARGEM + geracao(x[0]) * COL, y: topoBloco + x[1] - cima, g: geracao(x[0]), n: x[0] };
+        });
+        blocos.push({ lado: lado, topo: topoBloco });
+        topoBloco += baixo - cima + ALT + ESPACO_H;
+      });
+    }
     // Árvore vertical: cada geração é uma fila, com as avós em baixo e os antepassados a subir. Os dois
     // lados partilham a mesma tela, o materno à esquerda e o paterno à direita, e cada um fica
     // centrado sobre a sua avó.
-    var desloc = MARGEM, maxX = 0;
-    LADOS.forEach(function (lado) {
+    var desloc = MARGEM;
+    if (!horiz) LADOS.forEach(function (lado) {
       var mapa = porLado[lado], tudo = ramo(1, mapa);
       var esq = Math.min.apply(null, tudo.nos.map(function (x) { return x[1]; }));
       var dir = Math.max.apply(null, tudo.nos.map(function (x) { return x[1]; }));
@@ -174,17 +196,18 @@
       blocos.push({ lado: lado, x: desloc - esq, ini: desloc });
       desloc += dir - esq + LARG + ESPACO;
     });
-    Object.keys(posicoes).forEach(function (id) { posicoes[id].y = TOPO + (maxG - posicoes[id].g) * FILA; });
+    if (!horiz) Object.keys(posicoes).forEach(function (id) { posicoes[id].y = TOPO + (maxG - posicoes[id].g) * FILA; });
     var chao = TOPO + maxG * FILA + ALT;
     svg.innerHTML = '';
     camada = criar('g', {}, svg);
     for (var g = 0; g <= maxG; g++) {
-      var t = criar('text', { x: MARGEM, y: TOPO + (maxG - g) * FILA - 12, 'class': 'col-titulo' }, camada);
+      var t = criar('text', horiz ? { x: MARGEM + g * COL, y: 18, 'class': 'col-titulo' } : { x: MARGEM, y: TOPO + (maxG - g) * FILA - 12, 'class': 'col-titulo' }, camada);
       t.textContent = 'Geração ' + (g + 1) + ' · ' + (TITULOS[g] || '');
     }
     blocos.forEach(function (b) {
       var raiz = posicoes[porLado[b.lado][1].id];
-      var t = criar('text', { x: raiz.x + LARG / 2, y: chao + 30, 'class': 'lado-titulo ' + b.lado, 'text-anchor': 'middle' }, camada);
+      var t = criar('text', horiz ? { x: MARGEM, y: b.topo - 14, 'class': 'lado-titulo ' + b.lado }
+        : { x: raiz.x + LARG / 2, y: chao + 30, 'class': 'lado-titulo ' + b.lado, 'text-anchor': 'middle' }, camada);
       t.textContent = 'Lado ' + b.lado;
     });
     var linhaDireta = {};
@@ -198,8 +221,15 @@
       if (p.sosa === 1) return;
       var mapa = porLado[p.lado];
       var filho = posicoes[mapa[Math.floor(p.sosa / 2)].id];
-      var x1 = filho.x + LARG / 2, y1 = filho.y, x2 = a.x + LARG / 2, y2 = a.y + ALT, ym = y2 + (y1 - y2) / 2;
-      criar('path', { d: 'M' + x1 + ',' + y1 + 'V' + ym + 'H' + x2 + 'V' + y2, 'class': 'ramo' + (linhaDireta[id] && linhaDireta[mapa[Math.floor(p.sosa / 2)].id] ? ' linha' : '') }, ramos);
+      var d;
+      if (horiz) {
+        var hx1 = filho.x + LARG, hy1 = filho.y + ALT / 2, hx2 = a.x, hy2 = a.y + ALT / 2, xm = hx1 + (hx2 - hx1) / 2;
+        d = 'M' + hx1 + ',' + hy1 + 'H' + xm + 'V' + hy2 + 'H' + hx2;
+      } else {
+        var x1 = filho.x + LARG / 2, y1 = filho.y, x2 = a.x + LARG / 2, y2 = a.y + ALT, ym = y2 + (y1 - y2) / 2;
+        d = 'M' + x1 + ',' + y1 + 'V' + ym + 'H' + x2 + 'V' + y2;
+      }
+      criar('path', { d: d, 'class': 'ramo' + (linhaDireta[id] && linhaDireta[mapa[Math.floor(p.sosa / 2)].id] ? ' linha' : '') }, ramos);
     });
     var largura = 0, altura = 0;
     Object.keys(posicoes).forEach(function (id) {
@@ -211,29 +241,61 @@
         'aria-label': p.nome + (p.anos ? ', ' + p.anos : '') + ', ' + p.estado + ', ' + nd + ' documentos', 'data-id': id }, camada);
       criar('rect', { 'class': 'caixa', width: LARG, height: ALT, rx: 7 }, g);
       criar('rect', { x: 0, y: 0, width: 6, height: ALT, rx: 3, fill: COR[CLASSE[p.estado]] || '#999' }, g);
-      var nome = criar('text', { x: 14, y: 20, 'class': 'nome' }, g);
-      var nome2 = criar('text', { x: 14, y: 34, 'class': 'nome' }, g);
-      quebrar(nome, nome2, p.nome, LARG - 40);
-      var info = criar('text', { x: 14, y: 51, 'class': 'info' }, g);
+      if (horiz) {
+        encaixar(criar('text', { x: 14, y: 21, 'class': 'nome' }, g), p.nome, LARG - 46);
+      } else {
+        var nome = criar('text', { x: 14, y: 20, 'class': 'nome' }, g);
+        var nome2 = criar('text', { x: 14, y: 34, 'class': 'nome' }, g);
+        quebrar(nome, nome2, p.nome, LARG - 40);
+      }
+      var info = criar('text', { x: 14, y: horiz ? 39 : 51, 'class': 'info' }, g);
       encaixar(info, [p.anos, p.lugar && p.lugar.split(/[;(]/)[0].trim()].filter(Boolean).join(' · '), LARG - (nd ? 54 : 22));
       var so = criar('text', { x: LARG - 8, y: 15, 'class': 'sosa', 'text-anchor': 'end' }, g);
       so.textContent = p.sosa;
       if (nd) {
-        var dd = criar('text', { x: LARG - 8, y: 51, 'class': 'ndocs', 'text-anchor': 'end' }, g);
+        var dd = criar('text', { x: LARG - 8, y: horiz ? 41 : 51, 'class': 'ndocs', 'text-anchor': 'end' }, g);
         dd.textContent = '▤ ' + nd;
       }
       var tt = criar('title', {}, g); tt.textContent = p.nome + (p.anos ? ' (' + p.anos + ')' : '') + ' — ' + p.estado;
     });
-    limites = { w: largura + MARGEM, h: chao + 56 };
+    limites = { w: largura + MARGEM, h: horiz ? altura + MARGEM : chao + 56 };
     arvoreDesenhada = true;
-    $('#raiz-nota').innerHTML = 'Os dois lados da família numa só árvore, de baixo para cima: à esquerda o lado materno, a partir da avó materna, <strong>' + esc(porLado.materno[1].nome) + '</strong>; à direita o lado paterno, a partir da avó paterna, que está viva e por isso fica fora deste documento. Cada lado sobe para os pais, avós e bisavós. Use a roda do rato para subir e descer; clique numa pessoa para ver a ficha e os documentos.';
+    $$('[data-orient]').forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-orient') === estado.orient ? 'true' : 'false'); });
     if (reajustar) inicial(); else aplicar();
   }
+  $$('[data-orient]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      estado.orient = b.getAttribute('data-orient');
+      try { localStorage.setItem('arvore-orientacao', estado.orient); } catch (e) {}
+      desenharArvore(!estado.sel);
+      if (estado.sel) centrarEm(estado.sel);
+    });
+  });
 
-  // Ao abrir mostra-se o fundo da árvore, com as duas avós, num tamanho legível; a roda do rato sobe pelas gerações e «Ver tudo» mostra a árvore inteira.
+  // Ao abrir, a árvore inteira ficaria ilegível. Na horizontal mostram-se as quatro primeiras gerações do lado
+  // materno se couberem legíveis, senão o início desse lado. Na vertical mostra-se o fundo da árvore, com as
+  // duas avós. A roda do rato percorre o resto e «Ver tudo» mostra a árvore inteira.
   function inicial() {
     var r = svg.getBoundingClientRect();
     if (!r.width || !limites) return;
+    if (estado.orient === 'horizontal') {
+      var y0 = Infinity, y1 = -Infinity, x1 = 0;
+      Object.keys(posicoes).forEach(function (id) {
+        var a = posicoes[id];
+        if (pessoas[id].lado !== 'materno') return;
+        // Deeper generations can sit above the first four, so the side title is placed from all of them.
+        y0 = Math.min(y0, a.y);
+        if (a.g <= 3) { y1 = Math.max(y1, a.y + ALT); x1 = Math.max(x1, a.x + LARG); }
+      });
+      y0 -= 34;
+      var kh = Math.min((r.width - 24) / x1, (r.height - 24) / (y1 - y0), 1);
+      vista.k = Math.max(kh, 0.65);
+      vista.x = 12;
+      if (kh >= 0.65) vista.y = 12 - y0 * vista.k;
+      else vista.y = Math.min(12 - y0 * vista.k, r.height / 2 - (posicoes[porLado.materno[1].id].y + ALT / 2) * vista.k);
+      aplicar();
+      return;
+    }
     var m = posicoes[porLado.materno[1].id], p = posicoes[porLado.paterno[1].id];
     var k = Math.min(1, Math.max(0.3, (r.width - 2 * MARGEM) / (p.x + LARG - m.x)));
     vista.k = k;
@@ -332,7 +394,7 @@
 
   // Procura de pessoas
   var dl = $('#lista-pessoas'), porNome = {};
-  D.pessoas.filter(function (p) { return p.estado !== 'omitido'; }).forEach(function (p) {
+  D.pessoas.forEach(function (p) {
     var rotuloP = p.nome + (p.anos ? ' (' + p.anos + ')' : '') + ' — ' + p.lado + ', n.º ' + p.sosa;
     porNome[rotuloP] = p.id;
     var o = document.createElement('option'); o.value = rotuloP; dl.appendChild(o);
@@ -368,7 +430,7 @@
       var conj = mapa[p.sosa % 2 ? p.sosa - 1 : p.sosa + 1];
       if (conj) fam.push([p.sosa % 2 ? 'Marido' : 'Mulher', conj.id]);
       var filho = mapa[Math.floor(p.sosa / 2)];
-      if (filho) fam.push([filho.estado === 'omitido' ? 'Filha' : 'Filho(a)', filho.id]);
+      if (filho) fam.push(['Filho(a)', filho.id]);
     }
     if (fam.length) {
       h += '<h3>Família na linha direta</h3><ul class="familia">' + fam.map(function (f) {
@@ -385,13 +447,13 @@
       }).join('');
     }
     var ds = (docsDe[p.id] || []).slice().sort(function (a, b) { return a.ano - b.ano; });
-    if (p.estado !== 'omitido') h += '<h3>Documentos onde aparece (' + ds.length + ')</h3>' + (ds.length ? '<div class="lista-docs">' + ds.map(miniDoc).join('') + '</div>' : '<p class="aka">Ainda nenhum documento lido.</p>');
+    h += '<h3>Documentos onde aparece (' + ds.length + ')</h3>' + (ds.length ? '<div class="lista-docs">' + ds.map(miniDoc).join('') + '</div>' : '<p class="aka">Ainda nenhum documento lido.</p>');
     var painel = $('#painel');
     painel.innerHTML = h; painel.hidden = false; painel.scrollTop = 0;
   }
   $('#painel').addEventListener('click', function (e) {
     var b = e.target.closest('button'); if (!b) return;
-    if (b.classList.contains('fechar')) { ir('#/arvore'); return; }
+    if (b.classList.contains('fechar')) { ir('#/arvore/' + estado.orient); return; }
     if (b.hasAttribute('data-pessoa')) ir('#/pessoa/' + b.getAttribute('data-pessoa'));
     if (b.hasAttribute('data-doc')) ir('#/doc/' + b.getAttribute('data-doc'));
   });
@@ -511,16 +573,17 @@
   // ---------------- Sobre ----------------
   function desenharSobre() {
     var el = $('#vista-sobre'); if (el.dataset.feito) return;
-    var nPes = D.pessoas.filter(function (p) { return p.estado !== 'omitido'; }).length;
+    var nPes = D.pessoas.length;
     var vistas = {}; D.documentos.forEach(function (d) { d.imagens.forEach(function (m) { vistas[m.f] = 1; }); }); var nImg = Object.keys(vistas).length;
     var h = '<div><h2>Sobre este documento</h2>' +
       '<p>Reúne a pesquisa genealógica dos dois lados da família: ' + nPes + ' pessoas, ' + D.parentes.length + ' grupos de irmãos e parentes e ' + D.documentos.length +
       ' documentos paroquiais, com ' + nImg + ' imagens. Cada documento tem a imagem como evidência, uma legenda e a transcrição em texto. Atualizado a ' + esc(D.atualizado) + '.</p>' +
-      '<h3>Como ler a árvore</h3><p>Cada pessoa tem um número (numeração de Sosa): o pai de uma pessoa com o número n tem o número 2n e a mãe 2n+1. No lado materno o número 1 é a avó materna; no lado paterno o número 1 é a avó paterna, que está viva e fica fora deste documento.</p>' +
+      '<h3>Como ler a árvore</h3><p>Cada pessoa tem um número (numeração de Sosa): o pai de uma pessoa com o número n tem o número 2n e a mãe 2n+1. No lado materno o número 1 é a avó materna, Bebiana Adosinda; no lado paterno o número 1 é a avó paterna, Isabel Maria Alves.</p>' +
+      '<p>A árvore abre da esquerda para a direita, com as avós à esquerda e o lado materno por cima do paterno. O botão «Vertical» mostra-a de baixo para cima, com os dois lados lado a lado.</p>' +
       '<h3>Rótulos</h3><dl>' + ESTADOS.map(function (e) { return '<dt>' + rotulo(e[0]) + '</dt><dd>' + esc(e[2]) + '</dd>'; }).join('') +
       '<dt>' + rotulo('bloqueado') + '</dt><dd>a fonte existe mas não está acessível em linha</dd></dl>' +
       '<p>Só entram dados de assentos lidos. Quando um assento não diz tudo, a ligação fica como provável ou hipótese e o texto explica porquê.</p>' +
-      '<h3>Privacidade</h3><p>Pessoas vivas não aparecem: a avó paterna surge apenas como lugar vazio. Nas transcrições de averbamentos do século XX omitem-se os nomes dos funcionários do registo civil e de pessoas nascidas há menos de 110 anos de quem não se leu o óbito. Não há causas de morte.</p>' +
+      '<h3>Pessoas vivas</h3><p>As pessoas vivas também aparecem. O que se sabe delas vem da família e está marcado como informação, porque os registos civis com menos de 100 anos não estão em linha. Nas transcrições não se copiaram os nomes de alguns párocos e funcionários do registo civil. Não há causas de morte.</p>' +
       '<h3>Imagens e reprodução</h3><p>As imagens são reproduções de livros paroquiais guardados no Arquivo Nacional da Torre do Tombo e nos Arquivos Distritais do Porto e de Faro, consultados no DigitArq (digitarq.arquivos.pt). A reutilização está sujeita às condições desses arquivos (Despacho n.º 6852/2015). Cada documento indica o livro e, quando existe, a ligação para o abrir no DigitArq.</p>' +
       '<h3>Correções</h3><p>Se encontrar um erro de leitura ou de ligação, ou se alguma pessoa aqui referida preferir não aparecer, diga-o a quem lhe enviou esta página para ser corrigido.</p></div>';
     el.innerHTML = h; el.dataset.feito = '1';

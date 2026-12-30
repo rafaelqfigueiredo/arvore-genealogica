@@ -775,13 +775,16 @@ window.DADOS = {
    "id": "p1",
    "lado": "paterno",
    "sosa": 1,
-   "nome": "Avó paterna",
-   "anos": "",
-   "estado": "omitido",
+   "nome": "Isabel Maria Alves",
+   "anos": "n. 1931",
+   "estado": "informação",
    "aka": "",
    "lugar": "",
    "texto": [
-    "Pessoa viva: fica fora deste documento."
+    "[informação] Nasceu a 28 de dezembro de 1931 e está viva: fez 95 anos a 28 de dezembro de 2026. Filha de Joaquim (Vitorino) e de Teresa Joaquina, de Bensafrim, Lagos. Fonte: o neto, não um registo lido.",
+    "[hipótese] Natural de Olhão: é o que a família julga, sem documento que o confirme.",
+    "[não sei] Nasceu 25 anos antes do casamento religioso dos pais, em Bensafrim em 1956, lido na margem do batismo do pai. Não se sabe se antes houve um casamento só civil.",
+    "[bloqueado] O assento de nascimento, de 1931, é do registo civil e não está em linha: os nascimentos com menos de 100 anos ficam nas conservatórias. Para o ler é preciso pedir uma certidão a uma conservatória do registo civil (em pessoa ou pelo portal Civil Online). Uma pesquisa na web pelo nome completo não deu resultados."
    ]
   },
   {
@@ -1480,6 +1483,30 @@ window.DADOS = {
  ],
  "parentes": [
   {
+   "id": "r-fernanda",
+   "lado": "materno",
+   "ancora": [
+    "m1",
+    "m2",
+    "m3"
+   ],
+   "nome": "Maria Fernanda Mendes Queiroz Monteiro",
+   "relacao": "irmã de Bebiana Adosinda",
+   "texto": "Nasceu a 25 de junho de 1944 e era do Porto. Casou com Perfeito de Jesus Monteiro. Já faleceu; a data não se sabe. Fonte: informação da família, sem assento lido.",
+   "estado": "informação"
+  },
+  {
+   "id": "r-perfeito",
+   "lado": "materno",
+   "ancora": [
+    "m1"
+   ],
+   "nome": "Perfeito de Jesus Monteiro",
+   "relacao": "marido de Maria Fernanda, cunhado de Bebiana Adosinda",
+   "texto": "Nasceu a 9 de agosto de 1946, é do Porto e está vivo. Fonte: informação da família, sem assento lido.",
+   "estado": "informação"
+  },
+  {
    "id": "r-aurelio",
    "lado": "materno",
    "ancora": [
@@ -1576,7 +1603,7 @@ window.DADOS = {
    ],
    "nome": "Daniel",
    "relacao": "primo direito de Bebiana do Rosário",
-   "texto": "Filho de João José Braz(?) e de Amélia Ferreira. Nasceu a 8 de março de 1885 em Sacavém e foi batizado a 24 de maio de 1885.",
+   "texto": "Filho de João José Braz(?) e de Amélia Ferreira. Nasceu a 8 de março de 1885 em Sacavém e foi batizado a 24 de maio de 1885. Casou a 7 de novembro de 1937 no Posto do Registo Civil de Sacavém com Lectónia(?) Fernandes de Oliveira, natural da freguesia da Ajuda, Lisboa (averbamento no batismo).",
    "estado": "documentado"
   },
   {
@@ -3770,9 +3797,9 @@ window.DADOS = {
     "N.º 25 — Daniel — 24 de Maio de 1885",
     "Aos vinte e quatro dias do mez de Maio do anno de mil e oito centos e oitenta e cinco, n'esta Igreja Parochial de Nossa Senhora da Purificação de Sacavem, Concelho dos Olivaes, Diocese de Lisboa, baptizei solemnemente um individuo do sexo masculino, a quem dei o nome de Daniel, primeiro do nome, nascido n'esta freguezia pelas oito horas da noite do dia oito do mez de Março proximo passado, filho legitimo de João José Braz(?), de profissão trabalhador, e de Amelia Ferreira, de profissão domestica, ambos nascidos, baptizados, recebidos e moradores n'esta freguezia; neto paterno de Manoel Simão(?) Loureiro e de Gertrudes da Conceição, e materno de Daniel Ferreira Rasteiro e de Anna de Jesus. Foi padrinho José Ferreira Rasteiro, solteiro, de profissão trabalhador, e madrinha Maria de Jesus Rasteiro, solteira, de profissão domestica, ambos moradores n'esta freguezia de Sacavem, os quaes sei serem os proprios. E para constar lavrei em duplicado este assento, que, depois de ser lido e conferido perante o pae e os padrinhos, só eu e a madrinha assignámos. Era ut supra.",
     "Maria de Jesus Rasteiro. O Prior Adriano Joaquim Borges.",
-    "[Averbamento, margem, 1937:] Casou no posto do Registo Civil de Sacavém […] com [nome omitido], natural de Lisboa […]. Registo de casamento n.º 42 […], 1937."
+    "[Averbamento, margem, 1937:] Casou no Posto do Registo Civil de Sacavém, no dia 7 do corrente mês, com Lectónia(?) Fernandes de Oliveira, natural de Lisboa, freguesia da Ajuda. Registo de casamento n.º 42, a folhas 42. Emolumentos 1$50. Loures, 7 de novembro de 1937."
    ],
-   "duvidas": "O apelido do pai («Braz»?) e do avô paterno («Simão»?) e o averbamento de 1937 leem-se com dúvida; omiti os nomes dos funcionários do registo civil e o nome da noiva de 1937, nascida no século XX, de quem não se leu o óbito."
+   "duvidas": "O apelido do pai («Braz»?) e do avô paterno («Simão»?) leem-se com dúvida. No averbamento de 1937, o nome próprio da noiva lê-se mal («Lectónia»?); o resto lê-se bem. Os nomes dos funcionários do registo civil não foram transcritos."
   },
   {
    "id": "m-1886-avelino",
@@ -4145,6 +4172,7 @@ window.DADOS = {
   },
   "paterno": {
    "falta": [
+    "Assento de nascimento de Isabel Maria Alves (1), de 28 de dezembro de 1931: registo civil com menos de 100 anos, só por certidão de uma conservatória. Confirmaria onde nasceu (Olhão?).",
     "Batismo e data de nascimento de Teresa Joaquina (3) e os pais dela. Os livros de Bensafrim de 1906 a 1911 e o Registo Civil de Lagos não aparecem no DigitArq.",
     "Batismos de Manuel Joaquim (8) e Victorina Maria (9); casamentos dos pais deles (16 a 19).",
     "Pais de Jacinto d'Almeida (20) e Joaquina Theresa (21); batismo de Miguel (10).",
@@ -4156,6 +4184,11 @@ window.DADOS = {
     "Óbitos: nenhum lido neste lado."
    ],
    "procuras": [
+    [
+     "Isabel Maria Alves (1), nascida em 1931",
+     "Pesquisa na web pelo nome completo, com Olhão e 1931",
+     "Nada encontrado."
+    ],
     [
      "Batismo de Teresa Joaquina (3)",
      "Bensafrim, índices de batismos 1900–1905 e margens das 13 Teresas",
