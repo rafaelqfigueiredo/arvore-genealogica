@@ -2469,15 +2469,16 @@ window.DADOS = {
    ],
    "nome": "Avelino, Manoel, Joaquim, Hortência, Cezaltina, Luiz, um menino (1899), Arthur e Victorino",
    "relacao": "irmãos de Bebiana do Rosário",
-   "texto": "Todos batizados em Sacavém. Avelino nasceu a 26-1-1886 e foi batizado a 18-7-1886; padrinhos Ventura Ferreira e Felismina do Rosário, «tios maternos do baptizado»; nota à margem: «fallecido» em outubro de 1903 (provável). Manoel nasceu a 6-9-1888 e foi batizado a 25-12-1888, com os tios João José Vaz e Amélia Ferreira por padrinhos; segundo as notas à margem, casou em 1914(?) em Bucelas com Al…(?) Maria, de Arranhó, e morreu na freguesia de Bucelas antes de abril de 1967(?). Joaquim nasceu a 19-11-1890 e morreu a 12-8-1894, com três anos (nota à margem). As gémeas Hortência e Cezaltina nasceram a 19-11-1893 e foram batizadas a 24-12-1893; o padrinho de Hortência foi o tio Ventura Ferreira. Hortência casou em Lisboa, em 1917(?), com Américo Soares de Albuquerque, enviuvou e morreu a 17-3-1988 em Carnaxide, Oeiras (notas à margem). Luiz nasceu a 9-9-1896; o padrinho foi o avô Manoel Ferreira, já viúvo. Um menino sem nome, batizado em casa em perigo de vida, nasceu por volta de março de 1899 e morreu a 19-7-1899, com quatro meses, na Rua da Oliveirinha. Arthur nasceu a 21-2-1901, quase dois anos depois da sobrinha Aurelina. Victorino, o último, nasceu a 15-3-1904 e foi batizado a 24-4-1904, já órfão de mãe; morreu a 3-6-1904, com três meses.",
+   "texto": "Todos batizados em Sacavém. Avelino nasceu a 26-1-1886 e foi batizado a 18-7-1886; padrinhos Ventura Ferreira e Felismina do Rosário, «tios maternos do baptizado»; morreu solteiro, trabalhador, a 7-10-1903, com 17 anos, no Largo do Terreirinho, em Sacavém. Manoel nasceu a 6-9-1888 e foi batizado a 25-12-1888, com os tios João José Vaz e Amélia Ferreira por padrinhos; segundo as notas à margem, casou em 1914(?) em Bucelas com Al…(?) Maria, de Arranhó, e morreu na freguesia de Bucelas antes de abril de 1967(?). Joaquim nasceu a 19-11-1890 e morreu a 12-8-1894, com três anos (nota à margem). As gémeas Hortência e Cezaltina nasceram a 19-11-1893 e foram batizadas a 24-12-1893; o padrinho de Hortência foi o tio Ventura Ferreira. Hortência casou em Lisboa, em 1917(?), com Américo Soares de Albuquerque, enviuvou e morreu a 17-3-1988 em Carnaxide, Oeiras (notas à margem). Luiz nasceu a 9-9-1896; o padrinho foi o avô Manoel Ferreira, já viúvo. Um menino sem nome, batizado em casa em perigo de vida, nasceu por volta de março de 1899 e morreu a 19-7-1899, com quatro meses, na Rua da Oliveirinha. Arthur nasceu a 21-2-1901, quase dois anos depois da sobrinha Aurelina. Victorino, o último, nasceu a 15-3-1904 e foi batizado a 24-4-1904, já órfão de mãe; morreu a 3-6-1904, com três meses.",
    "estado": "documentado",
    "membros": [
     {
      "nome": "Avelino",
-     "anos": "1886",
+     "anos": "1886 – 1903",
      "relacao": "irmão de Bebiana do Rosário",
      "docs": [
-      "m-1886-avelino"
+      "m-1886-avelino",
+      "m-1903-avelino"
      ]
     },
     {
@@ -8624,6 +8625,46 @@ window.DADOS = {
    "duvidas": "Lê-se bem, menos o apelido do avô materno (Benicio?), que noutros assentos é «de Campos»."
   },
   {
+   "id": "m-1903-avelino",
+   "lado": "materno",
+   "ano": 1903,
+   "tipo": "Óbito",
+   "titulo": "Óbito de Avelino Ferreira, filho de Bernardino e Victorina, com 17 anos",
+   "data": "7 de outubro de 1903, às três da tarde",
+   "local": "Largo do Terreirinho, Sacavém, Loures",
+   "cota": "PT/TT/PRQ/PLRS12/003/00027, 1903, folhas 15v–16, n.º 46, imagens m0036–m0037",
+   "link": "https://digitarq.arquivos.pt/fileViewer/6de13c32634d4949a738ab6eb4956be8?isRepresentation=false&selectedFile=26519403&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "avelino1903-obito.jpg",
+     "legenda": "Recorte do assento n.º 46 (imagens m0036 e m0037)"
+    },
+    {
+     "f": "plrs12-003-00027-m0036.jpg",
+     "legenda": "Folha 15v do livro de óbitos de Sacavém de 1903 (imagem m0036)"
+    },
+    {
+     "f": "plrs12-003-00027-m0037.jpg",
+     "legenda": "Folha 16 do livro (imagem m0037)"
+    }
+   ],
+   "pessoas": [
+    "m14",
+    "m15"
+   ],
+   "parentes": [
+    "r-avelino"
+   ],
+   "estado": "documentado",
+   "nota": "Confirma a nota «fallecido» à margem do batismo de 1886. Avelino morreu no Largo do Terreirinho, onde o pai também morreu em 1910. Encontrei-o pelos nomes à margem do livro, que não tem índice.",
+   "transcricao": [
+    "À margem: «N.º 46 — Avelino Ferreira».",
+    "Aos sete dias do mez d'Outubro do anno de mil nove centos e tres, pelas tres horas da tarde, no Largo do Terreirinho d'esta freguezia de Nossa Senhora da Purificação de Sacavem, Concelho de Loures, Patriarchado de Lisboa, falleceu, sem sacramentos, um individuo do sexo masculino por nome = Avelino Ferreira = de desasete annos d'edade, solteiro, trabalhador, baptizado n'esta freguezia onde era parochiano e morador, filho legitimo de Bernardino Ferreira, natural d'esta freguezia, e de Victorina do Rozario, natural da freguezia d'Appelação d'este concelho, o qual não fez testamento, nem deixou filhos, e foi sepultado no cemiterio publico d'esta freguezia. E para constar lavrei em duplicado este assento que assigno. Era ut supra.",
+    "O Prior Porphyrio da Cruz Quintella."
+   ],
+   "duvidas": "Lê-se bem."
+  },
+  {
    "id": "m-1904-ilda",
    "lado": "materno",
    "ano": 1904,
@@ -9647,6 +9688,11 @@ window.DADOS = {
      "Óbito de Manuel Ferreira Aresta e de mais filhos de Bernardino e Victorina em Sacavém",
      "Óbitos de Sacavém de 1897 a 1900 (índices no fim de cada livro)",
      "Em 1899 há um filho de Bernardino e Victorina, sem nome, com quatro meses (n.º 24); em 1900, Aurelina, filha de José Mendes e Bebiana, e Hermínia, filha de Ventura. Manuel Ferreira Aresta não está."
+    ],
+    [
+     "Óbito de Avelino, filho de Bernardino e Victorina (nota «fallecido» no batismo)",
+     "Óbitos de Sacavém de 1901 a 1903 (índices de 1901 e 1902; nomes à margem em 1903)",
+     "Encontrado: Avelino Ferreira morreu a 7-10-1903 (1903, n.º 46). Em 1901 e 1902 não há ninguém da família."
     ]
    ],
    "livros": [
