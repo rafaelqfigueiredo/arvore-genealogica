@@ -1657,7 +1657,7 @@ window.DADOS = {
    "lado": "paterno",
    "sosa": 68,
    "nome": "Bartholomeu Dias",
-   "anos": "",
+   "anos": "1720",
    "estado": "documentado",
    "aka": "",
    "lugar": "Marmelete",
@@ -1673,7 +1673,8 @@ window.DADOS = {
     "[documentado] Em setembro de 1765 batizou a filha Angélica, ainda no «Cotofo»(?).",
     "[documentado] Vivo em abril de 1766, morador no «Cotofo»: foi padrinho de José, filho póstumo de José Vicente, de «Gueyna».",
     "[documentado] Em fevereiro de 1767 batizou o filho João, no «Cotofo».",
-    "[documentado] Em setembro de 1769 batizou o filho Manoel, o futuro Manoel Pacheco (34), no «Cotofo»."
+    "[documentado] Em setembro de 1769 batizou o filho Manoel, o futuro Manoel Pacheco (34), no «Cotofo».",
+    "[provável] Nasceu a 7 de dezembro de 1720 no Val da Cerva, gémeo de um irmão Francisco, e foi batizado a 15 no Marmelete. Os pais são João Rodrigues e Joanna Maria; os padrinhos, Bartholomeu Dias e a mulher, Maria Domingues, da Cova de Gueina, de quem deve vir o nome."
    ]
   },
   {
@@ -2097,7 +2098,9 @@ window.DADOS = {
     "[documentado] Em fevereiro de 1767 é avô paterno de João, filho de Bartholomeu Dias e Maria Pacheca.",
     "[documentado] Em janeiro de 1768 é avô materno de António, filho da filha Suzana Maria, na Corte Cibrão.",
     "[documentado] Em setembro de 1769 é avô paterno de Manoel, filho de Bartholomeu Dias e Maria Pacheca: Manoel Pacheco (34).",
-    "[hipótese] A 25 de julho de 1719 um João Rodrigues, filho de Francisco Luiz e de Izabel Rodrigues, de São Teotónio, casou no Marmelete com Joanna Maria, viúva de Manoel Luiz. Pode ser este casal, mas o assento não diz o sítio e os nomes são comuns."
+    "[hipótese] A 25 de julho de 1719 um João Rodrigues, filho de Francisco Luiz e de Izabel Rodrigues, de São Teotónio, casou no Marmelete com Joanna Maria, viúva de Manoel Luiz. Pode ser este casal, mas o assento não diz o sítio e os nomes são comuns.",
+    "[provável] Em dezembro de 1720, já no Val da Cerva, batizou os gémeos Bartholomeu e Francisco; Bartholomeu deve ser Bartholomeu Dias (68).",
+    "[provável] Este batismo, de dezembro de 1720, cabe bem depois do casamento de julho de 1719 com Joanna Maria, viúva de Manoel Luiz, e reforça a hipótese de serem o mesmo casal."
    ]
   },
   {
@@ -2123,7 +2126,8 @@ window.DADOS = {
     "[documentado] Em fevereiro de 1767 é avó paterna de João, filho de Bartholomeu Dias e Maria Pacheca.",
     "[documentado] Em janeiro de 1768 é avó materna de António, filho da filha Suzana Maria, na Corte Cibrão.",
     "[documentado] Em setembro de 1769 é avó paterna de Manoel, filho de Bartholomeu Dias e Maria Pacheca: Manoel Pacheco (34).",
-    "[hipótese] Pode ser a Joanna Maria, viúva de Manoel Luiz, que casou no Marmelete a 25 de julho de 1719 com um João Rodrigues, de São Teotónio. Não está provado."
+    "[hipótese] Pode ser a Joanna Maria, viúva de Manoel Luiz, que casou no Marmelete a 25 de julho de 1719 com um João Rodrigues, de São Teotónio. Não está provado.",
+    "[provável] Em dezembro de 1720 teve gémeos, Bartholomeu e Francisco, no Val da Cerva; Bartholomeu deve ser Bartholomeu Dias (68)."
    ]
   },
   {
@@ -4397,6 +4401,30 @@ window.DADOS = {
    ]
   },
   {
+   "id": "r-francisco-gemeo",
+   "lado": "paterno",
+   "ancora": [
+    "p68",
+    "p136",
+    "p137"
+   ],
+   "nome": "Francisco",
+   "relacao": "irmão gémeo provável de Bartholomeu Dias",
+   "texto": "Filho de João Rodrigues e de Joanna Maria, do Val da Cerva. Nasceu a 7 de dezembro de 1720, no mesmo parto que Bartholomeu, e foi batizado com ele a 15 de dezembro no Marmelete. Não sei o que foi dele.",
+   "estado": "provável",
+   "membros": [
+    {
+     "nome": "Francisco",
+     "anos": "1720",
+     "relacao": "irmão gémeo provável de Bartholomeu Dias",
+     "docs": [
+      "p-1720-batismo-bartholomeu-e-francisco-gemeos"
+     ],
+     "mesmosPais": true
+    }
+   ]
+  },
+  {
    "id": "r-antonio-justo",
    "lado": "paterno",
    "ancora": [
@@ -6297,6 +6325,39 @@ window.DADOS = {
     "O Cura João de S. Tiago Duarte."
    ],
    "duvidas": "Os dias do nascimento e do batismo leem-se mal. O nome do pai está abreviado («M.el V.te»). O assento não diz se Maria Rodrigues era solteira nem o nome da mãe dela."
+  },
+  {
+   "id": "p-1720-batismo-bartholomeu-e-francisco-gemeos",
+   "lado": "paterno",
+   "ano": 1720,
+   "tipo": "Batismo",
+   "titulo": "Bartholomeu e Francisco, gémeos, filhos de João Rodrigues e de Joanna Maria, do Val da Cerva",
+   "data": "7 de dezembro de 1720 (nascimento); batismo a 15",
+   "local": "Marmelete, Monchique",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B3, imagem 10, página da direita, meio",
+   "link": "https://digitarq.arquivos.pt/details?id=c8d30e7165fb4115add4844098f73634",
+   "imagens": [
+    {
+     "f": "1720-batismo-bartholomeu-e-francisco-gemeos-filhos-de-joao-rodrigues-joanna-maria-marmelete-b3-img10.jpg",
+     "legenda": "O assento: «Bar.eu e Fr.co, ambos de hum parto, filhos de João Roiz e de sua m.er Joanna M.a, moradores no Val da Serva»; na margem, «gemeos»."
+    }
+   ],
+   "pessoas": [
+    "p68",
+    "p136",
+    "p137"
+   ],
+   "parentes": [
+    "r-francisco-gemeo"
+   ],
+   "estado": "provável",
+   "nota": "Batismo de dois gémeos, Bartholomeu e Francisco, filhos de João Rodrigues (136) e de Joanna Maria (137), moradores no Val da Cerva. São os nomes e o sítio dos pais de Bartholomeu Dias (68) no casamento dele, em 1754, e nos batismos dos filhos. Bartholomeu deve ser ele: teria 33 anos quando casou. Os padrinhos foram Bartholomeu Dias e a mulher, Maria Domingues, da Cova de Gueina; o menino tem o nome do padrinho, e daí deve vir o apelido Dias. Os pais podem ser o João Rodrigues e a Joanna Maria que casaram no Marmelete em julho de 1719; este seria o primeiro parto, um ano e meio depois.",
+   "transcricao": [
+    "[margem:] Bar.eu e Fr.co, gemeos",
+    "Bar.eu e Fr.co, ambos de hum parto, filhos de João Roiz e de sua m.er Joanna M.a, moradores no Val da Serva, limitte desta freg.a; nascerão aos sette dias do mes de Dezembro de mil e sette centos e vinte annos; forão baptizados aos quinze dias do ditto mes e era por mim o P.e João de S. Tiago Duarte, Cura nesta Ig.a; forão padrinhos Bar.eu Dias e sua m.er M.a Domingues, moradores na Cova de Gueina, freg.a de Bensafrim(?), de que fiz este termo e assignei dia, mes, era ut supra.",
+    "O Cura João de S. Tiago Duarte."
+   ],
+   "duvidas": "Não há outro Bartholomeu filho deste casal nos livros lidos até agora, mas os batismos de 1721 em diante ainda não foram lidos: se este menino tivesse morrido, um irmão mais novo podia ter o mesmo nome. A palavra antes de «safrim» tem uma mancha; leio «Bensafrim» com dúvida."
   },
   {
    "id": "p-1721-casamento-joao-rodrigues-duarte-maria-da-encarnacao",
@@ -13298,7 +13359,7 @@ window.DADOS = {
     [
      "Batismos de 64, 65 e 68 a 71 e dos irmãos, de 1720 a 1750",
      "Marmelete B3 (1719 a 1756), imagem a imagem",
-     "Em curso (imagens 1 a 9, de dezembro de 1719 a dezembro de 1720). Na imagem 4 Izabel de Souza (365), solteira, é madrinha em fevereiro de 1720 (documento publicado). Na imagem 7 estão o batismo de Catherina, filha de José Rodrigues e de Anna do Corpo de Deos (junho de 1720), e o do primeiro filho de Manoel Dias e Maria Rodrigues (138 e 139), com uma Pachela, filha de Francisco Rodrigues Lopes (726), por madrinha (documentos publicados). Pista: em maio de 1720 (imagem 6) Andreza da Graça foi madrinha duas vezes, com Manoel Luis e com Manoel Alvares (talvez 259). Na imagem 9 Maria Rodrigues, filha de António Justo (276), da Esmoitada, é madrinha em novembro de 1720 (documento publicado). Pista: a mãe dessa criança, Margarida Fella, de Gueina, tem o apelido de Catherina Fella (141)."
+     "Em curso (imagens 1 a 10, de dezembro de 1719 a dezembro de 1720). Na imagem 4 Izabel de Souza (365), solteira, é madrinha em fevereiro de 1720 (documento publicado). Na imagem 7 estão o batismo de Catherina, filha de José Rodrigues e de Anna do Corpo de Deos (junho de 1720), e o do primeiro filho de Manoel Dias e Maria Rodrigues (138 e 139), com uma Pachela, filha de Francisco Rodrigues Lopes (726), por madrinha (documentos publicados). Pista: em maio de 1720 (imagem 6) Andreza da Graça foi madrinha duas vezes, com Manoel Luis e com Manoel Alvares (talvez 259). Na imagem 9 Maria Rodrigues, filha de António Justo (276), da Esmoitada, é madrinha em novembro de 1720 (documento publicado). Pista: a mãe dessa criança, Margarida Fella, de Gueina, tem o apelido de Catherina Fella (141). Na imagem 10 está o batismo provável de Bartholomeu Dias (68), gémeo de Francisco, a 7 de dezembro de 1720 (documento publicado)."
     ]
    ],
    "armadilhas": [
