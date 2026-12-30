@@ -19821,7 +19821,7 @@ window.DADOS = {
     "Casamento de José Marques Mendes e Maria de São Pedro em Apelação, antes de 1791: não há livro de casamentos de Apelação em linha entre 1762 e 1860.",
     "Óbito de Manuel Ferreira Sénior, entre 1836 e 1878.",
     "Casamento de Manoel (n. 1888), filho de Bernardino, em Bucelas (1914?), e o óbito dele em Bucelas, no registo civil; filhos dele. O registo civil de Loures deste tempo não está no DigitArq; a mulher dele não está nos batismos de Arranhó de 1896 nem de janeiro de 1897.",
-    "Se Hortência teve filhos (casou só em 1957(?), com 63 anos; o assento desse casamento, n.º 68 da 3.ª Conservatória de Lisboa, não está em linha); óbito de Américo Soares de Albuquerque (Lisboa, 23-4-1967), que diria se deixou filhos.",
+    "Se Hortência teve filhos (casou só em 1957(?), com 63 anos; o assento desse casamento, n.º 68 da 3.ª Conservatória de Lisboa, não está em linha); óbito de Américo Soares de Albuquerque (Lisboa, 23-4-1967), que diria se deixou filhos; não está nos óbitos da 1.ª Conservatória de abril de 1967.",
     "Batismo de Leopoldina do Rosário em Apelação, ou o casamento dela com Francisco dos Santos (não está nos casamentos de Apelação de 1897 a 1902), para confirmar que é irmã de Victorina; mais filhos dela depois de 1909.",
     "Óbito de Manuel Ferreira Aresta, viúvo em 1896: não está nos óbitos de Apelação de 1897 a 1905 nem nos de Sacavém de 1897 a 1910; talvez tenha morrido noutra freguesia.",
     "Batismos dos outros filhos de Domingos Ignacio de Campos e Joanna da Encarnação Gil: depois de 1880, e os quatro menores em 1908 (não estão nos índices de batismos de Sacavém de 1889 a 1902). Já encontrados: Luiz (1868), Izabel (1869), Agostinha e Augusto (1874), as gémeas Anna Maria e Guilhermina (1875) Joaquim (1878) um rapaz que morreu em agosto de 1880 com cerca de seis meses, batizado em casa, e, só pelos óbitos, Maria da Piedade (batizada em casa, morreu em 1872) e Lucinda(?) (morreu em 1873). Nas margens dos batismos de junho de 1867 a 1873 e de 1876, 1877, 1879 e 1880 não vi mais nenhum, mas o óbito de Lucinda diz que foi batizada em Sacavém em 1873, por isso posso ter falhado algum. Nas margens de 1881 a 1884 também não vi nenhum, mas li-as à procura de Maria Adelaide; Joanna tinha então mais de 40 anos.",
@@ -20305,6 +20305,11 @@ window.DADOS = {
      "Óbito de Silvestre Ferreira Gomes, marido de Leonor (nota à margem do batismo dela: morreu nos Anjos, Lisboa, a 13, boletim de 18-12-1963(?))",
      "Óbitos de Lisboa de dezembro de 1963: 1.ª Conservatória (PT/TT/RC/CRCLSB1/003/0278, n.º 614 a 647), 2.ª (CRCLSB2/003/0236, n.º 622 a 665), 3.ª (CRCLSB3/003/0221, n.º 801 a 850), e índices anuais de 1963 da 5.ª, 6.ª e 7.ª (CRCLSB5/003/0158, CRCLSB6/003/0106, CRCLSB7/003/0107)",
      "Não está. Falta ver a 4.ª Conservatória e as 8.ª a 10.ª; não sei qual registava a freguesia dos Anjos em 1963."
+    ],
+    [
+     "Óbito de Américo Soares de Albuquerque, marido de Hortência (Lisboa, 23-4-1967, freguesia de São Cristóvão e São Lourenço, pela nota à margem)",
+     "Óbitos da 1.ª Conservatória de Lisboa de janeiro a junho de 1967 (PT/TT/RC/CRCLSB1/003/0285), n.º 226 a 275, do meio ao fim de abril, nomes no cimo de cada assento",
+     "Não está. O n.º 240 é de 23 de abril; talvez o óbito tenha sido registado noutra conservatória. Não sei qual."
     ]
    ],
    "livros": [
