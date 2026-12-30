@@ -686,7 +686,7 @@ window.DADOS = {
    "lado": "materno",
    "sosa": 221,
    "nome": "Antónia Joaquina",
-   "anos": "",
+   "anos": "c. 1712",
    "estado": "provável",
    "aka": "",
    "lugar": "Sacavém",
@@ -694,7 +694,8 @@ window.DADOS = {
     "[provável] Mulher de José Antunes e mãe de Marcos Antunes (110), pelos batismos das netas Justina (1771) e Maria (1772). Não sei mais nada.",
     "[provável] Também nomeada no casamento do filho Marcos, em Sacavém, em 1756.",
     "[provável] Casou com José Antunes em Sacavém, a 19-5-1726. Era natural e batizada em Sacavém, filha de Francisco George e de Antónia Baptista.",
-    "[provável] O batismo do filho Marcos, em Sacavém, a 7-4-1737, repete os nomes e as terras do casamento de 1726."
+    "[provável] O batismo do filho Marcos, em Sacavém, a 7-4-1737, repete os nomes e as terras do casamento de 1726.",
+    "[provável] Talvez batizada em Sacavém a 20-6-1712, como «Antónia, filha de Francisco George e de Antónia Baptista». Teria quase 14 anos ao casar."
    ]
   },
   {
@@ -761,7 +762,8 @@ window.DADOS = {
    "aka": "",
    "lugar": "Frielas(?)",
    "texto": [
-    "[provável] Pai de Antónia Joaquina (221), pelo casamento dela em Sacavém, em 1726, onde se diz que foi batizado na freguesia de Frielas(?). Não sei mais nada."
+    "[provável] Pai de Antónia Joaquina (221), pelo casamento dela em Sacavém, em 1726, onde se diz que foi batizado na freguesia de Frielas(?). Não sei mais nada.",
+    "[provável] Pais de uma Antónia batizada em Sacavém em 1712 e de Manuel George, que casou em Sacavém em 1724; este casamento repete as terras dos pais."
    ]
   },
   {
@@ -774,7 +776,8 @@ window.DADOS = {
    "aka": "",
    "lugar": "Sacavém",
    "texto": [
-    "[provável] Mulher de Francisco George e mãe de Antónia Joaquina (221), pelo casamento dela em Sacavém, em 1726, onde se diz que foi batizada em Sacavém. Não sei mais nada."
+    "[provável] Mulher de Francisco George e mãe de Antónia Joaquina (221), pelo casamento dela em Sacavém, em 1726, onde se diz que foi batizada em Sacavém. Não sei mais nada.",
+    "[provável] Pais de uma Antónia batizada em Sacavém em 1712 e de Manuel George, que casou em Sacavém em 1724; este casamento repete as terras dos pais."
    ]
   },
   {
@@ -11654,6 +11657,75 @@ window.DADOS = {
    "duvidas": "Não leio quem tocou por procuração em nome do padrinho. Nada no assento liga este João ao João da Silva Campos que casou com Jozefa Maria, além dos nomes e da terra; José da Silva e Maria Tereza eram nomes comuns em Sacavém."
   },
   {
+   "id": "m-1712-antonia",
+   "lado": "materno",
+   "ano": 1712,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Antónia, filha de Francisco George e de Antónia Baptista",
+   "data": "20 de junho de 1712",
+   "local": "Igreja Matriz de Nossa Senhora da Purificação, Sacavém, Loures",
+   "cota": "PT/TT/PRQ/PLRS12/001/B2, imagem m0031 (fl. 28v)",
+   "link": "https://digitarq.arquivos.pt/fileViewer/f0d7218a481b41318bad07eeac943a32?isRepresentation=false&selectedFile=26516943&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "batismo1712-antonia-george.jpg",
+     "legenda": "O assento, o terceiro da página, com «Ant.ª» à margem (imagem m0031, página da esquerda)"
+    },
+    {
+     "f": "plrs12-001-b2-m0031.jpg",
+     "legenda": "As duas páginas do livro de batismos de Sacavém de 1705–1729 (imagem m0031)"
+    }
+   ],
+   "pessoas": [
+    "m221",
+    "m442",
+    "m443"
+   ],
+   "parentes": [],
+   "estado": "provável",
+   "nota": "Antónia, filha de Francisco George e de Antónia Baptista, foi batizada em Sacavém a 20 de junho de 1712. Os pais têm os mesmos nomes que o casamento de 1726 dá aos pais de Antónia Joaquina, que se diz batizada em Sacavém. É a única Antónia destes pais no índice do livro de 1705–1729. Se for ela, tinha quase 14 anos quando casou em 1726, uma idade baixa mas permitida na época. Não vi o livro de batismos anterior, de 1667–1705, que não tem índice; pode ter outra Antónia destes pais.",
+   "transcricao": [
+    "À margem: «Ant.ª».",
+    "Aos vinte dias do mes de Junho de mil e sete centos e doze annos, nesta Igreja de N. S.ra da Purificação de Sacavem, baptizou o P.e Joseph Roiz da Costa(?) de Aliança(?), que o P.e Encomendado abaixo assignado [mandou?], a Antonia, f.ª de Fran.co George e de sua molher Antonia Baptista. Foi seu padrinho o P.e Pedro da Cruz, presbytero(?), de que fiz este assento que assignei dia, mes e anno era ut supra. O P.e Encomendado",
+    "O P.e Pedro da Cruz."
+   ],
+   "duvidas": "O assento não diz a data de nascimento, as terras dos pais nem os avós. O nome do padre que batizou lê-se mal. Falta confirmar que esta Antónia é Antónia Joaquina: o segundo nome não aparece aqui."
+  },
+  {
+   "id": "m-1724-casamento-george",
+   "lado": "materno",
+   "ano": 1724,
+   "tipo": "Casamento",
+   "titulo": "Casamento de Manuel George, filho de Francisco George e de Antónia Baptista",
+   "data": "30 de janeiro de 1724",
+   "local": "Igreja Matriz de Nossa Senhora da Purificação, Sacavém, Loures",
+   "cota": "PT/TT/PRQ/PLRS12/002/C2, imagem m0047 (página da esquerda)",
+   "link": "https://digitarq.arquivos.pt/fileViewer/bd15d45641d14810a1e76b6b68457cb8?isRepresentation=false&selectedFile=26518772&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "casamento1724-manoel-george.jpg",
+     "legenda": "O assento, o primeiro da página da esquerda (imagem m0047)"
+    },
+    {
+     "f": "plrs12-002-c2-m0047.jpg",
+     "legenda": "As duas páginas do livro de casamentos de Sacavém de 1701–1762 (imagem m0047)"
+    }
+   ],
+   "pessoas": [
+    "m442",
+    "m443"
+   ],
+   "parentes": [],
+   "estado": "provável",
+   "nota": "Manuel George, filho de Francisco George, batizado na freguesia de Frielas(?), e de Antónia Baptista, batizada em Sacavém, casou em Sacavém a 30 de janeiro de 1724. Os pais e as terras são os do casamento de Antónia Joaquina em 1726, por isso Manuel é provavelmente irmão dela. Não está na árvore como caixa própria.",
+   "transcricao": [
+    "À margem: «M.el George com Ursula(?) M.ª».",
+    "Aos trinta dias do mes de Jan.ro de mil settecentos vinte e quatro, eu o Prior abaixo assignado recebi em Matrimonio [...] á porta desta Igr.ª Matriz de N. S.ra da Purificação de Sacavem, [feitas as denunciações] na forma do Sagrado Concilio Tridentino e Constituição deste Arcebispado, a Manoel George com Ursula(?) Maria, mayores(?) [...]; elle filho de Fran.co George, bap.do na freg.ª de Frielas(?), e de sua m.er Antonia Bap.ta, bap.da nesta Matriz, e ella filha de Fran.co Frz e de sua m.er Luiza Fran.ca, naturaes desta mesma freg.ª; os contrahentes bap.dos nesta Matriz de Sacavem, onde são moradores [...]. Testemunhas o P.e Joseph(?) Roiz da Sylva(?) e o P.e Fran.co(?) Pimenta(?) [...]; e por verdade fiz este termo, que assignei, era ut supra.",
+    "Luis Joseph da Sylva, Prior."
+   ],
+   "duvidas": "A letra está gasta: o nome da noiva pode ser Úrsula ou Inácia, e a terra do noivo lê-se Frielas com dúvida. Várias palavras ficaram por ler e estão marcadas com [...]."
+  },
+  {
    "id": "m-1726-casamento-antunes",
    "lado": "materno",
    "ano": 1726,
@@ -17192,7 +17264,7 @@ window.DADOS = {
     "Primeiro casamento de Maria da Conceição com José da Cunha (Sacavém, c. 1790–1805) e irmãos mais velhos de Maximiana (1807–1812); batismo de Anna Tereza em São Silvestre de Unhos; casamento de João da Silva e Jozefa Maria em Santo Antão do Tojal, antes de 1773 (o batismo dele pode ser o de 1733).",
     "Batismo de Maria Adelaide de Campos, filha de José Ignacio e Lucia Maria. Já procurei nos índices de batismos de Sacavém de 1876, 1877, 1880, 1885 a 1887 e 1889 a 1902, e nas margens dos livros de junho de 1867 a 1876, 1878, 1879 e 1881 a 1884; antes de 1867 Lucia tinha menos de 13 anos (nasceu por volta de 1854). Falta também o batismo de Lucia Maria (c. 1853–1854; não está em Sacavém de abril de 1853 a outubro de 1854).",
     "Casamento civil de Luiz de Campos (n. 1886/87) com Mariana Fernandes em Loures (10-6-1911) e o óbito dele em Sacavém (24-8-1927, assento n.º 123).",
-    "Batismos de José Antunes no Lumiar e de Antónia Joaquina em Sacavém (antes de 1710); primeiro casamento de José Antunes com Damiana da Cruz (índice de Sacavém, folha 43).",
+    "Batismo de José Antunes no Lumiar (antes de 1710); confirmar no livro de batismos de Sacavém de 1667–1705, sem índice, que não há outra Antónia de Francisco George e Antónia Baptista; casamento de Francisco George e Antónia Baptista (antes de 1701); primeiro casamento de José Antunes com Damiana da Cruz (índice de Sacavém, folha 43).",
     "Confirmar os pais de João da Silva Campos: achar o casamento de José da Silva com Maria Thereza de Jesus (Sacavém, 1750, folha 129 do índice, que não está na folha 129) e a idade de João no óbito ou no casamento."
    ],
    "procuras": [
@@ -17570,6 +17642,21 @@ window.DADOS = {
      "Batismo de Marcos Antunes",
      "Índice de batizados no fim do livro de batismos de Sacavém de 1729–1751 (letra M)",
      "Encontrado: 7 de abril de 1737, imagem m0084 (folha 70v)."
+    ],
+    [
+     "Batismo de Antónia Joaquina",
+     "Índice do livro de batismos de Sacavém de 1705–1729 (letra A)",
+     "Encontrada «Ant.ª f.ª de Fran.co Jorge e de Ant.ª Baptista, f. 28v»: 20 de junho de 1712, imagem m0031."
+    ],
+    [
+     "Irmãos de Antónia Joaquina",
+     "Livro de casamentos de Sacavém de 1701–1762",
+     "Encontrado o casamento de Manuel George em 1724 (imagem m0047)."
+    ],
+    [
+     "Casamento de Francisco George e Antónia Baptista",
+     "Índice dos noivos do livro de casamentos de Sacavém de 1701–1762 (letra F)",
+     "Não está; só aparece um Francisco Jorge casado com Teresa de Jesus. Devem ter casado antes de 1701."
     ]
    ],
    "livros": [
