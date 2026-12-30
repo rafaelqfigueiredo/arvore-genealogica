@@ -2202,7 +2202,8 @@ window.DADOS = {
     "[provável] Já tinha morrido a 25(?) de agosto de 1739, quando a filha Izabel Fernandes de Freitas casou no Marmelete; a mulher, Catherina Fella, ainda morava em Gueina.",
     "[provável] Casou no Marmelete a 27 de julho de 1711 com Catherina Fella; o assento dá-o como filho de Phelipe Lourenço e de Margarida Lourenço, todos moradores nos Grelhos.",
     "[provável] Tem o nome do avô materno, Domingos Fernandes, dos Grelhos, pai de Margarida Lourenço (281), que casou com Phelippe Lourenço no Marmelete a 13 de novembro de 1684.",
-    "[provável] A irmã Maria Alvares, filha de Phelippe Lourenço, já defunto, e de Margarida Lourenço, dos Grelhos, casou no Marmelete a 12 de agosto de 1702 com Manoel Duarte."
+    "[provável] A irmã Maria Alvares, filha de Phelippe Lourenço, já defunto, e de Margarida Lourenço, dos Grelhos, casou no Marmelete a 12 de agosto de 1702 com Manoel Duarte.",
+    "[provável] A mãe, viúva, casou outra vez no Marmelete a 24 de agosto(?) de 1703 com José Marreiro Furtado, de São Martinho, em Monchique."
    ]
   },
   {
@@ -2732,7 +2733,8 @@ window.DADOS = {
    "texto": [
     "[provável] Pai de Domingos Fernandes (140). Sabe-se só pelo casamento do filho com Catherina Fella, a 27 de julho de 1711, no Marmelete, onde a família é dada como moradora nos Grelhos.",
     "[provável] Casou no Marmelete a 13 de novembro de 1684 com Margarida Lourenço, dos Grelhos; o assento dá-o como filho de Phelippe Lourenço e de Maria Alvares (560, 561), da freguesia de Odeceixe(?).",
-    "[provável] Já tinha morrido a 12 de agosto de 1702, quando a filha Maria Alvares casou no Marmelete."
+    "[provável] Já tinha morrido a 12 de agosto de 1702, quando a filha Maria Alvares casou no Marmelete.",
+    "[provável] Também dado como morto a 24 de agosto(?) de 1703, quando a viúva, Margarida Lourenço, casou outra vez no Marmelete."
    ]
   },
   {
@@ -2748,7 +2750,8 @@ window.DADOS = {
     "[provável] Mãe de Domingos Fernandes (140) (casamento do filho, 27 de julho de 1711). O apelido está partido entre duas linhas («Lou-renço»).",
     "[provável] Casou no Marmelete a 13 de novembro de 1684 com Phelippe Lourenço; o assento dá-a como filha de Domingos Fernandes e de Margarida Luis (562, 563), moradores nos Grelhos.",
     "[provável] A irmã Izabel Pires, filha de Domingos Fernandes, já defunto, e de Margarida Luis, casou no Marmelete a 22 de setembro de 1700 com Vicente Francisco.",
-    "[provável] Mãe também de Maria Alvares, que casou no Marmelete a 12 de agosto de 1702; moravam todos nos Grelhos."
+    "[provável] Mãe também de Maria Alvares, que casou no Marmelete a 12 de agosto de 1702; moravam todos nos Grelhos.",
+    "[provável] Viúva de Phelippe Lourenço, casou outra vez no Marmelete a 24 de agosto(?) de 1703 com José Marreiro Furtado, solteiro, filho de António Duarte Furtado e de Margarida Marreira, da freguesia de São Martinho, em Monchique. Foi testemunha Vicente Francisco, marido da irmã Izabel Pires."
    ]
   },
   {
@@ -3004,7 +3007,8 @@ window.DADOS = {
    "lugar": "Grelhos, Marmelete",
    "texto": [
     "[provável] Mãe de Margarida Lourenço (281), pelo casamento da filha, no Marmelete, a 13 de novembro de 1684; moradores nos Grelhos.",
-    "[provável] Mãe também de Izabel Pires, que casou no Marmelete a 22 de setembro de 1700; o assento dá só o marido como defunto."
+    "[provável] Mãe também de Izabel Pires, que casou no Marmelete a 22 de setembro de 1700; o assento dá só o marido como defunto.",
+    "[hipótese] A 24 de agosto(?) de 1703 um António Pires, solteiro, filho de Margarida Luis, foi testemunha do segundo casamento de Margarida Lourenço (281). Pode ser outro filho desta Margarida Luis; o assento não nomeia o pai."
    ]
   },
   {
@@ -5616,6 +5620,39 @@ window.DADOS = {
     "O Ajudador M.el Gil(?) Santos"
    ],
    "duvidas": "Leio com dúvida o apelido do ajudador («Gil Santos») e o sítio de uma das testemunhas («da Pardeira»). O assento não diz se Margarida Lourenço ainda vivia, nem a idade da noiva. Não sei se este Manoel Duarte tem ligação aos Duartes do Brandão (Paulo Duarte casou com Theodora Maria, irmã de José Fernandes, 70)."
+  },
+  {
+   "id": "p-1703-casamento-jose-marreiro-furtado-margarida-lourenco",
+   "lado": "paterno",
+   "ano": 1703,
+   "tipo": "Casamento",
+   "titulo": "Segundo casamento de Margarida Lourenço, viúva de Phelippe Lourenço, com José Marreiro Furtado",
+   "data": "24 de agosto(?) de 1703",
+   "local": "Marmelete, Monchique",
+   "cota": "PT/TT/PRQ/PMCQ02/002/C1, imagem 68, fundo da página da esquerda e alto da página da direita",
+   "link": "https://digitarq.arquivos.pt/details?id=2c38ca3acf16450181b99e38acfcf7f2",
+   "imagens": [
+    {
+     "f": "1703-casamento-jose-marreiro-furtado-margarida-lourenco-marmelete-c1-img68.jpg",
+     "legenda": "Imagem 68: em cima, o assento no fundo da página da esquerda, com a margem «José Marr.o»; em baixo, o fim, no alto da página da direita, com os sinais de Vicente Francisco e de António Pires e a assinatura do ajudador Manoel Gil(?) Santos."
+    }
+   ],
+   "pessoas": [
+    "p281",
+    "p280",
+    "p140"
+   ],
+   "parentes": [
+    "r-izabel-pires"
+   ],
+   "estado": "provável",
+   "nota": "José Marreiro Furtado, solteiro, filho de António Duarte Furtado e de Margarida Marreira, moradores na freguesia de São Martinho, termo da vila de Monchique, casou com Margarida Lourenço, viúva de Phelippe Lourenço, moradora na freguesia do Marmelete. É a mãe de Domingos Fernandes (281), viúva de 280: confirma que Phelippe Lourenço já tinha morrido. Foram testemunhas Vicente Francisco, dos Grelhos, que em 1700 casara com Izabel Pires, irmã provável dela, e António Pires, solteiro, filho de Margarida Luis: Margarida Luis é o nome da mãe dela (563), e este António Pires pode ser outro irmão. Em 1711, quando Domingos Fernandes casou, o assento dá a mãe só como Margarida Lourenço, sem falar do segundo marido.",
+   "transcricao": [
+    "[margem:] José Marr.o",
+    "Aos vinte e quatro dias do mes de Agosto(?) da era de mil e sete centos e tres annos, em esta Igreja da Nossa Senhora da Encarnação do Lugar do Marmelete, e em prezença de mim o P.e Manoel Gil(?) Santos, coadjutor nesta ditta Igreja, e das testemunhas abaixo nomeadas e assignadas, por palavras de prezente na forma do Sagrado Concilio Tridentino e Constituições deste Bispado celebraram o Sacramento do Matrimonio por palavras de prezente José Marreiro Furtado, solteiro, filho de Antonio Duarte Furtado e de Margarida Marreira, moradores na freg.a de São Martinho, termo da Villa de Monchique, e Marg.da Lourenço, viuva de Phelippe Lourenço, moradora na freg.a do Marmelete; forão padrinhos Vicente Francisco, [mudança de página] dos Grelhos, e Antonio Pires, solteiro, filho de Marg.da Luiz, todos desta freg.a do Marmelete, e por verdade se assignarão comigo dia, mes e era ut supra.",
+    "[sinal de] Vicente Francisco. O Ajudador M.el Gil(?) Santos. [sinal de] Antonio Pires"
+   ],
+   "duvidas": "O nome do mês está partido entre duas linhas e leio-o com dúvida; o assento anterior é de 31 de julho e o seguinte de 8 de setembro de 1703, o que serve para agosto. Não sei se este António Pires é irmão de Margarida Lourenço: o assento não nomeia o pai dele. Também não sei se tem ligação a António Pires da Costa (130), cuja mãe se chamava Margarida Luis, mas que só casou em 1725."
   },
   {
    "id": "m-1711-casamento",
@@ -12641,7 +12678,7 @@ window.DADOS = {
     [
      "Casamentos de 256 a 287 e de 360 e 361, anteriores a 1710",
      "Marmelete C1 (1679 a 1710), página a página a partir da imagem 4",
-     "Em curso (imagens 4 a 66 lidas, de 1679 a maio de 1703). Nas imagens 64 a 66 estão os casamentos de Anna de Souza, irmã provável de Izabel de Souza (365), a 11-7-1702, e de Maria Alvares, irmã provável de Domingos Fernandes (140), a 12-8-1702 (documentos publicados). Em 1701 o cura passou a ser Jorge Dias Cavaco. Na imagem 63 está o casamento de Izabel Pires, irmã provável de Margarida Lourenço (281), a 22-9-1700 (documento publicado). Na imagem 62 estão dois casamentos de julho e agosto de 1700 que podem tocar a árvore, publicados como hipótese: Maria Pacheca, viúva de Manoel Rodrigues (talvez 278 e 279), casou outra vez; e Andreza da Graça (talvez 259) casou com Francisco Martins, filho de Lourenço Martins. Na imagem 53 está o casamento de António Justo e Izabel Fernandes (276, 277), a 9-10-1696, com os pais de ambos (552 a 555) (documento publicado). Na imagem 44 estão os casamentos de Briatis Fernandes e Catherina Fella, irmãs prováveis de Izabel Fernandes (277), a 14-4-1692; Catherina casou com Domingos Justo, irmão provável de António Justo (276) (documento publicado). Na imagem 39 está o casamento de Marcos Vicente, irmão provável de Domingos Alvares (282), em janeiro de 1690 (documento publicado). Nas imagens 27 e 28 está o casamento de Barbara Fella, irmã provável de Maria de Freitas (283), a 26-11-1685 (documento publicado). Na imagem 24 está o casamento de Phelippe Lourenço e Margarida Lourenço (280, 281), a 13-11-1684, com os pais de ambos (560 a 563) (documento publicado). Na imagem 22 está o casamento de Domingos Alvares e Maria de Freitas (282, 283, os mesmos que 262 e 263), a 11-9-1684, com os pais de ambos (564 a 567) (documento publicado). Na imagem 17 está o casamento de Manoel Rodrigues e Beatris da Costa (256, 257), a 30-8-1683, com os pais de ambos (512 a 515) (documento publicado). Nas imagens 9, 22 e 32 estão os casamentos de mais três irmãos prováveis de António Justo (276): Briatis Luis (1680), Luis Pires (1684) e Rodrigo (1687) (documentos publicados). Pistas sem documento próprio: Em agosto de 1681 casou Valentim Cardozo de Souza, de Portimão, com Maria Fernandes, dos Grelhos; pode ser da família de Francisco(?) de Souza (730), dos Grelhos. Em maio de 1687 casou uma Maria Camacha, filha de Vicente Francisco e de Leonor Rodrigues, com Gaspar de Navais, de Aljezur (imagem 32); os nomes lembram 285 e 286, mas a mãe não é a de 143 e não sei se há ligação. Em maio(?) de 1691 (imagem 42) Catherina Esteves, filha de António Justo, do Val da Cerva, casou com Luis Alvares; o assento não dá a mãe. Em outubro(?) de 1691 (imagem 43) Domingos Jorge, filho de Gaspar(?) Francisco e de Maria Jorge, já defunta, da Bottoreira, casou com Maria da Encarnação; em setembro de 1696 (imagem 53) Catherina Jorge, filha de Pedro Francisco e de Maria Jorge, já defunta, casou com Francisco Affonso, e Domingos Jorge foi testemunha. Não são os pais de 286 e 287, nem se prova que esta Maria Jorge seja a 731. Em agosto de 1696 (imagem 52) Manoel Pacheco, filho de João Pacheco e de Catherina Andrez, casou com Maria Dias; em junho de 1696 (imagem 51) Luis Camacho e Manoel Vicente, do Carvalhoso, foram testemunhas de um casamento: pistas para os apelidos Pacheco e Camacho, sem ligação provada. Em outubro de 1697 (imagem 57) Gregório Camacho, filho de Pedro Vianna, já defunto, e de Maria Camacha, casou com Margarida Dias: pista para os apelidos de 285 e 732. Em julho de 1699 (imagem 59) Marianna Rodrigues, filha de Lourenço Martins(?) e de Maria [...], casou com José Fernandes; a mãe não é Andreza. Em junho de 1700 (imagem 61) Maria Pacheca, solteira, filha de João Pacheco e de Maria dos Santos(?), já defuntos, casou com José Fernandes, filho de António Vicente. Em janeiro de 1701 (imagem 64) Catherina Pacheca, viúva de André Luis, da Gueina, filha de Amador Luis, já defunto, e de Maria Pacheca, naturais de Monchique, casou com Jorge Gomes Sanches, de Tânger: outra Pacheca de Monchique. Em fevereiro de 1703 (imagem 66) Pedro Andrez, viúvo, da Bottoreira, casou com Maria [...], filha de António Vicente e de Domingas Rodrigues(?), da Bravura(?); testemunhas da Bottoreira. Em maio de 1684 aparecem uma Catherina Fella e uma Maria Camacha, nomes da família de 141 e de 285; não sei se há ligação."
+     "Em curso (imagens 4 a 68 lidas, de 1679 a setembro de 1703). Na imagem 68 está o segundo casamento de Margarida Lourenço (281), viúva de Phelippe Lourenço, com José Marreiro Furtado, a 24-8-1703 (documento publicado). Nas imagens 64 a 66 estão os casamentos de Anna de Souza, irmã provável de Izabel de Souza (365), a 11-7-1702, e de Maria Alvares, irmã provável de Domingos Fernandes (140), a 12-8-1702 (documentos publicados). Em 1701 o cura passou a ser Jorge Dias Cavaco. Na imagem 63 está o casamento de Izabel Pires, irmã provável de Margarida Lourenço (281), a 22-9-1700 (documento publicado). Na imagem 62 estão dois casamentos de julho e agosto de 1700 que podem tocar a árvore, publicados como hipótese: Maria Pacheca, viúva de Manoel Rodrigues (talvez 278 e 279), casou outra vez; e Andreza da Graça (talvez 259) casou com Francisco Martins, filho de Lourenço Martins. Na imagem 53 está o casamento de António Justo e Izabel Fernandes (276, 277), a 9-10-1696, com os pais de ambos (552 a 555) (documento publicado). Na imagem 44 estão os casamentos de Briatis Fernandes e Catherina Fella, irmãs prováveis de Izabel Fernandes (277), a 14-4-1692; Catherina casou com Domingos Justo, irmão provável de António Justo (276) (documento publicado). Na imagem 39 está o casamento de Marcos Vicente, irmão provável de Domingos Alvares (282), em janeiro de 1690 (documento publicado). Nas imagens 27 e 28 está o casamento de Barbara Fella, irmã provável de Maria de Freitas (283), a 26-11-1685 (documento publicado). Na imagem 24 está o casamento de Phelippe Lourenço e Margarida Lourenço (280, 281), a 13-11-1684, com os pais de ambos (560 a 563) (documento publicado). Na imagem 22 está o casamento de Domingos Alvares e Maria de Freitas (282, 283, os mesmos que 262 e 263), a 11-9-1684, com os pais de ambos (564 a 567) (documento publicado). Na imagem 17 está o casamento de Manoel Rodrigues e Beatris da Costa (256, 257), a 30-8-1683, com os pais de ambos (512 a 515) (documento publicado). Nas imagens 9, 22 e 32 estão os casamentos de mais três irmãos prováveis de António Justo (276): Briatis Luis (1680), Luis Pires (1684) e Rodrigo (1687) (documentos publicados). Pistas sem documento próprio: Em agosto de 1681 casou Valentim Cardozo de Souza, de Portimão, com Maria Fernandes, dos Grelhos; pode ser da família de Francisco(?) de Souza (730), dos Grelhos. Em maio de 1687 casou uma Maria Camacha, filha de Vicente Francisco e de Leonor Rodrigues, com Gaspar de Navais, de Aljezur (imagem 32); os nomes lembram 285 e 286, mas a mãe não é a de 143 e não sei se há ligação. Em maio(?) de 1691 (imagem 42) Catherina Esteves, filha de António Justo, do Val da Cerva, casou com Luis Alvares; o assento não dá a mãe. Em outubro(?) de 1691 (imagem 43) Domingos Jorge, filho de Gaspar(?) Francisco e de Maria Jorge, já defunta, da Bottoreira, casou com Maria da Encarnação; em setembro de 1696 (imagem 53) Catherina Jorge, filha de Pedro Francisco e de Maria Jorge, já defunta, casou com Francisco Affonso, e Domingos Jorge foi testemunha. Não são os pais de 286 e 287, nem se prova que esta Maria Jorge seja a 731. Em agosto de 1696 (imagem 52) Manoel Pacheco, filho de João Pacheco e de Catherina Andrez, casou com Maria Dias; em junho de 1696 (imagem 51) Luis Camacho e Manoel Vicente, do Carvalhoso, foram testemunhas de um casamento: pistas para os apelidos Pacheco e Camacho, sem ligação provada. Em outubro de 1697 (imagem 57) Gregório Camacho, filho de Pedro Vianna, já defunto, e de Maria Camacha, casou com Margarida Dias: pista para os apelidos de 285 e 732. Em julho de 1699 (imagem 59) Marianna Rodrigues, filha de Lourenço Martins(?) e de Maria [...], casou com José Fernandes; a mãe não é Andreza. Em junho de 1700 (imagem 61) Maria Pacheca, solteira, filha de João Pacheco e de Maria dos Santos(?), já defuntos, casou com José Fernandes, filho de António Vicente. Em janeiro de 1701 (imagem 64) Catherina Pacheca, viúva de André Luis, da Gueina, filha de Amador Luis, já defunto, e de Maria Pacheca, naturais de Monchique, casou com Jorge Gomes Sanches, de Tânger: outra Pacheca de Monchique. Em fevereiro de 1703 (imagem 66) Pedro Andrez, viúvo, da Bottoreira, casou com Maria [...], filha de António Vicente e de Domingas Rodrigues(?), da Bravura(?); testemunhas da Bottoreira. Em junho de 1703 (imagem 67) Pedro Rodrigues, filho de Manoel Rodrigues, já defunto, e de Maria Moreira(?), dos Grelhos, casou com Maria Dias, filha de João Gonçalves e de Margarida Dias. Em setembro de 1703 (imagem 68) Pedro Martins, filho de Vicente Martins e de Maria Luis, de Monchique, casou com Maria Andreza(?), filha de Francisco de Souza, já defunto, e de D[...] [...], de outra freguesia: não parece a família de 730, que vivia em 1702. Em maio de 1684 aparecem uma Catherina Fella e uma Maria Camacha, nomes da família de 141 e de 285; não sei se há ligação."
     ]
    ],
    "armadilhas": [
