@@ -1059,7 +1059,8 @@ window.DADOS = {
     "[documentado] Mãe de Manuel Joaquim, do Marmelete (1855 e 1867).",
     "[documentado] Casou solteira no Marmelete a 27 de setembro de 1831 com José Joaquim. Filha de Manoel Pacheco e de Ignacia Maria, do Val d'Horta, freguesia do Marmelete.",
     "[documentado] Natural do Marmelete e moradora no Val d'Horta em 1832 (batismo do filho).",
-    "[documentado] Teve uma irmã, Maria, nascida a 10 de abril de 1805 no Val d'Horta e batizada no Marmelete."
+    "[documentado] Teve uma irmã, Maria, nascida a 10 de abril de 1805 no Val d'Horta e batizada no Marmelete.",
+    "[documentado] Teve um irmão, Joaquim, nascido a 12 de novembro de 1807 no Val d'Horta e batizado no Marmelete."
    ]
   },
   {
@@ -1197,7 +1198,8 @@ window.DADOS = {
     "[documentado] Avô materno de Manuel Joaquim (casamento de 1855).",
     "[documentado] Filho de Bartholomeu Dias e de Maria Pacheca, do Marmelete (casamento da filha, 1831).",
     "[provável] O apelido Pacheco vem-lhe da mãe, Maria Pacheca; o pai chama-se Dias.",
-    "[documentado] Casado com Ignacia Maria e morador no Val d'Horta em 1805, quando a filha Maria foi batizada no Marmelete."
+    "[documentado] Casado com Ignacia Maria e morador no Val d'Horta em 1805, quando a filha Maria foi batizada no Marmelete.",
+    "[documentado] Em 1807 continua casado com Ignacia Maria e morador no Val d'Horta (batismo do filho Joaquim)."
    ]
   },
   {
@@ -1212,7 +1214,8 @@ window.DADOS = {
    "texto": [
     "[documentado] Avó materna de Manuel Joaquim (casamento de 1855).",
     "[documentado] Do Val d'Horta, freguesia do Marmelete (casamento da filha, 1831). Filha de José Fernandes e de Maria Ro[drigues?].",
-    "[documentado] Em 1805, no batismo da filha Maria, os pais dela são José Fernandes e Maria Rodrigues, do sítio da Gurina(?), no Marmelete."
+    "[documentado] Em 1805, no batismo da filha Maria, os pais dela são José Fernandes e Maria Rodrigues, do sítio da Gurina(?), no Marmelete.",
+    "[documentado] Em 1807, no batismo do filho Joaquim, os pais dela voltam a ser José Fernandes e Maria Rodrigues, do sítio da Gurina."
    ]
   },
   {
@@ -1478,7 +1481,8 @@ window.DADOS = {
    "lugar": "Marmelete (Gurina?)",
    "texto": [
     "[documentado] Avô materno de Francisca Maria (casamento de 1831). A terra lê-se mal; parece ser a mesma freguesia.",
-    "[documentado] Em 1805, no batismo da neta Maria, ele e a mulher são dados «do sítio da Gurina(?) desta freguesia» do Marmelete."
+    "[documentado] Em 1805, no batismo da neta Maria, ele e a mulher são dados «do sítio da Gurina(?) desta freguesia» do Marmelete.",
+    "[não sei] Onde fica a Gurina. Em 1805 o assento diz «do sítio de Gurina desta freguesia» (Marmelete). Em 1807 os padrinhos do neto Joaquim são «do sítio da Terra da Gurina, freguesia de Bensafrim, termo de Lagos»."
    ]
   },
   {
@@ -3099,9 +3103,9 @@ window.DADOS = {
     "p34",
     "p35"
    ],
-   "nome": "Maria",
-   "relacao": "irmã de Francisca Maria",
-   "texto": "Filha de Manoel Pacheco e de Ignacia Maria, do Val d'Horta, no Marmelete. Nasceu a 10 de abril de 1805. Os quatro avós do assento são os mesmos do casamento de Francisca Maria em 1831.",
+   "nome": "Maria e Joaquim",
+   "relacao": "irmãos de Francisca Maria",
+   "texto": "Filhos de Manoel Pacheco e de Ignacia Maria, do Val d'Horta, no Marmelete. Maria nasceu a 10 de abril de 1805 e Joaquim a 12 de novembro de 1807. Os quatro avós dos dois assentos são os mesmos do casamento de Francisca Maria em 1831.",
    "estado": "documentado",
    "membros": [
     {
@@ -3110,6 +3114,15 @@ window.DADOS = {
      "relacao": "irmã de Francisca Maria",
      "docs": [
       "p-1805-maria-pacheco"
+     ],
+     "mesmosPais": true
+    },
+    {
+     "nome": "Joaquim",
+     "anos": "1807",
+     "relacao": "irmão de Francisca Maria",
+     "docs": [
+      "p-1807-joaquim-pacheco"
      ],
      "mesmosPais": true
     }
@@ -4213,6 +4226,42 @@ window.DADOS = {
     "O Padre Salvador Pereira d'Almeida"
    ],
    "duvidas": "Letra muito difícil; a transcrição é aproximada e tem lacunas. O primeiro assento da página (um Joaquim, de outros pais) não é da família."
+  },
+  {
+   "id": "p-1807-joaquim-pacheco",
+   "lado": "paterno",
+   "ano": 1807,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Joaquim, irmão de Francisca Maria",
+   "data": "1807 (nasceu a 12 de novembro; batizado a 22 de novembro)",
+   "local": "Marmelete, Monchique",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B7, imagem 45, página da esquerda",
+   "link": "https://digitarq.arquivos.pt/details?id=d582770ab5364363bce0e4548bd9f300",
+   "imagens": [
+    {
+     "f": "1807-batismo-joaquim-irmao-francisca-maria-marmelete-b7-img45.jpg",
+     "legenda": "Segundo assento da página da esquerda da imagem 45. Na margem: «Joachim»."
+    }
+   ],
+   "pessoas": [
+    "p34",
+    "p35",
+    "p68",
+    "p69",
+    "p70",
+    "p71"
+   ],
+   "parentes": [
+    "r-maria-1805"
+   ],
+   "estado": "documentado",
+   "nota": "Os pais (Manoel Pacheco e Ignacia Maria, do Val d'Horta) e os quatro avós (Bartolameu Dias e Maria Pacheca; José Fernandes e Maria Rodrigues) são os mesmos do batismo de Maria (1805) e do casamento de Francisca Maria (17) em 1831. Por isso este Joaquim é irmão dela. Joaquim é o «primeiro» matrimónio dos pais, como em 1805.",
+   "transcricao": [
+    "[margem:] Joachim",
+    "Joachim, filho do primeiro e legitimo Matrimonio de Manoel Pacheco e de Ignacia Maria, do sitio do Val da Horta; neto paterno de Bartolameu Dias e de Maria Pacheca, do mesmo sitio; e pela materna de José Fernandes e de Maria Rodrigues, do sitio da Gurina. Nasceo aos doze dias do mes de Novembro da era de mil oito centos e sete, e foi baptizado e postos os santos oleos por mim o Padre Joachim Palermo de Aragão aos vinte e dois dias do mes de Novembro da era de mil oito centos e sete, nesta Parochial Igreja de Nossa Senhora da Encarnação do Marmelete. Forão padrinhos Francisco Ignacio e Ignacia Maria, do sitio da Terra da Gurina, freguezia de Bensafrim, termo de Lagos. De que para constar fiz este termo, que assignei dia ut supra.",
+    "O Cura Joachim Palermo de Aragão"
+   ],
+   "duvidas": "A madrinha chama-se Ignacia Maria, como a mãe, mas é dada de outro sítio (Terra da Gurina, Bensafrim); não a ligo a Ignácia Maria (35). A Gurina dos avós maternos é dada «desta freguesia» (Marmelete) em 1805 e sem freguesia aqui; a Terra da Gurina dos padrinhos fica em Bensafrim. Não sei se são o mesmo lugar, perto da fronteira das duas freguesias."
   },
   {
    "id": "m-1808-joaquim",
@@ -7370,7 +7419,7 @@ window.DADOS = {
     "Batismo de José Joaquim (16), nascido entre 1801 e 1804: não está no Marmelete de novembro de 1802 a abril de 1805 (B7, imagens 3–26); talvez numa página ilegível de Odiáxere ou noutra freguesia. Segundo casamento de Francisca Maria (33), entre 1804 e 1811: não está em Odiáxere C4 de 1805 a 1812; talvez em São Sebastião de Lagos, a freguesia do noivo.",
     "Assento de nascimento de Isabel Maria Alves (1), de 28 de dezembro de 1931: registo civil com menos de 100 anos, só por certidão de uma conservatória. Confirmaria onde nasceu (Olhão?).",
     "Batismo e data de nascimento de Teresa Joaquina (3) e os pais dela. Os livros de Bensafrim de 1906 a 1911 e o Registo Civil de Lagos não aparecem no DigitArq.",
-    "Batismo de Francisca Maria (17), do Marmelete, depois de 1805 (a irmã Maria nasceu em abril de 1805): livros B7 (até 1808) e B8 (1808–1814). Pais de 128 a 135: Marmelete e Montes Ruivos, em Odiáxere. Pais de 68 a 79: Marmelete, Bordeira, Lagos, Cercal, Odemira e Alvor.",
+    "Batismo de Francisca Maria (17), do Marmelete, depois de novembro de 1807 (os irmãos Maria e Joaquim nasceram em 1805 e 1807) ou antes de 1805: livros B8 (1808–1814) e B6. Pais de Ignácia Maria (70, 71), da Gurina: talvez em Bensafrim, onde fica a Terra da Gurina. Pais de 128 a 135: Marmelete e Montes Ruivos, em Odiáxere. Pais de 68 a 79: Marmelete, Bordeira, Lagos, Cercal, Odemira e Alvor.",
     "Primeiro casamento de Jacinto d'Almeida (20). Batismos de Jacinto e de Joaquina Thereza (21). Pais de 40 a 43: livros de Aljezur, de Budens e de Bensafrim.",
     "Batismos de Domingos dos Reis (46) e Thereza de Jesus (47), por volta de 1770–1785, em Odiáxere e Lagos. Primeiro casamento de Thereza, com Ignacio Rodrigues. Pais de 184 a 187, de Odiáxere.",
     "Primeiro casamento de Joaquim José Barbudo, com Maria da Glória.",
@@ -7534,6 +7583,11 @@ window.DADOS = {
      "Batismo de José Joaquim (16), como José ou Joaquim",
      "Odiáxere B5, imagens 3–22 (1801 a janeiro de 1805), todos os Joaquim; Marmelete B7, imagens 3–26 (novembro de 1802 a abril de 1805), todos os José e Joaquim",
      "Não encontrado. Encontrado o batismo de Maria (1805, B7 imagem 26), irmã de Francisca Maria (17)."
+    ],
+    [
+     "Batismo de Francisca Maria (17) e irmãos",
+     "Marmelete B7, imagens 27–51 (abril de 1805 a 1808), as margens de todos os assentos",
+     "Não encontrada Francisca Maria. Encontrado o batismo de Joaquim (1807, imagem 45), irmão dela. A Francisca da imagem 46 é filha de Francisco Gonsalves."
     ]
    ],
    "armadilhas": [
