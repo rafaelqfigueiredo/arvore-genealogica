@@ -9619,10 +9619,11 @@ window.DADOS = {
     "Casamento de Manoel (n. 1888), filho de Bernardino, em Bucelas (1914?), e o óbito dele em Bucelas, no registo civil; filhos dele.",
     "Se Cezaltina (n. 1893) sobreviveu; filhos de Hortência e Américo Soares de Albuquerque, já no registo civil de Lisboa.",
     "Batismo de Leopoldina do Rosário em Apelação, ou o casamento dela com Francisco dos Santos (não está nos casamentos de Apelação de 1897 a 1902), para confirmar que é irmã de Victorina; mais filhos dela depois de 1909.",
-    "Óbito de Manuel Ferreira Aresta, viúvo em 1896: não está nos óbitos de Apelação de 1897 a 1905; talvez tenha morrido noutra freguesia.",
+    "Óbito de Manuel Ferreira Aresta, viúvo em 1896: não está nos óbitos de Apelação de 1897 a 1905 nem nos de Sacavém de 1897 a 1910; talvez tenha morrido noutra freguesia.",
     "Casamento de Domingos Ignacio de Campos e Joanna da Conceição(?) Campos, e os batismos dos quatro filhos (menores em 1908), em Sacavém.",
     "Que foi feito de Leocadia (n. 1843); mais filhos de Luiz Ignacio e Maximiana nos batismos de Sacavém de 1836 a 1859; casamento deles (c. 1835–1841) e batismo de Maximiana em Sacavém.",
-    "Batismo de José Ignacio de Campos (c. 1847–1848) em Sacavém, e o casamento dele com Lucia(?) Maria."
+    "Batismo de José Ignacio de Campos (c. 1847–1848) em Sacavém, e o casamento dele com Lucia(?) Maria.",
+    "Óbito de Luiza do Rosário, antes de dezembro de 1896: não está nos óbitos de Apelação de 1885 a 1896; talvez tenha morrido antes de 1885 ou noutra freguesia."
    ],
    "procuras": [
     [
@@ -9812,8 +9813,13 @@ window.DADOS = {
     ],
     [
      "Óbito de Avelino, filho de Bernardino e Victorina (nota «fallecido» no batismo)",
-     "Óbitos de Sacavém de 1901 a 1903 (índices de 1901 e 1902; nomes à margem em 1903)",
-     "Encontrado: Avelino Ferreira morreu a 7-10-1903 (1903, n.º 46). Em 1901 e 1902 não há ninguém da família."
+     "Óbitos de Sacavém de 1901 a 1903 (índices de 1901 e 1902; todos os nomes à margem em 1903)",
+     "Encontrado: Avelino Ferreira morreu a 7-10-1903 (1903, n.º 46). Em 1901, 1902 e no resto de 1903 não há ninguém da família, nem Manuel Ferreira Aresta."
+    ],
+    [
+     "Óbito de Luiza do Rosário, mãe de Victorina",
+     "Óbitos de Apelação de 1885 a 1896 (nomes à margem)",
+     "Não está. As Luizas que lá morreram têm outros pais ou maridos (1888, n.º 5, uma criança; 1889, n.º 8, Luiza Maria, viúva de José de Oliveira)."
     ]
    ],
    "livros": [
