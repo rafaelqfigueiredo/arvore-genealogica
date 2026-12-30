@@ -5558,7 +5558,7 @@ window.DADOS = {
    ],
    "nome": "Domingos Ignacio de Campos, Leocadia e José Ignacio de Campos",
    "relacao": "irmãos de Maria José",
-   "texto": "Filhos de Luiz Ignacio e Maximiana Maria da Conceição, com os mesmos quatro avós de Maria José. Maria, a mais velha encontrada, nasceu a 10(?)-2-1839 e foi batizada a 3-3-1839; não sei o que foi feito dela. Domingos nasceu a 14-7-1842 e foi batizado a 7-8-1842 em Sacavém. Foi comerciante, morou na Rua da Palmeira, em Sacavém, casou em Sacavém a 8-4-1867, quando era pedreiro, com Joanna da Encarnação Gil, nascida em Sacavém a 16-12-1840, filha de João Ferreira d'Almeida, de Albergaria-a-Velha, e de Maria de Jesus, dos Olivais (no batismo de Joaquim, João Ferreira Gil(?) e Maria da Encarnação; no óbito dele, Dona Joanna da Conceição(?) Campos), e morreu a 24-8-1908, com 65 anos, deixando quatro filhos menores; antes deles teve Luiz, nascido a 2-7-1868, Izabel, nascida a 18-12-1869, quando os pais moravam no Caminho(?) da Ponte (morreu em Sacavém em 1953?), Agostinha e Augusto, nascidos no mesmo dia, 17-6-1874, quando os pais moravam no Largo da Saúde, as gémeas Anna Maria e Guilhermina, nascidas a 26-8-1875, quando os pais moravam na Rua da Palmeira (Guilhermina morreu em 1947), e Joaquim, nascido na Rua Direita, em Sacavém, a 3-4-1878, quando Domingos era pedreiro(?); o assento dá aos pais o apelido Campos. Leocadia nasceu a 1-11-1843 e foi batizada a 10-12-1843; não sei o que foi feito dela. José nasceu a 29-4-1849 e foi batizado a 2-8-1849 em Sacavém. É muito provavelmente José Ignacio de Campos, pedreiro, que, casado com Lucia Maria, natural de Sacavém, morreu na Calçada do Chafariz a 25-3-1909, com 61 anos, sem filhos menores. Com Lucia Maria, filha de Manuel Marques e de Jesuina Maria, José Ignacio teve pelo menos cinco filhos batizados em Sacavém: Maria Adelaide (mais velha; madrinha da irmã em 1895), Maximiana (n. 23-12-1888, morreu em 1949), Manuel (n. 16-2-1889; os dois foram batizados no mesmo dia, em 1893), Izabel (n. 10-6-1895) e Leandro (n. 26-5-1898, casou em 1935 com Maria Guilhermina dos Santos). Os quatro assentos dão os avós paternos Luiz Ignacio de Campos e Maximiana Maria, o que confirma a ligação. Em 1909 Izabel e Leandro ainda eram menores, ao contrário do que diz o óbito do pai. José Ignacio e Lucia Maria casaram em Sacavém a 27-2-1893, no dia em que batizaram Maximiana e Manuel; ele tinha 43 anos e ela 39. Lucia nasceu por volta de 1853–1854 em Sacavém, filha natural de Manuel Marques, do Milharado, e de Jesuina Maria, de Igreja Nova. Antes do casamento já tinham pelo menos mais três filhos: Elisa (n. 11-3-1879, batizada a 7-9-1879, morreu em 1950), e Jesuina (n. 11-9-1883) e Luiz (n. 4-1-1886 ou 1887), batizados juntos em Sacavém a 30-10-1887; os assentos dão o avô materno como Manoel Marques Vidinhas. Luiz casou em 1911 com Mariana Fernandes e morreu em Sacavém em 1927.",
+   "texto": "Filhos de Luiz Ignacio e Maximiana Maria da Conceição, com os mesmos quatro avós de Maria José. Maria, a mais velha encontrada, nasceu a 10(?)-2-1839 e foi batizada a 3-3-1839; não sei o que foi feito dela. Domingos nasceu a 14-7-1842 e foi batizado a 7-8-1842 em Sacavém. Foi comerciante, morou na Rua da Palmeira, em Sacavém, casou em Sacavém a 8-4-1867, quando era pedreiro, com Joanna da Encarnação Gil, nascida em Sacavém a 16-12-1840, filha de João Ferreira d'Almeida, de Albergaria-a-Velha, e de Maria de Jesus, dos Olivais (no batismo de Joaquim, João Ferreira Gil(?) e Maria da Encarnação; no óbito dele, Dona Joanna da Conceição(?) Campos), e morreu a 24-8-1908, com 65 anos, deixando quatro filhos menores; antes deles teve Luiz, nascido a 2-7-1868, Izabel, nascida a 18-12-1869, quando os pais moravam no Caminho(?) da Ponte (morreu em Sacavém em 1953?), Agostinha e Augusto, nascidos no mesmo dia, 17-6-1874, quando os pais moravam no Largo da Saúde, as gémeas Anna Maria e Guilhermina, nascidas a 26-8-1875, quando os pais moravam na Rua da Palmeira (Guilhermina morreu em 1947), e Joaquim, nascido na Rua Direita, em Sacavém, a 3-4-1878, quando Domingos era pedreiro(?); o assento dá aos pais o apelido Campos. Em agosto de 1880 morreu em casa dos pais um filho de cerca de seis meses, que o prior batizou em casa por necessidade e de quem o assento não diz o nome; a mãe aparece aí como Joanna da Purificação. Leocadia nasceu a 1-11-1843 e foi batizada a 10-12-1843; não sei o que foi feito dela. José nasceu a 29-4-1849 e foi batizado a 2-8-1849 em Sacavém. É muito provavelmente José Ignacio de Campos, pedreiro, que, casado com Lucia Maria, natural de Sacavém, morreu na Calçada do Chafariz a 25-3-1909, com 61 anos, sem filhos menores. Com Lucia Maria, filha de Manuel Marques e de Jesuina Maria, José Ignacio teve pelo menos cinco filhos batizados em Sacavém: Maria Adelaide (mais velha; madrinha da irmã em 1895), Maximiana (n. 23-12-1888, morreu em 1949), Manuel (n. 16-2-1889; os dois foram batizados no mesmo dia, em 1893), Izabel (n. 10-6-1895) e Leandro (n. 26-5-1898, casou em 1935 com Maria Guilhermina dos Santos). Os quatro assentos dão os avós paternos Luiz Ignacio de Campos e Maximiana Maria, o que confirma a ligação. Em 1909 Izabel e Leandro ainda eram menores, ao contrário do que diz o óbito do pai. José Ignacio e Lucia Maria casaram em Sacavém a 27-2-1893, no dia em que batizaram Maximiana e Manuel; ele tinha 43 anos e ela 39. Lucia nasceu por volta de 1853–1854 em Sacavém, filha natural de Manuel Marques, do Milharado, e de Jesuina Maria, de Igreja Nova. Antes do casamento já tinham pelo menos mais três filhos: Elisa (n. 11-3-1879, batizada a 7-9-1879, morreu em 1950), e Jesuina (n. 11-9-1883) e Luiz (n. 4-1-1886 ou 1887), batizados juntos em Sacavém a 30-10-1887; os assentos dão o avô materno como Manoel Marques Vidinhas. Luiz casou em 1911 com Mariana Fernandes e morreu em Sacavém em 1927.",
    "estado": "documentado",
    "membros": [
     {
@@ -5583,7 +5583,8 @@ window.DADOS = {
       "m-1875-anna",
       "m-1875-guilhermina",
       "m-1908-domingos",
-      "m-1878-joaquim"
+      "m-1878-joaquim",
+      "m-1880-infante"
      ]
     },
     {
@@ -5599,7 +5600,8 @@ window.DADOS = {
       "m-1875-anna",
       "m-1875-guilhermina",
       "m-1878-joaquim",
-      "m-1908-domingos"
+      "m-1908-domingos",
+      "m-1880-infante"
      ]
     },
     {
@@ -5656,6 +5658,14 @@ window.DADOS = {
      "relacao": "filho de Domingos",
      "docs": [
       "m-1878-joaquim"
+     ]
+    },
+    {
+     "nome": "Um filho (nome não sei)",
+     "anos": "c. 1880 – 1880",
+     "relacao": "filho de Domingos; morreu com cerca de seis meses",
+     "docs": [
+      "m-1880-infante"
      ]
     },
     {
@@ -5758,7 +5768,7 @@ window.DADOS = {
     {
      "nome": "Izabel",
      "anos": "1895",
-     "relacao": "filha de Domingos",
+     "relacao": "filha de José Ignacio",
      "docs": [
       "m-1895-izabel"
      ]
@@ -12090,7 +12100,7 @@ window.DADOS = {
     "r-campos"
    ],
    "estado": "documentado",
-   "nota": "É o casamento dos pais de Maria José, quatro anos antes do primeiro filho, Domingos (1842). Confirma os quatro avós dos batismos: Manuel Ignacio e Luiza Rita, José de Campos e Maria da Conceição. Diz que a mãe de Luiz e os dois pais de Maximiana já tinham morrido em 1838. Os noivos parecem ter tido dispensa de parentesco por consanguinidade, o que quer dizer que eram primos; a frase está muito apagada e não consigo ler o grau com certeza. Encontrei-o pelos nomes à margem do livro, que não tem índice.",
+   "nota": "É o casamento dos pais de Maria José. A filha mais velha encontrada, Maria, nasceu menos de um ano depois, em fevereiro de 1839. Confirma os quatro avós dos batismos: Manuel Ignacio e Luiza Rita, José de Campos e Maria da Conceição. Diz que a mãe de Luiz e os dois pais de Maximiana já tinham morrido em 1838. Os noivos parecem ter tido dispensa de parentesco por consanguinidade, o que quer dizer que eram primos; a frase está muito apagada e não consigo ler o grau com certeza. Encontrei-o pelos nomes à margem do livro, que não tem índice.",
    "transcricao": [
     "À margem: «Luiz Ignacio com Maximiana M.ª da Conc.ão».",
     "Aos vinte e seis de Março de mil oitocentos e trinta e oito, de manhã, nesta Ermida de N.ª Senhora da Saude(?), servindo de Parochial de Nossa Senhora da Purificação deste Lugar de Sacavem, […] pelo Em.mo Cardeal Patriarcha […] dispensados do Parentesco de 3.º e 4.º(?) grau de consanguinidade, […] conforme determina o Sagrado Concilio Tridentino e Constituições deste Patriarchado, na minha presença e das testemunhas abaixo nomeadas, se receberão por marido e mulher Luiz Ignacio, solteiro, filho de Manoel Ignacio e de Luiza Ritta, já defunta, baptizado no Lugar(?) de S.ta Iria e assistente nesta de Sacavem, e Maximiana M.ª da Conceição, filha de Jozé do(s) S.(?) Campos e M.ª da Conceição, já defuntos, baptizada nesta freguezia. Forão testemunhas Manoel Ignacio e Dionisio Ant.º, assistentes nesta freguezia, de que fiz este termo dia, mez, era ut supra.",
@@ -13542,6 +13552,42 @@ window.DADOS = {
     "O Parocho Joaquim Alves Pinto."
    ],
    "duvidas": "Leem-se com dúvida a profissão do pai («pedreiro»), o apelido do avô materno («Gil») e o nome da madrinha («Gracinda»). No óbito de 1908 a mulher de Domingos aparece como Dona Joanna da Conceição(?) Campos; aqui é Joanna da Encarnação. Pela idade e pelo marido deve ser a mesma pessoa, mas não sei."
+  },
+  {
+   "id": "m-1880-infante",
+   "lado": "materno",
+   "ano": 1880,
+   "tipo": "Óbito",
+   "titulo": "Óbito de um filho bebé de Domingos Ignacio de Campos e Joanna da Purificação",
+   "data": "27 de agosto de 1880, às dez da manhã (tinha seis(?) meses)",
+   "local": "Sacavém, Loures (em casa de Domingos Ignacio de Campos)",
+   "cota": "PT/TT/PRQ/PLRS12/003/O8, 1880, n.º 17, imagens m0004–m0005",
+   "link": "https://digitarq.arquivos.pt/fileViewer/864ec77455744aac88127dc7c59fc637?isRepresentation=false&selectedFile=26522115&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "domingos-campos1880-infante.jpg",
+     "legenda": "Recorte do assento n.º 17 (imagens m0004 e m0005)"
+    },
+    {
+     "f": "plrs12-003-o8-m0004.jpg",
+     "legenda": "Folhas do livro de óbitos de Sacavém de 1880 com o assento n.º 17 (imagem m0004)"
+    }
+   ],
+   "pessoas": [
+    "m26",
+    "m27"
+   ],
+   "parentes": [
+    "r-campos"
+   ],
+   "estado": "documentado",
+   "nota": "Um rapaz de cerca de seis meses, nascido por volta de fevereiro de 1880, que o prior batizou em casa por necessidade; o assento não lhe dá nome. Por isso não aparece nos livros de batismos de 1880. O pai, Domingos Ignacio de Campos, natural de Sacavém, é o irmão de Maria José; a mãe aparece aqui como Joanna da Purificação, e noutros assentos como Joanna da Encarnação ou da Conceição. Encontrei-o no índice do livro de óbitos de 1880 («Um recém-nascido masculino, Domingos I. de Campos e Joanna da Purificação, fl. 4»).",
+   "transcricao": [
+    "À margem: «N.º 17 — Um infante f.º de Domingos Ygnacio de Campos».",
+    "Aos vinte e sete dias do mez de Agosto do anno de mil oito centos e oitenta, ás dez horas da manhã, em caza de Domingos Ignacio de Campos, n'esta freguezia de Sacavem, concelho dos Olivaes, diocese de Lisbôa, falleceu um individuo do sexo masculino de edade de seis(?) mezes, por mim baptizado em casa por necessidade, filho legitimo de Domingos Ignacio de Campos e Joanna da Purificação, naturaes de Sacavem. Foi sepultado no cemiterio publico. E para constar lavrei em duplicado este assento que assigno. Era ut supra.",
+    "O Prior José Luiz de Gouvêa Rabaço(?)."
+   ],
+   "duvidas": "Lê-se com dúvida a idade («seis» mezes) e o apelido do prior. O assento não diz o nome da criança nem a rua. A mãe chama-se aqui Joanna da Purificação; pelo marido e pela terra deve ser Joanna da Encarnação Gil, mas não sei porque mudou o nome."
   },
   {
    "id": "m-1879-elisa",
@@ -15415,7 +15461,7 @@ window.DADOS = {
     "Se Cezaltina (n. 1893) sobreviveu; filhos de Hortência e Américo Soares de Albuquerque, já no registo civil de Lisboa.",
     "Batismo de Leopoldina do Rosário em Apelação, ou o casamento dela com Francisco dos Santos (não está nos casamentos de Apelação de 1897 a 1902), para confirmar que é irmã de Victorina; mais filhos dela depois de 1909.",
     "Óbito de Manuel Ferreira Aresta, viúvo em 1896: não está nos óbitos de Apelação de 1897 a 1905 nem nos de Sacavém de 1897 a 1910; talvez tenha morrido noutra freguesia.",
-    "Batismos dos outros filhos de Domingos Ignacio de Campos e Joanna da Encarnação Gil: depois de 1880, e os quatro menores em 1908 (não estão nos índices de batismos de Sacavém de 1889 a 1902). Já encontrados: Luiz (1868), Izabel (1869), Agostinha e Augusto (1874), as gémeas Anna Maria e Guilhermina (1875) e Joaquim (1878); de junho de 1867 a 1873 e em 1876, 1877, 1879 e 1880 não há mais nenhum. Nas margens de 1881 a 1884 também não vi nenhum, mas li-as à procura de Maria Adelaide; Joanna tinha então mais de 40 anos.",
+    "Batismos dos outros filhos de Domingos Ignacio de Campos e Joanna da Encarnação Gil: depois de 1880, e os quatro menores em 1908 (não estão nos índices de batismos de Sacavém de 1889 a 1902). Já encontrados: Luiz (1868), Izabel (1869), Agostinha e Augusto (1874), as gémeas Anna Maria e Guilhermina (1875) Joaquim (1878) e um rapaz que morreu em agosto de 1880 com cerca de seis meses, batizado em casa; de junho de 1867 a 1873 e em 1876, 1877, 1879 e 1880 não há mais nenhum. Nas margens de 1881 a 1884 também não vi nenhum, mas li-as à procura de Maria Adelaide; Joanna tinha então mais de 40 anos.",
     "Que foi feito de Maria (n. 1839) e de Leocadia (n. 1843); se houve filhos de Luiz Ignacio e Maximiana batizados fora de Sacavém (nas margens dos batismos de Sacavém de agosto de 1838 a 1859 só encontrei Maria, Domingos, Leocadia, José e a Maria de 1853); batismo de Luiz Ignacio em Santa Iria de Azóia (depois de 1809); o parentesco entre os dois (dispensa de consanguinidade em 1838).",
     "Primeiro casamento de Maria da Conceição com José da Cunha (Sacavém, c. 1790–1805) e irmãos mais velhos de Maximiana (1807–1812); batismo de Marcos Antunes em Sacavém (c. 1725–1736) e de Anna Tereza em São Silvestre de Unhos; casamento de João da Silva e Jozefa Maria em Santo Antão do Tojal, antes de 1773, e o batismo dele em Sacavém.",
     "Batismo de Maria Adelaide de Campos, filha de José Ignacio e Lucia Maria. Já procurei nos índices de batismos de Sacavém de 1876, 1877, 1880, 1885 a 1887 e 1889 a 1902, e nas margens dos livros de junho de 1867 a 1876, 1878, 1879 e 1881 a 1884; antes de 1867 Lucia tinha menos de 13 anos (nasceu por volta de 1854). Falta também o batismo de Lucia Maria (c. 1853–1854; não está em Sacavém de abril de 1853 a outubro de 1854).",
@@ -15737,6 +15783,16 @@ window.DADOS = {
      "Filhos de Luiz Ignacio e Maximiana Maria da Conceição",
      "Margens do livro de batismos de Sacavém de 1825–1859, de meados de 1842 a 1846 (imagens 95 a 119), de 1849 a 1853 (imagens 140 a 160) e de 1854 ao fim do livro, em 1859 (imagens 173 a 201), incluindo as margens interiores das páginas da esquerda",
      "Só Leocadia (1843), já conhecida. Nenhum outro filho do casal. Os anos de 1846 a 1849 e de 1853 a 1854 já tinham sido lidos."
+    ],
+    [
+     "Óbitos de Luiz Ignacio e Maximiana Maria (vivos em 1875)",
+     "Índices dos livros de óbitos de Sacavém de 1877, 1878, 1879 e 1880",
+     "Não estão. Em 1880 encontrei o óbito de um filho bebé de Domingos Ignacio de Campos (n.º 17)."
+    ],
+    [
+     "Casamento de Manuel Ignacio e Luiza Rita, pais de Luiz Ignacio",
+     "Margens do livro de casamentos de Santa Iria de Azóia de 1799–1834, de 1799 a fevereiro de 1824 (imagens 1 a 62)",
+     "Não está. Devem ter casado antes de 1799 ou noutra freguesia."
     ]
    ],
    "livros": [
