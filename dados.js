@@ -980,7 +980,8 @@ window.DADOS = {
    "lugar": "Odiáxere (Monte Ruivo)",
    "texto": [
     "[documentado] Casou em Odiáxere a 16(?) de outubro de 1855 com Victorina Maria, ambos solteiros. Filho de José Joaquim e Francisca Maria. Trabalhador, morador no Monte Ruivo em 1867.",
-    "[não sei] As naturalidades divergem entre assentos: em 1898 ele é de Odiáxere e ela do Marmelete; em 1867 é ao contrário. O batismo dela (Odiáxere, 1831) confirma o de 1867 para ela. O batismo dele não foi lido."
+    "[não sei] As naturalidades divergem entre assentos: em 1898 ele é de Odiáxere e ela do Marmelete; em 1867 é ao contrário. O batismo dela (Odiáxere, 1831) confirma o de 1867 para ela. O batismo dele não foi lido.",
+    "[provável] Nasceu depois de setembro de 1831, quando os pais casaram no Marmelete, e antes de 1855. O batismo dele não foi lido."
    ]
   },
   {
@@ -1036,9 +1037,10 @@ window.DADOS = {
    "anos": "",
    "estado": "documentado",
    "aka": "",
-   "lugar": "Marmelete ou Odiáxere",
+   "lugar": "Marmelete",
    "texto": [
-    "[documentado] Pai de Manuel Joaquim. Do Marmelete (1855) ou de Odiáxere (1867): os assentos divergem."
+    "[documentado] Pai de Manuel Joaquim. Do Marmelete (1855) ou de Odiáxere (1867): os assentos divergem.",
+    "[documentado] Casou solteiro no Marmelete a 27 de setembro de 1831 com Francisca Maria. Filho de Joaquim Duarte, natural do Marmelete, e de Francisca Maria, de Odiáxere."
    ]
   },
   {
@@ -1051,7 +1053,8 @@ window.DADOS = {
    "aka": "",
    "lugar": "Marmelete",
    "texto": [
-    "[documentado] Mãe de Manuel Joaquim, do Marmelete (1855 e 1867)."
+    "[documentado] Mãe de Manuel Joaquim, do Marmelete (1855 e 1867).",
+    "[documentado] Casou solteira no Marmelete a 27 de setembro de 1831 com José Joaquim. Filha de Manoel Pacheco e de Ignacia Maria, do Val(?) d'Horta(?), freguesia do Marmelete."
    ]
   },
   {
@@ -1148,9 +1151,10 @@ window.DADOS = {
    "anos": "",
    "estado": "documentado",
    "aka": "",
-   "lugar": "Odiáxere",
+   "lugar": "Marmelete ou Odiáxere",
    "texto": [
-    "[documentado] Avô paterno de Manuel Joaquim (casamento de 1855)."
+    "[documentado] Avô paterno de Manuel Joaquim (casamento de 1855).",
+    "[documentado] Natural do Marmelete, segundo o casamento do filho (casamento de 1831); o de 1855 dá-o de Odiáxere. Filho de Manoel Duarte e de Maria da Costa, do Marmelete."
    ]
   },
   {
@@ -1161,9 +1165,10 @@ window.DADOS = {
    "anos": "",
    "estado": "documentado",
    "aka": "",
-   "lugar": "Marmelete",
+   "lugar": "Odiáxere ou Marmelete",
    "texto": [
-    "[documentado] Avó paterna de Manuel Joaquim (casamento de 1855)."
+    "[documentado] Avó paterna de Manuel Joaquim (casamento de 1855).",
+    "[documentado] De Odiáxere, segundo o casamento do filho (casamento de 1831); o de 1855 dá-a do Marmelete. Filha de Ignacio Vicente, de Odiáxere, e de Catharina Alves, da Bordeira."
    ]
   },
   {
@@ -1176,7 +1181,9 @@ window.DADOS = {
    "aka": "",
    "lugar": "Marmelete",
    "texto": [
-    "[documentado] Avô materno de Manuel Joaquim (casamento de 1855)."
+    "[documentado] Avô materno de Manuel Joaquim (casamento de 1855).",
+    "[documentado] Filho de Bartholomeu Dias e de Maria Pacheca, do Marmelete (casamento da filha, 1831).",
+    "[provável] O apelido Pacheco vem-lhe da mãe, Maria Pacheca; o pai chama-se Dias."
    ]
   },
   {
@@ -1187,9 +1194,10 @@ window.DADOS = {
    "anos": "",
    "estado": "documentado",
    "aka": "",
-   "lugar": "Marmelete",
+   "lugar": "Marmelete (Val d'Horta?)",
    "texto": [
-    "[documentado] Avó materna de Manuel Joaquim (casamento de 1855)."
+    "[documentado] Avó materna de Manuel Joaquim (casamento de 1855).",
+    "[documentado] Do Val(?) d'Horta(?), freguesia do Marmelete (casamento da filha, 1831). Filha de José Fernandes e de Maria Ro[drigues?]."
    ]
   },
   {
@@ -1356,6 +1364,111 @@ window.DADOS = {
     "[documentado] De Lagos, filha de Luís António (casamento de 1804, batismo da filha em 1815 e casamento dela em 1837).",
     "[documentado] Viúva de Ignacio Rodrigues, casou a 15 de maio de 1804 em São Sebastião de Lagos com Domingos dos Reis. Por isso a filha Ignácia é do «segundo» matrimónio dela.",
     "A mãe chama-se Maria de Jesus(?) no casamento de 1804 e Maria da Conceição, da Bordeira, em 1815 e 1837."
+   ]
+  },
+  {
+   "id": "p64",
+   "lado": "paterno",
+   "sosa": 64,
+   "nome": "Manoel Duarte",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Marmelete",
+   "texto": [
+    "[documentado] Avô paterno de José Joaquim (casamento de 1831). Da freguesia do Marmelete, com a mulher, Maria da Costa."
+   ]
+  },
+  {
+   "id": "p65",
+   "lado": "paterno",
+   "sosa": 65,
+   "nome": "Maria da Costa",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Marmelete",
+   "texto": [
+    "[documentado] Avó paterna de José Joaquim (casamento de 1831). Da freguesia do Marmelete."
+   ]
+  },
+  {
+   "id": "p66",
+   "lado": "paterno",
+   "sosa": 66,
+   "nome": "Ignacio Vicente",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Odiáxere",
+   "texto": [
+    "[documentado] Avô materno de José Joaquim (casamento de 1831). De Odiáxere."
+   ]
+  },
+  {
+   "id": "p67",
+   "lado": "paterno",
+   "sosa": 67,
+   "nome": "Catharina Alves",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Bordeira",
+   "texto": [
+    "[documentado] Avó materna de José Joaquim (casamento de 1831). Da Bordeira."
+   ]
+  },
+  {
+   "id": "p68",
+   "lado": "paterno",
+   "sosa": 68,
+   "nome": "Bartholomeu Dias",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Marmelete",
+   "texto": [
+    "[documentado] Avô paterno de Francisca Maria (casamento de 1831). Da freguesia do Marmelete."
+   ]
+  },
+  {
+   "id": "p69",
+   "lado": "paterno",
+   "sosa": 69,
+   "nome": "Maria Pacheca",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Marmelete",
+   "texto": [
+    "[documentado] Avó paterna de Francisca Maria (casamento de 1831). «Da mesma freguesia» do Marmelete.",
+    "[não sei] Se é a mesma Maria Pacheca(?) que aparece como avó no batismo de Joaquim José Barbudo, em Bensafrim, em 1772: o nome é comum e essa leitura tem dúvida."
+   ]
+  },
+  {
+   "id": "p70",
+   "lado": "paterno",
+   "sosa": 70,
+   "nome": "José Fernandes",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Marmelete?",
+   "texto": [
+    "[documentado] Avô materno de Francisca Maria (casamento de 1831). A terra lê-se mal; parece ser a mesma freguesia."
+   ]
+  },
+  {
+   "id": "p71",
+   "lado": "paterno",
+   "sosa": 71,
+   "nome": "Maria Ro[drigues?]",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Marmelete?",
+   "texto": [
+    "[documentado] Avó materna de Francisca Maria (casamento de 1831). O apelido está partido entre duas linhas («Ro-/drigues») e lê-se com dúvida."
    ]
   },
   {
@@ -4108,6 +4221,49 @@ window.DADOS = {
    "duvidas": "O dia (19?), o nome do lugar das testemunhas e o nome do pároco leem-se com dúvida."
   },
   {
+   "id": "p-1831-casamento",
+   "lado": "paterno",
+   "ano": 1831,
+   "tipo": "Casamento",
+   "titulo": "Casamento de José Joaquim e Francisca Maria",
+   "data": "27 de setembro de 1831",
+   "local": "Marmelete, Monchique",
+   "cota": "PT/TT/PRQ/PMCQ02/002/C6, imagem 56, página da direita",
+   "link": "https://digitarq.arquivos.pt/details?id=99f1684e9e0547d188200930952bcb80",
+   "imagens": [
+    {
+     "f": "1831-casamento-jose-joaquim-francisca-maria-marmelete-c6-img56.jpg",
+     "legenda": "Página da direita da imagem 56; no topo, as assinaturas do assento anterior. Na margem: «José Joaq.m e Fran.ca M.a, solteiros»"
+    }
+   ],
+   "pessoas": [
+    "p8",
+    "p16",
+    "p17",
+    "p32",
+    "p33",
+    "p34",
+    "p35",
+    "p64",
+    "p65",
+    "p66",
+    "p67",
+    "p68",
+    "p69",
+    "p70",
+    "p71"
+   ],
+   "parentes": [],
+   "estado": "documentado",
+   "nota": "Os noivos são os pais de Manuel Joaquim (casamento de 1855). Batem os quatro pais: Joaquim Duarte e Francisca Maria; Manoel Pacheco e Ignacia Maria, do Marmelete. Este assento põe Joaquim Duarte no Marmelete e Francisca Maria em Odiáxere; o de 1855 diz o contrário. Este é mais antigo e dá também a terra do pai dela, Ignacio Vicente, de Odiáxere.",
+   "transcricao": [
+    "[margem:] José Joaq.m e Fran.ca M.a, solteiros",
+    "Aos vinte e sete dias do mez de Setembro de mil oito centos trinta e hum, estando eu o Padre Antonio Dias André(?), Parocho desta Parochial Igreja de Marmelete, na minha presença e das testemunhas ao fim deste assignadas, se receberão por palavras de presente na forma do Sagrado Concilio Tridentino e Constituição deste Bispado José Joaquim, solteiro, filho legitimo de Joaquim Duarte, natural de Marmelete, e Francisca Maria, de Odiaxere, neto paterno de Manoel Duarte e Maria da Costa, desta freguezia de Marmelete, e materno d'Ignacio Vicente, de Odiaxere, e Catharina Alves, da Bordeira = com Francisca Maria, solteira, filha legitima de Manoel Pacheco e Ignacia Maria, do Val(?) d'Horta(?), desta freguezia de Marmelete, neta paterna de Bartholomeu Dias e Maria Pacheca, da mesma freguezia, e materna de José Fernandes e Maria Ro-drigues(?) … desta freguezia. Porquanto corridos os banhos onde competia e feitas todas as mais deligencias do estillo, não lhes resultou impedimento algum canonico que obstasse ao dito sacramento, que receberão in facie Ecclesiae na forma referida; e para constar fiz este termo, que assigno com as testemunhas infra, dia, mez e era ut supra.",
+    "O P.e Fr. Antonio Dias André(?) — Signal da test.a Fran.co Ignacio(?) (de cruz) — Signal da test.a Domingos Roza(?) (de cruz)"
+   ],
+   "duvidas": "Leem-se com dúvida: o apelido do pároco; o lugar «Val d'Horta» de Ignacia Maria; o apelido «Ro-drigues», partido entre duas linhas, e a palavra que se lhe segue; os nomes das duas testemunhas, que assinam de cruz. A ordem das terras dos pais do noivo (ele do Marmelete, ela de Odiáxere) é a inversa da do casamento de 1855."
+  },
+  {
    "id": "p-1831-gemeas",
    "lado": "paterno",
    "ano": 1831,
@@ -6079,13 +6235,13 @@ window.DADOS = {
    "falta": [
     "Assento de nascimento de Isabel Maria Alves (1), de 28 de dezembro de 1931: registo civil com menos de 100 anos, só por certidão de uma conservatória. Confirmaria onde nasceu (Olhão?).",
     "Batismo e data de nascimento de Teresa Joaquina (3) e os pais dela. Os livros de Bensafrim de 1906 a 1911 e o Registo Civil de Lagos não aparecem no DigitArq.",
-    "Batismo de Manuel Joaquim (8), talvez no Marmelete ou em Odiáxere, por volta de 1825–1835. Casamento de José Joaquim e Francisca Maria (16, 17), talvez no Marmelete. Pais de 72 a 79: Lagos, Cercal, Odemira e Alvor.",
+    "Batismo de Manuel Joaquim (8), depois de setembro de 1831, talvez no Marmelete (B10) ou em Odiáxere (B7). Batismos de José Joaquim e Francisca Maria (16, 17), no Marmelete, por volta de 1805–1812. Pais de 64 a 79: Marmelete, Odiáxere, Bordeira, Lagos, Cercal, Odemira e Alvor.",
     "Primeiro casamento de Jacinto d'Almeida (20). Batismos de Jacinto e de Joaquina Thereza (21). Pais de 40 a 43: livros de Aljezur, de Budens e de Bensafrim.",
     "Batismos de Domingos dos Reis (46) e Thereza de Jesus (47), por volta de 1770–1785, em Odiáxere e Lagos. Primeiro casamento de Thereza, com Ignacio Rodrigues. Pais de 184 a 187, de Odiáxere.",
     "Primeiro casamento de Joaquim José Barbudo, com Maria da Glória.",
     "Pais de António de Barbudo e Maria Caxeda/Paxeca (176, 177) e de António de Carvalho e Maria Fernandes (178, 179): antes de 1738 Bensafrim não tem livros em linha.",
     "Bisavós de Thereza Maria Pacheca (pais de 360 a 367), no livro C2 do Marmelete.",
-    "De onde vem o apelido Pacheca de Thereza. Pistas: Manuel Pacheco (34), do Marmelete; Maria Pacheca (177, leitura com dúvida); Manoel Pacheco, do Madronhal, padrinho em 1819; José Rodrigues Pacheco, talvez irmão de Thereza.",
+    "De onde vem o apelido Pacheca de Thereza. Pistas: Manuel Pacheco (34), do Marmelete; Maria Pacheca (177, leitura com dúvida); Manoel Pacheco, do Madronhal, padrinho em 1819; José Rodrigues Pacheco, talvez irmão de Thereza. Manuel Pacheco (34) é filho de Bartholomeu Dias e de Maria Pacheca (69), do Marmelete (casamento de 1831).",
     "Óbitos: nenhum lido neste lado."
    ],
    "procuras": [
@@ -6203,6 +6359,11 @@ window.DADOS = {
      "Batismo de Victorina Maria (9)",
      "Odiáxere B7, margens das imagens 76–81 (1830 a dezembro de 1831)",
      "Encontrado (gémeas Thereza e Victorina, 2-12-1831, imagens 81 e 82)."
+    ],
+    [
+     "Casamento de José Joaquim e Francisca Maria (16, 17)",
+     "Marmelete C6, margens das imagens 2–56 (1816 a setembro de 1831)",
+     "Encontrado (27-9-1831, imagem 56)."
     ]
    ],
    "armadilhas": [
@@ -6326,6 +6487,11 @@ window.DADOS = {
      "Odiáxere",
      "Batismos 1820–1835, PT/TT/PRQ/PLGS04/001/B7",
      "c79667f760b64f57aa1f0aa3de76c30d"
+    ],
+    [
+     "Marmelete",
+     "Casamentos 1816–1842, PT/TT/PRQ/PMCQ02/002/C6",
+     "99f1684e9e0547d188200930952bcb80"
     ]
    ]
   }
