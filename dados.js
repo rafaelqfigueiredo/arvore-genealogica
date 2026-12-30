@@ -1597,7 +1597,7 @@ window.DADOS = {
    "lado": "paterno",
    "sosa": 64,
    "nome": "Manoel Duarte",
-   "anos": "",
+   "anos": "1727",
    "estado": "documentado",
    "aka": "",
    "lugar": "Marmelete",
@@ -1606,7 +1606,8 @@ window.DADOS = {
     "[documentado] Filho de João Rodrigues e de Maria da Encarnação, do Marmelete (casamento de 1801).",
     "[provável] Nasceu depois de outubro de 1721, quando os pais casaram no Marmelete. O apelido Duarte vem do pai, João Rodrigues Duarte, e o nome do avô paterno, Manoel Rodrigues.",
     "[provável] Em dezembro de 1722 os pais batizaram uma filha, Maria, no Marmelete: deve ser irmã mais velha ou mais nova dele.",
-    "[provável] Um irmão, António, nasceu no Espigueiro a 8 de março de 1725."
+    "[provável] Um irmão, António, nasceu no Espigueiro a 8 de março de 1725.",
+    "[provável] Nasceu no Espigueiro no princípio de março de 1727 e recebeu os santos óleos no Marmelete a 9: o assento dá-o filho de João Rodrigues e de Maria da Encarnação Faria. O padrinho foi André da Costa, filho de Manoel Rodrigues, dos Silos, que deve ser tio dele."
    ]
   },
   {
@@ -1990,7 +1991,8 @@ window.DADOS = {
     "[provável] A irmã Maria da Costa, filha de Manoel Rodrigues e de Briatiz da Costa, dos Silos(?), casou no Marmelete a 16 de agosto de 1705 com Marcos Arnes(?), do Pé do Frio.",
     "[provável] Em dezembro de 1722 ele e Maria da Encarnação Faria batizaram a filha Maria; moravam no Espojeiro(?), no limite da freguesia.",
     "[provável] Em fevereiro de 1725 foi padrinho, com Andreza da Graça, de José, filho de S[ebastião?] Martins e Maria Andreza, das Lobeiras. Os dois são dados «moradores no Espigueiro».",
-    "[provável] Em março de 1725 batizou no Marmelete um filho, António; ainda morava no Espigueiro. O padrinho foi André da Costa, filho de Manoel Rodrigues, dos Silos, que deve ser irmão dele."
+    "[provável] Em março de 1725 batizou no Marmelete um filho, António; ainda morava no Espigueiro. O padrinho foi André da Costa, filho de Manoel Rodrigues, dos Silos, que deve ser irmão dele.",
+    "[provável] Em março de 1727 batizou o filho Manoel, no Espigueiro: deve ser Manoel Duarte (64). O padrinho voltou a ser André da Costa."
    ]
   },
   {
@@ -2008,7 +2010,8 @@ window.DADOS = {
     "[hipótese] A mãe pode chamar-se Andreza da Graça e não da Costa: a 3 de agosto de 1700 uma Andreza da Graça, filha de pais de Lagos, casou no Marmelete com Francisco Martins, viúvo, filho de Lourenço Martins. Não sei se é a mesma.",
     "[provável] No batismo da filha Maria, em dezembro de 1722, ela é «Maria da Encarnação Faria», como no casamento. Os padrinhos eram de Lagos, como os pais de Andreza da Graça, sua mãe provável.",
     "[provável] Em fevereiro de 1725 o marido e Andreza da Graça, ambos do Espigueiro, foram padrinhos juntos: deve ser a mãe dela, que vivia com eles.",
-    "[provável] Mãe de António, nascido no Espigueiro a 8 de março de 1725."
+    "[provável] Mãe de António, nascido no Espigueiro a 8 de março de 1725.",
+    "[provável] Mãe de Manoel, nascido no Espigueiro em março de 1727: deve ser Manoel Duarte (64)."
    ]
   },
   {
@@ -2490,7 +2493,8 @@ window.DADOS = {
     "[provável] Pai de João Rodrigues Duarte (128). Sabe-se pelo casamento do filho com Maria da Encarnação Faria, a 6 de outubro de 1721, no Marmelete; a família é dada «dos Silos»(?). O neto Manoel Duarte (64) tem o nome dele.",
     "[provável] Casou no Marmelete a 30 de agosto de 1683 com Beatris da Costa; o assento dá-o como filho de João Andrez e de Barbara Lourenço (512, 513), da freguesia.",
     "[provável] Vivia a 16 de agosto de 1705, quando a filha Maria da Costa casou no Marmelete; moravam nos Silos(?).",
-    "[provável] Em março de 1725 um André da Costa, solteiro, «filho de Manoel Rodrigues, dos Silos», foi padrinho do neto António, filho de João Rodrigues Duarte (128). Deve ser outro filho deste casal."
+    "[provável] Em março de 1725 um André da Costa, solteiro, «filho de Manoel Rodrigues, dos Silos», foi padrinho do neto António, filho de João Rodrigues Duarte (128). Deve ser outro filho deste casal.",
+    "[provável] Em março de 1727 André da Costa, «filho de Manoel Rodrigues, dos Silos», voltou a ser padrinho de um filho de João Rodrigues Duarte (128): Manoel, que deve ser Manoel Duarte (64)."
    ]
   },
   {
@@ -5205,7 +5209,7 @@ window.DADOS = {
    ],
    "nome": "Maria da Costa e André da Costa",
    "relacao": "irmãos prováveis de João Rodrigues Duarte",
-   "texto": "Filha de Manoel Rodrigues e de Briatiz da Costa, moradores nos Silos(?), os nomes e o sítio dos pais de João Rodrigues Duarte (128). Casou solteira no Marmelete a 16 de agosto de 1705 com Marcos Arnes(?), do Pé do Frio, filho de Lourenço Martins e de Anna(?) Luis, já defuntos. André da Costa, solteiro, «filho de Manoel Rodrigues, dos Silos», foi padrinho em março de 1725 de António, filho de João Rodrigues Duarte: deve ser irmão dele.",
+   "texto": "Filha de Manoel Rodrigues e de Briatiz da Costa, moradores nos Silos(?), os nomes e o sítio dos pais de João Rodrigues Duarte (128). Casou solteira no Marmelete a 16 de agosto de 1705 com Marcos Arnes(?), do Pé do Frio, filho de Lourenço Martins e de Anna(?) Luis, já defuntos. André da Costa, solteiro, «filho de Manoel Rodrigues, dos Silos», foi padrinho em março de 1725 de António, filho de João Rodrigues Duarte: deve ser irmão dele. Em março de 1727 foi outra vez padrinho, de Manoel, filho de João Rodrigues Duarte.",
    "estado": "provável",
    "membros": [
     {
@@ -5222,7 +5226,8 @@ window.DADOS = {
      "anos": "",
      "relacao": "irmão provável de João Rodrigues Duarte",
      "docs": [
-      "p-1725-batismo-antonio-filho-de-joao-rodrigues-duarte-maria-da-encarnacao-faria"
+      "p-1725-batismo-antonio-filho-de-joao-rodrigues-duarte-maria-da-encarnacao-faria",
+      "p-1727-batismo-manoel-filho-de-joao-rodrigues-maria-da-encarnacao-faria"
      ],
      "mesmosPais": true
     }
@@ -7187,6 +7192,41 @@ window.DADOS = {
     "O P.e Alex.e Pr.a Agoas"
    ],
    "duvidas": "Não leio o dia do nascimento nem a data do batismo. O nome e a terra da madrinha leem-se mal."
+  },
+  {
+   "id": "p-1727-batismo-manoel-filho-de-joao-rodrigues-maria-da-encarnacao-faria",
+   "lado": "paterno",
+   "ano": 1727,
+   "tipo": "Batismo",
+   "titulo": "Manoel, filho de João Rodrigues e Maria da Encarnação Faria, do Espigueiro",
+   "data": "2(?) de março de 1727 (nascimento); santos óleos a 9",
+   "local": "Marmelete, Monchique",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B3, imagem 48, página da direita, topo",
+   "link": "https://digitarq.arquivos.pt/details?id=c8d30e7165fb4115add4844098f73634",
+   "imagens": [
+    {
+     "f": "1727-batismo-manoel-filho-de-joao-rodrigues-maria-da-encarnacao-faria-marmelete-b3-img48.jpg",
+     "legenda": "O assento: «Manoel, filho de João Rodrigues e de sua molher M.a da Encarnação Faria, m.res no Espigueiro»; padrinho «André da Costa, solt.o, f.o de M.el Roiz dos Silos»."
+    }
+   ],
+   "pessoas": [
+    "p64",
+    "p128",
+    "p129",
+    "p256",
+    "p257"
+   ],
+   "parentes": [
+    "r-maria-da-costa"
+   ],
+   "estado": "provável",
+   "nota": "Manoel, filho de João Rodrigues (128) e de Maria da Encarnação Faria (129), moradores no Espigueiro, nasceu no princípio de março de 1727. Deve ser o batismo de Manoel Duarte (64): o casamento do neto, em 1801, dá-o filho de João Rodrigues e de Maria da Encarnação, e é o único Manoel deste casal encontrado de 1721 a 1727. O padrinho foi outra vez André da Costa, filho de Manoel Rodrigues, dos Silos, que deve ser tio dele.",
+   "transcricao": [
+    "[margem:] M.el",
+    "Manoel, filho de João Rodrigues e de sua molher M.a da Encarnação Faria, m.res no Espigueiro, limitte desta freg.a; nasceo aos dois(?) dias do mes de M.co de mil e sette centos e vinte e sette an.; foi baptizado por mim o P.e João de S. Tiago Dte, Cura nesta Igr.a, e depois os santos oleos aos nove dias do ditto mes e era; foi padrinho André da Costa, solt.o, f.o de M.el Roiz dos Silos desta freg.a, de que fiz este termo que assignei dia, mes, era ut supra.",
+    "O Cura João de S. Tiago Dte."
+   ],
+   "duvidas": "O dia do nascimento lê-se mal; tem de ser antes de 9, o dia dos santos óleos. Ainda não li os batismos do Marmelete depois de março de 1727: se aparecer outro Manoel do mesmo casal, este pode ter morrido pequeno."
   },
   {
    "id": "p-1728-casamento-lourenco-rodrigues-andrez-izabel-de-souza",
@@ -14289,7 +14329,7 @@ window.DADOS = {
     [
      "Batismos de 64, 65 e 68 a 71 e dos irmãos, de 1720 a 1750",
      "Marmelete B3 (1719 a 1756), imagem a imagem",
-     "Em curso (imagens 1 a 44, de dezembro de 1719 a junho de 1726). Na imagem 4 Izabel de Souza (365), solteira, é madrinha em fevereiro de 1720 (documento publicado). Na imagem 7 estão o batismo de Catherina, filha de José Rodrigues e de Anna do Corpo de Deos (junho de 1720), e o do primeiro filho de Manoel Dias e Maria Rodrigues (138 e 139), com uma Pachela, filha de Francisco Rodrigues Lopes (726), por madrinha (documentos publicados). Pista: em maio de 1720 (imagem 6) Andreza da Graça foi madrinha duas vezes, com Manoel Luis e com Manoel Alvares (talvez 259). Na imagem 9 Maria Rodrigues, filha de António Justo (276), da Esmoitada, é madrinha em novembro de 1720 (documento publicado). Pista: a mãe dessa criança, Margarida Fella, de Gueina, tem o apelido de Catherina Fella (141). Na imagem 10 está o batismo provável de Bartholomeu Dias (68), gémeo de Francisco, a 7 de dezembro de 1720 (documento publicado). Na imagem 13 António Justo e Izabel Fernandes (276, 277) batizam mais um filho Manoel em abril de 1721, com Maria Pachela (727) por madrinha (documento publicado). Pista: Francisco Rodrigues Andrez, casado, da Rua Nova, é padrinho em janeiro (imagem 12) e abril de 1721. Na imagem 15 Manoel Dias e Maria Rodrigues (138, 139), da Rua Nova, são padrinhos em julho de 1721 (documento publicado). Atenção: na imagem 14 há outro António Justo, casado com uma Francisca, no Besteiro(?). Em novembro de 1721 (imagem 16) Manoel Dias e Maria Rodrigues, da Rua Nova, voltam a ser padrinhos, de uma Maria de Gueyna. Na imagem 20 está o batismo de Ignes, filha de José Rodrigues e Anna do Corpo de Deos, em agosto de 1722 (documento publicado). Em novembro de 1722 (imagem 22) Manoel Dias e Maria Rodrigues, da Rua Nova, são padrinhos pela terceira vez, de Vicente, filho de António Rodrigues da Costa e de Catherina Jorge, dos Grelhos. Na imagem 23 está o batismo de Maria, filha de João Rodrigues Duarte e Maria da Encarnação Faria, em dezembro de 1722 (documento publicado). Em janeiro de 1723 (imagem 25) a madrinha de Francisco, filho de José Vicente e Madalena Vicente, da Malhada Velha, é «Maria Andreza», solteira, filha de António Justo, da Esmoitada: não sei se é a mesma Maria Rodrigues de 1720 ou outra irmã. Na mesma imagem está o batismo de António, filho de Domingos Fernandes e Catherina Fella, dos Grelhos (documento publicado). Na imagem 26 está o batismo de Joanna, filha de João Rodrigues e Joanna Maria, do Val da Cerva, em fevereiro de 1723 (documento publicado). Na imagem 29 está o batismo de António, filho de Izabel de Freitas, solteira, dos Grelhos, em junho de 1723 (documento publicado). Em outubro de 1723 (imagem 30) Manoel Dias e Maria Rodrigues, da Rua Nova, são padrinhos pela quarta vez, de Marianna, filha de Matheus Rodrigues e Agnes Luis, de Gueina. Na mesma imagem está o batismo de Simão, filho deles, em outubro de 1723 (documento publicado), e outro filho do António Justo casado com Francisca, do Besteiro(?). Em janeiro de 1724 (imagem 31) a madrinha de Francisco, filho de António Rodrigues da Costa e Catherina Jorge, dos Grelhos, é Madalena Lopes, solteira, filha de Francisco Rodrigues Lopes (726). Em agosto de 1724 (imagem 33) a filha de António Justo, da Esmoitada, volta a ser madrinha, com o mesmo apelido abreviado de 1723; o padrinho é Manoel Rodrigues, filho de António Pires «o Velho», dos Grelhos. Em outubro e novembro de 1724 (imagem 34) uma Joanna Maria, mulher de João Rodrigues, de Gueina, e depois João Rodrigues e Joanna Maria, do Val da Cerva (136 e 137), são padrinhos. Em fevereiro de 1725 (imagem 37) o padrinho de Angélica, dos Grelhos, é um filho solteiro de António Pires «o Velho»; não sei se tem relação com António Pires da Costa (130), que casou nos Grelhos nesse ano. Na mesma imagem João Rodrigues Duarte e Andreza da Graça, do Espigueiro, são padrinhos (documento publicado). Na imagem 38 (março e abril de 1725) estão António, filho de 128 e 129, e Pedro, filho de 136 e 137 (documentos publicados). Na mesma imagem André da Costa, filho de Manoel Rodrigues, dos Silos, é padrinho outra vez, de Cecília, do Pé do Frio. Na imagem 39 António Pires da Costa (130) aparece morador nos Grelhos em junho de 1725, e António Justo (276) batiza em casa um recém-nascido de Gueina em agosto (documentos publicados). Em setembro de 1725 (imagem 40) António Justo e a mulher, Izabel Fernandes (276 e 277), são padrinhos de Francisco, filho de António Duarte e Mariana de Faria, do Brandão. Não sei se António Duarte é parente de João Rodrigues Duarte (128), nem se Mariana de Faria é parente de Maria da Encarnação Faria (129). Em outubro de 1725 (imagem 41) está José, filho de Domingos Fernandes e Catherina Fella, dos Grelhos: deve ser o batismo de José Fernandes (70) (documento publicado). Na imagem 43 (março de 1726) estão Izabel, filha de 138 e 139, e Albano, filho de 130 e 131 (documentos publicados). Na mesma imagem há uma Joanna, filha de outro António Justo e de Joanna(?) Francisca, da Botteira(?)."
+     "Em curso (imagens 1 a 48, de dezembro de 1719 a março de 1727). Na imagem 4 Izabel de Souza (365), solteira, é madrinha em fevereiro de 1720 (documento publicado). Na imagem 7 estão o batismo de Catherina, filha de José Rodrigues e de Anna do Corpo de Deos (junho de 1720), e o do primeiro filho de Manoel Dias e Maria Rodrigues (138 e 139), com uma Pachela, filha de Francisco Rodrigues Lopes (726), por madrinha (documentos publicados). Pista: em maio de 1720 (imagem 6) Andreza da Graça foi madrinha duas vezes, com Manoel Luis e com Manoel Alvares (talvez 259). Na imagem 9 Maria Rodrigues, filha de António Justo (276), da Esmoitada, é madrinha em novembro de 1720 (documento publicado). Pista: a mãe dessa criança, Margarida Fella, de Gueina, tem o apelido de Catherina Fella (141). Na imagem 10 está o batismo provável de Bartholomeu Dias (68), gémeo de Francisco, a 7 de dezembro de 1720 (documento publicado). Na imagem 13 António Justo e Izabel Fernandes (276, 277) batizam mais um filho Manoel em abril de 1721, com Maria Pachela (727) por madrinha (documento publicado). Pista: Francisco Rodrigues Andrez, casado, da Rua Nova, é padrinho em janeiro (imagem 12) e abril de 1721. Na imagem 15 Manoel Dias e Maria Rodrigues (138, 139), da Rua Nova, são padrinhos em julho de 1721 (documento publicado). Atenção: na imagem 14 há outro António Justo, casado com uma Francisca, no Besteiro(?). Em novembro de 1721 (imagem 16) Manoel Dias e Maria Rodrigues, da Rua Nova, voltam a ser padrinhos, de uma Maria de Gueyna. Na imagem 20 está o batismo de Ignes, filha de José Rodrigues e Anna do Corpo de Deos, em agosto de 1722 (documento publicado). Em novembro de 1722 (imagem 22) Manoel Dias e Maria Rodrigues, da Rua Nova, são padrinhos pela terceira vez, de Vicente, filho de António Rodrigues da Costa e de Catherina Jorge, dos Grelhos. Na imagem 23 está o batismo de Maria, filha de João Rodrigues Duarte e Maria da Encarnação Faria, em dezembro de 1722 (documento publicado). Em janeiro de 1723 (imagem 25) a madrinha de Francisco, filho de José Vicente e Madalena Vicente, da Malhada Velha, é «Maria Andreza», solteira, filha de António Justo, da Esmoitada: não sei se é a mesma Maria Rodrigues de 1720 ou outra irmã. Na mesma imagem está o batismo de António, filho de Domingos Fernandes e Catherina Fella, dos Grelhos (documento publicado). Na imagem 26 está o batismo de Joanna, filha de João Rodrigues e Joanna Maria, do Val da Cerva, em fevereiro de 1723 (documento publicado). Na imagem 29 está o batismo de António, filho de Izabel de Freitas, solteira, dos Grelhos, em junho de 1723 (documento publicado). Em outubro de 1723 (imagem 30) Manoel Dias e Maria Rodrigues, da Rua Nova, são padrinhos pela quarta vez, de Marianna, filha de Matheus Rodrigues e Agnes Luis, de Gueina. Na mesma imagem está o batismo de Simão, filho deles, em outubro de 1723 (documento publicado), e outro filho do António Justo casado com Francisca, do Besteiro(?). Em janeiro de 1724 (imagem 31) a madrinha de Francisco, filho de António Rodrigues da Costa e Catherina Jorge, dos Grelhos, é Madalena Lopes, solteira, filha de Francisco Rodrigues Lopes (726). Em agosto de 1724 (imagem 33) a filha de António Justo, da Esmoitada, volta a ser madrinha, com o mesmo apelido abreviado de 1723; o padrinho é Manoel Rodrigues, filho de António Pires «o Velho», dos Grelhos. Em outubro e novembro de 1724 (imagem 34) uma Joanna Maria, mulher de João Rodrigues, de Gueina, e depois João Rodrigues e Joanna Maria, do Val da Cerva (136 e 137), são padrinhos. Em fevereiro de 1725 (imagem 37) o padrinho de Angélica, dos Grelhos, é um filho solteiro de António Pires «o Velho»; não sei se tem relação com António Pires da Costa (130), que casou nos Grelhos nesse ano. Na mesma imagem João Rodrigues Duarte e Andreza da Graça, do Espigueiro, são padrinhos (documento publicado). Na imagem 38 (março e abril de 1725) estão António, filho de 128 e 129, e Pedro, filho de 136 e 137 (documentos publicados). Na mesma imagem André da Costa, filho de Manoel Rodrigues, dos Silos, é padrinho outra vez, de Cecília, do Pé do Frio. Na imagem 39 António Pires da Costa (130) aparece morador nos Grelhos em junho de 1725, e António Justo (276) batiza em casa um recém-nascido de Gueina em agosto (documentos publicados). Em setembro de 1725 (imagem 40) António Justo e a mulher, Izabel Fernandes (276 e 277), são padrinhos de Francisco, filho de António Duarte e Mariana de Faria, do Brandão. Não sei se António Duarte é parente de João Rodrigues Duarte (128), nem se Mariana de Faria é parente de Maria da Encarnação Faria (129). Em outubro de 1725 (imagem 41) está José, filho de Domingos Fernandes e Catherina Fella, dos Grelhos: deve ser o batismo de José Fernandes (70) (documento publicado). Na imagem 43 (março de 1726) estão Izabel, filha de 138 e 139, e Albano, filho de 130 e 131 (documentos publicados). Na mesma imagem há uma Joanna, filha de outro António Justo e de Joanna(?) Francisca, da Botteira(?). Em novembro de 1726 (imagem 45) António Duarte e Mariana de Faria, do Brandão, batizaram outro Francisco. Em março de 1727 (imagem 48) está Manoel, filho de João Rodrigues e Maria da Encarnação Faria, do Espigueiro: deve ser o batismo de Manoel Duarte (64) (documento publicado)."
     ]
    ],
    "armadilhas": [
