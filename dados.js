@@ -296,7 +296,8 @@ window.DADOS = {
     "[documentado] Pai de Maximiana, avô materno de Domingos (1842) e de Leocadia (1843): os dois batismos dizem claramente «José de Campos». No de 1853 o nome parece «José dos Passos Campos». Os netos usaram depois o apelido Campos.",
     "[documentado] Já tinha morrido em março de 1838, quando a filha casou; o casamento parece chamar-lhe «Jozé do(s) S.… Campos».",
     "[provável] No batismo da filha Maximiana (1813) chama-se João da Silva Campos, natural de Sacavém, filho de João da Silva Campos e de Jozefa Maria. Os batismos dos netos chamam-lhe José; não sei qual dos dois nomes está certo.",
-    "[documentado] No batismo do neto José (1849) chama-se «João de Campos», já falecido, com a mulher «Maria dos Santos». É mais um assento que lhe chama João."
+    "[documentado] No batismo do neto José (1849) chama-se «João de Campos», já falecido, com a mulher «Maria dos Santos». É mais um assento que lhe chama João.",
+    "[provável] Casou em Sacavém a 19-8-1806 com Maria da Conceição, viúva de José da Cunha, com dispensa por serem parentes em terceiro grau. O assento chama-lhe João da Silva, natural e batizado em Sacavém, filho de João da Silva e de Jozefa Maria."
    ]
   },
   {
@@ -312,7 +313,8 @@ window.DADOS = {
     "[documentado] Mulher de José de Campos e mãe de Maximiana, pelos batismos de 1842, 1843 e 1853.",
     "[documentado] Já tinha morrido em março de 1838, quando a filha casou.",
     "[provável] Natural de Sacavém, filha de Marcos Antunes e de Anna Tereza, pelo batismo da filha Maximiana (1813).",
-    "[provável] No batismo do neto José (1849) a avó materna chama-se «Maria dos Santos», já falecida; nos outros assentos é Maria da Conceição."
+    "[provável] No batismo do neto José (1849) a avó materna chama-se «Maria dos Santos», já falecida; nos outros assentos é Maria da Conceição.",
+    "[provável] Era viúva de José da Cunha quando casou com João da Silva, a 19-8-1806, em Sacavém, onde tinha nascido. Os dois eram parentes em terceiro grau: tinham bisavós em comum."
    ]
   },
   {
@@ -435,7 +437,8 @@ window.DADOS = {
    "aka": "",
    "lugar": "",
    "texto": [
-    "[provável] Pai de João da Silva Campos (ou José de Campos), avô paterno de Maximiana, pelo batismo dela em 1813. Não sei onde nasceu nem quando morreu."
+    "[provável] Pai de João da Silva Campos (ou José de Campos), avô paterno de Maximiana, pelo batismo dela em 1813. Não sei onde nasceu nem quando morreu.",
+    "[provável] O casamento do filho, em 1806, chama-lhe João da Silva."
    ]
   },
   {
@@ -448,7 +451,8 @@ window.DADOS = {
    "aka": "",
    "lugar": "",
    "texto": [
-    "[provável] Mulher de João da Silva Campos, avó paterna de Maximiana, pelo batismo dela em 1813. Não sei mais nada."
+    "[provável] Mulher de João da Silva Campos, avó paterna de Maximiana, pelo batismo dela em 1813. Não sei mais nada.",
+    "[provável] Também nomeada no casamento do filho, em 1806."
    ]
   },
   {
@@ -7628,6 +7632,42 @@ window.DADOS = {
    "duvidas": "O segundo nome da madrinha lê-se com dúvida."
   },
   {
+   "id": "m-1806-casamento",
+   "lado": "materno",
+   "ano": 1806,
+   "tipo": "Casamento",
+   "titulo": "Casamento de João da Silva e Maria da Conceição, pais de Maximiana",
+   "data": "19 de agosto de 1806",
+   "local": "Ermida de Nossa Senhora da Vitória, que servia de igreja paroquial, Sacavém, Loures",
+   "cota": "PT/TT/PRQ/PLRS12/002/C5, imagem m0080 (fim da página da esquerda e começo da da direita)",
+   "link": "https://digitarq.arquivos.pt/fileViewer/62140f288e2b401ca57593c50f882fdc?isRepresentation=false&selectedFile=26516068&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "casamento1806-joao-maria.jpg",
+     "legenda": "Recorte do assento, nas duas páginas, com os nomes à margem (imagem m0080)"
+    },
+    {
+     "f": "plrs12-002-c5-m0080.jpg",
+     "legenda": "As duas páginas do livro de casamentos de Sacavém de 1792–1871 (imagem m0080)"
+    }
+   ],
+   "pessoas": [
+    "m54",
+    "m55",
+    "m108",
+    "m109"
+   ],
+   "parentes": [],
+   "estado": "provável",
+   "nota": "É muito provavelmente o casamento dos pais de Maximiana: o noivo, João da Silva, é filho de João da Silva e de Jozefa Maria, como o pai de Maximiana no batismo dela (1813), e a noiva é Maria da Conceição, também de Sacavém. O assento não diz os pais da noiva. Diz que ela era viúva de José da Cunha e que os noivos eram parentes em terceiro grau de consanguinidade, por isso tiveram uma dispensa do Papa. Terceiro grau quer dizer que tinham bisavós em comum. Encontrei-o pelo índice de noivos no começo do livro; numa primeira leitura das notas à margem tinha-me escapado.",
+   "transcricao": [
+    "À margem: «João da S.ª e Maria da Conc.am».",
+    "Aos dezanove dias do mez de Agosto de mil oito centos e seis, com banhos correntes e huma Bulla da Santa Sé Apostolica de Dispensa no parentesco de terceiro grao de consanguinidade, e sentenciada pelo Ex.mo Snr. Arcebispo de Lacedemonia, ás Portas de N. Senhora da Victoria que ao presente serve de Freg.ª, na minha presença e das testemunhas abaixo assignadas, com palavras de presente, como manda a Santa Madre Igreja Catholica Romana e Constituiçoens deste Patriarchado, se receberão por marido e mulher João da Silva e Maria da Conceição, elle filho de João da Silva e de Jozefa Maria, natural e baptizado na freg.ª de Sacavem, aonde se tem desobrigado as Quaresmas do estillo, e ella viuva de Joze da Cunha, natural e baptizada nesta mesma Freg.ª, aonde enviuvou e se tem desobrigado as Quaresmas do estillo. E p.ª constar fiz este assento, que assignei com as testemunhas presentes Joze Antunes, João Manoel. Era ut supra.",
+    "O Encomendado João Baptista das Neves. Joze + Antunes. João + Manoel."
+   ],
+   "duvidas": "Lê-se bem. O dia («dezanove») está por extenso e o assento seguinte é de 22 de setembro de 1806. Não sei se a testemunha José Antunes era parente de Marcos Antunes, pai da noiva no batismo de Maximiana."
+  },
+  {
    "id": "m-1813-maximiana",
    "lado": "materno",
    "ano": 1813,
@@ -10949,7 +10989,7 @@ window.DADOS = {
     "Óbito de Manuel Ferreira Aresta, viúvo em 1896: não está nos óbitos de Apelação de 1897 a 1905 nem nos de Sacavém de 1897 a 1910; talvez tenha morrido noutra freguesia.",
     "Casamento de Domingos Ignacio de Campos e Joanna da Conceição(?) Campos, e os batismos dos quatro filhos (menores em 1908), em Sacavém.",
     "Que foi feito de Leocadia (n. 1843); mais filhos de Luiz Ignacio e Maximiana nos batismos de Sacavém de 1838 a 1859; batismo de Luiz Ignacio em Santa Iria de Azóia (depois de 1809); o parentesco entre os dois (dispensa de consanguinidade em 1838).",
-    "Casamento de João da Silva Campos (ou José de Campos) e Maria da Conceição em Sacavém (antes de 1813), e os batismos dos dois, que dariam os pais dos quatro bisavós Campos e Antunes.",
+    "Batismos de João da Silva e de Maria da Conceição em Sacavém (antes de 1780: não há livro de batismos de 1780 a 1801), o primeiro casamento dela com José da Cunha, e irmãos mais velhos de Maximiana, nascidos entre 1807 e 1812.",
     "Casamento de José Ignacio de Campos (n. 1849) com Lucia(?) Maria, em Sacavém.",
     "Óbito de Luiza do Rosário, antes de dezembro de 1896: não está nos óbitos de Apelação de 1885 a 1896; talvez tenha morrido antes de 1885 ou noutra freguesia."
    ],
@@ -11171,8 +11211,8 @@ window.DADOS = {
     ],
     [
      "Casamento de João da Silva Campos (ou José de Campos) e Maria da Conceição, pais de Maximiana",
-     "Casamentos de Sacavém de cerca de 1802 ao começo de 1813 (livro de 1792–1871, nomes à margem)",
-     "Não encontrei. Nesses anos há um João da S.ª, filho de Feliz de Campos e de Roza Maria, que casou por volta de 1806 com Maria do Rozario: os pais e a noiva são outros. Algumas notas à margem de 1802–1805 estão muito apagadas. Talvez tenham casado antes de 1802 ou noutra freguesia."
+     "Casamentos de Sacavém de 1802 a 1813 (livro de 1792–1871): primeiro pelas notas à margem, depois pelo índice de noivos no começo do livro",
+     "Encontrado pelo índice: 19-8-1806, imagem m0080. Na leitura das margens tinha-me escapado. Há outro João da S.ª, filho de Feliz de Campos e de Roza Maria, que casou por volta de 1806 com Maria do Rozario: os pais e a noiva são outros."
     ],
     [
      "Vitor Manuel da Costa e Silva (n. 1938) e a mãe, Gabriela Costa e Silva",
