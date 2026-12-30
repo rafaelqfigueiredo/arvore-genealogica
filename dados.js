@@ -1175,7 +1175,8 @@ window.DADOS = {
     "[documentado] Avó paterna de Manuel Joaquim (casamento de 1855).",
     "[documentado] De Odiáxere, segundo o casamento do filho (casamento de 1831); o de 1855 dá-a do Marmelete. Filha de Ignacio Vicente, de Odiáxere, e de Catharina Alves, da Bordeira.",
     "[documentado] O batismo do neto (1832) também a dá de Odiáxere.",
-    "[documentado] Casou solteira em Odiáxere a 19 de maio de 1801 com Joaquim Duarte. Filha de Ignacio Vicente e de Catharina Alvares; os avós, Vicente Annes(?) e Maria Gonçalves, Manoel Marreiros e Marianna Dias, são dados como «naturaes dos Montes Ruivos desta freguezia» de Odiáxere."
+    "[documentado] Casou solteira em Odiáxere a 19 de maio de 1801 com Joaquim Duarte. Filha de Ignacio Vicente e de Catharina Alvares; os avós, Vicente Annes(?) e Maria Gonçalves, Manoel Marreiros e Marianna Dias, são dados como «naturaes dos Montes Ruivos desta freguezia» de Odiáxere.",
+    "[documentado] Tinha uma irmã, Vicencia Joaquina, casada com António Pedro, de Monchique, e moradora no Monte Ruivo, em Odiáxere; a filha delas, Ignacia, foi batizada em Odiáxere a 12 de setembro de 1802."
    ]
   },
   {
@@ -1412,7 +1413,8 @@ window.DADOS = {
    "lugar": "Odiáxere",
    "texto": [
     "[documentado] Avô materno de José Joaquim (casamento de 1831). De Odiáxere.",
-    "[documentado] Filho de Vicente Annes(?) e de Maria Gonçalves (casamento de 1801). O assento dá a família toda dos Montes Ruivos, em Odiáxere; o neto Manuel Joaquim viveu em Odiáxere, no Monte Ruivo."
+    "[documentado] Filho de Vicente Annes(?) e de Maria Gonçalves (casamento de 1801). O assento dá a família toda dos Montes Ruivos, em Odiáxere; o neto Manuel Joaquim viveu em Odiáxere, no Monte Ruivo.",
+    "[documentado] «Natural desta freguezia» de Odiáxere (batismo da neta Ignacia, 1802)."
    ]
   },
   {
@@ -1426,7 +1428,8 @@ window.DADOS = {
    "lugar": "Bordeira",
    "texto": [
     "[documentado] Avó materna de José Joaquim (casamento de 1831). Da Bordeira.",
-    "[documentado] Filha de Manoel Marreiros e de Marianna Dias (casamento de 1801). Aqui o assento dá-a, com a família, dos Montes Ruivos, em Odiáxere; o casamento do neto, em 1831, dá-a da Bordeira."
+    "[documentado] Filha de Manoel Marreiros e de Marianna Dias (casamento de 1801). Aqui o assento dá-a, com a família, dos Montes Ruivos, em Odiáxere; o casamento do neto, em 1831, dá-a da Bordeira.",
+    "[documentado] «Natural da Bordeira» (batismo da neta Ignacia, 1802), como diz o casamento de 1831. A frase do casamento de 1801 que dá a família «dos montes ruivos» refere-se aos avós da noiva, não a ela."
    ]
   },
   {
@@ -2920,6 +2923,30 @@ window.DADOS = {
      "docs": []
     }
    ]
+  },
+  {
+   "id": "r-vicencia-joaquina",
+   "lado": "paterno",
+   "ancora": [
+    "p33",
+    "p66",
+    "p67"
+   ],
+   "nome": "Vicencia Joaquina",
+   "relacao": "irmã de Francisca Maria",
+   "texto": "Filha de Ignacio Vicente e de Catharina Alves. Casada com António Pedro, natural de Monchique, filho de Pedro Furtado, de Monchique, e de Victoria Maria, de Bensafrim. Moravam no Monte Ruivo, em Odiáxere, onde a filha Ignacia nasceu a 4 de setembro de 1802.",
+   "estado": "documentado",
+   "membros": [
+    {
+     "nome": "Vicencia Joaquina",
+     "anos": "",
+     "relacao": "irmã de Francisca Maria",
+     "docs": [
+      "p-1802-ignacia"
+     ],
+     "mesmosPais": true
+    }
+   ]
   }
  ],
  "documentos": [
@@ -3730,7 +3757,39 @@ window.DADOS = {
     "Aos dezanove dias do mes de Maio de mil oito centos e hum annos, se receberão por palavras de prezente, na forma do Sagrado Concilio Trident. e Const. deste Bispado, na minha prezença, e das testemunhas Manoel Roiz de Gueina(?), e Manoel Furtado da freguezia de Bemsafrim, in facie Ecclesiae, Joaquim Duarte solteiro filho de Manoel Duarte e de Maria da Costa naturaes de Marmelete, neto paterno de João Roiz e de Maria da Incarnação, e materno de Antonio Pires e de Izabel de Freitas, todos da dita freguezia de Marmelite: e Francisca Maria solteira filha de Ignacio Vicente e de Catharina Alvares, neta paterna de Vicente An-nes(?) e de Maria Gonsalves, e materna de Manoel Marreiros e de Marianna Dias todos naturaes dos montes ruivos(?) desta freguezia, e que para constar fiz este termo que assinei.",
     "O C.(?) Bern.do Luiz Machado Cur.a(?) de B.(?) — Sinal de M.el + Roiz — Sinal de M.el + Furtado"
    ],
-   "duvidas": "Leem-se com dúvida: o apelido «An-nes», partido entre duas linhas; o lugar da primeira testemunha («de Gueina»); «montes ruivos», que se lê bem mas sem maiúscula; o título do padre que assina («Cur.a de B.», talvez cura de Bensafrim). Não é claro se «todos naturaes dos montes ruivos» inclui os pais da noiva ou só os avós."
+   "duvidas": "Leem-se com dúvida: o apelido «An-nes», partido entre duas linhas; o lugar da primeira testemunha («de Gueina»), que deve ser a Torre de Gueina, em Bensafrim, como no batismo de 1802; «montes ruivos», que se lê bem mas sem maiúscula; o título do padre que assina («Cur.a de B.», talvez cura de Bensafrim). O batismo de 1802 dá Catharina Alves natural da Bordeira; por isso «todos naturaes dos montes ruivos» deve referir-se só aos avós da noiva."
+  },
+  {
+   "id": "p-1802-ignacia",
+   "lado": "paterno",
+   "ano": 1802,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Ignacia, sobrinha de Francisca Maria",
+   "data": "12 de setembro de 1802 (nasceu a 4 de setembro)",
+   "local": "Odiáxere, Lagos",
+   "cota": "PT/TT/PRQ/PLGS04/001/B5, imagem 11, página da esquerda",
+   "link": "https://digitarq.arquivos.pt/details?id=9ca72def59124324ba075125fdfbf2fc",
+   "imagens": [
+    {
+     "f": "1802-batismo-ignacia-sobrinha-francisca-maria-odiaxere-b5-img11.jpg",
+     "legenda": "Primeiro assento da página da esquerda da imagem 11. Na margem: «Ignacia»."
+    }
+   ],
+   "pessoas": [
+    "p66",
+    "p67"
+   ],
+   "parentes": [
+    "r-vicencia-joaquina"
+   ],
+   "estado": "documentado",
+   "nota": "A mãe, Vicencia Joaquina, é irmã de Francisca Maria (33): as duas são filhas de Ignacio Vicente e de Catharina Alves. Este assento confirma que Ignacio Vicente era natural de Odiáxere e Catharina Alves da Bordeira, e mostra a família a viver no Monte Ruivo. Os padrinhos moravam na Torre de Gueina, em Bensafrim, o lugar da testemunha «Manoel Roiz de Gueina» do casamento de 1801.",
+   "transcricao": [
+    "[margem:] Ignacia",
+    "No dia doze de Setembro de mil oito centos e doiz o Padre Miguel Carlos de Mira Escalço(?), actual Paroco nesta Parochial do Diaxere, baptizei e puz os Santos Oleos a Ignacia, filha de Antonio Pedro, natural de Monchique, e de Vicencia Joaquina, natural, e moradores no monte Ruivo desta dita freguezia do Diaxere, tido do primeiro Matrimonio entre ambos, neta paterna de Pedro Furtado, natural de Monchique, e de Victoria Maria, natural de Bem Safrim, e materna de Ignacio Vicente, natural desta freguezia do Diaxere, e de Catharina Alves, natural da Bordeira; nasceo aos quatro do dito mez, era supra; forão padrinhos Manoel Roiz Pacheco(?) e sua molher Ignacia Maria, moradores na Torre de Gueina, freguezia de Bem Safrim; de que fiz este termo que assignei.",
+    "O Par.co Miguel Carlos de Mira Escalço(?)"
+   ],
+   "duvidas": "O ano está escrito por extenso («e doiz»); confirma-se pela ordem do livro: a página antes tem agosto e a seguinte janeiro de 1803. Leem-se com dúvida o apelido do pároco e o do padrinho («Pacheco»). Não sei se estes padrinhos, Manoel Rodrigues Pacheco e Ignacia Maria, são os pais de Francisca Maria (17), Manoel Pacheco e Ignacia Maria: os nomes batem, mas em 1831 esses moravam no Marmelete e não li mais nada que os ligue. Fica como hipótese."
   },
   {
    "id": "m-1803-felisardo",
@@ -6706,6 +6765,11 @@ window.DADOS = {
      "Casamento de Joaquim Duarte e Francisca Maria (32, 33)",
      "Odiáxere C4 (1802–1815), margens das 46 imagens; Odiáxere C3 (1789–1818), imagens 1–50",
      "Não está no C4. Encontrado no C3 (19-5-1801, imagem 50)."
+    ],
+    [
+     "Família de Francisca Maria (33) em Odiáxere",
+     "Odiáxere B5 (1801–1815), margens das imagens 3–16",
+     "Encontrado o batismo de Ignacia (12-9-1802, imagem 11), filha da irmã Vicencia Joaquina."
     ]
    ],
    "armadilhas": [
@@ -6849,6 +6913,11 @@ window.DADOS = {
      "Odiáxere",
      "Casamentos 1802–1815, PT/TT/PRQ/PLGS04/002/C4",
      "f5c033fa9c53463ca16e07b28212582b"
+    ],
+    [
+     "Odiáxere",
+     "Batismos 1801–1815, PT/TT/PRQ/PLGS04/001/B5",
+     "9ca72def59124324ba075125fdfbf2fc"
     ]
    ]
   }
