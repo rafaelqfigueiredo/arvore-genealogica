@@ -2164,7 +2164,7 @@ window.DADOS = {
    ],
    "nome": "Hermínia e Francisco",
    "relacao": "primos direitos de Bebiana do Rosário",
-   "texto": "Filhos de Ventura Ferreira e de Carolina da Conceição, solteiros, em Sacavém; o pai reconheceu-os nos assentos. Hermínia nasceu a 4-11-1896 e foi batizada a 14-2-1897; a madrinha, Bibiana Ferreira, operária na fábrica de louça, pode ser a prima Bebiana do Rosário (hipótese). Francisco nasceu a 17-9-1898, foi batizado a 4-9-1899, com a irmã Hermínia por madrinha, e morreu a 23-7-1900 (nota à margem).",
+   "texto": "Filhos de Ventura Ferreira e de Carolina da Conceição, solteiros, em Sacavém; o pai reconheceu-os nos assentos. Hermínia nasceu a 4-11-1896 e foi batizada a 14-2-1897; a madrinha, Bibiana Ferreira, operária na fábrica de louça, pode ser a prima Bebiana do Rosário (hipótese). Francisco nasceu a 17-9-1898, foi batizado a 4-9-1899, com a irmã Hermínia por madrinha, e morreu a 23-7-1900, com 22 meses, na Rua José Luiz de Moraes, em Sacavém.",
    "estado": "documentado",
    "membros": [
     {
@@ -2181,7 +2181,8 @@ window.DADOS = {
      "anos": "1898 – 1900",
      "relacao": "primo direito de Bebiana do Rosário",
      "docs": [
-      "m-1899-francisco"
+      "m-1899-francisco",
+      "m-1900-francisco"
      ]
     }
    ]
@@ -5500,6 +5501,40 @@ window.DADOS = {
    "duvidas": "Lê-se bem. «filho il-legitimo» está partido entre duas linhas; os pais eram solteiros, por isso é «illegitimo»."
   },
   {
+   "id": "m-1900-francisco",
+   "lado": "materno",
+   "ano": 1900,
+   "tipo": "Óbito",
+   "titulo": "Óbito de Francisco, filho de Ventura Ferreira, com 22 meses",
+   "data": "23 de julho de 1900, às duas da manhã",
+   "local": "Rua José Luiz de Moraes, Sacavém, Loures",
+   "cota": "PT/TT/PRQ/PLRS12/003/00024, 1900, n.º 36, fl. 11v, imagem m0028",
+   "link": "https://digitarq.arquivos.pt/fileViewer/f7572d45a2ab4548ae50152f8b680189?isRepresentation=false&selectedFile=26522069&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "francisco1900-obito.jpg",
+     "legenda": "Recorte do assento n.º 36 (imagem m0028)"
+    },
+    {
+     "f": "plrs12-003-00024-m0028.jpg",
+     "legenda": "Folha 11v do livro (imagem m0028)"
+    }
+   ],
+   "pessoas": [],
+   "parentes": [
+    "r-filhos-ventura",
+    "r-ventura"
+   ],
+   "estado": "documentado",
+   "nota": "É o óbito anotado à margem do batismo de 1899 (mesma data e mesma folha 11v), com os mesmos pais. Este assento chama-lhe «filho legítimo» e à mãe «Carolina da Purificação»; no batismo, dez meses antes, os pais eram solteiros. Não encontrei o casamento deles em Sacavém entre setembro de 1899 e julho de 1900, por isso «legítimo» pode ser um engano do pároco.",
+   "transcricao": [
+    "À margem: «N.º 36 — Francisco».",
+    "Aos vinte e tres dias do mez de Julho do anno de mil nove centos, pelas duas horas da manhã, na rua José Luiz de Moraes, d'esta freguezia de Nossa Senhora da Purificação de Sacavem, concelho de Loures, Patriarchado de Lisboa, falleceu um individuo do sexo masculino por nome Francisco, de vinte e dois mezes d'edade, natural d'esta freguezia onde era parochiano e morador, filho legitimo de Ventura Ferreira, natural da freguezia d'Appelação, e de Carolina da Purificação, natural d'esta freguezia, o qual foi sepultado no cemiterio publico d'esta freguezia. E para constar lavrei em duplicado este assento que assigno. Era ut supra.",
+    "O Prior Porphyrio da Cruz Quintella"
+   ],
+   "duvidas": "Lê-se bem."
+  },
+  {
    "id": "m-1901-arthur",
    "lado": "materno",
    "ano": 1901,
@@ -5845,12 +5880,11 @@ window.DADOS = {
     "Óbitos de José Mendes (n. 1874) e de Bebiana do Rosário.",
     "Batismos de Sacavém: índices de 1888, 1893 e 1894, e os livros de 1903 a 1905, que não têm índice, à procura de mais filhos de Bernardino e Victorina e de Amélia e João José Vaz.",
     "Batismo de Aurélio (n. 15-3-1901), talvez em Apelação, a terra da mãe.",
-    "Óbito de Francisco, filho de Ventura Ferreira, em Sacavém (23-7-1900); se Ventura e Carolina casaram e tiveram mais filhos depois de 1899.",
+    "Se Ventura Ferreira e Carolina da Conceição casaram e tiveram mais filhos depois de 1899; batismos de Ventura e de Felismina do Rosário em Apelação.",
     "Se Bibiana (n. 1903) sobreviveu: o batismo não tem averbamentos.",
     "Nome próprio do marido de Maria José (casamento n.º 274 de 1927, no Porto); filhos dela e de Leopoldo, já no registo civil.",
     "Se Maria Fernanda e Perfeito de Jesus Monteiro tiveram filhos, e os nomes: só a família o sabe.",
     "Batismo de José Mendes (pai, c. 1844) fora dos anos já lidos, ou noutra freguesia de Oleiros.",
-    "Batismos de Ventura Ferreira e Felismina do Rosário em Apelação.",
     "Batismos de Daniel Rasteiro e Anna de Jesus em Tentúgal, quando o catálogo do Arquivo da Universidade de Coimbra voltar a funcionar.",
     "Casamento de Joaquim José de Sequeira e Maria do Rosário, antes de 1836; batismo de Maria do Rosário no Milharado (livro de 1786–1820, sem índice).",
     "Batismo de José de Sequeira (248) e casamento dele com Elena Maria, em Apelação, antes de 1773: os livros em linha começam depois.",
@@ -6006,6 +6040,11 @@ window.DADOS = {
      "Batismos dos filhos de Ventura Ferreira",
      "Batismos de Sacavém de 1897 (índice e margens) e 1899 (índice e assento n.º 50)",
      "Encontrados: Hermínia, batizada a 14-2-1897 (n.º 5), e Francisco, batizado a 4-9-1899 (n.º 50), ambos netos paternos de Manuel Ferreira (Aresta) e Luiza do Rosário, o que confirma que Ventura é irmão de Victorina."
+    ],
+    [
+     "Óbito de Francisco, filho de Ventura Ferreira",
+     "Óbitos de Sacavém de 1900 (folha 11v, dada à margem do batismo); casamentos de Sacavém de 1899 (margens) e 1900 (até julho)",
+     "Encontrado: 23-7-1900, n.º 36. Nos casamentos não vi Ventura Ferreira."
     ]
    ],
    "livros": [

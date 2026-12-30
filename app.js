@@ -587,7 +587,7 @@
     if (d.nota) h += '<p class="nota-doc">' + esc(d.nota) + '</p>';
     h += '<h3>Transcrição</h3><div class="transcricao">' + d.transcricao.map(linhaTranscricao).join('') + '</div>';
     if (d.duvidas) h += '<h3>Leituras com dúvida</h3><p class="duvidas">' + esc(d.duvidas) + '</p>';
-    h += '<h3>Pessoas da árvore neste documento</h3><div class="pessoas-doc">' + d.pessoas.map(function (id) {
+    if (d.pessoas.length) h += '<h3>Pessoas da árvore neste documento</h3><div class="pessoas-doc">' + d.pessoas.map(function (id) {
       var p = pessoas[id]; return '<button type="button" data-pessoa="' + id + '">' + esc(p.nome) + ' · ' + p.sosa + '</button>';
     }).join('') + '</div>';
     h += '<div class="navega">' + (ant ? '<button type="button" class="botao" data-ir-doc="' + ant.id + '">← ' + ant.ano + '</button>' : '<span></span>') +
