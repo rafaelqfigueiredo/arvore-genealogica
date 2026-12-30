@@ -2630,7 +2630,8 @@ window.DADOS = {
     "[provável] Casou no Marmelete a 30 de junho de 1728 com Lourenço Rodrigues Andrez, viúvo, da Rua Nova. Era solteira, filha de Francisco(?) de Souza e de Maria Jorge(?), já defuntos, dos Grelhos.",
     "[provável] A irmã Anna de Souza(?), filha de Francisco de Souza e de Maria Jorge, dos Grelhos, casou no Marmelete a 11 de julho de 1702 com Vicente Duarte.",
     "[provável] Outra irmã, Maria de Jesus(?), filha de Francisco de Souza e de Maria Jor[ge](?), dos Grelhos, casou no Marmelete a 26 de agosto de 1704 com António Rodrigues, do Alferce.",
-    "[provável] A irmã Anna do Corpo de Deos, viúva de Vicente Duarte, casou outra vez no Marmelete a 3 de agosto de 1706 com José Rodrigues, irmão do marido da irmã Maria."
+    "[provável] A irmã Anna do Corpo de Deos, viúva de Vicente Duarte, casou outra vez no Marmelete a 3 de agosto de 1706 com José Rodrigues, irmão do marido da irmã Maria.",
+    "[provável] Em fevereiro de 1720, ainda solteira, foi madrinha de Maria, filha de Pedro(?) de Souza e de Catherina da Costa, dos Grelhos; o assento dá-a como filha de Francisco de Souza e de Maria Jorge."
    ]
   },
   {
@@ -3112,7 +3113,8 @@ window.DADOS = {
    "texto": [
     "[provável] Pai de Izabel de Souza (365). Sabe-se pelo casamento da filha com Lourenço Rodrigues Andrez, a 30 de junho de 1728, no Marmelete; já tinha morrido e a família morava nos Grelhos. O nome próprio está abreviado «Fr.co». A filha usa o apelido dele.",
     "[provável] Vivia a 11 de julho de 1702, quando a filha Anna casou no Marmelete. Esse assento escreve o nome por extenso, «Fran.co de Souza», morador nos Grelhos.",
-    "[provável] Pai também de Maria de Jesus(?), que casou no Marmelete a 26 de agosto de 1704; o assento não o dá como defunto."
+    "[provável] Pai também de Maria de Jesus(?), que casou no Marmelete a 26 de agosto de 1704; o assento não o dá como defunto.",
+    "[provável] Em fevereiro de 1720 a filha Izabel, solteira, foi madrinha no Marmelete; o assento escreve «Fran.co de Souza» por extenso."
    ]
   },
   {
@@ -3126,7 +3128,8 @@ window.DADOS = {
    "lugar": "Grelhos, Marmelete",
    "texto": [
     "[provável] Mãe de Izabel de Souza (365). Já tinha morrido quando a filha casou no Marmelete, a 30 de junho de 1728. O apelido lê-se com dúvida.",
-    "[provável] O assento de 11 de julho de 1702, do casamento da filha Anna, escreve claramente «M.a Jorge», moradora nos Grelhos com o marido. Não é dada como defunta."
+    "[provável] O assento de 11 de julho de 1702, do casamento da filha Anna, escreve claramente «M.a Jorge», moradora nos Grelhos com o marido. Não é dada como defunta.",
+    "[provável] Em fevereiro de 1720 a filha Izabel, solteira, foi madrinha no Marmelete; o assento escreve claramente «M.a Jorge»."
    ]
   },
   {
@@ -6112,6 +6115,37 @@ window.DADOS = {
     "O Cura João de Almeida(?) […]"
    ],
    "duvidas": "O nome do lugar («Negrais»?), o dia do nascimento e o nome do cura leem-se com dúvida. A ligação a João Simões (498) é provável."
+  },
+  {
+   "id": "p-1720-batismo-maria-madrinha-izabel-de-souza",
+   "lado": "paterno",
+   "ano": 1720,
+   "tipo": "Batismo",
+   "titulo": "Izabel de Souza, solteira, madrinha de uma Maria nos Grelhos",
+   "data": "1 de fevereiro de 1720 (nascimento); batismo a 8",
+   "local": "Marmelete, Monchique",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B3, imagem 3, fundo da página da direita, e imagem 4, alto da página da esquerda",
+   "link": "https://digitarq.arquivos.pt/details?id=c8d30e7165fb4115add4844098f73634",
+   "imagens": [
+    {
+     "f": "1720-batismo-maria-madrinha-izabel-de-souza-marmelete-b3-img3-4.jpg",
+     "legenda": "Em cima, o começo do assento no fundo da imagem 3; em baixo, o resto, no alto da imagem 4: a madrinha é «Izabel de Souza, solteira, filha de Francisco de Souza e de Maria Jorge»."
+    }
+   ],
+   "pessoas": [
+    "p365",
+    "p730",
+    "p731"
+   ],
+   "parentes": [],
+   "estado": "provável",
+   "nota": "Batismo de Maria, filha de Pedro(?) de Souza e de Catherina da Costa, moradores nos Grelhos. Os padrinhos foram o alferes João Gonçalves, do regimento de Lagos, e Izabel de Souza, solteira, filha de Francisco de Souza e de Maria Jorge. São os nomes dos pais de Izabel de Souza (365), que casou solteira em 1728: é ela, oito anos antes do casamento. O assento escreve por extenso «Fran.co de Souza» e «M.a Jorge». O pai da criança, também de Souza e dos Grelhos, pode ser parente dela.",
+   "transcricao": [
+    "[margem:] M.a",
+    "Ao primeiro dia do mes de Fev.ro de mil e sete centos e vinte annos nasceo M.a, f.a de [mudança de página] P[e]dro(?) de Souza e de sua m.er Catherina da Costa, m.res nos Gralhos. Eu o P.e Gar. Roiz Lima, Cura nesta Ig.a de Nossa Snr.a da Encarnação do Lugar do Marmelete, a baptizei e pus os Santos Oleos aos oito dias do ditto mes. Forão padrinhos o Alferes João Gonçalves, do Regim.to de Lagos, e Izabel de Souza, solteira, f.a de Fran.co de Souza e de M.a Jorge, de que fiz este termo e assignei.",
+    "O Cura Gar. Roiz Lima."
+   ],
+   "duvidas": "O nome do pai da criança lê-se mal («P[e]dro»?). O assento não diz se Francisco de Souza e Maria Jorge ainda eram vivos; em 1728 já eram defuntos."
   },
   {
    "id": "p-1721-casamento-joao-rodrigues-duarte-maria-da-encarnacao",
@@ -13064,6 +13098,11 @@ window.DADOS = {
      "Casamentos de 256 a 287 e de 360 e 361, anteriores a 1710",
      "Marmelete C1 (1679 a 1710), página a página a partir da imagem 4",
      "Lido até ao fim (imagens 4 a 87, de 1679 a janeiro de 1711; a imagem 77 repete a 76 e falta pelo menos uma folha entre as imagens 86 e 87). Não estão neste livro os casamentos de 258 e 259, 260 e 261, 284 a 287, 360 e 361, 726 e 727 e 732 a 735, nem o primeiro casamento de 362 e o de 364: devem ter casado antes de 1679, noutra freguesia (Monchique, Aljezur ou Bensafrim) ou numa folha que falta. Na imagem 82 está o segundo casamento de Vicente Francisco, viúvo de Izabel Pires, irmã provável de Margarida Lourenço (281), a 2-10-1708 (documento publicado). Nas imagens 77 e 78 está o segundo casamento de Anna do Corpo de Deos, irmã provável de Izabel de Souza (365), a 3-8-1706 (documento publicado). Nas imagens 73 e 74 está o casamento de Maria da Costa, irmã provável de João Rodrigues Duarte (128), a 16-8-1705 (documento publicado). Na imagem 71 está o casamento de Maria de Jesus(?), outra irmã provável de Izabel de Souza (365), a 26-8-1704 (documento publicado). Na imagem 68 está o segundo casamento de Margarida Lourenço (281), viúva de Phelippe Lourenço, com José Marreiro Furtado, a 24-8-1703 (documento publicado). Nas imagens 64 a 66 estão os casamentos de Anna de Souza, irmã provável de Izabel de Souza (365), a 11-7-1702, e de Maria Alvares, irmã provável de Domingos Fernandes (140), a 12-8-1702 (documentos publicados). Em 1701 o cura passou a ser Jorge Dias Cavaco. Na imagem 63 está o casamento de Izabel Pires, irmã provável de Margarida Lourenço (281), a 22-9-1700 (documento publicado). Na imagem 62 estão dois casamentos de julho e agosto de 1700 que podem tocar a árvore, publicados como hipótese: Maria Pacheca, viúva de Manoel Rodrigues (talvez 278 e 279), casou outra vez; e Andreza da Graça (talvez 259) casou com Francisco Martins, filho de Lourenço Martins. Na imagem 53 está o casamento de António Justo e Izabel Fernandes (276, 277), a 9-10-1696, com os pais de ambos (552 a 555) (documento publicado). Na imagem 44 estão os casamentos de Briatis Fernandes e Catherina Fella, irmãs prováveis de Izabel Fernandes (277), a 14-4-1692; Catherina casou com Domingos Justo, irmão provável de António Justo (276) (documento publicado). Na imagem 39 está o casamento de Marcos Vicente, irmão provável de Domingos Alvares (282), em janeiro de 1690 (documento publicado). Nas imagens 27 e 28 está o casamento de Barbara Fella, irmã provável de Maria de Freitas (283), a 26-11-1685 (documento publicado). Na imagem 24 está o casamento de Phelippe Lourenço e Margarida Lourenço (280, 281), a 13-11-1684, com os pais de ambos (560 a 563) (documento publicado). Na imagem 22 está o casamento de Domingos Alvares e Maria de Freitas (282, 283, os mesmos que 262 e 263), a 11-9-1684, com os pais de ambos (564 a 567) (documento publicado). Na imagem 17 está o casamento de Manoel Rodrigues e Beatris da Costa (256, 257), a 30-8-1683, com os pais de ambos (512 a 515) (documento publicado). Nas imagens 9, 22 e 32 estão os casamentos de mais três irmãos prováveis de António Justo (276): Briatis Luis (1680), Luis Pires (1684) e Rodrigo (1687) (documentos publicados). Pistas sem documento próprio: Em agosto de 1681 casou Valentim Cardozo de Souza, de Portimão, com Maria Fernandes, dos Grelhos; pode ser da família de Francisco(?) de Souza (730), dos Grelhos. Em maio de 1687 casou uma Maria Camacha, filha de Vicente Francisco e de Leonor Rodrigues, com Gaspar de Navais, de Aljezur (imagem 32); os nomes lembram 285 e 286, mas a mãe não é a de 143 e não sei se há ligação. Em maio(?) de 1691 (imagem 42) Catherina Esteves, filha de António Justo, do Val da Cerva, casou com Luis Alvares; o assento não dá a mãe. Em outubro(?) de 1691 (imagem 43) Domingos Jorge, filho de Gaspar(?) Francisco e de Maria Jorge, já defunta, da Bottoreira, casou com Maria da Encarnação; em setembro de 1696 (imagem 53) Catherina Jorge, filha de Pedro Francisco e de Maria Jorge, já defunta, casou com Francisco Affonso, e Domingos Jorge foi testemunha. Não são os pais de 286 e 287, nem se prova que esta Maria Jorge seja a 731. Em agosto de 1696 (imagem 52) Manoel Pacheco, filho de João Pacheco e de Catherina Andrez, casou com Maria Dias; em junho de 1696 (imagem 51) Luis Camacho e Manoel Vicente, do Carvalhoso, foram testemunhas de um casamento: pistas para os apelidos Pacheco e Camacho, sem ligação provada. Em outubro de 1697 (imagem 57) Gregório Camacho, filho de Pedro Vianna, já defunto, e de Maria Camacha, casou com Margarida Dias: pista para os apelidos de 285 e 732. Em julho de 1699 (imagem 59) Marianna Rodrigues, filha de Lourenço Martins(?) e de Maria [...], casou com José Fernandes; a mãe não é Andreza. Em junho de 1700 (imagem 61) Maria Pacheca, solteira, filha de João Pacheco e de Maria dos Santos(?), já defuntos, casou com José Fernandes, filho de António Vicente. Em janeiro de 1701 (imagem 64) Catherina Pacheca, viúva de André Luis, da Gueina, filha de Amador Luis, já defunto, e de Maria Pacheca, naturais de Monchique, casou com Jorge Gomes Sanches, de Tânger: outra Pacheca de Monchique. Em fevereiro de 1703 (imagem 66) Pedro Andrez, viúvo, da Bottoreira, casou com Maria [...], filha de António Vicente e de Domingas Rodrigues(?), da Bravura(?); testemunhas da Bottoreira. Em junho de 1703 (imagem 67) Pedro Rodrigues, filho de Manoel Rodrigues, já defunto, e de Maria Moreira(?), dos Grelhos, casou com Maria Dias, filha de João Gonçalves e de Margarida Dias. Em setembro de 1703 (imagem 68) Pedro Martins, filho de Vicente Martins e de Maria Luis, de Monchique, casou com Maria Andreza(?), filha de Francisco de Souza, já defunto, e de D[...] [...], de outra freguesia: não parece a família de 730, que vivia em 1702. Em dezembro de 1703 (imagem 69) Vicente Duarte, filho de Pedro Vianna e de Maria Camacha, já defuntos, irmão de Gregório Camacho, casou com Margarida Andrez, filha de Luis Pires e de Izabel Luis(?): mais uma pista para os apelidos Camacha (285) e Viana (732). Em janeiro de 1704 (imagem 70) Lourenço Martins, filho de André Martins e de Izabel de Souza, já defunta, casou com Maria Andrez; e Domingos Rodrigues casou com Maria Rodrigues, filha de Lourenço Rodrigues e de Maria de Souza, de Val de Lando(?). Em janeiro de 1705 (imagem 72) Lourenço Rodrigues, de Val de Lando(?), viúvo de Maria de Souza, casou com Margarida da Costa; não é Lourenço Rodrigues Andrez (364), que em 1728 era viúvo de Domingas(?) Francisca(?). Em maio de 1705 (imagem 72) Maria Fella, filha de Francisco Vicente, já defunto, e de Barbara Fella, da Machuira(?), em Monchique, casou com Francisco Jorge, viúvo, de Aljezur: é prima direita provável de Catherina Fella (141), porque Barbara Fella era irmã de Maria de Freitas (283). Em maio de 1705 Domingos Alvares (talvez 282) foi testemunha de um casamento. Em setembro de 1709 (imagem 84) casou Maria Pachela(?), filha de André Luiz e de Maria Pachela(?), desta freguesia, com Manoel Francisco: mais uma Maria Pacheca no Marmelete antes de 1710, que pode ser a 727 ou parente dela e da 279; não sei. A 6 de outubro de 1710 (imagem 86) uma Maria Pachela(?), viúva de José(?) Fernandes, casou com Domingos Martins, filho de André Martins e de Maria Duarte. Em maio de 1684 aparecem uma Catherina Fella e uma Maria Camacha, nomes da família de 141 e de 285; não sei se há ligação."
+    ],
+    [
+     "Batismos de 64, 65 e 68 a 71 e dos irmãos, de 1720 a 1750",
+     "Marmelete B3 (1719 a 1756), imagem a imagem",
+     "Em curso (imagens 1 a 4, de dezembro de 1719 a março de 1720). Na imagem 4 Izabel de Souza (365), solteira, é madrinha em fevereiro de 1720 (documento publicado)."
     ]
    ],
    "armadilhas": [
