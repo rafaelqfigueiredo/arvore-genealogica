@@ -356,13 +356,14 @@ window.DADOS = {
    "lado": "materno",
    "sosa": 60,
    "nome": "Manuel Ferreira Sénior",
-   "anos": "",
+   "anos": "† antes de 1878",
    "estado": "documentado",
    "aka": "",
    "lugar": "Palhaça (Bispado de Aveiro); Apelação",
    "texto": [
     "[documentado] Natural de Vila Nova da Palhaça, Bispado de Aveiro; casou e morava em Apelação (batismos de 1827 e 1836). Filho de José Ferreira e Rosa Maria.",
-    "[hipótese] «Vila Nova da Palhaça» deve ser o lugar de Vila Nova, freguesia da Palhaça (hoje Oliveira do Bairro). Os batismos da Palhaça em linha começam em 1804, depois do nascimento dele."
+    "[hipótese] «Vila Nova da Palhaça» deve ser o lugar de Vila Nova, freguesia da Palhaça (hoje Oliveira do Bairro). Os batismos da Palhaça em linha começam em 1804, depois do nascimento dele.",
+    "[documentado] Morreu antes de 12 de outubro de 1878: nessa data a mulher, Gertrudes Ignacia, morreu viúva dele."
    ]
   },
   {
@@ -370,13 +371,14 @@ window.DADOS = {
    "lado": "materno",
    "sosa": 61,
    "nome": "Gertrudes Ignacia",
-   "anos": "1795",
+   "anos": "1795 – 1878",
    "estado": "documentado",
    "aka": "",
    "lugar": "Apelação",
    "texto": [
     "[documentado] Nasceu a 29 de agosto de 1795 e foi batizada a 19 de setembro de 1795 em Apelação, com o nome de Gertrudes, filha de José Marques Mendes, natural de Santo André de Cordinhã (Bispado de Coimbra), e de Maria de São Pedro, natural de Apelação, que ali casaram.",
-    "Nos batismos dos filhos (1827, 1836) chama-se Gertrudes Ignacia e os pais aparecem como José Marques, de Cordinhã, e Maria Thereza de São Pedro, de Apelação: o pai, a terra dele e o nome da mãe coincidem com o batismo de 1795."
+    "Nos batismos dos filhos (1827, 1836) chama-se Gertrudes Ignacia e os pais aparecem como José Marques, de Cordinhã, e Maria Thereza de São Pedro, de Apelação: o pai, a terra dele e o nome da mãe coincidem com o batismo de 1795.",
+    "[documentado] Morreu em Apelação a 12 de outubro de 1878, numa casa do Beco do Olival, viúva de Manuel Ferreira e com filhos vivos. O assento dá-lhe noventa anos (pelo batismo tinha 83) e diz os pais, José Marques e Maria de São Pedro."
    ]
   },
   {
@@ -4790,6 +4792,42 @@ window.DADOS = {
    "duvidas": "«Patriarchado» e o nome do largo leem-se com dúvida. O nome do pároco foi omitido."
   },
   {
+   "id": "m-1878-gertrudes",
+   "lado": "materno",
+   "ano": 1878,
+   "tipo": "Óbito",
+   "titulo": "Óbito de Gertrudes Ignacia, viúva de Manuel Ferreira",
+   "data": "12 de outubro de 1878, às seis da tarde",
+   "local": "Beco do Olival, Apelação, Loures",
+   "cota": "PT/TT/PRQ/PLRS01/003/O3, 1878, n.º 7, imagem m0030 (fundo da página da esquerda e alto da página da direita, folha 28)",
+   "link": "https://digitarq.arquivos.pt/fileViewer/cec98cfcebc34aa8ba6733ecd5b2325e?isRepresentation=false&selectedFile=26459618&fileType=IMAGE",
+   "imagens": [
+    {
+     "f": "gertrudes1878-obito.jpg",
+     "legenda": "Recorte do assento n.º 7: começa no fundo da página da esquerda e continua no alto da da direita"
+    },
+    {
+     "f": "plrs01-003-o3-m0030.jpg",
+     "legenda": "Páginas do livro (imagem m0030)"
+    }
+   ],
+   "pessoas": [
+    "m61",
+    "m60",
+    "m122",
+    "m123"
+   ],
+   "parentes": [],
+   "estado": "documentado",
+   "nota": "O assento dá os pais (José Marques e Maria de São Pedro) e o marido (Manuel Ferreira): é a Gertrudes Ignacia da árvore. Diz que tinha noventa anos, mas o batismo é de 1795, o que dá 83; as idades nos óbitos desta época são muitas vezes aproximadas. Mostra também que Manuel Ferreira Sénior morreu antes de 1878.",
+   "transcricao": [
+    "[Margem:] N.º 7 Gertrudes Ignacia",
+    "Aos doze dias do mez de Outubro do anno de mil oitocentos setenta e oito, ás seis horas da tarde, n'uma casa situada no Beco do Olival d'este logar e freguezia de Nossa Senhora da Encarnação da Appellação, concelho dos Olivaes, Patriarchado de Lisboa, falleceu, tendo recebido o sacramento da Extrema Unção, um individuo do sexo feminino por nome Gertrudes Ignacia, domestica, de idade de noventa annos, viuva de Manuel Ferreira, natural e moradora n'esta freguezia e logar d'Appellação, filha de José Marques e de Maria de São Pedro, cuja profissão e naturalidade se ignora, a qual não fez testamento, deixando filhos, e foi sepultada no cemiterio publico d'esta freguezia. E para constar lavrei em duplicado este assento que assigno. Era ut supra.",
+    "O Parocho, Francisco Ignacio de Moraes"
+   ],
+   "duvidas": "Lê-se bem. «Beco do Olival» pode ser «Beco do Oleval»."
+  },
+  {
    "id": "m-1882-bebiana",
    "lado": "materno",
    "ano": 1882,
@@ -5538,7 +5576,8 @@ window.DADOS = {
     "Casamento de Manuel Ferreira Sénior e Gertrudes Ignacia em Apelação (c. 1815–1826).",
     "Batismo de José Marques Mendes em Santo André de Cordinhã (Cantanhede).",
     "Leitura certa da terra de António Fernandes Mariano(?) e Ana Gomes (492–493) e da freguesia de São Tiago onde foi batizado o filho António Fernandes (246); batismo de Thereza Maria de Jesus (247), talvez em São João da Talha.",
-    "Casamento de José Marques Mendes e Maria de São Pedro em Apelação, antes de 1791: não há livro de casamentos de Apelação em linha entre 1762 e 1860."
+    "Casamento de José Marques Mendes e Maria de São Pedro em Apelação, antes de 1791: não há livro de casamentos de Apelação em linha entre 1762 e 1860.",
+    "Óbito de Manuel Ferreira Sénior, entre 1836 e 1878."
    ],
    "procuras": [
     [
@@ -5670,6 +5709,11 @@ window.DADOS = {
      "Óbito de Maria de São Pedro, mãe de Gertrudes Ignacia",
      "Óbitos de Apelação 1784–1864 (margens de 1829 a 1849)",
      "Provável: 19 de julho de 1843, imagem m0056, «Maria de São Pedro, viúva». É a única com este nome nessas margens."
+    ],
+    [
+     "Óbito de Gertrudes Ignacia",
+     "Óbitos de Apelação 1784–1864 (margens de 1836 a 1864) e 1865–1884 (margens de todo o livro)",
+     "Encontrado: 12 de outubro de 1878, imagem m0030 do livro de 1865–1884, com os pais e o marido. Outras Gertrudes desses livros (1833, 1857, 1859, 1871) tinham outros pais ou maridos."
     ]
    ],
    "livros": [
