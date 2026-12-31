@@ -1454,7 +1454,8 @@ window.DADOS = {
     "[documentado] Teve um irmão, Manoel, nascido em dezembro de 1791 no Val d'Orta e batizado no Marmelete (Marmelete B5, imagem 100).",
     "[documentado] Teve um irmão, José, nascido a 23 de janeiro de 1794 no Val d'Orta e batizado no Marmelete a 31 (Marmelete B5, imagem 120).",
     "[provável] Uma prima direita, Elena, filha da tia Izidora Maria e de José António dos Santos, nasceu na Ribeira de Santa Maria em agosto de 1794 (Marmelete B5, imagem 126).",
-    "[documentado] Teve um irmão, Alexandre, nascido a 6 de março de 1796 no Val d'Orta e batizado no Marmelete a 13 (Marmelete B5, imagem 146)."
+    "[documentado] Teve um irmão, Alexandre, nascido a 6 de março de 1796 no Val d'Orta e batizado no Marmelete a 13 (Marmelete B5, imagem 146).",
+    "[provável] Um primo direito, Alexandre, filho da tia Izidora Maria e de José António dos Santos, nasceu na Ribeira de Santa Maria em fevereiro de 1797 (Marmelete B6, imagem 10)."
    ]
   },
   {
@@ -1631,7 +1632,8 @@ window.DADOS = {
     "[documentado] Em março de 1795 o primo Manoel Justo batizou a filha Thereza, sobrinha de Ignácia Maria (Marmelete B5, imagem 132).",
     "[documentado] Em março de 1796 batizaram no Marmelete o filho Alexandre, moradores no Val d'Orta (Marmelete B5, imagem 146).",
     "[documentado] Natural do sítio do Cotofo, segundo o batismo do filho Alexandre em 1796 (Marmelete B5, imagem 146).",
-    "[documentado] Em setembro de 1796 o primo Manoel Justo e Roza Maria batizaram outra filha com o nome Thereza, com os mesmos quatro avós; o padrinho foi António José, de Gueina (Marmelete B6, imagem 5)."
+    "[documentado] Em setembro de 1796 o primo Manoel Justo e Roza Maria batizaram outra filha com o nome Thereza, com os mesmos quatro avós; o padrinho foi António José, de Gueina (Marmelete B6, imagem 5).",
+    "[provável] Em fevereiro de 1797 nasceu o sobrinho Alexandre, filho da irmã Izidora Maria e de José António dos Santos, na Ribeira de Santa Maria (Marmelete B6, imagem 10)."
    ]
   },
   {
@@ -2037,7 +2039,8 @@ window.DADOS = {
     "[provável] Em agosto de 1794 nasceu a neta Elena, filha de José António dos Santos e da filha Izidora Maria, na Ribeira de Santa Maria (Marmelete B5, imagem 126).",
     "[documentado] Uma sobrinha-neta em 1795: Thereza, filha de Manoel Justo, neta de António Justo e Izidora Maria, nascida a 4 de março (Marmelete B5, imagem 132).",
     "[documentado] Natural do Val da Cerva, segundo o batismo do neto Alexandre em 1796 (Marmelete B5, imagem 146).",
-    "[documentado] Outra sobrinha-neta em 1796: Thereza, filha de Manoel Justo, neta de António Justo e Izidora Maria, nascida a 8 de setembro (Marmelete B6, imagem 5)."
+    "[documentado] Outra sobrinha-neta em 1796: Thereza, filha de Manoel Justo, neta de António Justo e Izidora Maria, nascida a 8 de setembro (Marmelete B6, imagem 5).",
+    "[provável] Em fevereiro de 1797 nasceu o neto Alexandre, filho de José António dos Santos e da filha Izidora Maria, na Ribeira de Santa Maria (Marmelete B6, imagem 10)."
    ]
   },
   {
@@ -2096,7 +2099,8 @@ window.DADOS = {
     "[provável] Em agosto de 1794 nasceu a neta Elena, filha de José António dos Santos e da filha Izidora Maria, na Ribeira de Santa Maria (Marmelete B5, imagem 126).",
     "[documentado] Uma sobrinha-neta em 1795: Thereza, filha de Manoel Justo, neta de António Justo e Izidora Maria, nascida a 4 de março (Marmelete B5, imagem 132).",
     "[documentado] Natural do sítio do Cotofo, onde morou com Bartholomeu Dias, segundo o batismo do neto Alexandre em 1796 (Marmelete B5, imagem 146).",
-    "[documentado] Outra sobrinha-neta em 1796: Thereza, filha de Manoel Justo, neta de António Justo e Izidora Maria, nascida a 8 de setembro (Marmelete B6, imagem 5)."
+    "[documentado] Outra sobrinha-neta em 1796: Thereza, filha de Manoel Justo, neta de António Justo e Izidora Maria, nascida a 8 de setembro (Marmelete B6, imagem 5).",
+    "[provável] Em fevereiro de 1797 nasceu o neto Alexandre, filho de José António dos Santos e da filha Izidora Maria, na Ribeira de Santa Maria (Marmelete B6, imagem 10)."
    ]
   },
   {
@@ -7233,7 +7237,8 @@ window.DADOS = {
       "p-1794-batismo-anna-filha-de-manoel-vicente-ignacia-maria-padrinhos-jose-antonio-dos-santos-izidora-maria",
       "p-1784-batismo-maria-filha-de-jose-antonio-dos-santos-izidora-maria-neta-de-bartholomeu-dias-maria-pacheca",
       "p-1787-batismo-thome-filho-de-jose-antonio-dos-santos-izidora-maria-neto-de-bartholomeu-dias-maria-pacheca",
-      "p-1794-batismo-elena-filha-de-jose-antonio-dos-santos-izidora-maria-neta-de-bartholomeu-dias-maria-pacheca"
+      "p-1794-batismo-elena-filha-de-jose-antonio-dos-santos-izidora-maria-neta-de-bartholomeu-dias-maria-pacheca",
+      "p-1797-batismo-alexandre-filho-de-jose-antonio-dos-santos-izidora-maria-neto-de-bartholomeu-dias-maria-pacheca"
      ],
      "mesmosPais": true
     },
@@ -33975,7 +33980,7 @@ window.DADOS = {
     "r-jose-1757"
    ],
    "estado": "provável",
-   "nota": "Não é da linha direta. Irmã de Maria (1784), Thomé (1787) e Matheus (1791): os mesmos pais e os mesmos quatro avós. A mãe, Izidora Maria, deve ser a Izidora nascida em 1762, filha de Bartholomeu Dias e Maria Pacheca (68 e 69) e irmã de Manoel Pacheco (34). Elena é assim sobrinha de Manoel Pacheco e prima direita de Francisca Maria (17).",
+   "nota": "Não é da linha direta. Irmã de Maria (1784), Thomé (1787) e Matheus (1791): os mesmos pais e os mesmos quatro avós. A mãe, Izidora Maria, deve ser a Izidora nascida em 1762, filha de Bartholomeu Dias e Maria Pacheca (68 e 69) e irmã de Manoel Pacheco (34). Elena é assim sobrinha de Manoel Pacheco e prima direita de Francisca Maria (17). Em fevereiro de 1797 nasceu mais um irmão, Alexandre (Marmelete B6, imagem 10, publicado).",
    "transcricao": [
     "[margem:] Elena",
     "Elena filha de José Antonio dos Santos e de sua legitima molher Izidora Maria, moradores na Ribeira de Santa Maria, netta paterna de Antonio Duarte e de Maria do Espirito Santo, e pella materna de Bartholomeu Dias e de Maria Pacheca, todos desta freguezia do Marmellete; nasceo a dezas[seis?] dias do mez de Agosto de mil e sette centos noventa e quatro annos; foi baptizada e posto os Santos Oleos por mim o Padre Salvador Fernandes Ayres, Prior desta Igreja de Nossa Senhora da Encarnação, Parrochial de seus Pays, aos vinte e quatro dias do ditto mez e era acima. Forão Padrinhos Alexandre Duarte e sua molher Maria [...], da Ribeira do Enxameado(?), de que fiz este termo que assignei dia ut supra.",
@@ -35432,6 +35437,39 @@ window.DADOS = {
     "Thereza filha legitima de Manoel Vicente, e de Ignacia Maria moradores nas Marias limite desta freguezia de Marmelete; netta paterna de Paulo Duarte e de Barbara Duarte da Abuteira, e materna de Antonio Duarte, e de Egina(?) de Oliveira das Marias todos desta mesma freguezia: nasceo aos doze dias do mez de Fevereiro de mil sette centos noventa e sette, e foi bauptizada, e postos os Santos Oleos por mim o Padre Ricardo José Cabrita Coadjutor desta Igreja de Nossa Senhora da Incarnação Parochial de seos paes aos dezanove dias do ditto mez, e era acima: forão padrinhos Manoel Rodrigues Pacheco, e sua mulher Catherina Alves de Val de Agoa de Baxo; de que fiz este termo, que assignei dia ut supra = O Coadjutor Ricardo J.e Cabrita"
    ],
    "duvidas": "Leio com clareza a criança, os pais, as datas e os padrinhos. O avô paterno está escrito «Paulo Duarte»; nos outros assentos dos irmãos é Paulo Vicente. O nome da avó materna lê-se aqui «Egina»; noutros assentos li «Hygina». Não sei quando os pais mudaram da Bottoreira para as Marias."
+  },
+  {
+   "id": "p-1797-batismo-alexandre-filho-de-jose-antonio-dos-santos-izidora-maria-neto-de-bartholomeu-dias-maria-pacheca",
+   "lado": "paterno",
+   "ano": 1797,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Alexandre, filho de José António dos Santos e Izidora Maria, da Ribeira de Santa Maria, neto de Bartholomeu Dias e Maria Pacheca",
+   "data": "Nascido a 12 de fevereiro de 1797; batizado a 19",
+   "local": "Marmelete, Monchique (Ribeira de Santa Maria)",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B6, imagem 10, página direita (folha 8), primeiro assento",
+   "link": "https://digitarq.arquivos.pt/details?id=ade70ff4808941ee9fa1201554693a64",
+   "imagens": [
+    {
+     "f": "1797-batismo-alexandre-filho-de-jose-antonio-dos-santos-izidora-maria-marmelete-b6-img10.jpg",
+     "legenda": "Imagem 10 do livro B6 de batismos do Marmelete, página direita, em cima: Alexandre, filho de José António dos Santos e de Izidora Maria, moradores na Ribeira de Santa Maria, neto paterno de António Duarte e de Maria do Espírito Santo, do mesmo sítio, e materno de «Bertholomeu Dias, e de Maria Pacheca do Val de Orta». Nasceu a 12 de fevereiro de 1797. Padrinhos: Alexandre Duarte e a mulher, Maria de Oliveira, do Enxameador. Assina o coadjutor Ricardo José Cabrita."
+    }
+   ],
+   "pessoas": [
+    "p34",
+    "p68",
+    "p69"
+   ],
+   "parentes": [
+    "r-jose-1757"
+   ],
+   "estado": "provável",
+   "nota": "Não é da linha direta. Irmão de Maria (1784), Thomé (1787), Matheus (1791) e Elena (1794): os mesmos pais e os mesmos quatro avós. A mãe, Izidora Maria, deve ser a Izidora nascida em 1762, filha de Bartholomeu Dias e Maria Pacheca (68 e 69) e irmã de Manoel Pacheco (34). Alexandre é assim sobrinho de Manoel Pacheco e primo direito de Francisca Maria (17). O padrinho, Alexandre Duarte, do Enxameador, deve ser o pai de Manoel Duarte e Barbara Maria, que foram padrinhos de várias crianças da família; deu o nome ao afilhado.",
+   "transcricao": [
+    "[margem:] Alexandre",
+    "Alexandre filho legitimo de José Antonio dos Santos, e de Izidora Maria moradores na Ribeira de Santa Maria limite desta freguezia de Marmelete; netto paterno de Antonio Duarte, e de Maria do Espirito Santo do mesmo sitio, e materno de Bertholomeu Dias, e de Maria Pacheca do Val de Orta todos desta freguezia: nasceo aos doze dias do mez de Fevereiro de mil sette centos noventa, e sette, e foi bauptizado, e postos os Santos Oleos por mim o Padre Ricardo José Cabrita Coadjutor desta Igreja de Nossa Senhora da Incarnação Parochial de seos paes aos dezanove dias do ditto mez, e era acima: forão padrinhos Alexandre Duarte, e sua mulher Maria de Oliveira moradores no Enxamiador; de que fiz este termo que assignei dia ut supra =",
+    "O Coadjutor Ricardo J.e Cabrita"
+   ],
+   "duvidas": "Leio com clareza todo o assento. Nasceu e foi batizado nos mesmos dias que Thereza, filha de Manoel Vicente, assento da página ao lado. Na margem direita está escrito «Marmelete» abreviado."
   },
   {
    "id": "p-1801-casamento",
@@ -41273,7 +41311,7 @@ window.DADOS = {
     [
      "Batismos dos filhos de Manoel Pacheco e Ignácia Maria (34, 35), dos irmãos deles e dos primos, de 1796 a 1803",
      "Marmelete B6 (1796–1803), imagem a imagem",
-     "Em curso: lidas as imagens 1 a 10 (capa e agosto de 1796 a fevereiro de 1797). Na imagem 3: António, filho de Pedro da Costa e Thereza Duarte, neto de António da Costa e Izabel Fernandes (documento publicado). Maria, filha de Francisco Rodrigues e Maria da Encarnação, do Pacil, neta de João Rodrigues e Victoria Dias e de Victoriano Vicente e Maria da Encarnação; José, filho de José da Costa e Maria da Silva; Francisco, filho de António Rodrigues e Anna Pereira, neto de José Rodrigues Cavaleiro e Genoveva Duarte; António, filho de Agostinho Gomes e Gracia Maria: sem ligação provada. Na imagem 5, em setembro de 1796: Thereza, filha de Manoel Justo e Roza Maria, sobrinha de Ignácia Maria, a segunda filha com esse nome (documento publicado). Também na imagem 5: Anna, filha de Joaquim José e Roza de Oliveira, neta de Francisco Nunes, do Besteiro, e de Maria de Jesus, «natural de Bensafrim»; os padrinhos são Francisco Nunes e a filha Thereza. Pode ser neta de Francisco Nunes e Maria de Jesus, filha de João Rodrigues e Catherina de Jesus, mas a naturalidade não bate e não publico. Domingas, filha de José Duarte e Izabel Pacheca: sem ligação provada. Nas imagens 5 e 6: José, filho de Ignacio Rodrigues e Josefa Maria, do Espigueiro, neto de João Rodrigues e Maria da Encarnação (128 e 129) (documento publicado). Na imagem 6, sem ligação provada: Bebianna, filha de Ignacio Martins e Antónia Maria; Francisco, filho do segundo casamento de José António de Leão; Ignácia, filha de José António e Anna Thereza. Na imagem 7: Joanna, filha de Julião Rodrigues e Francisca Maria, neta de João Rodrigues e Catharina de Jesus (documento publicado). Na imagem 7, sem ligação provada: Izabel, filha de Balthazar Rodrigues e Francisca Maria Marreira, da Mariola; Maria, filha de Manoel Fernandes e Margarida Maria. Na imagem 8: José, filho de Francisco Duarte, da Ribeira de Santa Maria, e Maria, filha de João Varella e Perpetua Maria, sem ligação provada (madrinha desta: Joanna Maria, filha de Xavier Duarte, já viúvo); Joanna, filha de Ignácio da Costa e Barbara Maria (documento publicado). Também na imagem 8: Thereza, filha de António Simões e Claudina Maria, neta de José Rodrigues e Vicência Maria, da Rua Nova (documento publicado). Ao ler a imagem 8 voltei ao livro B5 para os irmãos mais velhos de Joanna, filha de Ignácio da Costa: Maria, nascida em abril de 1780 (imagem 17, documento publicado). Thereza, nascida em março de 1785 (B5, imagem 52, documento publicado). José, nascido em novembro de 1786 (B5, imagem 64, documento publicado). Leonor, nascida em novembro de 1791 (B5, imagem 100, documento publicado). Outra Thereza, nascida em dezembro de 1793 (B5, imagem 118, documento publicado). Com estes, conheço oito filhos de Ignácio da Costa e Barbara Maria, de 1780 a 1797. Também do B5: António, filho de Domingos Duarte e Joanna Maria, nascido em janeiro de 1793 (imagem 110, documento publicado). E Thereza, filha de Thomé Lourenço e Genoveva Maria, nascida em outubro de 1793 (imagem 115, documento publicado). Na imagem 9: Francisco, filho de Manoel Fernandes e Delfina Maria, dos Três Figos, neto de Francisco Fernandes e Izabel Luiz (documento publicado, hipótese); e Maria, filha de Ignácio Duarte e Paula Maria, neta de António Duarte Marreiros e Jacinta Tavares, que só confirma a leitura do nome da avó. Na imagem 10: Thereza, filha de Manoel Vicente e Ignácia Maria, neta de Paulo Vicente e Barbara Duarte (documento publicado)."
+     "Em curso: lidas as imagens 1 a 10 (capa e agosto de 1796 a fevereiro de 1797). Na imagem 3: António, filho de Pedro da Costa e Thereza Duarte, neto de António da Costa e Izabel Fernandes (documento publicado). Maria, filha de Francisco Rodrigues e Maria da Encarnação, do Pacil, neta de João Rodrigues e Victoria Dias e de Victoriano Vicente e Maria da Encarnação; José, filho de José da Costa e Maria da Silva; Francisco, filho de António Rodrigues e Anna Pereira, neto de José Rodrigues Cavaleiro e Genoveva Duarte; António, filho de Agostinho Gomes e Gracia Maria: sem ligação provada. Na imagem 5, em setembro de 1796: Thereza, filha de Manoel Justo e Roza Maria, sobrinha de Ignácia Maria, a segunda filha com esse nome (documento publicado). Também na imagem 5: Anna, filha de Joaquim José e Roza de Oliveira, neta de Francisco Nunes, do Besteiro, e de Maria de Jesus, «natural de Bensafrim»; os padrinhos são Francisco Nunes e a filha Thereza. Pode ser neta de Francisco Nunes e Maria de Jesus, filha de João Rodrigues e Catherina de Jesus, mas a naturalidade não bate e não publico. Domingas, filha de José Duarte e Izabel Pacheca: sem ligação provada. Nas imagens 5 e 6: José, filho de Ignacio Rodrigues e Josefa Maria, do Espigueiro, neto de João Rodrigues e Maria da Encarnação (128 e 129) (documento publicado). Na imagem 6, sem ligação provada: Bebianna, filha de Ignacio Martins e Antónia Maria; Francisco, filho do segundo casamento de José António de Leão; Ignácia, filha de José António e Anna Thereza. Na imagem 7: Joanna, filha de Julião Rodrigues e Francisca Maria, neta de João Rodrigues e Catharina de Jesus (documento publicado). Na imagem 7, sem ligação provada: Izabel, filha de Balthazar Rodrigues e Francisca Maria Marreira, da Mariola; Maria, filha de Manoel Fernandes e Margarida Maria. Na imagem 8: José, filho de Francisco Duarte, da Ribeira de Santa Maria, e Maria, filha de João Varella e Perpetua Maria, sem ligação provada (madrinha desta: Joanna Maria, filha de Xavier Duarte, já viúvo); Joanna, filha de Ignácio da Costa e Barbara Maria (documento publicado). Também na imagem 8: Thereza, filha de António Simões e Claudina Maria, neta de José Rodrigues e Vicência Maria, da Rua Nova (documento publicado). Ao ler a imagem 8 voltei ao livro B5 para os irmãos mais velhos de Joanna, filha de Ignácio da Costa: Maria, nascida em abril de 1780 (imagem 17, documento publicado). Thereza, nascida em março de 1785 (B5, imagem 52, documento publicado). José, nascido em novembro de 1786 (B5, imagem 64, documento publicado). Leonor, nascida em novembro de 1791 (B5, imagem 100, documento publicado). Outra Thereza, nascida em dezembro de 1793 (B5, imagem 118, documento publicado). Com estes, conheço oito filhos de Ignácio da Costa e Barbara Maria, de 1780 a 1797. Também do B5: António, filho de Domingos Duarte e Joanna Maria, nascido em janeiro de 1793 (imagem 110, documento publicado). E Thereza, filha de Thomé Lourenço e Genoveva Maria, nascida em outubro de 1793 (imagem 115, documento publicado). Na imagem 9: Francisco, filho de Manoel Fernandes e Delfina Maria, dos Três Figos, neto de Francisco Fernandes e Izabel Luiz (documento publicado, hipótese); e Maria, filha de Ignácio Duarte e Paula Maria, neta de António Duarte Marreiros e Jacinta Tavares, que só confirma a leitura do nome da avó. Na imagem 10: Thereza, filha de Manoel Vicente e Ignácia Maria, neta de Paulo Vicente e Barbara Duarte (documento publicado). Também na imagem 10: Alexandre, filho de José António dos Santos e Izidora Maria, irmã de Manoel Pacheco, neto de Bartholomeu Dias e Maria Pacheca (documento publicado)."
     ]
    ],
    "armadilhas": [
