@@ -4309,7 +4309,8 @@ window.DADOS = {
     "[provável] Mais uma neta em 1780: Quitéria, filha do filho Pedro Duarte e de Faustina Marreira, da Mariola (Marmelete B5, imagem 19).",
     "[provável] Mais duas bisnetas de Manoel Luiz e Maria Camacha em março de 1788, netas de José Lourenço e Anna Camacha: Maria, filha de Ignez Maria e Ignacio Tello(?), e Anna, filha de Maria de São José e do segundo marido, Domingos Luiz (Marmelete B5, imagem 72).",
     "[provável] Outro bisneto em 1788: Manoel, filho de Ignacio Lourenço e Suzana Maria, neto de José Lourenço e Anna Camacha, nascido a 14 de maio (Marmelete B5, imagem 73).",
-    "[provável] Outra bisneta em 1788: Joanna, nascida a 1 de novembro, filha de José António e Marianna Duarte, neta de Simão Duarte e Catharina Vicente (Marmelete B5, imagem 75)."
+    "[provável] Outra bisneta em 1788: Joanna, nascida a 1 de novembro, filha de José António e Marianna Duarte, neta de Simão Duarte e Catharina Vicente (Marmelete B5, imagem 75).",
+    "[provável] Um bisneto em 1788: Manoel, filho de Manoel Vicente, neto de Paulo Vicente e Barbara Duarte, e de Ignácia Maria, nascido a 27 de novembro (Marmelete B5, imagem 76)."
    ]
   },
   {
@@ -4381,7 +4382,8 @@ window.DADOS = {
     "[provável] Mais uma neta em 1780: Quitéria, filha do filho Pedro Duarte e de Faustina Marreira, da Mariola (Marmelete B5, imagem 19).",
     "[provável] Mais duas bisnetas de Manoel Luiz e Maria Camacha em março de 1788, netas de José Lourenço e Anna Camacha: Maria, filha de Ignez Maria e Ignacio Tello(?), e Anna, filha de Maria de São José e do segundo marido, Domingos Luiz (Marmelete B5, imagem 72).",
     "[provável] Outro bisneto em 1788: Manoel, filho de Ignacio Lourenço e Suzana Maria, neto de José Lourenço e Anna Camacha, nascido a 14 de maio (Marmelete B5, imagem 73).",
-    "[provável] Outra bisneta em 1788: Joanna, nascida a 1 de novembro, filha de José António e Marianna Duarte, neta de Simão Duarte e Catharina Vicente (Marmelete B5, imagem 75)."
+    "[provável] Outra bisneta em 1788: Joanna, nascida a 1 de novembro, filha de José António e Marianna Duarte, neta de Simão Duarte e Catharina Vicente (Marmelete B5, imagem 75).",
+    "[provável] Um bisneto em 1788: Manoel, filho de Manoel Vicente, neto de Paulo Vicente e Barbara Duarte, e de Ignácia Maria, nascido a 27 de novembro (Marmelete B5, imagem 76)."
    ]
   },
   {
@@ -4452,7 +4454,8 @@ window.DADOS = {
     "[provável] Uma bisneta em 1782: Leonor, filha de Joanna Maria e Timotheo Rodrigues, neta de Manoel Rodrigues e Leonor Maria, do Enxameador, que foram os padrinhos (Marmelete B5, imagem 30).",
     "[provável] Uma bisneta em 1786: Maria, filha de Francisco Manoel, neta do filho Manoel Rodrigues e de Leonor Maria, do Enxameador, nascida a 19 de janeiro (Marmelete B5, imagem 60).",
     "[provável] Um bisneto em 1787: José, filho de Joanna Maria, filha de Manoel Rodrigues e Leonor Maria, e de Domingos da Costa, nascido na Rua Nova a 25 de fevereiro (Marmelete B5, imagem 66).",
-    "[provável] Outra bisneta em 1788: Joanna, nascida a 1 de novembro, filha de José António e Marianna Duarte, neta de Simão Duarte e Catharina Vicente (Marmelete B5, imagem 75)."
+    "[provável] Outra bisneta em 1788: Joanna, nascida a 1 de novembro, filha de José António e Marianna Duarte, neta de Simão Duarte e Catharina Vicente (Marmelete B5, imagem 75).",
+    "[provável] Um bisneto em 1788: Manoel, filho de Manoel Vicente, neto de Paulo Vicente e Barbara Duarte, e de Ignácia Maria, nascido a 27 de novembro (Marmelete B5, imagem 76)."
    ]
   },
   {
@@ -4511,7 +4514,8 @@ window.DADOS = {
     "[provável] Uma bisneta em 1782: Leonor, filha de Joanna Maria e Timotheo Rodrigues, neta de Manoel Rodrigues e Leonor Maria, do Enxameador, que foram os padrinhos (Marmelete B5, imagem 30).",
     "[provável] Uma bisneta em 1786: Maria, filha de Francisco Manoel, neta do filho Manoel Rodrigues e de Leonor Maria, do Enxameador, nascida a 19 de janeiro (Marmelete B5, imagem 60).",
     "[provável] Um bisneto em 1787: José, filho de Joanna Maria, filha de Manoel Rodrigues e Leonor Maria, e de Domingos da Costa, nascido na Rua Nova a 25 de fevereiro (Marmelete B5, imagem 66).",
-    "[provável] Outra bisneta em 1788: Joanna, nascida a 1 de novembro, filha de José António e Marianna Duarte, neta de Simão Duarte e Catharina Vicente (Marmelete B5, imagem 75)."
+    "[provável] Outra bisneta em 1788: Joanna, nascida a 1 de novembro, filha de José António e Marianna Duarte, neta de Simão Duarte e Catharina Vicente (Marmelete B5, imagem 75).",
+    "[provável] Um bisneto em 1788: Manoel, filho de Manoel Vicente, neto de Paulo Vicente e Barbara Duarte, e de Ignácia Maria, nascido a 27 de novembro (Marmelete B5, imagem 76)."
    ]
   },
   {
@@ -7168,7 +7172,8 @@ window.DADOS = {
       "p-1765-batismo-francisco-filho-de-paulo-vicente-barbara-duarte-neto-de-vicente-francisco-manoel-luiz",
       "p-1768-batismo-marianna-filha-de-paulo-vicente-barbara-duarte-neta-de-vicente-francisco-manoel-luiz",
       "p-1771-batismo-izabel-filha-de-paulo-vicente-barbara-duarte-neta-de-vicente-francisco-manoel-luiz",
-      "p-1790-batismo-maria-filha-de-manoel-vicente-ignacia-maria-neta-de-paulo-vicente-barbara-duarte"
+      "p-1790-batismo-maria-filha-de-manoel-vicente-ignacia-maria-neta-de-paulo-vicente-barbara-duarte",
+      "p-1788-batismo-manoel-filho-de-manoel-vicente-ignacia-maria-neto-de-paulo-vicente-barbara-duarte"
      ],
      "mesmosPais": true
     },
@@ -7289,7 +7294,8 @@ window.DADOS = {
       "p-1768-batismo-marianna-filha-de-paulo-vicente-barbara-duarte-neta-de-vicente-francisco-manoel-luiz",
       "p-1771-batismo-izabel-filha-de-paulo-vicente-barbara-duarte-neta-de-vicente-francisco-manoel-luiz",
       "p-1790-batismo-maria-filha-de-manoel-vicente-ignacia-maria-neta-de-paulo-vicente-barbara-duarte",
-      "p-1794-batismo-anna-filha-de-manoel-vicente-ignacia-maria-padrinhos-jose-antonio-dos-santos-izidora-maria"
+      "p-1794-batismo-anna-filha-de-manoel-vicente-ignacia-maria-padrinhos-jose-antonio-dos-santos-izidora-maria",
+      "p-1788-batismo-manoel-filho-de-manoel-vicente-ignacia-maria-neto-de-paulo-vicente-barbara-duarte"
      ],
      "mesmosPais": true
     },
@@ -19324,7 +19330,7 @@ window.DADOS = {
     "r-antonio-irmao-de-margarida-vicente"
    ],
    "estado": "provável",
-   "nota": "Não é da linha direta. Irmão de Maria, batizada em 1757: os mesmos pais e os mesmos quatro avós. Paulo Vicente é irmão provável de Margarida Vicente (143) e Barbara Duarte irmã provável de José Alves (142); Manoel é duplamente primo direito de Maria Rodrigues (71).",
+   "nota": "Não é da linha direta. Irmão de Maria, batizada em 1757: os mesmos pais e os mesmos quatro avós. Paulo Vicente é irmão provável de Margarida Vicente (143) e Barbara Duarte irmã provável de José Alves (142); Manoel é duplamente primo direito de Maria Rodrigues (71). Em novembro de 1788 Manoel Vicente e Ignácia Maria batizaram o filho Manoel, neto de Paulo Vicente e Barbara Duarte (Marmelete B5, imagem 76).",
    "transcricao": [
     "[margem:] Manoel",
     "Manoel, filho de Paulo Vicente e de sua legitima mulher Barbara Duarte, moradores na Bottoryra, limite desta freguezia do Marmelete, netto pela parte paterna de Vicente Francisco e de Maria Rodrigues, do mesmo sitio, e pela materna de Manoel Luiz e de Maria Camacha, do Carvalhozo: nasceo aos quatro dias do mez de Abril de mil sette centos e sessenta annos, e foy baptizado por mim o Padre Domingos Coelho de Almeyda, Cura desta Igreja de Nossa Senhora da Encarnação, Parochial de seos pays, aos dez dias do dito mez e era asima. Forão padrinhos André Camacho e sua mulher Maria de São Francisco, moradores na Caza nova, freguezia de Monchique: de que fiz este termo, que assigney dia ut supra.",
@@ -30774,6 +30780,43 @@ window.DADOS = {
    "duvidas": "Leio mal o sítio onde os pais moravam (como em 1786), o apelido do avô materno (Pires ou Dias; os outros assentos dão Pires) e o sítio e a freguesia do padrinho."
   },
   {
+   "id": "p-1788-batismo-manoel-filho-de-manoel-vicente-ignacia-maria-neto-de-paulo-vicente-barbara-duarte",
+   "lado": "paterno",
+   "ano": 1788,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Manoel, filho de Manoel Vicente e Ignácia Maria, neto de Paulo Vicente e Barbara Duarte, da Bottoreira",
+   "data": "27 de novembro de 1788 (nascimento); santos óleos a 4 de dezembro de 1788",
+   "local": "Marmelete, Monchique (pais moradores nas Marias(?))",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B5, imagem 76, página direita (folha 73), último assento; acaba no alto da imagem 77",
+   "link": "https://digitarq.arquivos.pt/details?id=29bc6a2f369e49de987dba1ad5faaf81",
+   "imagens": [
+    {
+     "f": "1788-batismo-manoel-filho-de-manoel-vicente-ignacia-maria-marmelete-b5-img76.jpg",
+     "legenda": "Assento de batismo de Manoel, filho de Manoel Vicente e Ignácia Maria, neto de Paulo Vicente e Barbara Duarte (Marmelete, 1788). As duas últimas palavras e a assinatura estão no alto da página seguinte."
+    }
+   ],
+   "pessoas": [
+    "p284",
+    "p285",
+    "p286",
+    "p287",
+    "p142",
+    "p143"
+   ],
+   "parentes": [
+    "r-anna-camacha",
+    "r-antonio-irmao-de-margarida-vicente"
+   ],
+   "estado": "provável",
+   "nota": "Não é da linha direta, e esta Ignácia Maria não é a avó Ignácia Maria (35). É o primeiro filho que encontrei de Manoel Vicente e Ignácia Maria, irmão mais velho de Maria (1790) e das duas Annas (1792 e 1794): os mesmos pais e os mesmos avós. O pai, Manoel Vicente, deve ser o Manoel nascido em 1760, filho de Paulo Vicente e Barbara Duarte, da Bottoreira. Manoel é assim bisneto provável de Vicente Francisco e Maria Rodrigues (286 e 287) e de Manoel Luis e Maria Camacha (284 e 285). Os padrinhos, Mathias Serrão e a mulher, Bebiana Marreira, também foram padrinhos de Thomé (1787), filho de Izidora Maria, irmã de Manoel Pacheco (34).",
+   "transcricao": [
+    "[margem:] Manoel. [À direita:] 1788 / 1813 / 0025",
+    "Manoel filho de Manoel Vicente e de sua legitima molher Ignacia Maria moradores nas Marias(?) limite desta freguezia do Marmelete, netto pella parte paterna de Paulo Vicente e de Barbara Duarte da Bottoreira, e pella materna de Antonio Duarte e de Hygina(?) de Oliveira das Marias(?); naceo aos vinte e sette dias do mez de Novembro de mil sette centos oitenta e oito annos, e foi Baptizado por mim o Padre Salvador Fernandes Ayres Prior desta Igreja, Parrochial de seus Pays, e lhe puz os Santos Oleos aos quatro dias de Dezembro da era asima. Forão Padrinhos Mathias(?) Serrão(?) e sua molher Bebianna Marreira deste Lugar, de que fiz este [imagem 77:] termo que asignei dia ut supra.",
+    "O Pr. Salv.or Fern.des Ayres"
+   ],
+   "duvidas": "Leio com dúvida o sítio dos pais, o nome da avó materna (como em 1790) e o nome do padrinho; «Bebianna Marreira» lê-se bem. A nota na margem direita (1788 / 1813 / 0025) deve ser de um pedido de certidão de 1813; não sei para quê."
+  },
+  {
    "id": "p-1789-casamento-pacheco",
    "lado": "paterno",
    "ano": 1789,
@@ -30838,7 +30881,7 @@ window.DADOS = {
     "r-vicente-francisco"
    ],
    "estado": "provável",
-   "nota": "Não é da linha direta, e esta Ignácia Maria não é a avó Ignácia Maria (35), que casou em 1789 com Manoel Pacheco. O pai, Manoel Vicente, deve ser o Manoel nascido em 1760, filho de Paulo Vicente e Barbara Duarte, da Bottoreira: são os mesmos avós paternos e o mesmo sítio. Manoel era duplamente primo direito de Maria Rodrigues (71), a mãe da avó Ignácia; Maria é assim bisneta provável de Vicente Francisco e Maria Rodrigues (286 e 287) e de Manoel Luis e Maria Camacha (284 e 285). Maria teve duas irmãs chamadas Anna: uma nascida em abril de 1792 (imagem 104) e outra em abril de 1794 (imagem 124); os padrinhos das duas foram Izidora Maria, irmã de Manoel Pacheco (34), e o marido, José António dos Santos.",
+   "nota": "Não é da linha direta, e esta Ignácia Maria não é a avó Ignácia Maria (35), que casou em 1789 com Manoel Pacheco. O pai, Manoel Vicente, deve ser o Manoel nascido em 1760, filho de Paulo Vicente e Barbara Duarte, da Bottoreira: são os mesmos avós paternos e o mesmo sítio. Manoel era duplamente primo direito de Maria Rodrigues (71), a mãe da avó Ignácia; Maria é assim bisneta provável de Vicente Francisco e Maria Rodrigues (286 e 287) e de Manoel Luis e Maria Camacha (284 e 285). Maria teve duas irmãs chamadas Anna: uma nascida em abril de 1792 (imagem 104) e outra em abril de 1794 (imagem 124); os padrinhos das duas foram Izidora Maria, irmã de Manoel Pacheco (34), e o marido, José António dos Santos. Em novembro de 1788 Manoel Vicente e Ignácia Maria batizaram o filho Manoel, neto de Paulo Vicente e Barbara Duarte (Marmelete B5, imagem 76).",
    "transcricao": [
     "[margem:] Maria",
     "Maria filha de Manoel Vicente e de sua legitima mulher Ignacia Maria moradores nas Marias(?) limite desta freguezia do Marmelete, netta pella parte paterna de Paulo Vicente e de Barbara Duarte da Bottoreira, e pella materna de Antonio Duarte e de Hygina(?) de Oliveira dos Marias(?): nasceo aos vinte dias do mez de Abril de mil e sette centos e noventa annos, e foi baptizada por mim o Padre Salvador Fernandes Ayres Prior desta Igreja de Nossa Senhora da Encarnação Parochial de seus Pays, e puz os Santos Oleos aos vinte e oito dias do ditto mez e era asima. Forão Padrinhos Manoel Duarte solteiro e sua irmã Barbara Maria filhos de Alexandre Duarte [do sítio que não leio], de que fiz este termo que asignei dia ut supra.",
