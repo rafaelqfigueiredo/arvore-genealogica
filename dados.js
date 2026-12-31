@@ -8444,7 +8444,8 @@ window.DADOS = {
       "p-1798-batismo-violante-filha-de-ignacio-pedro-francisca-roza-neta-de-andre-da-costa-marianna-duarte",
       "p-1798-batismo-thereza-filha-de-verissimo-da-costa-anna-dos-santos-neta-de-andre-da-costa-marianna-duarte",
       "p-1800-batismo-francisco-filho-de-verissimo-da-costa-anna-dos-santos-neto-de-andre-da-costa-marianna-duarte",
-      "p-1802-batismo-thereza-filha-de-ignacio-luiz-maria-neta-de-manoel-luiz-roza-maria-andre-da-costa-marianna-duarte"
+      "p-1802-batismo-thereza-filha-de-ignacio-luiz-maria-neta-de-manoel-luiz-roza-maria-andre-da-costa-marianna-duarte",
+      "p-1805-batismo-jose-filho-de-ignacio-luiz-joachina-roza-neto-de-manoel-luiz-roza-maria-andre-da-costa-marianna-duarte"
      ],
      "mesmosPais": true
     },
@@ -9162,7 +9163,8 @@ window.DADOS = {
       "p-1798-batismo-violante-filha-de-ignacio-pedro-francisca-roza-neta-de-andre-da-costa-marianna-duarte",
       "p-1798-batismo-thereza-filha-de-verissimo-da-costa-anna-dos-santos-neta-de-andre-da-costa-marianna-duarte",
       "p-1800-batismo-francisco-filho-de-verissimo-da-costa-anna-dos-santos-neto-de-andre-da-costa-marianna-duarte",
-      "p-1802-batismo-thereza-filha-de-ignacio-luiz-maria-neta-de-manoel-luiz-roza-maria-andre-da-costa-marianna-duarte"
+      "p-1802-batismo-thereza-filha-de-ignacio-luiz-maria-neta-de-manoel-luiz-roza-maria-andre-da-costa-marianna-duarte",
+      "p-1805-batismo-jose-filho-de-ignacio-luiz-joachina-roza-neto-de-manoel-luiz-roza-maria-andre-da-costa-marianna-duarte"
      ],
      "mesmosPais": true
     },
@@ -39981,7 +39983,7 @@ window.DADOS = {
     "Thereza filha de Ignacio Luiz e de Ma[ria?] legitima [?] [entrelinha: na?] Maria(?) moradores no Pé do Frio(?) [?] e desta freguezia de Marmelete neta paterna de André da Costa digo de Manoel Luiz e de Roza Maria e materna de André da Costa e de Marianna Duarte todos desta freguezia nasceo ao primeiro dia do mez de Novembro de mil oito centos e dois annos foi baptizada e posto os Santos Oleos pelo Padre Salvador Fernandes Ayres Prior desta Freguezia de Nossa Senhora da Encarnação Parochial deste lugar aos oito dias do dito mez e era acima: Forão Padrinhos Ignacio Pedro e sua mulher Francisca Roza do Pé do Frio(?) desta Freguezia e testemunhas(?) que assignão dia ut supra",
     "O Prior Salv.or Fern.des Ayres"
    ],
-   "duvidas": "Não leio com certeza o nome da mãe nem as palavras da segunda linha: pode ser «Maria» ou «Magdalena Maria». O escrivão começou por escrever «André da Costa» como avô paterno e corrigiu com «digo de Manoel Luiz e de Roza Maria». Leio «Pé do Frio» com dúvida, nos pais e nos padrinhos."
+   "duvidas": "Não leio com certeza o nome da mãe nem as palavras da segunda linha: pode ser «Maria» ou «Magdalena Maria». O escrivão começou por escrever «André da Costa» como avô paterno e corrigiu com «digo de Manoel Luiz e de Roza Maria». Leio «Pé do Frio» com dúvida, nos pais e nos padrinhos. No batismo do irmão José, em janeiro de 1805 (Marmelete B7, imagem 24), a mãe chama-se Joachina Roza; pode ser o nome que aqui leio mal."
   },
   {
    "id": "p-1802-batismo-maria-filha-de-joao-duarte-maria-fernandes-neta-de-antonio-duarte-antonio-jose-margarida-marreira",
@@ -41048,6 +41050,44 @@ window.DADOS = {
     "O Cura Joachim Palermo de Aragão"
    ],
    "duvidas": "Leio bem a criança, o pai, o Val d'Água, os avós paternos, o avô materno José Nunes, a freguesia de Monchique e a data do nascimento. O nome da mãe («Maria de Jesus») e o sítio dos avós maternos estão borrados. Não leio o dia do batismo nem os nomes inteiros dos padrinhos, por causa da tinta que passa do outro lado da folha."
+  },
+  {
+   "id": "p-1805-batismo-jose-filho-de-ignacio-luiz-joachina-roza-neto-de-manoel-luiz-roza-maria-andre-da-costa-marianna-duarte",
+   "lado": "paterno",
+   "ano": 1805,
+   "tipo": "Batismo",
+   "titulo": "Batismo de José, filho de Ignácio Luiz e Joachina Roza, neto de Manoel Luiz e Roza Maria e de André da Costa e Marianna Duarte",
+   "data": "Nascido a 30 de dezembro de 1804; batizado a 6 de janeiro de 1805",
+   "local": "Marmelete, Monchique",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B7, imagem 24, página da esquerda, em cima",
+   "link": "https://digitarq.arquivos.pt/details?id=d582770ab5364363bce0e4548bd9f300",
+   "imagens": [
+    {
+     "f": "1805-batismo-jose-filho-de-ignacio-luiz-marmelete-b7-img24.jpg",
+     "legenda": "Imagem 24 do livro B7 de batismos do Marmelete, página da esquerda, em cima: José, filho de Ignácio Luiz e de Joachina Roza; neto paterno de Manoel Luiz e de Roza Maria e materno de André da Costa e de Marianna Duarte, todos do mesmo sítio. Nasceu a 30 de dezembro de 1804 e foi batizado a 6 de janeiro de 1805 pelo cura Joachim Palermo de Aragão. Padrinho: Ignácio Pedro, do Pé do Frio."
+    }
+   ],
+   "pessoas": [
+    "p130",
+    "p131",
+    "p128",
+    "p129",
+    "p64",
+    "p65",
+    "p32"
+   ],
+   "parentes": [
+    "r-albano",
+    "r-maria-irma-de-manoel-duarte"
+   ],
+   "estado": "provável",
+   "nota": "Não é da linha direta. É irmão de Thereza, batizada em 1802: o mesmo pai, Ignácio Luiz, e os mesmos quatro avós, Manoel Luiz e Roza Maria e André da Costa e Marianna Duarte. A mãe é filha de André da Costa, irmão provável de Maria da Costa (65), e de Marianna Duarte, irmã provável de Manoel Duarte (64): José é primo direito de Joaquim Duarte (32) pelos dois lados. Aqui a mãe chama-se Joachina Roza; no batismo de Thereza li o nome dela com dúvida, como «Maria». O padrinho, Ignácio Pedro, do Pé do Frio, é o marido de Francisca, outra filha de André da Costa e Marianna Duarte, e foi também padrinho de Thereza.",
+   "transcricao": [
+    "[margem:] Jozé",
+    "Jozé filho de legitimo Matrimonio de Ignacio Luiz, e de Joachina Roza do sitio do [Cadafaes?]; Neto paterno de Manoel Luiz, e de Roza Maria do mesmo sitio, e pela materna de André da Costa, e de Marianna Duarte do mesmo sitio. Nasceo aos trinta dias do mez de Dezembro de mil oito centos e quatro, e foi baptizado, e posto os Santos oleos por mim o [Padre?] Joachim Palermo de Aragão aos seis dias do mez de Janeiro da era de mil oito centos e sinco, e foi padrinho Ignacio Pedro do sitio do Pé do Frio. De que para constar fiz este termo que assignei dia, mez, e era ut supra.",
+    "O Cura Joachim Palermo de Aragão"
+   ],
+   "duvidas": "Não leio o nome do sítio dos pais: parece «Cadafaes», mas não o encontro noutros assentos. Leio bem a criança, os pais, os quatro avós, as datas e o padrinho. O assento não diz se a Joachina Roza é a mesma mãe que li como «Maria(?)» em 1802; os quatro avós e o padrinho são os mesmos."
   },
   {
    "id": "p-1805-casamento",
@@ -47122,7 +47162,7 @@ window.DADOS = {
     [
      "Batismos dos parentes de 1803 a 1808",
      "Marmelete B7 (1803–1808), imagem a imagem",
-     "Em curso: lidas as imagens 3 a 23 (julho de 1803 a dezembro de 1804). As imagens 3 a 8 são a cópia, mandada fazer em julho de 1803, dos assentos de novembro de 1802 a junho de 1803 do livro anterior, já lidos no B6. Na imagem 10: Josefa, filha de Joaquim de São José, neta de Paulo Vicente e Barbara Duarte (documento publicado). Ainda na imagem 10: Thereza, filha de Manoel Rodrigues e Maria da Encarnação, neta de José de Freitas e Francisca Rodrigues (documento publicado). Na imagem 11: Christina, filha de Francisco Paulo e Maria Joaquina, neta de Paulo Vicente e Barbara Duarte (documento publicado). Ainda na imagem 11: Anna, filha de António Fernandes, irmão de Ignácia Maria (35), e de Izabel Josefa (documento publicado). Na imagem 12: Maria, filha de José Duarte e Maria Thereza, neta de José António do Val de Leão e Izabel Duarte (documento publicado)."
+     "Em curso: lidas as imagens 3 a 24 (julho de 1803 a janeiro de 1805). As imagens 3 a 8 são a cópia, mandada fazer em julho de 1803, dos assentos de novembro de 1802 a junho de 1803 do livro anterior, já lidos no B6. Na imagem 10: Josefa, filha de Joaquim de São José, neta de Paulo Vicente e Barbara Duarte (documento publicado). Ainda na imagem 10: Thereza, filha de Manoel Rodrigues e Maria da Encarnação, neta de José de Freitas e Francisca Rodrigues (documento publicado). Na imagem 11: Christina, filha de Francisco Paulo e Maria Joaquina, neta de Paulo Vicente e Barbara Duarte (documento publicado). Ainda na imagem 11: Anna, filha de António Fernandes, irmão de Ignácia Maria (35), e de Izabel Josefa (documento publicado). Na imagem 12: Maria, filha de José Duarte e Maria Thereza, neta de José António do Val de Leão e Izabel Duarte (documento publicado). Na imagem 24: José, filho de Ignácio Luiz e Joachina Roza, irmão de Thereza (1802), neto de André da Costa e Marianna Duarte (documento publicado). Também na imagem 24, sem ligação de sangue encontrada: Francisco, filho de José [Roza?] e Joanna Thimotea, do Giraldo, neto de José Gonçalves e Catherina Maria, do Besteirinho, e de João de Oliveira e Juliana Maria; Joachim, filho de Balthazar Rodrigues e Francisca Marreira, da Mariola; Monica, exposta; Manoel, filho de António José e Anna Duarte, da Gestreira, neto de José António e Ignácia Maria, do mesmo sítio; e Domingas, filha de José Duarte e Antónia Maria, de Gueina, neta de António Duarte e Izabel Fernandes."
     ],
     [
      "Batismo de Maria do Céu, filha de Leandros, entre 1895 e 1911",
