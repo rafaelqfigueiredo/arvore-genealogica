@@ -7395,7 +7395,8 @@ window.DADOS = {
       "p-1802-batismo-jose-filho-de-ignacio-marreiros-ignacia-duarte-neto-de-antonio-da-costa-izabel-fernandes",
       "p-1802-batismo-izabel-filha-de-manoel-fernandes-delfina-maria-neta-de-francisco-fernandes-izabel-luiz",
       "p-1802-batismo-maria-filha-de-joao-duarte-maria-fernandes-neta-de-antonio-duarte-antonio-jose-margarida-marreira",
-      "p-1803-batismo-manoel-filho-de-joao-fernandes-roza-maria-neto-de-francisco-fernandes-izabel-luiz"
+      "p-1803-batismo-manoel-filho-de-joao-fernandes-roza-maria-neto-de-francisco-fernandes-izabel-luiz",
+      "p-1804-batismo-jose-maria-gemeos-filhos-de-joao-fernandes-roza-maria-netos-de-francisco-fernandes-izabel-luiz"
      ],
      "mesmosPais": true
     },
@@ -40296,6 +40297,40 @@ window.DADOS = {
    "parentes": []
   },
   {
+   "id": "p-1804-batismo-jose-maria-gemeos-filhos-de-joao-fernandes-roza-maria-netos-de-francisco-fernandes-izabel-luiz",
+   "lado": "paterno",
+   "ano": 1804,
+   "tipo": "Batismo",
+   "titulo": "Batismo dos gémeos José e Maria, filhos de João Fernandes e Roza Maria, dos Três Figos, netos de Francisco Fernandes e Izabel Luiz",
+   "data": "Nasceram a 23 de março de 1804; batizados a 12 de abril de 1804",
+   "local": "Três Figos, Marmelete (Monchique)",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B7, imagem 17, página da direita, segundo registo",
+   "link": "https://digitarq.arquivos.pt/details?id=d582770ab5364363bce0e4548bd9f300",
+   "imagens": [
+    {
+     "f": "1804-batismo-jose-maria-gemeos-filhos-de-joao-fernandes-roza-maria-marmelete-b7-img17.jpg",
+     "legenda": "Imagem 17 do livro B7 de batismos do Marmelete, página da direita, em baixo: José e Maria, gémeos, filhos de João Fernandes(?) e da mulher, Roza Maria, moradores nos Três Figos; netos paternos de Francisco Fernandes e de Izabel Luiz, do mesmo sítio, e maternos de Domingos Guerreiro e de Catherina Maria, do Monte da Jorda(?), freguesia de Aljezur. Nasceram a 23 de março de 1804 e foram batizados a 12 de abril pelo coadjutor, António Xavier de Moura. Padrinhos: Ignácio Duarte e a mulher, Maria, dos Três Figos."
+    }
+   ],
+   "pessoas": [
+    "p276",
+    "p277",
+    "p138"
+   ],
+   "parentes": [
+    "r-vicente-francisco"
+   ],
+   "estado": "hipótese",
+   "nota": "Não é da linha direta. Irmãos de Manoel (1803): os mesmos pais, os Três Figos e os mesmos avós paternos, Francisco Fernandes e Izabel Luiz. Em 1803 li o avô materno como «Domingos Fermino(?)»; aqui está claro «Domingos Guerreiro», com Catherina Maria, de Aljezur, e deve ser o mesmo. O pai deve ser o João nascido em 1778, filho de Francisco Fernandes e Izabel Luiz. A ligação desta família a António Justo e Izabel Fernandes (276 e 277) continua a ser a hipótese de Gregório (1769): se for certa, José e Maria são trinetos deles.",
+   "transcricao": [
+    "[margem:] José, e Maria",
+    "José, e Maria Gemios, filhos de João Fern[ande]s(?) [entrelinha: abaixo] e de sua legitima mulher Roza Maria, moradores nos Tres Figos, limite desta freguezia de Marmelete. Nettos paternos de Francisco Fernandes, e de Izabel Luiz do mesmo sitio; e maternos de Domingos Guerreiro, e de Catherina Maria, moradores no Monte da Jorda(?), freguezia de Aljezur, Pays e Avós todos lavradores: nascerão aos vinte e tres dias do mez de Março de mil oito centos e quatro annos, e forão solemnemente baptizados por mim abaixo assignado, aos doze dias do mez de Abril da mesma era supra, nesta Igreja de Nossa Senhora da Encarnação, Parochial de seus Pays: Sendo Padrinhos Ignacio Duarte, e sua mulher Maria [...](?) dos Tres Figos; de que p.a constar fiz este termo, que assignei no mesmo dia supra",
+    "Coadjutor",
+    "O P.e Antonio X.er de Moura"
+   ],
+   "duvidas": "Leio bem «Gemios», a mãe, os Três Figos, os quatro avós, as datas e o padrinho. Leio com dúvida o apelido do pai, escrito abreviado («Fern.s»?), e o sítio dos avós maternos («Monte da Jorda»?). Não leio a palavra a seguir ao nome da madrinha; pode ser «da Costa»: em 1800 e 1804 um Ignácio Duarte e Maria da Costa moravam nos Três Figos."
+  },
+  {
    "id": "p-1805-casamento",
    "lado": "paterno",
    "ano": 1805,
@@ -45917,7 +45952,7 @@ window.DADOS = {
     [
      "Batismos dos parentes de 1803 a 1808",
      "Marmelete B7 (1803–1808), imagem a imagem",
-     "Em curso: lidas as imagens 3 a 13 (julho a novembro de 1803). As imagens 3 a 8 são a cópia, mandada fazer em julho de 1803, dos assentos de novembro de 1802 a junho de 1803 do livro anterior, já lidos no B6. Na imagem 10: Josefa, filha de Joaquim de São José, neta de Paulo Vicente e Barbara Duarte (documento publicado). Ainda na imagem 10: Thereza, filha de Manoel Rodrigues e Maria da Encarnação, neta de José de Freitas e Francisca Rodrigues (documento publicado). Na imagem 11: Christina, filha de Francisco Paulo e Maria Joaquina, neta de Paulo Vicente e Barbara Duarte (documento publicado). Ainda na imagem 11: Anna, filha de António Fernandes, irmão de Ignácia Maria (35), e de Izabel Josefa (documento publicado). Na imagem 12: Maria, filha de José Duarte e Maria Thereza, neta de José António do Val de Leão e Izabel Duarte (documento publicado)."
+     "Em curso: lidas as imagens 3 a 17 (julho de 1803 a abril de 1804). As imagens 3 a 8 são a cópia, mandada fazer em julho de 1803, dos assentos de novembro de 1802 a junho de 1803 do livro anterior, já lidos no B6. Na imagem 10: Josefa, filha de Joaquim de São José, neta de Paulo Vicente e Barbara Duarte (documento publicado). Ainda na imagem 10: Thereza, filha de Manoel Rodrigues e Maria da Encarnação, neta de José de Freitas e Francisca Rodrigues (documento publicado). Na imagem 11: Christina, filha de Francisco Paulo e Maria Joaquina, neta de Paulo Vicente e Barbara Duarte (documento publicado). Ainda na imagem 11: Anna, filha de António Fernandes, irmão de Ignácia Maria (35), e de Izabel Josefa (documento publicado). Na imagem 12: Maria, filha de José Duarte e Maria Thereza, neta de José António do Val de Leão e Izabel Duarte (documento publicado)."
     ]
    ],
    "armadilhas": [
