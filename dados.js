@@ -4506,7 +4506,8 @@ window.DADOS = {
     "[provável] Outro bisneto em 1778: Francisco, filho de João Gonçalves e de Marianna Duarte, neto de José Lourenço e Anna Camacha, nascido no lugar do Marmelete a 20 de novembro (Marmelete B5, imagem 6).",
     "[provável] Outro bisneto em 1779: Manoel, filho de Manoel José e Ignácia Maria, neto paterno de José Lourenço e Anna Camacha, nascido a 14 de março (Marmelete B5, imagem 8).",
     "[provável] Outro bisneto em 1779: Ignácio, filho de José Martins e Maria de São José, neto materno de José Lourenço e Anna Camacha, nascido a 24 de março (Marmelete B5, imagem 9).",
-    "[provável] Outra bisneta em 1779: Fabianna(?), filha de Izabel Duarte e José António de Leão, do Zebro, neta de Simão Duarte e Catharina Vicente, nascida a 29 de dezembro (Marmelete B5, imagem 15)."
+    "[provável] Outra bisneta em 1779: Fabianna(?), filha de Izabel Duarte e José António de Leão, do Zebro, neta de Simão Duarte e Catharina Vicente, nascida a 29 de dezembro (Marmelete B5, imagem 15).",
+    "[provável] Outra trineta em 1793: Thereza, filha de Thomé Lourenço e de Genoveva Maria (a filha de José António e Izabel Duarte nascida em 1772), nascida no Zebro a 1 de outubro (Marmelete B5, imagem 115)."
    ]
   },
   {
@@ -4591,7 +4592,8 @@ window.DADOS = {
     "[provável] Outro bisneto em 1778: Francisco, filho de João Gonçalves e de Marianna Duarte, neto de José Lourenço e Anna Camacha, nascido no lugar do Marmelete a 20 de novembro (Marmelete B5, imagem 6).",
     "[provável] Outro bisneto em 1779: Manoel, filho de Manoel José e Ignácia Maria, neto paterno de José Lourenço e Anna Camacha, nascido a 14 de março (Marmelete B5, imagem 8).",
     "[provável] Outro bisneto em 1779: Ignácio, filho de José Martins e Maria de São José, neto materno de José Lourenço e Anna Camacha, nascido a 24 de março (Marmelete B5, imagem 9).",
-    "[provável] Outra bisneta em 1779: Fabianna(?), filha de Izabel Duarte e José António de Leão, do Zebro, neta de Simão Duarte e Catharina Vicente, nascida a 29 de dezembro (Marmelete B5, imagem 15)."
+    "[provável] Outra bisneta em 1779: Fabianna(?), filha de Izabel Duarte e José António de Leão, do Zebro, neta de Simão Duarte e Catharina Vicente, nascida a 29 de dezembro (Marmelete B5, imagem 15).",
+    "[provável] Outra trineta em 1793: Thereza, filha de Thomé Lourenço e de Genoveva Maria (a filha de José António e Izabel Duarte nascida em 1772), nascida no Zebro a 1 de outubro (Marmelete B5, imagem 115)."
    ]
   },
   {
@@ -4673,7 +4675,8 @@ window.DADOS = {
     "[provável] Uma trineta em 1795: Maria, filha de Thomé Lourenço e de Genoveva Maria (a filha de José António e Izabel Duarte nascida em 1772), nascida no Zebro a 16 de setembro (Marmelete B5, imagem 137).",
     "[hipótese] Em dezembro de 1778 Domingos Francisco e Antónia Maria batizaram mais um filho, Manoel, outra vez neto paterno de Pedro Francisco e Leonor Lopes, do Monte Velho (Marmelete B5, imagem 7).",
     "[hipótese] Outra bisneta possível em 1779: Maria, filha de Timotheo Rodrigues e de Joanna Maria, neta de Manoel Rodrigues e Leonor Maria, do Enxameador, nascida na Rua Nova a 1 de agosto (Marmelete B5, imagem 11).",
-    "[provável] Outra bisneta em 1779: Fabianna(?), filha de Izabel Duarte e José António de Leão, do Zebro, neta de Simão Duarte e Catharina Vicente, nascida a 29 de dezembro (Marmelete B5, imagem 15)."
+    "[provável] Outra bisneta em 1779: Fabianna(?), filha de Izabel Duarte e José António de Leão, do Zebro, neta de Simão Duarte e Catharina Vicente, nascida a 29 de dezembro (Marmelete B5, imagem 15).",
+    "[provável] Outra trineta em 1793: Thereza, filha de Thomé Lourenço e de Genoveva Maria (a filha de José António e Izabel Duarte nascida em 1772), nascida no Zebro a 1 de outubro (Marmelete B5, imagem 115)."
    ]
   },
   {
@@ -4742,7 +4745,8 @@ window.DADOS = {
     "[provável] Outro bisneto em 1795: Manoel, filho de Joaquim de São José, o filho de Paulo Vicente e Barbara Duarte nascido em 1762, e de Anna Maria, nascido na Bottoreira a 13 de julho (Marmelete B5, imagem 135).",
     "[provável] Uma trineta em 1795: Maria, filha de Thomé Lourenço e de Genoveva Maria (a filha de José António e Izabel Duarte nascida em 1772), nascida no Zebro a 16 de setembro (Marmelete B5, imagem 137).",
     "[hipótese] Outra bisneta possível em 1779: Maria, filha de Timotheo Rodrigues e de Joanna Maria, neta de Manoel Rodrigues e Leonor Maria, do Enxameador, nascida na Rua Nova a 1 de agosto (Marmelete B5, imagem 11).",
-    "[provável] Outra bisneta em 1779: Fabianna(?), filha de Izabel Duarte e José António de Leão, do Zebro, neta de Simão Duarte e Catharina Vicente, nascida a 29 de dezembro (Marmelete B5, imagem 15)."
+    "[provável] Outra bisneta em 1779: Fabianna(?), filha de Izabel Duarte e José António de Leão, do Zebro, neta de Simão Duarte e Catharina Vicente, nascida a 29 de dezembro (Marmelete B5, imagem 15).",
+    "[provável] Outra trineta em 1793: Thereza, filha de Thomé Lourenço e de Genoveva Maria (a filha de José António e Izabel Duarte nascida em 1772), nascida no Zebro a 1 de outubro (Marmelete B5, imagem 115)."
    ]
   },
   {
@@ -7437,7 +7441,8 @@ window.DADOS = {
       "p-1788-batismo-joanna-filha-de-jose-antonio-marianna-duarte-neta-de-simao-duarte-catharina-vicente",
       "p-1795-batismo-jose-filho-de-jose-antonio-marianna-duarte-neto-de-simao-duarte-catharina-vicente",
       "p-1795-batismo-maria-filha-de-thome-lourenco-genoveva-maria-neta-de-jose-antonio-izabel-duarte",
-      "p-1779-batismo-fabianna-filha-de-jose-antonio-de-leao-izabel-duarte-neta-de-simao-duarte-catharina-vicente"
+      "p-1779-batismo-fabianna-filha-de-jose-antonio-de-leao-izabel-duarte-neta-de-simao-duarte-catharina-vicente",
+      "p-1793-batismo-thereza-filha-de-thome-lourenco-genoveva-maria-neta-de-jose-antonio-izabel-duarte"
      ],
      "mesmosPais": true
     },
@@ -7657,7 +7662,8 @@ window.DADOS = {
       "p-1788-batismo-joanna-filha-de-jose-antonio-marianna-duarte-neta-de-simao-duarte-catharina-vicente",
       "p-1795-batismo-jose-filho-de-jose-antonio-marianna-duarte-neto-de-simao-duarte-catharina-vicente",
       "p-1795-batismo-maria-filha-de-thome-lourenco-genoveva-maria-neta-de-jose-antonio-izabel-duarte",
-      "p-1779-batismo-fabianna-filha-de-jose-antonio-de-leao-izabel-duarte-neta-de-simao-duarte-catharina-vicente"
+      "p-1779-batismo-fabianna-filha-de-jose-antonio-de-leao-izabel-duarte-neta-de-simao-duarte-catharina-vicente",
+      "p-1793-batismo-thereza-filha-de-thome-lourenco-genoveva-maria-neta-de-jose-antonio-izabel-duarte"
      ],
      "mesmosPais": true
     }
@@ -33611,6 +33617,43 @@ window.DADOS = {
    "duvidas": "Leio com clareza a criança, os pais, os quatro avós, a Corte Cibrão e o dia do nascimento. Leio com dúvida o dia do batismo e os nomes dos pais dos padrinhos."
   },
   {
+   "id": "p-1793-batismo-thereza-filha-de-thome-lourenco-genoveva-maria-neta-de-jose-antonio-izabel-duarte",
+   "lado": "paterno",
+   "ano": 1793,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Thereza, filha de Thomé Lourenço e Genoveva Maria, do Zebro, neta de José António e Izabel Duarte",
+   "data": "Nascida a 1 de outubro de 1793; santos óleos a 8",
+   "local": "Marmelete, Monchique",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B5, imagem 115, página direita (folha 112), segundo assento",
+   "link": "https://digitarq.arquivos.pt/details?id=29bc6a2f369e49de987dba1ad5faaf81",
+   "imagens": [
+    {
+     "f": "1793-batismo-thereza-filha-de-thome-lourenco-genoveva-maria-marmelete-b5-img115.jpg",
+     "legenda": "Imagem 115 do livro B5 de batismos do Marmelete, página direita, em baixo: Thereza, filha de Thomé Lourenço e de Genoveva Maria, moradores no Zebro, neta paterna de Felippe de São Thiago e de Anna Thereza, do Val de São Thiago, e materna de José António e de Izabel Duarte, do Zebro. Nasceu a 1 de outubro de 1793. Padrinhos: Xavier Duarte e a filha, Joanna Maria, de Marianes. Assina o prior Salvador Fernandes Ayres."
+    }
+   ],
+   "pessoas": [
+    "p284",
+    "p285",
+    "p286",
+    "p287",
+    "p142",
+    "p143"
+   ],
+   "parentes": [
+    "r-anna-camacha",
+    "r-antonio-irmao-de-margarida-vicente"
+   ],
+   "estado": "provável",
+   "nota": "Não é da linha direta. Irmã mais velha de Maria (1795): os mesmos pais e os mesmos quatro avós; aqui os avós paternos são dados como do Val de São Thiago. A mãe, Genoveva Maria, deve ser a Genoveva nascida em 1772, filha de José António do Valle e Leão e Izabel Duarte, do Zebro; Izabel Duarte era filha de Simão Duarte e Catherina Vicente. Thereza é assim trineta provável de Manoel Luiz e Maria Camacha (284 e 285) e de Vicente Francisco e Maria Rodrigues (286 e 287). Os padrinhos, Xavier Duarte e a filha Joanna Maria, de Marianes, também são parentes do lado paterno (Xavier casou com Vicência Maria, neta de Mariana de Freitas).",
+   "transcricao": [
+    "[margem:] Thereza",
+    "Thereza filha de Thomé Lourenço e de sua legitima mulher Genoveva Maria moradores no Zebro limite desta freguezia do Marmelete, netta pela parte paterna de Felippe de Sam Tiago e de Anna Thereza do Val de Sam Tiago, [bispado de ...], e pela materna de José Antonio e de Izabel Duarte do Zebro; naceo ao primeiro dia do mez de Outubro de mil e sette centos e noventa e tres annos, e foi baptizada por mim o Padre Salvador Fernandes Ayres Prior desta Igreja de Nossa Senhora da Encarnação Parochial de seus Pays, e lhe puz os Santos Oleos aos oito dias do ditto mez e era asima. Forão Padrinhos Xavier Duarte e sua filha Joanna Maria de Marianes desta dita freguezia, de que fiz este termo que assignei dia ut supra.",
+    "O Pr. Salv.or Fr.z Ayres"
+   ],
+   "duvidas": "Leio com clareza a criança, os pais, os quatro avós, o Zebro, Marianes e as datas. Não leio a palavra depois do Val de São Thiago (talvez o bispado)."
+  },
+  {
    "id": "p-1794-batismo-jose-filho-de-manoel-pacheco-ignacia-maria-neto-de-bartholomeu-dias-jose-fernandes",
    "lado": "paterno",
    "ano": 1794,
@@ -34400,7 +34443,7 @@ window.DADOS = {
     "r-antonio-irmao-de-margarida-vicente"
    ],
    "estado": "provável",
-   "nota": "Não é da linha direta. A mãe, Genoveva Maria, do Zebro, é dada por filha de José António e Izabel Duarte: deve ser a Genoveva nascida em fevereiro de 1772, filha de José António do Valle e Leão e Izabel Duarte, que moravam no Zebro. Izabel Duarte era filha de Simão Duarte e Catherina Vicente; Maria é assim trineta provável de Manoel Luiz e Maria Camacha (284 e 285) e de Vicente Francisco e Maria Rodrigues (286 e 287). O ano do nascimento está escrito «noventa e quatro», como na margem, mas o assento está entre assentos de setembro de 1795, e o mesmo prior escreveu «noventa e quatro» noutro assento de 1795 (imagem 134); deve ser 1795. Uma irmã mais velha, Thereza, nasceu em outubro de 1793 (Marmelete B5, imagem 115); ainda não registei os avós desse assento.",
+   "nota": "Não é da linha direta. A mãe, Genoveva Maria, do Zebro, é dada por filha de José António e Izabel Duarte: deve ser a Genoveva nascida em fevereiro de 1772, filha de José António do Valle e Leão e Izabel Duarte, que moravam no Zebro. Izabel Duarte era filha de Simão Duarte e Catherina Vicente; Maria é assim trineta provável de Manoel Luiz e Maria Camacha (284 e 285) e de Vicente Francisco e Maria Rodrigues (286 e 287). O ano do nascimento está escrito «noventa e quatro», como na margem, mas o assento está entre assentos de setembro de 1795, e o mesmo prior escreveu «noventa e quatro» noutro assento de 1795 (imagem 134); deve ser 1795. Uma irmã mais velha, Thereza, nasceu a 1 de outubro de 1793, com os mesmos quatro avós (Marmelete B5, imagem 115, publicado).",
    "transcricao": [
     "[margem:] M.a",
     "Maria filha de Thomé Lourenço e de sua legitima mulher Genoveva Maria moradores no Zebro limite desta freguezia do Marmelete; netta paterna de Felipe de São Thiago e de Anna Thereza, e materna de José Antonio e de Izabel Duarte todos desta freguezia: nasceo aos dezaseis dias do mez de Septembro de mil e sete centos e noventa e quatro annos; foi baptizada e posto os Santos Oleos por mim o Padre Salvador Fernandes Ayres, Prior desta Igreja de Nossa Senhora da Encarnação, Parochial de seus Pays, aos vinte e quatro dias do dito mez e era asima. Forão Padrinhos Manoel Gonçalves e sua mulher Francisca de São José deste lugar, de que fiz este termo que assignei dia ut supra.",
@@ -41152,7 +41195,7 @@ window.DADOS = {
     [
      "Batismos dos filhos de Manoel Pacheco e Ignácia Maria (34, 35), dos irmãos deles e dos primos, de 1796 a 1803",
      "Marmelete B6 (1796–1803), imagem a imagem",
-     "Em curso: lidas as imagens 1 a 8 (capa e agosto de 1796 a janeiro de 1797). Na imagem 3: António, filho de Pedro da Costa e Thereza Duarte, neto de António da Costa e Izabel Fernandes (documento publicado). Maria, filha de Francisco Rodrigues e Maria da Encarnação, do Pacil, neta de João Rodrigues e Victoria Dias e de Victoriano Vicente e Maria da Encarnação; José, filho de José da Costa e Maria da Silva; Francisco, filho de António Rodrigues e Anna Pereira, neto de José Rodrigues Cavaleiro e Genoveva Duarte; António, filho de Agostinho Gomes e Gracia Maria: sem ligação provada. Na imagem 5, em setembro de 1796: Thereza, filha de Manoel Justo e Roza Maria, sobrinha de Ignácia Maria, a segunda filha com esse nome (documento publicado). Também na imagem 5: Anna, filha de Joaquim José e Roza de Oliveira, neta de Francisco Nunes, do Besteiro, e de Maria de Jesus, «natural de Bensafrim»; os padrinhos são Francisco Nunes e a filha Thereza. Pode ser neta de Francisco Nunes e Maria de Jesus, filha de João Rodrigues e Catherina de Jesus, mas a naturalidade não bate e não publico. Domingas, filha de José Duarte e Izabel Pacheca: sem ligação provada. Nas imagens 5 e 6: José, filho de Ignacio Rodrigues e Josefa Maria, do Espigueiro, neto de João Rodrigues e Maria da Encarnação (128 e 129) (documento publicado). Na imagem 6, sem ligação provada: Bebianna, filha de Ignacio Martins e Antónia Maria; Francisco, filho do segundo casamento de José António de Leão; Ignácia, filha de José António e Anna Thereza. Na imagem 7: Joanna, filha de Julião Rodrigues e Francisca Maria, neta de João Rodrigues e Catharina de Jesus (documento publicado). Na imagem 7, sem ligação provada: Izabel, filha de Balthazar Rodrigues e Francisca Maria Marreira, da Mariola; Maria, filha de Manoel Fernandes e Margarida Maria. Na imagem 8: José, filho de Francisco Duarte, da Ribeira de Santa Maria, e Maria, filha de João Varella e Perpetua Maria, sem ligação provada (madrinha desta: Joanna Maria, filha de Xavier Duarte, já viúvo); Joanna, filha de Ignácio da Costa e Barbara Maria (documento publicado). Também na imagem 8: Thereza, filha de António Simões e Claudina Maria, neta de José Rodrigues e Vicência Maria, da Rua Nova (documento publicado). Ao ler a imagem 8 voltei ao livro B5 para os irmãos mais velhos de Joanna, filha de Ignácio da Costa: Maria, nascida em abril de 1780 (imagem 17, documento publicado). Thereza, nascida em março de 1785 (B5, imagem 52, documento publicado). José, nascido em novembro de 1786 (B5, imagem 64, documento publicado). Leonor, nascida em novembro de 1791 (B5, imagem 100, documento publicado). Outra Thereza, nascida em dezembro de 1793 (B5, imagem 118, documento publicado). Com estes, conheço oito filhos de Ignácio da Costa e Barbara Maria, de 1780 a 1797. Também do B5: António, filho de Domingos Duarte e Joanna Maria, nascido em janeiro de 1793 (imagem 110, documento publicado)."
+     "Em curso: lidas as imagens 1 a 8 (capa e agosto de 1796 a janeiro de 1797). Na imagem 3: António, filho de Pedro da Costa e Thereza Duarte, neto de António da Costa e Izabel Fernandes (documento publicado). Maria, filha de Francisco Rodrigues e Maria da Encarnação, do Pacil, neta de João Rodrigues e Victoria Dias e de Victoriano Vicente e Maria da Encarnação; José, filho de José da Costa e Maria da Silva; Francisco, filho de António Rodrigues e Anna Pereira, neto de José Rodrigues Cavaleiro e Genoveva Duarte; António, filho de Agostinho Gomes e Gracia Maria: sem ligação provada. Na imagem 5, em setembro de 1796: Thereza, filha de Manoel Justo e Roza Maria, sobrinha de Ignácia Maria, a segunda filha com esse nome (documento publicado). Também na imagem 5: Anna, filha de Joaquim José e Roza de Oliveira, neta de Francisco Nunes, do Besteiro, e de Maria de Jesus, «natural de Bensafrim»; os padrinhos são Francisco Nunes e a filha Thereza. Pode ser neta de Francisco Nunes e Maria de Jesus, filha de João Rodrigues e Catherina de Jesus, mas a naturalidade não bate e não publico. Domingas, filha de José Duarte e Izabel Pacheca: sem ligação provada. Nas imagens 5 e 6: José, filho de Ignacio Rodrigues e Josefa Maria, do Espigueiro, neto de João Rodrigues e Maria da Encarnação (128 e 129) (documento publicado). Na imagem 6, sem ligação provada: Bebianna, filha de Ignacio Martins e Antónia Maria; Francisco, filho do segundo casamento de José António de Leão; Ignácia, filha de José António e Anna Thereza. Na imagem 7: Joanna, filha de Julião Rodrigues e Francisca Maria, neta de João Rodrigues e Catharina de Jesus (documento publicado). Na imagem 7, sem ligação provada: Izabel, filha de Balthazar Rodrigues e Francisca Maria Marreira, da Mariola; Maria, filha de Manoel Fernandes e Margarida Maria. Na imagem 8: José, filho de Francisco Duarte, da Ribeira de Santa Maria, e Maria, filha de João Varella e Perpetua Maria, sem ligação provada (madrinha desta: Joanna Maria, filha de Xavier Duarte, já viúvo); Joanna, filha de Ignácio da Costa e Barbara Maria (documento publicado). Também na imagem 8: Thereza, filha de António Simões e Claudina Maria, neta de José Rodrigues e Vicência Maria, da Rua Nova (documento publicado). Ao ler a imagem 8 voltei ao livro B5 para os irmãos mais velhos de Joanna, filha de Ignácio da Costa: Maria, nascida em abril de 1780 (imagem 17, documento publicado). Thereza, nascida em março de 1785 (B5, imagem 52, documento publicado). José, nascido em novembro de 1786 (B5, imagem 64, documento publicado). Leonor, nascida em novembro de 1791 (B5, imagem 100, documento publicado). Outra Thereza, nascida em dezembro de 1793 (B5, imagem 118, documento publicado). Com estes, conheço oito filhos de Ignácio da Costa e Barbara Maria, de 1780 a 1797. Também do B5: António, filho de Domingos Duarte e Joanna Maria, nascido em janeiro de 1793 (imagem 110, documento publicado). E Thereza, filha de Thomé Lourenço e Genoveva Maria, nascida em outubro de 1793 (imagem 115, documento publicado)."
     ]
    ],
    "armadilhas": [
