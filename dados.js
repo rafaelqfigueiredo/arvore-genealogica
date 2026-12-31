@@ -4265,7 +4265,8 @@ window.DADOS = {
     "[hipótese] Talvez outro trineto em 1774: Baptista, filho de Domingos da Costa e de Maria Carvalho, das Marias, neto paterno de Domingos da Costa e Maria Duarte, dos Gralhos (Marmelete B4, imagem 118).",
     "[hipótese] Talvez outro trineto em 1775: Vicente, filho de António Rodrigues da Costa e de Margarida da Costa, neto paterno de Domingos da Costa e Maria Duarte, dos Gralhos (Marmelete B4, imagem 123).",
     "[hipótese] Uma trineta possível em 1776: Maria, filha de Manoel Duarte da Costa e de Anna Maria do Nascimento, neta de Domingos da Costa e Maria Duarte, nascida nos Gralhos a 9 de fevereiro (Marmelete B4, imagem 128).",
-    "[hipótese] Outra trineta possível em 1776: Maria, filha de Domingos da Costa e de Maria Carvalha, neta de Domingos da Costa e Maria Duarte, dos Gralhos, nascida a 21 de abril (Marmelete B4, imagem 130)."
+    "[hipótese] Outra trineta possível em 1776: Maria, filha de Domingos da Costa e de Maria Carvalha, neta de Domingos da Costa e Maria Duarte, dos Gralhos, nascida a 21 de abril (Marmelete B4, imagem 130).",
+    "[hipótese] Outro trineto possível em 1779: Joaquim, filho de Domingos da Costa e de Maria Carvalha, das Marias, neto de Domingos da Costa e Maria Duarte, dos Gralhos, nascido a 14 de novembro (Marmelete B5, imagem 13)."
    ]
   },
   {
@@ -4291,7 +4292,8 @@ window.DADOS = {
     "[hipótese] Talvez outro trineto em 1774: Baptista, filho de Domingos da Costa e de Maria Carvalho, das Marias, neto paterno de Domingos da Costa e Maria Duarte, dos Gralhos (Marmelete B4, imagem 118).",
     "[hipótese] Talvez outro trineto em 1775: Vicente, filho de António Rodrigues da Costa e de Margarida da Costa, neto paterno de Domingos da Costa e Maria Duarte, dos Gralhos (Marmelete B4, imagem 123).",
     "[hipótese] Uma trineta possível em 1776: Maria, filha de Manoel Duarte da Costa e de Anna Maria do Nascimento, neta de Domingos da Costa e Maria Duarte, nascida nos Gralhos a 9 de fevereiro (Marmelete B4, imagem 128).",
-    "[hipótese] Outra trineta possível em 1776: Maria, filha de Domingos da Costa e de Maria Carvalha, neta de Domingos da Costa e Maria Duarte, dos Gralhos, nascida a 21 de abril (Marmelete B4, imagem 130)."
+    "[hipótese] Outra trineta possível em 1776: Maria, filha de Domingos da Costa e de Maria Carvalha, neta de Domingos da Costa e Maria Duarte, dos Gralhos, nascida a 21 de abril (Marmelete B4, imagem 130).",
+    "[hipótese] Outro trineto possível em 1779: Joaquim, filho de Domingos da Costa e de Maria Carvalha, das Marias, neto de Domingos da Costa e Maria Duarte, dos Gralhos, nascido a 14 de novembro (Marmelete B5, imagem 13)."
    ]
   },
   {
@@ -8216,7 +8218,7 @@ window.DADOS = {
    ],
    "nome": "Maria Alvares",
    "relacao": "irmã provável de Domingos Fernandes",
-   "texto": "Filha de Phelippe Lourenço, já defunto, e de Margarida Lourenço, moradores nos Grelhos, os nomes e o sítio dos pais de Domingos Fernandes (140). Casou no Marmelete a 12 de agosto de 1702 com Manoel Duarte, filho de Pedro Furtado e de Beatriz Domingues. Em novembro de 1746 a filha Maria Duarte, casada com Domingos da Costa, dos Gralhos, batizou o filho José; o assento dá-o neto materno de «Manoel Duarte e Maria Alveres». Em janeiro de 1760 Alexandre Rodrigues e Catherina Furtada, dos Gralhos, batizaram o filho António, neto materno de «Domingos da Costa e de Maria Duarte»; se é o mesmo casal, António é bisneto de Maria Alvares (Marmelete B4, imagem 25). Em abril de 1763 Catherina Furtada, já viúva de Alexandre Rodrigues, batizou nos Gralhos o filho póstumo Domingos, outra vez neto materno de «Domingos da Costa, e de Maria Duarte» (Marmelete B4, imagem 47). Em janeiro de 1773 Manoel Duarte da Costa e Anna Maria do Nascimento, dos Gralhos, batizaram a filha Anna, neta paterna de «Domingos da Costa, e de Maria Duarte do mesmo sitio»; se é o mesmo casal, Manoel Duarte da Costa é outro filho de Maria Duarte, e Anna é bisneta de Maria Alvares (Marmelete B4, imagem 107). Em novembro de 1774 Domingos da Costa e Maria Carvalho, das Marias, batizaram o filho Baptista, neto paterno de «Domingos da Costa, e de Maria Duarte dos Grallos»; se é o mesmo casal, Domingos é outro filho de Maria Duarte, e Baptista é bisneto de Maria Alvares (Marmelete B4, imagem 118). Em novembro de 1775 António Rodrigues da Costa e Margarida da Costa batizaram o filho Vicente, neto paterno de «Domingos da Costa e de Maria Duarte do sitio dos Grallos»; se é o mesmo casal, António é outro filho de Maria Duarte, e Vicente é bisneto de Maria Alvares (Marmelete B4, imagem 123). Em dezembro de 1775 Timotheo Rodrigues da Costa e Joanna Maria, da Rua Nova, batizaram o filho José, neto paterno de «Domingos da Costa e Maria Duarte»; o assento não diz de onde eram, e a ligação é só pelos nomes (Marmelete B4, imagem 127). Em fevereiro de 1776 Manoel Duarte da Costa e Anna Maria do Nascimento, dos Gralhos, batizaram mais uma filha, Maria, outra vez neta paterna de Domingos da Costa e Maria Duarte (Marmelete B4, imagem 128). Em abril de 1776 Domingos da Costa e Maria Carvalha batizaram a filha Maria, neta paterna de «Domingos da Costa e de Maria Duarte do sitio dos Grallos» (Marmelete B4, imagem 130). Em janeiro de 1782 Manoel Duarte da Costa e Anna Maria, dos Gralhos, batizaram mais um filho, José, outra vez neto paterno de Domingos da Costa e Maria Duarte e materno de António do Nascimento e Angela do Sacramento (Marmelete B5, imagem 28). Em maio(?) de 1782 Timotheo Rodrigues e Joanna Maria batizaram a filha Leonor, neta paterna de «Domingos da Costa e de Maria Duarte dos Grallos»: o lugar liga Timotheo ao casal dos Gralhos (Marmelete B5, imagem 30). Em dezembro de 1786 Manoel Duarte da Costa e Anna Maria, dos Gralhos, batizaram mais uma filha, Joaquina (Marmelete B5, imagem 65); a ligação continua a ser só uma hipótese. Em setembro de 1795 António Rodrigues, filho de Alexandre Rodrigues e Catharina Furtada, batizou o filho José (Marmelete B5, imagem 138); a ligação continua a ser hipótese. Em agosto de 1779 Timotheo Rodrigues e Joanna Maria batizaram a filha Maria, neta paterna de «Domingos da Costa e Maria Duarte dos Grallos» (Marmelete B5, imagem 11). Em julho de 1779 Manoel Duarte e Anna Maria do Nascimento, dos Gralhos, batizaram o filho José, outra vez neto paterno de Domingos da Costa e Maria Duarte (Marmelete B5, imagem 10).",
+   "texto": "Filha de Phelippe Lourenço, já defunto, e de Margarida Lourenço, moradores nos Grelhos, os nomes e o sítio dos pais de Domingos Fernandes (140). Casou no Marmelete a 12 de agosto de 1702 com Manoel Duarte, filho de Pedro Furtado e de Beatriz Domingues. Em novembro de 1746 a filha Maria Duarte, casada com Domingos da Costa, dos Gralhos, batizou o filho José; o assento dá-o neto materno de «Manoel Duarte e Maria Alveres». Em janeiro de 1760 Alexandre Rodrigues e Catherina Furtada, dos Gralhos, batizaram o filho António, neto materno de «Domingos da Costa e de Maria Duarte»; se é o mesmo casal, António é bisneto de Maria Alvares (Marmelete B4, imagem 25). Em abril de 1763 Catherina Furtada, já viúva de Alexandre Rodrigues, batizou nos Gralhos o filho póstumo Domingos, outra vez neto materno de «Domingos da Costa, e de Maria Duarte» (Marmelete B4, imagem 47). Em janeiro de 1773 Manoel Duarte da Costa e Anna Maria do Nascimento, dos Gralhos, batizaram a filha Anna, neta paterna de «Domingos da Costa, e de Maria Duarte do mesmo sitio»; se é o mesmo casal, Manoel Duarte da Costa é outro filho de Maria Duarte, e Anna é bisneta de Maria Alvares (Marmelete B4, imagem 107). Em novembro de 1774 Domingos da Costa e Maria Carvalho, das Marias, batizaram o filho Baptista, neto paterno de «Domingos da Costa, e de Maria Duarte dos Grallos»; se é o mesmo casal, Domingos é outro filho de Maria Duarte, e Baptista é bisneto de Maria Alvares (Marmelete B4, imagem 118). Em novembro de 1775 António Rodrigues da Costa e Margarida da Costa batizaram o filho Vicente, neto paterno de «Domingos da Costa e de Maria Duarte do sitio dos Grallos»; se é o mesmo casal, António é outro filho de Maria Duarte, e Vicente é bisneto de Maria Alvares (Marmelete B4, imagem 123). Em dezembro de 1775 Timotheo Rodrigues da Costa e Joanna Maria, da Rua Nova, batizaram o filho José, neto paterno de «Domingos da Costa e Maria Duarte»; o assento não diz de onde eram, e a ligação é só pelos nomes (Marmelete B4, imagem 127). Em fevereiro de 1776 Manoel Duarte da Costa e Anna Maria do Nascimento, dos Gralhos, batizaram mais uma filha, Maria, outra vez neta paterna de Domingos da Costa e Maria Duarte (Marmelete B4, imagem 128). Em abril de 1776 Domingos da Costa e Maria Carvalha batizaram a filha Maria, neta paterna de «Domingos da Costa e de Maria Duarte do sitio dos Grallos» (Marmelete B4, imagem 130). Em janeiro de 1782 Manoel Duarte da Costa e Anna Maria, dos Gralhos, batizaram mais um filho, José, outra vez neto paterno de Domingos da Costa e Maria Duarte e materno de António do Nascimento e Angela do Sacramento (Marmelete B5, imagem 28). Em maio(?) de 1782 Timotheo Rodrigues e Joanna Maria batizaram a filha Leonor, neta paterna de «Domingos da Costa e de Maria Duarte dos Grallos»: o lugar liga Timotheo ao casal dos Gralhos (Marmelete B5, imagem 30). Em dezembro de 1786 Manoel Duarte da Costa e Anna Maria, dos Gralhos, batizaram mais uma filha, Joaquina (Marmelete B5, imagem 65); a ligação continua a ser só uma hipótese. Em setembro de 1795 António Rodrigues, filho de Alexandre Rodrigues e Catharina Furtada, batizou o filho José (Marmelete B5, imagem 138); a ligação continua a ser hipótese. Em agosto de 1779 Timotheo Rodrigues e Joanna Maria batizaram a filha Maria, neta paterna de «Domingos da Costa e Maria Duarte dos Grallos» (Marmelete B5, imagem 11). Em julho de 1779 Manoel Duarte e Anna Maria do Nascimento, dos Gralhos, batizaram o filho José, outra vez neto paterno de Domingos da Costa e Maria Duarte (Marmelete B5, imagem 10). Em novembro de 1779 Domingos da Costa e Maria Carvalha, das Marias, batizaram o filho Joaquim, outra vez neto paterno de «Domingos da Costa e de Maria Duarte do sitio dos Grallos» (Marmelete B5, imagem 13).",
    "estado": "provável",
    "membros": [
     {
@@ -8240,7 +8242,8 @@ window.DADOS = {
       "p-1786-batismo-joaquina-filha-de-manoel-duarte-da-costa-anna-maria-neta-de-domingos-da-costa-maria-da-costa",
       "p-1795-batismo-jose-filho-de-antonio-rodrigues-neto-de-alexandre-rodrigues-catherina-furtada-jose-rodrigues-cavaleiro",
       "p-1779-batismo-maria-filha-de-timotheo-rodrigues-joanna-maria-neta-de-domingos-da-costa-manoel-rodrigues",
-      "p-1779-batismo-jose-filho-de-manoel-duarte-anna-maria-do-nascimento-neto-de-domingos-da-costa-maria-duarte"
+      "p-1779-batismo-jose-filho-de-manoel-duarte-anna-maria-do-nascimento-neto-de-domingos-da-costa-maria-duarte",
+      "p-1779-batismo-joaquim-filho-de-domingos-da-costa-maria-carvalha-neto-de-domingos-da-costa-maria-duarte"
      ],
      "mesmosPais": true
     }
@@ -26619,7 +26622,7 @@ window.DADOS = {
     "r-maria-alvares"
    ],
    "estado": "hipótese",
-   "nota": "Não é da linha direta. Domingos da Costa e Maria Duarte, dos Gralhos, são os avós paternos. Se são o casal que em 1746 batizou José, neto materno de Manoel Duarte e Maria Alvares, o pai, Domingos da Costa, é irmão desse José e de Manoel Duarte da Costa (pai de Anna, 1773), e Baptista é bisneto de Maria Alvares e trineto de Phelippe Lourenço e Margarida Lourenço (280 e 281). Não li o batismo nem o casamento deste Domingos da Costa. O padrinho, João Duarte, é dado por tio; não sei de que lado.",
+   "nota": "Não é da linha direta. Domingos da Costa e Maria Duarte, dos Gralhos, são os avós paternos. Se são o casal que em 1746 batizou José, neto materno de Manoel Duarte e Maria Alvares, o pai, Domingos da Costa, é irmão desse José e de Manoel Duarte da Costa (pai de Anna, 1773), e Baptista é bisneto de Maria Alvares e trineto de Phelippe Lourenço e Margarida Lourenço (280 e 281). Não li o batismo nem o casamento deste Domingos da Costa. O padrinho, João Duarte, é dado por tio; não sei de que lado. Teve depois um irmão, Joaquim, nascido a 14 de novembro de 1779 (Marmelete B5, imagem 13).",
    "transcricao": [
     "[margem:] Baptista [segunda linha que não sei ler]",
     "Baptista, filho de Domingos da Costa, e de sua legitima mulher Maria Carvalho, moradores no sitio das Marias, limite desta freguezia do Marmelete, netto pela parte paterna de Domingos da Costa, e de Maria Duarte dos Grallos, e pela materna de Baptista Carvalho, e de Margarida Dias do Enxamicador(?), todos desta mesma freguezia: nasceo aos dezouto dias do mez de Novembro de mil sete centos, e setenta, e quatro annos, e foy baptizado por mim o Padre Domingos Coelho de Almeyda, Cura desta Igreja de Nossa Senhora da Encarnação, Parochial de seos Pays, e lhe puz os Santos Oleos aos vinte, e quatro dias do dito mez e era asima. Foy Padrinho João Duarte, tio, morador na Ribeyra de Santa Maria: de que fiz este termo, que asigney dia ut supra.",
@@ -27554,7 +27557,7 @@ window.DADOS = {
     "r-maria-alvares"
    ],
    "estado": "hipótese",
-   "nota": "Não é da linha direta. O pai, Domingos da Costa, é filho de Domingos da Costa e Maria Duarte, dos Gralhos, como Manoel Duarte da Costa (Maria, fevereiro de 1776) e António Rodrigues da Costa (Vicente, 1775). Se os avós são o casal que em 1746 batizou José, neto materno de Manoel Duarte e Maria Alvares, Maria é bisneta de Maria Alvares e trineta de Phelippe Lourenço e Margarida Lourenço (280 e 281).",
+   "nota": "Não é da linha direta. O pai, Domingos da Costa, é filho de Domingos da Costa e Maria Duarte, dos Gralhos, como Manoel Duarte da Costa (Maria, fevereiro de 1776) e António Rodrigues da Costa (Vicente, 1775). Se os avós são o casal que em 1746 batizou José, neto materno de Manoel Duarte e Maria Alvares, Maria é bisneta de Maria Alvares e trineta de Phelippe Lourenço e Margarida Lourenço (280 e 281). Teve depois um irmão, Joaquim, nascido a 14 de novembro de 1779 (Marmelete B5, imagem 13).",
    "transcricao": [
     "[margem:] Maria",
     "Maria filha de Domingos da Costa e de sua legitima mulher Maria Carvalha moradores nas Marias(?) limite desta freguezia do Marmelete, netta pella parte paterna de Domingos da Costa e de Maria Duarte do sitio dos Grallos, e pella materna de Baptista de Carvalho e Margarida Dias, todos desta mesma freguezia de Nossa Senhora da Encarnação deste Lugar do Marmelete: nasceo aos vinte e hum dias do mez de Abril de mil e sette centos e setenta e seis annos; foi baptizada por mim o Padre Diogo Pirez(?) Aguiar Coadjutor nesta mesma Igreja Parochial de seus Pays, e lhe pus os Santos Oleos aos vinte e nove dias do dito mez de Abril da era supra. Forão Padrinhos Mathias Serrão e sua mulher Bibiana Marreyra, e para constar fiz este termo que asignei dia mez e era ut supra.",
@@ -29162,6 +29165,41 @@ window.DADOS = {
     "O Cura Salvador Fernandes Ayres"
    ],
    "duvidas": "Leio bem a criança, os pais, os Gralhos, os avós paternos, António do Nascimento, Aljezur, o mês e o ano. Leio com dúvida o dia do nascimento e o do batismo, o apelido da avó materna e o sítio dela (Val do Coval?). Não leio o nome da mulher do padrinho, José Rodrigues Dias. A ligação a Maria Alvares depende de os avós paternos serem o casal de 1746."
+  },
+  {
+   "id": "p-1779-batismo-joaquim-filho-de-domingos-da-costa-maria-carvalha-neto-de-domingos-da-costa-maria-duarte",
+   "lado": "paterno",
+   "ano": 1779,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Joaquim, filho de Domingos da Costa e Maria Carvalha, das Marias, neto de Domingos da Costa e Maria Duarte, dos Gralhos",
+   "data": "Nascido a 14 de novembro de 1779; santos óleos a 22",
+   "local": "Marmelete, Monchique (pais moradores nas Marias)",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B5, imagem 13, página direita, primeiro assento",
+   "link": "https://digitarq.arquivos.pt/details?id=29bc6a2f369e49de987dba1ad5faaf81",
+   "imagens": [
+    {
+     "f": "1779-batismo-joaquim-filho-de-domingos-da-costa-maria-carvalha-marmelete-b5-img13.jpg",
+     "legenda": "Imagem 13 do livro B5 de batismos do Marmelete, página direita (folha 11), em cima: Joaquim, filho de Domingos da Costa e Maria Carvalha, moradores nas Marias; neto paterno de «Domingos da Costa e de Maria Duarte do sitio dos Grallos» e materno de Baptista Carvalho e Margarida Dias. Padrinhos: Joaquim José da Fonseca e a mulher, Domingas Duarte, do Val da Casa(?), freguesia de Aljezur. Assina o padre Manoel Gomes de Oliveira e Sá."
+    }
+   ],
+   "pessoas": [
+    "p280",
+    "p281",
+    "p140"
+   ],
+   "parentes": [
+    "r-maria-alvares"
+   ],
+   "estado": "hipótese",
+   "nota": "Não é da linha direta. Irmão de Baptista (1774) e de Maria (1776): os mesmos pais e os mesmos quatro avós. A ligação à linha é a mesma dos irmãos: só vale se Domingos da Costa e Maria Duarte, dos Gralhos, forem o casal que em 1746 batizou José, neto materno de Manoel Duarte e Maria Alvares; então Joaquim é bisneto de Maria Alvares e trineto de Phelippe Lourenço e Margarida Lourenço (280 e 281).",
+   "transcricao": [
+    "[margem:] Joaquim",
+    "Joaquim filho de Domingos da Costa e de sua legitima mulher Maria Carvalha, moradores nas Marias, limite desta freguezia do Marmelete; netto pela parte paterna de Domingos da Costa e de Maria Duarte do sitio dos Grallos, e pela materna de Baptista Carvalho e Margarida Dias, todos desta mesma freguezia de Nossa Senhora da Encarnação deste Lugar do Marmelete;",
+    "nasceo aos quatorze dias do mes de Novembro de mil sete centos setenta e nove; foi baptizado por mim o Padre Manoel Gomes de Oliveira e Sá, deste mesmo Lugar, com licença do Reverendo Parocho Salvador Fernandes Ayres, e lhe pus os Santos Oleos aos vinte e dois dias do dito mez e era supra.",
+    "Forão Padrinhos Joaquim José da Fonseca e sua mulher Domingas Duarte, do Val da Caza(?), freguezia de Aljezur; e para constar fiz este termo que assignei dia, mes e era ut supra.",
+    "O Padre Manoel Gomes de Oliveira e Sá"
+   ],
+   "duvidas": "Leio bem quase tudo: a criança, os pais, as Marias, os quatro avós, os Gralhos, as datas e os padrinhos. Leio com dúvida o sítio dos padrinhos (Val da Caza?). A ligação a Maria Alvares depende de os avós paternos serem o casal de 1746."
   },
   {
    "id": "p-1780-casamento",
