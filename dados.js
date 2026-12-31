@@ -14627,7 +14627,7 @@ window.DADOS = {
     "r-albano"
    ],
    "estado": "provável",
-   "nota": "Não é da linha direta. Segunda filha que li de Quiteria de Jesus, irmã provável de Maria da Costa (65), e de André da Costa, depois de Maria (1750). Este assento dá-a, pela primeira vez, por filha de António Pires e de Izabel de Freitas (130 e 131). Os padrinhos foram António Duarte e a mulher Marianna Farias, do Brandão.",
+   "nota": "Não é da linha direta. Segunda filha que li de Quiteria de Jesus, irmã provável de Maria da Costa (65), e de André da Costa, depois de Maria (1750). Como o de 1750, este assento dá-a por filha de António Pires e de Izabel de Freitas (130 e 131). Os padrinhos foram António Duarte e a mulher Marianna Farias, do Brandão.",
    "transcricao": [
     "[margem:] Barbara",
     "Barbara, filha de André da Costa e de sua legitima mulher Quiteria de Jesus, moradores nos Grallos, limitte desta freguezia do Marmelete, netta pela parte paterna de Marcos Annes e de Maria da Costa, do Pé do Frio, e pela materna de Antonio Pires e de Izabel de Freytas, dos Grallos: nasceo aos quatro dias do mez de Dezembro de mil sette centos e sincoenta e dous annos, e foy baptizada por mim o Padre Domingos Coelho de Almeyda, Cura desta Igreja de Nossa Senhora da Encarnação, Parochial destes Povos, e lhe puz os Santos Oleos aos onze dias do dito mez e era asima. Forão padrinhos Antonio Duarte e sua mulher Marianna Farias, moradores no Brandão, limitte desta mesma freguezia, de que fiz este termo, que assigney dia ut supra.",
