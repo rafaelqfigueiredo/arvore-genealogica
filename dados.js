@@ -2544,7 +2544,8 @@ window.DADOS = {
     "[provável] Outro neto em 1779: António, filho de André da Costa e de Marianna Duarte, nascido no Espigueiro a 29 de abril (Marmelete B5, imagem 9).",
     "[provável] Outro neto em 1796: José, filho do filho Ignacio Rodrigues e de Josefa Maria, do Espigueiro, nascido a 30 de setembro; o mesmo nome do neto de 1787 (Marmelete B6, imagens 5 e 6).",
     "[provável] Outra bisneta em 1798: Violante, filha de Ignácio Pedro e Francisca Roza (Francisca da Costa noutros assentos), neta de André da Costa e Marianna Duarte, nascida no Pé do Frio a 21 de janeiro (Marmelete B6, imagem 23).",
-    "[provável] Uma bisneta em 1798: Maria, filha de Ignácio Duarte (o filho de João Duarte e Josefa Maria, nascido em 1769) e de Maria(?) da Costa, de família de Aljezur, nascida a 6 de fevereiro (Marmelete B6, imagem 23)."
+    "[provável] Uma bisneta em 1798: Maria, filha de Ignácio Duarte (o filho de João Duarte e Josefa Maria, nascido em 1769) e de Maria(?) da Costa, de família de Aljezur, nascida a 6 de fevereiro (Marmelete B6, imagem 23).",
+    "[provável] Outra bisneta em 1798: Thereza, filha de Veríssimo da Costa e de Anna dos Santos, irmã do António de 1796, nascida no Pé do Frio a 6 de agosto (Marmelete B6, imagem 28)."
    ]
   },
   {
@@ -2625,7 +2626,8 @@ window.DADOS = {
     "[provável] Outro neto em 1779: António, filho de André da Costa e de Marianna Duarte, nascido no Espigueiro a 29 de abril (Marmelete B5, imagem 9).",
     "[provável] Outro neto em 1796: José, filho do filho Ignacio Rodrigues e de Josefa Maria, do Espigueiro, nascido a 30 de setembro; o mesmo nome do neto de 1787 (Marmelete B6, imagens 5 e 6).",
     "[provável] Outra bisneta em 1798: Violante, filha de Ignácio Pedro e Francisca Roza (Francisca da Costa noutros assentos), neta de André da Costa e Marianna Duarte, nascida no Pé do Frio a 21 de janeiro (Marmelete B6, imagem 23).",
-    "[provável] Uma bisneta em 1798: Maria, filha de Ignácio Duarte (o filho de João Duarte e Josefa Maria, nascido em 1769) e de Maria(?) da Costa, de família de Aljezur, nascida a 6 de fevereiro (Marmelete B6, imagem 23)."
+    "[provável] Uma bisneta em 1798: Maria, filha de Ignácio Duarte (o filho de João Duarte e Josefa Maria, nascido em 1769) e de Maria(?) da Costa, de família de Aljezur, nascida a 6 de fevereiro (Marmelete B6, imagem 23).",
+    "[provável] Outra bisneta em 1798: Thereza, filha de Veríssimo da Costa e de Anna dos Santos, irmã do António de 1796, nascida no Pé do Frio a 6 de agosto (Marmelete B6, imagem 28)."
    ]
   },
   {
@@ -2707,7 +2709,8 @@ window.DADOS = {
     "[provável] Outro bisneto em 1786: José, filho de Ignácio da Costa e de Barbara Maria, neto de Maria de São José, nascido a 10 de novembro (Marmelete B5, imagem 64).",
     "[provável] Outra bisneta em 1791: Leonor, filha de Ignácio da Costa e de Barbara Maria, neta de Maria de São José, do Pé do Frio, nascida a 6 de novembro (Marmelete B5, imagem 100).",
     "[provável] Outra bisneta em 1793: Thereza, filha de Ignácio da Costa e de Barbara Maria, neta de Maria de São José, nascida a 1 de dezembro (Marmelete B5, imagem 118).",
-    "[provável] Outra bisneta em 1798: Violante, filha de Ignácio Pedro e Francisca Roza (Francisca da Costa noutros assentos), neta de André da Costa e Marianna Duarte, nascida no Pé do Frio a 21 de janeiro (Marmelete B6, imagem 23)."
+    "[provável] Outra bisneta em 1798: Violante, filha de Ignácio Pedro e Francisca Roza (Francisca da Costa noutros assentos), neta de André da Costa e Marianna Duarte, nascida no Pé do Frio a 21 de janeiro (Marmelete B6, imagem 23).",
+    "[provável] Outra bisneta em 1798: Thereza, filha de Veríssimo da Costa e de Anna dos Santos, irmã do António de 1796, nascida no Pé do Frio a 6 de agosto (Marmelete B6, imagem 28)."
    ]
   },
   {
@@ -2799,7 +2802,8 @@ window.DADOS = {
     "[provável] Outro bisneto em 1786: José, filho de Ignácio da Costa e de Barbara Maria, neto de Maria de São José, nascido a 10 de novembro (Marmelete B5, imagem 64).",
     "[provável] Outra bisneta em 1791: Leonor, filha de Ignácio da Costa e de Barbara Maria, neta de Maria de São José, do Pé do Frio, nascida a 6 de novembro (Marmelete B5, imagem 100).",
     "[provável] Outra bisneta em 1793: Thereza, filha de Ignácio da Costa e de Barbara Maria, neta de Maria de São José, nascida a 1 de dezembro (Marmelete B5, imagem 118).",
-    "[provável] Outra bisneta em 1798: Violante, filha de Ignácio Pedro e Francisca Roza (Francisca da Costa noutros assentos), neta de André da Costa e Marianna Duarte, nascida no Pé do Frio a 21 de janeiro (Marmelete B6, imagem 23)."
+    "[provável] Outra bisneta em 1798: Violante, filha de Ignácio Pedro e Francisca Roza (Francisca da Costa noutros assentos), neta de André da Costa e Marianna Duarte, nascida no Pé do Frio a 21 de janeiro (Marmelete B6, imagem 23).",
+    "[provável] Outra bisneta em 1798: Thereza, filha de Veríssimo da Costa e de Anna dos Santos, irmã do António de 1796, nascida no Pé do Frio a 6 de agosto (Marmelete B6, imagem 28)."
    ]
   },
   {
@@ -4430,7 +4434,8 @@ window.DADOS = {
     "[provável] Outro bisneto em 1797: Manoel, filho de Manoel da Costa e Maria Jacinta, neto de José da Costa e Marianna de Freitas, nascido nos Gralhos a 4 de dezembro (Marmelete B6, imagem 21).",
     "[provável] Outra trineta em 1798: Marianna, filha de José da Costa, soldado em Lagos, neta de Luiz da Costa e Joanna Maria, de Marianes, nascida a 1 de janeiro (Marmelete B6, imagem 22).",
     "[provável] Outro trineto em 1798: José, irmão de Custódia e de Manoel, filho de Ignácio Duarte e Anna Maria, nascido nos Gralhos a 4 de abril (Marmelete B6, imagem 25).",
-    "[provável] Outro bisneto em 1798: José, filho de Domingos da Costa e Anna de S. Thiago, neto de José da Costa e Marianna de Freitas, nascido nos Gralhos a 14 de maio; o irmão José de 1795 deve ter morrido (Marmelete B6, imagem 25)."
+    "[provável] Outro bisneto em 1798: José, filho de Domingos da Costa e Anna de S. Thiago, neto de José da Costa e Marianna de Freitas, nascido nos Gralhos a 14 de maio; o irmão José de 1795 deve ter morrido (Marmelete B6, imagem 25).",
+    "[provável] Outra trineta em 1798: Vicência, filha de Ignácia Maria (a gémea de 1767) e de José António do Valle e Leão, neta de Xavier Duarte e Vicência Maria, nascida no Zebro a 6 de agosto; a Vicência de 1789 deve ter morrido (Marmelete B6, imagem 28)."
    ]
   },
   {
@@ -4478,7 +4483,8 @@ window.DADOS = {
     "[provável] Outro bisneto em 1797: Manoel, filho de Manoel da Costa e Maria Jacinta, neto de José da Costa e Marianna de Freitas, nascido nos Gralhos a 4 de dezembro (Marmelete B6, imagem 21).",
     "[provável] Outra trineta em 1798: Marianna, filha de José da Costa, soldado em Lagos, neta de Luiz da Costa e Joanna Maria, de Marianes, nascida a 1 de janeiro (Marmelete B6, imagem 22).",
     "[provável] Outro trineto em 1798: José, irmão de Custódia e de Manoel, filho de Ignácio Duarte e Anna Maria, nascido nos Gralhos a 4 de abril (Marmelete B6, imagem 25).",
-    "[provável] Outro bisneto em 1798: José, filho de Domingos da Costa e Anna de S. Thiago, neto de José da Costa e Marianna de Freitas, nascido nos Gralhos a 14 de maio; o irmão José de 1795 deve ter morrido (Marmelete B6, imagem 25)."
+    "[provável] Outro bisneto em 1798: José, filho de Domingos da Costa e Anna de S. Thiago, neto de José da Costa e Marianna de Freitas, nascido nos Gralhos a 14 de maio; o irmão José de 1795 deve ter morrido (Marmelete B6, imagem 25).",
+    "[provável] Outra trineta em 1798: Vicência, filha de Ignácia Maria (a gémea de 1767) e de José António do Valle e Leão, neta de Xavier Duarte e Vicência Maria, nascida no Zebro a 6 de agosto; a Vicência de 1789 deve ter morrido (Marmelete B6, imagem 28)."
    ]
   },
   {
@@ -4570,7 +4576,8 @@ window.DADOS = {
     "[provável] Outra bisneta em 1797: Thereza, filha de Manoel Vicente, o filho de Paulo Vicente e Barbara Duarte nascido em 1760, e de Ignácia Maria, nascida nas Marias a 12 de fevereiro (Marmelete B6, imagem 10).",
     "[provável] Outro bisneto em 1797: João, filho de Ignácio Lourenço, neto de José Lourenço e Anna Camacha, e de Suzana Maria, nascido no Corsino a 8 de março (Marmelete B6, imagem 11).",
     "[provável] Outro bisneto em 1797: Manoel, filho de Francisco Paulo, neto de Paulo Vicente e Barbara Duarte, e de Maria Joaquina, nascido na Bottoreira a 19 de março (Marmelete B6, imagem 12).",
-    "[provável] Outra bisneta em 1798: Quitéria, irmã de Maria (1796), filha de Jacinto Duarte e Izabel Fernandes, da Mariola, nascida a 6 de março (Marmelete B6, imagem 24)."
+    "[provável] Outra bisneta em 1798: Quitéria, irmã de Maria (1796), filha de Jacinto Duarte e Izabel Fernandes, da Mariola, nascida a 6 de março (Marmelete B6, imagem 24).",
+    "[provável] Outra bisneta em 1798: Marta, filha de Vicente Lourenço (filho de José Lourenço e Anna Camacha) e de Gertrudes Maria, irmã de Maria e de José, nascida no Carvalhoso a 31 de julho (Marmelete B6, imagem 28)."
    ]
   },
   {
@@ -4660,7 +4667,8 @@ window.DADOS = {
     "[provável] Outra bisneta em 1797: Thereza, filha de Manoel Vicente, o filho de Paulo Vicente e Barbara Duarte nascido em 1760, e de Ignácia Maria, nascida nas Marias a 12 de fevereiro (Marmelete B6, imagem 10).",
     "[provável] Outro bisneto em 1797: João, filho de Ignácio Lourenço, neto de José Lourenço e Anna Camacha, e de Suzana Maria, nascido no Corsino a 8 de março (Marmelete B6, imagem 11).",
     "[provável] Outro bisneto em 1797: Manoel, filho de Francisco Paulo, neto de Paulo Vicente e Barbara Duarte, e de Maria Joaquina, nascido na Bottoreira a 19 de março (Marmelete B6, imagem 12).",
-    "[provável] Outra bisneta em 1798: Quitéria, irmã de Maria (1796), filha de Jacinto Duarte e Izabel Fernandes, da Mariola, nascida a 6 de março (Marmelete B6, imagem 24)."
+    "[provável] Outra bisneta em 1798: Quitéria, irmã de Maria (1796), filha de Jacinto Duarte e Izabel Fernandes, da Mariola, nascida a 6 de março (Marmelete B6, imagem 24).",
+    "[provável] Outra bisneta em 1798: Marta, filha de Vicente Lourenço (filho de José Lourenço e Anna Camacha) e de Gertrudes Maria, irmã de Maria e de José, nascida no Carvalhoso a 31 de julho (Marmelete B6, imagem 28)."
    ]
   },
   {
@@ -7082,7 +7090,8 @@ window.DADOS = {
       "p-1779-batismo-antonio-filho-de-andre-da-costa-marianna-duarte-neto-de-antonio-pires-izabel-de-freitas",
       "p-1796-batismo-antonio-filho-de-pedro-da-costa-thereza-duarte-neto-de-antonio-da-costa-izabel-fernandes",
       "p-1797-batismo-francisco-filho-de-manoel-fernandes-delfina-maria-neto-de-francisco-fernandes-izabel-luiz",
-      "p-1798-batismo-quiteria-filha-de-jacinto-duarte-izabel-fernandes-neta-de-pedro-duarte-faustina-marreira-jacinto-duarte"
+      "p-1798-batismo-quiteria-filha-de-jacinto-duarte-izabel-fernandes-neta-de-pedro-duarte-faustina-marreira-jacinto-duarte",
+      "p-1798-batismo-marta-filha-de-vicente-lourenco-gertrudes-maria-neta-de-jose-lourenco-anna-camacha-domingos-da-costa-marta-maria"
      ],
      "mesmosPais": true
     },
@@ -7679,7 +7688,8 @@ window.DADOS = {
       "p-1778-batismo-francisco-filho-de-joao-goncalves-marianna-duarte-neto-de-jose-lourenco-anna-camacha",
       "p-1779-batismo-manoel-filho-de-manoel-jose-ignacia-maria-neto-de-jose-lourenco-anna-camacha",
       "p-1779-batismo-ignacio-filho-de-jose-martins-maria-de-sao-jose-neto-de-jose-lourenco-anna-camacha",
-      "p-1797-batismo-joao-filho-de-ignacio-lourenco-suzana-maria-neto-de-jose-lourenco-anna-camacha"
+      "p-1797-batismo-joao-filho-de-ignacio-lourenco-suzana-maria-neto-de-jose-lourenco-anna-camacha",
+      "p-1798-batismo-marta-filha-de-vicente-lourenco-gertrudes-maria-neta-de-jose-lourenco-anna-camacha-domingos-da-costa-marta-maria"
      ],
      "mesmosPais": true
     },
@@ -7828,7 +7838,8 @@ window.DADOS = {
       "p-1796-batismo-thereza-filha-de-ignacio-pedro-francisca-da-costa-neta-de-andre-da-costa-marianna-duarte",
       "p-1796-batismo-antonio-filho-de-verissimo-da-costa-anna-dos-santos-neto-de-andre-da-costa-marianna-duarte",
       "p-1779-batismo-antonio-filho-de-andre-da-costa-marianna-duarte-neto-de-antonio-pires-izabel-de-freitas",
-      "p-1798-batismo-violante-filha-de-ignacio-pedro-francisca-roza-neta-de-andre-da-costa-marianna-duarte"
+      "p-1798-batismo-violante-filha-de-ignacio-pedro-francisca-roza-neta-de-andre-da-costa-marianna-duarte",
+      "p-1798-batismo-thereza-filha-de-verissimo-da-costa-anna-dos-santos-neta-de-andre-da-costa-marianna-duarte"
      ],
      "mesmosPais": true
     },
@@ -8213,7 +8224,8 @@ window.DADOS = {
       "p-1797-batismo-manoel-filho-de-manoel-da-costa-maria-jacinta-neto-de-jose-da-costa-marianna-de-freitas",
       "p-1798-batismo-marianna-filha-de-jose-da-costa-maria-carvalha-neta-de-luiz-da-costa-joanna-maria",
       "p-1798-batismo-jose-filho-de-ignacio-duarte-anna-maria-neto-de-manoel-da-costa-margarida-duarte",
-      "p-1798-batismo-jose-filho-de-domingos-da-costa-anna-de-santiago-neto-de-jose-da-costa-marianna-de-freitas"
+      "p-1798-batismo-jose-filho-de-domingos-da-costa-anna-de-santiago-neto-de-jose-da-costa-marianna-de-freitas",
+      "p-1798-batismo-vicencia-filha-de-jose-antonio-do-valle-e-leao-ignacia-maria-neta-de-xavier-duarte-vicencia-maria"
      ],
      "mesmosPais": true
     },
@@ -8423,7 +8435,8 @@ window.DADOS = {
       "p-1795-batismo-jose-filho-de-antonio-rodrigues-neto-de-alexandre-rodrigues-catherina-furtada-jose-rodrigues-cavaleiro",
       "p-1779-batismo-maria-filha-de-timotheo-rodrigues-joanna-maria-neta-de-domingos-da-costa-manoel-rodrigues",
       "p-1779-batismo-jose-filho-de-manoel-duarte-anna-maria-do-nascimento-neto-de-domingos-da-costa-maria-duarte",
-      "p-1779-batismo-joaquim-filho-de-domingos-da-costa-maria-carvalha-neto-de-domingos-da-costa-maria-duarte"
+      "p-1779-batismo-joaquim-filho-de-domingos-da-costa-maria-carvalha-neto-de-domingos-da-costa-maria-duarte",
+      "p-1798-batismo-antonio-filho-de-antonio-rodrigues-maria-roza-neto-de-catherina-furtada-jose-rodrigues-cavaleiro"
      ],
      "mesmosPais": true
     }
@@ -8517,7 +8530,8 @@ window.DADOS = {
       "p-1796-batismo-thereza-filha-de-ignacio-pedro-francisca-da-costa-neta-de-andre-da-costa-marianna-duarte",
       "p-1796-batismo-antonio-filho-de-verissimo-da-costa-anna-dos-santos-neto-de-andre-da-costa-marianna-duarte",
       "p-1779-batismo-antonio-filho-de-andre-da-costa-marianna-duarte-neto-de-antonio-pires-izabel-de-freitas",
-      "p-1798-batismo-violante-filha-de-ignacio-pedro-francisca-roza-neta-de-andre-da-costa-marianna-duarte"
+      "p-1798-batismo-violante-filha-de-ignacio-pedro-francisca-roza-neta-de-andre-da-costa-marianna-duarte",
+      "p-1798-batismo-thereza-filha-de-verissimo-da-costa-anna-dos-santos-neta-de-andre-da-costa-marianna-duarte"
      ],
      "mesmosPais": true
     },
@@ -34343,7 +34357,7 @@ window.DADOS = {
     "r-maria-de-freitas"
    ],
    "estado": "provável",
-   "nota": "Não é da linha direta. Irmão de Vicência (1789): os mesmos pais e os mesmos quatro avós, e os mesmos padrinhos, Mathias Serrão e Bebianna Marreira. O assento diz que é «do segundo matrimónio da parte dele»: confirma que José António já tinha sido casado antes, como se supunha no batismo de Vicência (a primeira mulher deve ser Izabel Duarte, de 1772 a 1785). A mãe, Ignácia Maria, deve ser a gémea nascida em 1767, filha de Xavier Duarte e Vicência Maria; Francisco é assim trineto provável de Domingos Alvares e Maria de Freitas (282 e 283).",
+   "nota": "Não é da linha direta. Irmão de Vicência (1789): os mesmos pais e os mesmos quatro avós, e os mesmos padrinhos, Mathias Serrão e Bebianna Marreira. O assento diz que é «do segundo matrimónio da parte dele»: confirma que José António já tinha sido casado antes, como se supunha no batismo de Vicência (a primeira mulher deve ser Izabel Duarte, de 1772 a 1785). A mãe, Ignácia Maria, deve ser a gémea nascida em 1767, filha de Xavier Duarte e Vicência Maria; Francisco é assim trineto provável de Domingos Alvares e Maria de Freitas (282 e 283). Em agosto de 1798 os mesmos pais batizaram outra Vicência, no Zebro (Marmelete B6, imagem 28).",
    "transcricao": [
     "[margem:] Fran.co",
     "Francisco filho de José Antonio [do Valle(?)] e Leão e de sua legitima mulher Ignacia Maria, e sendo do segundo Matrimonio da parte delle; netto paterno de Jeronimo de Queiroga Vareijão e de Victorianna Josefa [...](?), todos do [...](?) limite desta freguezia do Marmelete, e materno de Xavier Duarte e de Vicencia Maria de Marianes desta freguezia: nasceo aos dous(?) dias do mez de Maio de mil e sete centos e noventa e sinco annos; foi baptizado e posto os Santos Oleos por mim o Padre Salvador Fernandes Ayres, Prior desta Igreja de Nossa Senhora da Encarnação, Parochial de seus Pays, aos vinte dias do dito mez e era asima. Forão Padrinhos Mathias Serrão e sua mulher Bebianna Marreira deste lugar, de que fiz este termo que assignei dia ut supra.",
@@ -34522,7 +34536,7 @@ window.DADOS = {
     "r-vicente-francisco"
    ],
    "estado": "provável",
-   "nota": "Não é da linha direta. O pai, Vicente Lourenço, é dado por filho de José Lourenço e Anna Camacha, do Carvalhoso, como Ignácio Lourenço, pai de Joaquim (1794); Anna Camacha é irmã provável de José Alves (142), e José é assim bisneto provável de Manoel Luis e Maria Camacha (284 e 285). A mãe, Gertrudes Maria, é dada por filha de Domingos da Costa e Martha Maria: deve ser a Gertrudes nascida em 1758, neta de António da Costa e Izabel Fernandes, da Esmoitada. Mas em 1784 uma Gertrudes Maria com os mesmos pais batizou um filho com Manoel Fernandes; não sei se é a mesma mulher, casada outra vez, ou uma irmã.",
+   "nota": "Não é da linha direta. O pai, Vicente Lourenço, é dado por filho de José Lourenço e Anna Camacha, do Carvalhoso, como Ignácio Lourenço, pai de Joaquim (1794); Anna Camacha é irmã provável de José Alves (142), e José é assim bisneto provável de Manoel Luis e Maria Camacha (284 e 285). A mãe, Gertrudes Maria, é dada por filha de Domingos da Costa e Martha Maria: deve ser a Gertrudes nascida em 1758, neta de António da Costa e Izabel Fernandes, da Esmoitada. Mas em 1784 uma Gertrudes Maria com os mesmos pais batizou um filho com Manoel Fernandes; não sei se é a mesma mulher, casada outra vez, ou uma irmã. Uma irmã, Marta, nasceu no Carvalhoso a 31 de julho de 1798, com os mesmos quatro avós (Marmelete B6, imagem 28).",
    "transcricao": [
     "[margem:] José",
     "José filho de Vicente Lourenço e de sua legitima mulher Gertrudes Maria moradores no Carvalhoso limite desta freguezia do Marmelete; netto paterno de José Lourenço e de Anna Camacha do mesmo sitio, e materno de Domingos da Costa e de Martha Maria da [...](?), todos desta freguezia: nasceo aos dois dias do mez de Agosto de mil e sete centos e noventa e sinco; foi baptizado e posto os Santos Oleos por mim o Padre Salvador Fernandes Ayres, Prior desta Igreja de Nossa Senhora da Encarnação, Parochial de seus Pays, aos dez dias do dito mez e era asima. Foi Padrinho Joaquim(?) Vicente do Monte Velho desta freguezia, de que fiz este termo que assignei dia ut supra.",
@@ -34631,7 +34645,7 @@ window.DADOS = {
     "r-maria-alvares"
    ],
    "estado": "hipótese",
-   "nota": "Não é da linha direta. O pai, António Rodrigues, é dado por filho de Alexandre Rodrigues e Catharina Furtada, dos Gralhos: deve ser o António nascido em janeiro de 1760, irmão mais velho de Domingos, o filho póstumo de 1763. A ligação à família é a mesma hipótese desses dois batismos: depende de Catherina Furtada ser neta de Maria Alvares, irmã provável de Domingos Fernandes (140), o que ainda não li.",
+   "nota": "Não é da linha direta. O pai, António Rodrigues, é dado por filho de Alexandre Rodrigues e Catharina Furtada, dos Gralhos: deve ser o António nascido em janeiro de 1760, irmão mais velho de Domingos, o filho póstumo de 1763. A ligação à família é a mesma hipótese desses dois batismos: depende de Catherina Furtada ser neta de Maria Alvares, irmã provável de Domingos Fernandes (140), o que ainda não li. Um irmão, António, nasceu em agosto de 1798; esse assento dá à mãe o nome Maria Roza, mas chama ao avô paterno «Antonio Rodrigues» (Marmelete B6, imagem 28).",
    "transcricao": [
     "[margem:] José",
     "José filho de Antonio Rodrigues e de sua legitima mulher [...](?) Rosa(?) do Sitio do [...](?) limite deste lugar do Marmelete; neto paterno de Alexandre Rodrigues e de Catharina Furtada dos Gralhos, e pela materna de José Rodrigues Cavaleiro e de Genoveva Duarte do Sitio do [...](?), todos desta freguezia: nasceo a vinte e tres(?) dias do mez de Septembro de mil sete centos e noventa e sinco annos; foi baptizado e posto os Santos Oleos por mim o Padre Salvador Fernandes Ayres, Prior desta Igreja de Nossa Senhora da Encarnação, Parochial de seus Pays, ao primeiro dia do mez de Outubro da era supra. Forão Padrinhos José Rodrigues e sua mulher Izabel Joaquina deste lugar, de que fiz este termo que assignei dia ut supra.",
@@ -35284,7 +35298,7 @@ window.DADOS = {
     "r-maria-irma-de-manoel-duarte"
    ],
    "estado": "provável",
-   "nota": "Não é da linha direta. O pai, Veríssimo da Costa, é dado por filho de André da Costa e Marianna Duarte: deve ser o Veríssimo nascido no Espigueiro em 1763, filho deles. É o primeiro filho dele que encontro. André da Costa é irmão provável de Maria da Costa (65) e Marianna Duarte irmã provável de Manoel Duarte (64): António é assim bisneto provável de António Pires e Izabel de Freitas (130 e 131) e de João Rodrigues e Maria da Encarnação (128 e 129), e primo direito de Thereza, filha de Ignácio Pedro e Francisca da Costa, batizada oito dias antes. Os avós maternos, João Rodrigues e Victoria Dias, do Pacil, são também os de filhos de João Fernandes e Catharina Dias, do Moinho de Cima.",
+   "nota": "Não é da linha direta. O pai, Veríssimo da Costa, é dado por filho de André da Costa e Marianna Duarte: deve ser o Veríssimo nascido no Espigueiro em 1763, filho deles. É o primeiro filho dele que encontro. André da Costa é irmão provável de Maria da Costa (65) e Marianna Duarte irmã provável de Manoel Duarte (64): António é assim bisneto provável de António Pires e Izabel de Freitas (130 e 131) e de João Rodrigues e Maria da Encarnação (128 e 129), e primo direito de Thereza, filha de Ignácio Pedro e Francisca da Costa, batizada oito dias antes. Os avós maternos, João Rodrigues e Victoria Dias, do Pacil, são também os de filhos de João Fernandes e Catharina Dias, do Moinho de Cima. Uma irmã, Thereza, nasceu no Pé do Frio a 6 de agosto de 1798 (Marmelete B6, imagem 28).",
    "transcricao": [
     "[margem:] An.to",
     "Antonio filho de Verissimo da Costa e de sua legitima mulher Anna dos Santos moradores no Pé do Frio neto paterno de André da Costa e de Marianna Duarte do mesmo sitio e materno de João Rodrigues e de Victoria Dias do Pacil todos desta freguesia do Marmelete nasceo aos dez dias do mez de Agosto de mil e sete centos e noventa e seis annos foi baptizado e postos os Santos Oleos por mim o Padre Salvador Fernandes Ayres Prior desta Igreja de Nossa Senhora da Encarnação Parochial de seus Pays aos dezoito dias do dito mez e era asima. Forão Padrinhos o Alferes Antonio Xavier Duarte e sua mulher Maria de Cintra do Brandão desta freguesia de que fiz este termo que [asignei dia ut supra]."
@@ -36250,6 +36264,145 @@ window.DADOS = {
     "O Coadjutor Ricardo J.e Cabrita"
    ],
    "duvidas": "Leio bem os pais, os quatro avós, o Val d'Orta e as datas. Leio mal o sítio dos padrinhos («da Corte de Gueina»?), mas leio bem que eram da freguesia de Bensafrim."
+  },
+  {
+   "id": "p-1798-batismo-marta-filha-de-vicente-lourenco-gertrudes-maria-neta-de-jose-lourenco-anna-camacha-domingos-da-costa-marta-maria",
+   "lado": "paterno",
+   "ano": 1798,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Marta, filha de Vicente Lourenço e Gertrudes Maria, do Carvalhoso, neta de José Lourenço e Anna Camacha",
+   "data": "Nascida a 31 de julho de 1798; batizada a 7 de agosto",
+   "local": "Marmelete, Monchique (Carvalhoso)",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B6, imagem 28, página esquerda, primeiro assento",
+   "link": "https://digitarq.arquivos.pt/details?id=ade70ff4808941ee9fa1201554693a64",
+   "imagens": [
+    {
+     "f": "1798-batismo-marta-filha-de-vicente-lourenco-gertrudes-maria-marmelete-b6-img28.jpg",
+     "legenda": "Imagem 28 do livro B6 de batismos do Marmelete, página esquerda, em cima: Marta, filha de Vicente Lourenço e de Gertrudes Maria, moradores no Carvalhoso; neta paterna de José Lourenço e de Anna Camacha, e materna de Domingos da Costa e de Marta Maria. Nasceu a 31 de julho de 1798. Padrinhos: José António dos Santos e a mulher, Isidora Maria, da Ribeira de Santa Maria. Assina o coadjutor Ricardo José Cabrita."
+    }
+   ],
+   "pessoas": [
+    "p284",
+    "p285",
+    "p142",
+    "p138"
+   ],
+   "parentes": [
+    "r-anna-camacha",
+    "r-vicente-francisco"
+   ],
+   "estado": "provável",
+   "nota": "Não é da linha direta. Irmã de Maria (1792) e de José (1795): o mesmo pai, Vicente Lourenço, do Carvalhoso, a mesma mãe, Gertrudes Maria, e os mesmos quatro avós. A menina tem o nome da avó materna, Marta Maria. Anna Camacha é irmã provável de José Alves (142); Marta é assim bisneta provável de Manoel Luis e Maria Camacha (284 e 285).",
+   "transcricao": [
+    "[margem:] Marta",
+    "Filha de Vicente Lourenço, e Gertrudes Maria moradores no Carvalhoso limite desta Freguezia; netta paterna de José Lourenço, e Anna Camacha, e materna de Domingos da Costa, e Marta Maria todos naturaes desta mesma Freguezia; nasceo aos trinta e hum de Julho de mil sette centos noventa e oito annos, a quem eu o Padre Ricardo José Cabrita Coadjutor desta Freguezia bauptizei, e puz os Santos Oleos aos sette dias do mez de Agosto da dita era asima: Forão Padrinhos José Antonio dos Santos, e sua mulher Isidora Maria moradores na Ribeira de Santa Maria, de que fiz este termo, que assignei dia, mez, e era ut supra",
+    "O Coadjutor Ricardo J.e Cabrita"
+   ],
+   "duvidas": "Leio bem todos os nomes, os sítios e as datas. O nome do sítio lê-se «Carvalhoso», como nos assentos dos irmãos."
+  },
+  {
+   "id": "p-1798-batismo-antonio-filho-de-antonio-rodrigues-maria-roza-neto-de-catherina-furtada-jose-rodrigues-cavaleiro",
+   "lado": "paterno",
+   "ano": 1798,
+   "tipo": "Batismo",
+   "titulo": "Batismo de António, filho de António Rodrigues e Maria Roza, do Marmelete, neto de Catherina Furtada, dos Gralhos",
+   "data": "Nascido a 1 de agosto de 1798; batizado a 8",
+   "local": "Marmelete, Monchique",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B6, imagem 28, página esquerda, segundo assento",
+   "link": "https://digitarq.arquivos.pt/details?id=ade70ff4808941ee9fa1201554693a64",
+   "imagens": [
+    {
+     "f": "1798-batismo-antonio-filho-de-antonio-rodrigues-maria-roza-marmelete-b6-img28.jpg",
+     "legenda": "Imagem 28 do livro B6 de batismos do Marmelete, página esquerda, em baixo: António, filho de António Rodrigues e de Maria Roza, moradores no lugar do Marmelete; neto paterno de António Rodrigues e de Catherina Furtada, dos Gralhos, e materno de José Rodrigues Cavaleiro e de Genoveva Duarte. Nasceu a 1 de agosto de 1798. Padrinhos: José Veríssimo, tesoureiro da igreja, e a mulher, Maria Joaquina. Assina o coadjutor Ricardo José Cabrita."
+    }
+   ],
+   "pessoas": [
+    "p280",
+    "p281",
+    "p140"
+   ],
+   "parentes": [
+    "r-maria-alvares"
+   ],
+   "estado": "hipótese",
+   "nota": "Não é da linha direta. Irmão de José (1795): o mesmo pai, António Rodrigues, a mesma avó paterna, Catherina Furtada, dos Gralhos, e os mesmos avós maternos, José Rodrigues Cavaleiro e Genoveva Duarte. Este assento lê bem o nome da mãe, Maria Roza, que em 1795 li mal. Mas aqui o avô paterno chama-se «Antonio Rodrigues», e em 1795 chamava-se Alexandre Rodrigues: um dos dois assentos errou o nome, e não sei qual. A ligação à família continua a ser a hipótese dos batismos de 1760 e 1763: o pai deve ser o António nascido em 1760, filho de Alexandre Rodrigues e Catherina Furtada, e isso depende de Catherina Furtada ser neta de Maria Alvares, o que ainda não li.",
+   "transcricao": [
+    "[margem:] Antonio",
+    "Filho Legitimo de Antonio Rodrigues, e de Maria Roza moradores neste Lugar de Marmelete; netto pella parte paterna de Antonio Rodrigues, e de Catherina Furtada dos Gralhos, e materna de José Rodrigues Cavaleiro, e de Genoveva Duarte; nasceo no primeiro dia de Agosto de mil sette centos noventa e oito annos, a quem eu o Padre Ricardo José Cabrita Coadjutor desta Parochial Igreja de Nossa Senhora da Incarnação de Marmelete bauptizei, e puz os Santos Oleos aos oito dias do dito mez, e era asima: Forão Padrinhos José Verissimo Thezoureiro desta Igreja, e sua mulher Maria Joaquina, de que fiz este termo, que assignei dia, mez, e era ut supra",
+    "O Coadjutor Ricardo J.e Cabrita"
+   ],
+   "duvidas": "Leio bem todos os nomes e as datas. O avô paterno está escrito «Antonio Rodrigues», não Alexandre como em 1795."
+  },
+  {
+   "id": "p-1798-batismo-thereza-filha-de-verissimo-da-costa-anna-dos-santos-neta-de-andre-da-costa-marianna-duarte",
+   "lado": "paterno",
+   "ano": 1798,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Thereza, filha de Veríssimo da Costa e Anna dos Santos, do Pé do Frio, neta de André da Costa e Marianna Duarte",
+   "data": "Nascida a 6 de agosto de 1798; batizada a 13",
+   "local": "Marmelete, Monchique (Pé do Frio)",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B6, imagem 28, página direita (folha 26), primeiro assento",
+   "link": "https://digitarq.arquivos.pt/details?id=ade70ff4808941ee9fa1201554693a64",
+   "imagens": [
+    {
+     "f": "1798-batismo-thereza-filha-de-verissimo-da-costa-anna-dos-santos-marmelete-b6-img28.jpg",
+     "legenda": "Imagem 28 do livro B6 de batismos do Marmelete, página direita (folha 26), em cima: Thereza, filha de Veríssimo da Costa e de Anna dos Santos, naturais do Pé do Frio; neta paterna de André da Costa e de Marianna Duarte, e materna de João Rodrigues e de Victoria Dias. Nasceu a 6 de agosto de 1798. Padrinhos: Manoel Rodrigues e a mulher, Maria Vicência, do Pacil. Assina o coadjutor Ricardo José Cabrita."
+    }
+   ],
+   "pessoas": [
+    "p130",
+    "p131",
+    "p128",
+    "p129",
+    "p64",
+    "p65",
+    "p32"
+   ],
+   "parentes": [
+    "r-albano",
+    "r-maria-irma-de-manoel-duarte"
+   ],
+   "estado": "provável",
+   "nota": "Não é da linha direta. Irmã de António (1796): o mesmo pai, Veríssimo da Costa, a mesma mãe, Anna dos Santos, o Pé do Frio e os mesmos quatro avós. André da Costa é irmão provável de Maria da Costa (65) e Marianna Duarte irmã provável de Manoel Duarte (64): Thereza é assim bisneta provável de António Pires e Izabel de Freitas (130 e 131) e de João Rodrigues e Maria da Encarnação (128 e 129).",
+   "transcricao": [
+    "[margem:] Thereza",
+    "Filha Legitima de Virissimo da Costa, e de sua mulher Anna dos Santos naturaes do Pé do Frio limite desta Freguezia de Marmelete; netta paterna de André da Costa, e Marianna Duarte, e materna de João Rodrigues, e Victoria Dias todos naturaes desta mesma Freguezia: nasceo aos seis dias do mez de Agosto de mil sette centos noventa e oito annos, a quem eu o Padre Ricardo José Cabrita Coadjutor desta Igreja bauptizei, e puz os Santos Oleos aos treze dias do dito mez, e era asima: Forão Padrinhos Manoel Rodrigues, e sua mulher Maria Vicencia moradores no Pacil, de que fiz este termo, que assignei dia, mez, e era ut supra",
+    "O Coadjutor Ricardo J.e Cabrita"
+   ],
+   "duvidas": "Leio bem todos os nomes, o Pé do Frio e as datas. O pai está escrito «Virissimo»."
+  },
+  {
+   "id": "p-1798-batismo-vicencia-filha-de-jose-antonio-do-valle-e-leao-ignacia-maria-neta-de-xavier-duarte-vicencia-maria",
+   "lado": "paterno",
+   "ano": 1798,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Vicência, filha de José António do Valle e Leão e Ignácia Maria, do Zebro, neta de Xavier Duarte e Vicência Maria",
+   "data": "Nascida a 6 de agosto de 1798; batizada a 13",
+   "local": "Marmelete, Monchique (Zebro)",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B6, imagem 28, página direita (folha 26), segundo assento",
+   "link": "https://digitarq.arquivos.pt/details?id=ade70ff4808941ee9fa1201554693a64",
+   "imagens": [
+    {
+     "f": "1798-batismo-vicencia-filha-de-jose-antonio-de-val-de-leao-ignacia-maria-marmelete-b6-img28.jpg",
+     "legenda": "Imagem 28 do livro B6 de batismos do Marmelete, página direita (folha 26), em baixo: Vicência, filha de José António de Val de Leão e de Ignácia Maria, moradores no Zebro, do segundo casamento dele; neta paterna de Gerónimo de Queiroga e de Victoriana Josefa da Conceição, e materna de Xavier Duarte e de Vicência Maria. Nasceu a 6 de agosto de 1798. Padrinhos: Mathias Serrão e a mulher, Bibiana Marreira, do lugar."
+    }
+   ],
+   "pessoas": [
+    "p282",
+    "p283",
+    "p131"
+   ],
+   "parentes": [
+    "r-maria-de-freitas"
+   ],
+   "estado": "provável",
+   "nota": "Não é da linha direta. Irmã de Vicência (1789) e de Francisco (1795): os mesmos pais, os mesmos quatro avós e os mesmos padrinhos, Mathias Serrão e Bibiana Marreira. Os pais deram outra vez o nome Vicência, o da avó materna: a Vicência de 1789 deve ter morrido, mas não li o óbito. O assento chama ao pai «José António de Val de Leão» e diz outra vez que é o segundo casamento dele. A mãe, Ignácia Maria, deve ser a gémea nascida em 1767, filha de Xavier Duarte e Vicência Maria; Vicência é assim trineta provável de Domingos Alvares e Maria de Freitas (282 e 283).",
+   "transcricao": [
+    "[margem:] Vicencia",
+    "Filha Legitima de José Antonio de Val de Leão, e de sua mulher Ignacia Maria moradores no Zebro limite desta Freguezia de Marmelete, havida do segundo matrimonio da parte delle; netta paterna de Geronimo de Queiroga, e Victoriana Jozefa da Conceição, e materna de Xavier Duarte, e Vicencia Maria todos naturaes desta mesma Freguezia: nasceo aos seis dias do mez de Agosto de mil sette centos noventa e oito annos, a quem eu o Padre Ricardo José Cabrita Coadjutor desta Igreja bauptizei, e puz os Santos Oleos aos treze dias do dito mez, e era asima: Forão Padrinhos Mathias Serrão, e sua mulher Bibiana Marreira moradores neste Lugar, de que fiz este termo, que assignei dia, mez, e era ut supra",
+    "O Coadjutor Ricardo J.e Cabrita"
+   ],
+   "duvidas": "Leio bem todos os nomes, o Zebro e as datas."
   },
   {
    "id": "p-1801-casamento",
@@ -42091,7 +42244,7 @@ window.DADOS = {
     [
      "Batismos dos filhos de Manoel Pacheco e Ignácia Maria (34, 35), dos irmãos deles e dos primos, de 1796 a 1803",
      "Marmelete B6 (1796–1803), imagem a imagem",
-     "Em curso: lidas as imagens 1 a 26 (capa e agosto de 1796 a junho de 1798). Na imagem 3: António, filho de Pedro da Costa e Thereza Duarte, neto de António da Costa e Izabel Fernandes (documento publicado). Maria, filha de Francisco Rodrigues e Maria da Encarnação, do Pacil, neta de João Rodrigues e Victoria Dias e de Victoriano Vicente e Maria da Encarnação; José, filho de José da Costa e Maria da Silva; Francisco, filho de António Rodrigues e Anna Pereira, neto de José Rodrigues Cavaleiro e Genoveva Duarte; António, filho de Agostinho Gomes e Gracia Maria: sem ligação provada. Na imagem 5, em setembro de 1796: Thereza, filha de Manoel Justo e Roza Maria, sobrinha de Ignácia Maria, a segunda filha com esse nome (documento publicado). Também na imagem 5: Anna, filha de Joaquim José e Roza de Oliveira, neta de Francisco Nunes, do Besteiro, e de Maria de Jesus, «natural de Bensafrim»; os padrinhos são Francisco Nunes e a filha Thereza. Pode ser neta de Francisco Nunes e Maria de Jesus, filha de João Rodrigues e Catherina de Jesus, mas a naturalidade não bate e não publico. Domingas, filha de José Duarte e Izabel Pacheca: sem ligação provada. Nas imagens 5 e 6: José, filho de Ignacio Rodrigues e Josefa Maria, do Espigueiro, neto de João Rodrigues e Maria da Encarnação (128 e 129) (documento publicado). Na imagem 6, sem ligação provada: Bebianna, filha de Ignacio Martins e Antónia Maria; Francisco, filho do segundo casamento de José António de Leão; Ignácia, filha de José António e Anna Thereza. Na imagem 7: Joanna, filha de Julião Rodrigues e Francisca Maria, neta de João Rodrigues e Catharina de Jesus (documento publicado). Na imagem 7, sem ligação provada: Izabel, filha de Balthazar Rodrigues e Francisca Maria Marreira, da Mariola; Maria, filha de Manoel Fernandes e Margarida Maria. Na imagem 8: José, filho de Francisco Duarte, da Ribeira de Santa Maria, e Maria, filha de João Varella e Perpetua Maria, sem ligação provada (madrinha desta: Joanna Maria, filha de Xavier Duarte, já viúvo); Joanna, filha de Ignácio da Costa e Barbara Maria (documento publicado). Também na imagem 8: Thereza, filha de António Simões e Claudina Maria, neta de José Rodrigues e Vicência Maria, da Rua Nova (documento publicado). Ao ler a imagem 8 voltei ao livro B5 para os irmãos mais velhos de Joanna, filha de Ignácio da Costa: Maria, nascida em abril de 1780 (imagem 17, documento publicado). Thereza, nascida em março de 1785 (B5, imagem 52, documento publicado). José, nascido em novembro de 1786 (B5, imagem 64, documento publicado). Leonor, nascida em novembro de 1791 (B5, imagem 100, documento publicado). Outra Thereza, nascida em dezembro de 1793 (B5, imagem 118, documento publicado). Com estes, conheço oito filhos de Ignácio da Costa e Barbara Maria, de 1780 a 1797. Também do B5: António, filho de Domingos Duarte e Joanna Maria, nascido em janeiro de 1793 (imagem 110, documento publicado). E Thereza, filha de Thomé Lourenço e Genoveva Maria, nascida em outubro de 1793 (imagem 115, documento publicado). Na imagem 9: Francisco, filho de Manoel Fernandes e Delfina Maria, dos Três Figos, neto de Francisco Fernandes e Izabel Luiz (documento publicado, hipótese); e Maria, filha de Ignácio Duarte e Paula Maria, neta de António Duarte Marreiros e Jacinta Tavares, que só confirma a leitura do nome da avó. Na imagem 10: Thereza, filha de Manoel Vicente e Ignácia Maria, neta de Paulo Vicente e Barbara Duarte (documento publicado). Também na imagem 10: Alexandre, filho de José António dos Santos e Izidora Maria, irmã de Manoel Pacheco, neto de Bartholomeu Dias e Maria Pacheca (documento publicado). Na imagem 11: Manoel, filho de José Duarte e Maria Pacheca, neto de José Dias e Andreza Maria, da Rua Nova (documento publicado). Também na imagem 11: João, filho de Ignácio Lourenço e Suzana Maria, do Corsino, neto de José Lourenço e Anna Camacha (documento publicado). Na imagem 12: Manoel, filho de Francisco Paulo e Maria Joaquina, da Bottoreira, neto de Paulo Vicente e Barbara Duarte (documento publicado); Izabel, filha de José Francisco e Maria Joaquina, da Malhada Velha, e José, filho do alferes António Xavier Duarte e Maria de Sintra, do Brandão, sem ligação encontrada. Nas imagens 12 e 13: Manoel, filho de António Marreyros, da Corte Cibrão, neto de Manoel Marreyros e Suzana Maria (publicado). Na imagem 13: Manoel, filho de António Fernandes e Izabel da Costa, de Gueina, neto de José Fernandes e Maria Rodrigues, com o padrinho Manoel Pacheco (publicado); Margarida, filha de José António e Barbara Maria, da Gestreira(?), sem ligação encontrada. Na imagem 14: Roza Thereza, filha de Luiz José e Valentina Maria, do Moinho de Cima, neta de José Rodrigues Andrez e Vicência Maria, da Rua Nova (publicado); José, filho de Manoel José e Thereza de Oliveira, e Mathias, filho de José Serrão e Maria Joaquina, sem ligação. Na imagem 15: Vicente, filho de Ignacio José e Maria de Jesus, as gémeas Maria e Caetana, filhas de Domingos de Mello e Joaquina Roza, e João, filho de José Nunes e Thereza de Oliveira, sem ligação encontrada. Na imagem 16: António, filho de José Fernandes e Thereza de Jesus, do Pacil, neto de Manoel Fernandes e Marianna de Jesus (publicado); Albina, exposta; Manoel, filho de José Vicente e Maria Roza, da Malhada Velha, e Maria, filha de António de Oliveira e Valentina Maria, do Giraldo, sem ligação encontrada. Nas imagens 17 a 20 (agosto a dezembro de 1797): Custódia, filha de Manoel Justo e Roza Maria, e Bibiana, filha de José Lourenço e Marianna de Freitas (publicadas). Em novembro de 1797 Maria, filha de Maria Duarte, solteira, e de pai incógnito, foi dada por neta materna de «Manoel Duarte e de Maria da Costa, do Monte Alegre»; o padrinho foi Manoel Justo. Os nomes são os de Manoel Duarte e Maria da Costa (64 e 65), mas o sítio não é o deles e não encontrei nenhuma filha Maria Duarte: fica como pista, sem ligação. Outros onze batismos destas imagens não têm ligação encontrada. Na imagem 21: Manoel, filho de Manoel da Costa e Maria Jacinta, dos Gralhos (publicado). Em dezembro de 1797 Manoel Dias e a irmã Bibiana Maria, solteiros, filhos de José Dias da Rua Nova, foram padrinhos de Maria, filha de Domingos Gonçalves e Faustina Maria, dos Gralhos. Maria, filha de Joaquim José e Maria Joaquina, e Thereza, filha de Vicente Afonso e Anna Josefa, sem ligação encontrada. Na imagem 22: Marianna, filha de José da Costa, soldado, e Maria Carvalha, neta de Luiz da Costa e Joanna Maria (publicado); Maria, filha de Amaro da Costa e Maria Roza, Francisca, filha de Joaquim [...] e Maria Victória, e Francisco, filho de Francisco Manoel e Maria da Roza, sem ligação encontrada. Na imagem 23: Violante, filha de Ignácio Pedro, António, filho de Daniel Rodrigues, e Maria, filha de Ignácio Duarte (publicados); José, filho de José Marreiros e Marcelina de Oliveira, do Monte do Brejo, sem ligação encontrada. Na imagem 24: Quitéria, filha de Jacinto Duarte e Izabel Fernandes (publicado); Maria, filha de Vicente Ferreira e Custódia Thereza, João(?), filho de José Correia, da Rua Nova, e Joaquim, filho de Manoel Joaquim e Ignácia Joaquina, da Ameixeira, sem ligação de sangue encontrada. Na imagem 25: dois José, filhos de Ignácio Duarte e de Domingos da Costa, dos Gralhos (publicados); Gregório, filho de Miguel [...] e Maria Joaquina(?), neto materno de Severino André, e Manoel, filho de Francisco de Carvalho e Francisca de Oliveira, sem ligação encontrada. Na imagem 26: Joaquim, filho de Manoel Pacheco e Ignácia Maria, irmão de Francisca Maria (17) (publicado); Sebastião, filho de Ignácio Martins e Antónia Maria, e José, filho de Domingos Duarte e Joanna Maria, da Corte Cebrão, sem ligação encontrada."
+     "Em curso: lidas as imagens 1 a 28 (capa e agosto de 1796 a agosto de 1798). Na imagem 3: António, filho de Pedro da Costa e Thereza Duarte, neto de António da Costa e Izabel Fernandes (documento publicado). Maria, filha de Francisco Rodrigues e Maria da Encarnação, do Pacil, neta de João Rodrigues e Victoria Dias e de Victoriano Vicente e Maria da Encarnação; José, filho de José da Costa e Maria da Silva; Francisco, filho de António Rodrigues e Anna Pereira, neto de José Rodrigues Cavaleiro e Genoveva Duarte; António, filho de Agostinho Gomes e Gracia Maria: sem ligação provada. Na imagem 5, em setembro de 1796: Thereza, filha de Manoel Justo e Roza Maria, sobrinha de Ignácia Maria, a segunda filha com esse nome (documento publicado). Também na imagem 5: Anna, filha de Joaquim José e Roza de Oliveira, neta de Francisco Nunes, do Besteiro, e de Maria de Jesus, «natural de Bensafrim»; os padrinhos são Francisco Nunes e a filha Thereza. Pode ser neta de Francisco Nunes e Maria de Jesus, filha de João Rodrigues e Catherina de Jesus, mas a naturalidade não bate e não publico. Domingas, filha de José Duarte e Izabel Pacheca: sem ligação provada. Nas imagens 5 e 6: José, filho de Ignacio Rodrigues e Josefa Maria, do Espigueiro, neto de João Rodrigues e Maria da Encarnação (128 e 129) (documento publicado). Na imagem 6, sem ligação provada: Bebianna, filha de Ignacio Martins e Antónia Maria; Francisco, filho do segundo casamento de José António de Leão; Ignácia, filha de José António e Anna Thereza. Na imagem 7: Joanna, filha de Julião Rodrigues e Francisca Maria, neta de João Rodrigues e Catharina de Jesus (documento publicado). Na imagem 7, sem ligação provada: Izabel, filha de Balthazar Rodrigues e Francisca Maria Marreira, da Mariola; Maria, filha de Manoel Fernandes e Margarida Maria. Na imagem 8: José, filho de Francisco Duarte, da Ribeira de Santa Maria, e Maria, filha de João Varella e Perpetua Maria, sem ligação provada (madrinha desta: Joanna Maria, filha de Xavier Duarte, já viúvo); Joanna, filha de Ignácio da Costa e Barbara Maria (documento publicado). Também na imagem 8: Thereza, filha de António Simões e Claudina Maria, neta de José Rodrigues e Vicência Maria, da Rua Nova (documento publicado). Ao ler a imagem 8 voltei ao livro B5 para os irmãos mais velhos de Joanna, filha de Ignácio da Costa: Maria, nascida em abril de 1780 (imagem 17, documento publicado). Thereza, nascida em março de 1785 (B5, imagem 52, documento publicado). José, nascido em novembro de 1786 (B5, imagem 64, documento publicado). Leonor, nascida em novembro de 1791 (B5, imagem 100, documento publicado). Outra Thereza, nascida em dezembro de 1793 (B5, imagem 118, documento publicado). Com estes, conheço oito filhos de Ignácio da Costa e Barbara Maria, de 1780 a 1797. Também do B5: António, filho de Domingos Duarte e Joanna Maria, nascido em janeiro de 1793 (imagem 110, documento publicado). E Thereza, filha de Thomé Lourenço e Genoveva Maria, nascida em outubro de 1793 (imagem 115, documento publicado). Na imagem 9: Francisco, filho de Manoel Fernandes e Delfina Maria, dos Três Figos, neto de Francisco Fernandes e Izabel Luiz (documento publicado, hipótese); e Maria, filha de Ignácio Duarte e Paula Maria, neta de António Duarte Marreiros e Jacinta Tavares, que só confirma a leitura do nome da avó. Na imagem 10: Thereza, filha de Manoel Vicente e Ignácia Maria, neta de Paulo Vicente e Barbara Duarte (documento publicado). Também na imagem 10: Alexandre, filho de José António dos Santos e Izidora Maria, irmã de Manoel Pacheco, neto de Bartholomeu Dias e Maria Pacheca (documento publicado). Na imagem 11: Manoel, filho de José Duarte e Maria Pacheca, neto de José Dias e Andreza Maria, da Rua Nova (documento publicado). Também na imagem 11: João, filho de Ignácio Lourenço e Suzana Maria, do Corsino, neto de José Lourenço e Anna Camacha (documento publicado). Na imagem 12: Manoel, filho de Francisco Paulo e Maria Joaquina, da Bottoreira, neto de Paulo Vicente e Barbara Duarte (documento publicado); Izabel, filha de José Francisco e Maria Joaquina, da Malhada Velha, e José, filho do alferes António Xavier Duarte e Maria de Sintra, do Brandão, sem ligação encontrada. Nas imagens 12 e 13: Manoel, filho de António Marreyros, da Corte Cibrão, neto de Manoel Marreyros e Suzana Maria (publicado). Na imagem 13: Manoel, filho de António Fernandes e Izabel da Costa, de Gueina, neto de José Fernandes e Maria Rodrigues, com o padrinho Manoel Pacheco (publicado); Margarida, filha de José António e Barbara Maria, da Gestreira(?), sem ligação encontrada. Na imagem 14: Roza Thereza, filha de Luiz José e Valentina Maria, do Moinho de Cima, neta de José Rodrigues Andrez e Vicência Maria, da Rua Nova (publicado); José, filho de Manoel José e Thereza de Oliveira, e Mathias, filho de José Serrão e Maria Joaquina, sem ligação. Na imagem 15: Vicente, filho de Ignacio José e Maria de Jesus, as gémeas Maria e Caetana, filhas de Domingos de Mello e Joaquina Roza, e João, filho de José Nunes e Thereza de Oliveira, sem ligação encontrada. Na imagem 16: António, filho de José Fernandes e Thereza de Jesus, do Pacil, neto de Manoel Fernandes e Marianna de Jesus (publicado); Albina, exposta; Manoel, filho de José Vicente e Maria Roza, da Malhada Velha, e Maria, filha de António de Oliveira e Valentina Maria, do Giraldo, sem ligação encontrada. Nas imagens 17 a 20 (agosto a dezembro de 1797): Custódia, filha de Manoel Justo e Roza Maria, e Bibiana, filha de José Lourenço e Marianna de Freitas (publicadas). Em novembro de 1797 Maria, filha de Maria Duarte, solteira, e de pai incógnito, foi dada por neta materna de «Manoel Duarte e de Maria da Costa, do Monte Alegre»; o padrinho foi Manoel Justo. Os nomes são os de Manoel Duarte e Maria da Costa (64 e 65), mas o sítio não é o deles e não encontrei nenhuma filha Maria Duarte: fica como pista, sem ligação. Outros onze batismos destas imagens não têm ligação encontrada. Na imagem 21: Manoel, filho de Manoel da Costa e Maria Jacinta, dos Gralhos (publicado). Em dezembro de 1797 Manoel Dias e a irmã Bibiana Maria, solteiros, filhos de José Dias da Rua Nova, foram padrinhos de Maria, filha de Domingos Gonçalves e Faustina Maria, dos Gralhos. Maria, filha de Joaquim José e Maria Joaquina, e Thereza, filha de Vicente Afonso e Anna Josefa, sem ligação encontrada. Na imagem 22: Marianna, filha de José da Costa, soldado, e Maria Carvalha, neta de Luiz da Costa e Joanna Maria (publicado); Maria, filha de Amaro da Costa e Maria Roza, Francisca, filha de Joaquim [...] e Maria Victória, e Francisco, filho de Francisco Manoel e Maria da Roza, sem ligação encontrada. Na imagem 23: Violante, filha de Ignácio Pedro, António, filho de Daniel Rodrigues, e Maria, filha de Ignácio Duarte (publicados); José, filho de José Marreiros e Marcelina de Oliveira, do Monte do Brejo, sem ligação encontrada. Na imagem 24: Quitéria, filha de Jacinto Duarte e Izabel Fernandes (publicado); Maria, filha de Vicente Ferreira e Custódia Thereza, João(?), filho de José Correia, da Rua Nova, e Joaquim, filho de Manoel Joaquim e Ignácia Joaquina, da Ameixeira, sem ligação de sangue encontrada. Na imagem 25: dois José, filhos de Ignácio Duarte e de Domingos da Costa, dos Gralhos (publicados); Gregório, filho de Miguel [...] e Maria Joaquina(?), neto materno de Severino André, e Manoel, filho de Francisco de Carvalho e Francisca de Oliveira, sem ligação encontrada. Na imagem 26: Joaquim, filho de Manoel Pacheco e Ignácia Maria, irmão de Francisca Maria (17) (publicado); Sebastião, filho de Ignácio Martins e Antónia Maria, e José, filho de Domingos Duarte e Joanna Maria, da Corte Cebrão, sem ligação encontrada. Na imagem 27: duas Marias e um António, filho de Francisco Xavier, sem ligação encontrada. Na imagem 28: Marta, filha de Vicente Lourenço; António, filho de António Rodrigues e Maria Roza; Thereza, filha de Veríssimo da Costa; e Vicência, filha de José António do Valle e Leão (publicados)."
     ]
    ],
    "armadilhas": [
