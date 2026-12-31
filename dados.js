@@ -8042,7 +8042,8 @@ window.DADOS = {
       "p-1800-batismo-jose-filho-de-manoel-da-silva-joaquina-de-sao-jose-neto-de-anna-camacha",
       "p-1801-batismo-antonio-filho-de-vicente-lourenco-gertrudes-maria-neto-de-jose-lourenco-anna-camacha-domingos-da-costa-marta-maria",
       "p-1802-batismo-jose-filho-de-manoel-jose-perpetua-maria-neto-de-jose-lourenco-anna-camacha",
-      "p-1802-batismo-antonio-filho-de-ignacio-lourenco-suzana-maria-neto-de-jose-lourenco-anna-camacha"
+      "p-1802-batismo-antonio-filho-de-ignacio-lourenco-suzana-maria-neto-de-jose-lourenco-anna-camacha",
+      "p-1804-batismo-sebastiao-filho-de-manoel-jose-perpetua-maria-neto-de-jose-lourenco-anna-camacha"
      ],
      "mesmosPais": true
     },
@@ -40560,6 +40561,39 @@ window.DADOS = {
    "duvidas": "O selo impresso do papel selado tapa o meio das três primeiras linhas: não leio com segurança o apelido do pai, o sítio da mãe nem os nomes dos avós paternos. Leio bem a mãe, Joachina Roza, os avós maternos, o Carvalhoso, o mês do nascimento, o dia do batismo e os padrinhos; o dia do nascimento está borrado. A ligação de Joachina Roza à Joaquina de 1776 vem só dos nomes dos pais e do sítio; por isso é uma hipótese."
   },
   {
+   "id": "p-1804-batismo-sebastiao-filho-de-manoel-jose-perpetua-maria-neto-de-jose-lourenco-anna-camacha",
+   "lado": "paterno",
+   "ano": 1804,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Sebastião, filho de Manoel José e Perpétua Maria, do Cotofo, neto de José Lourenço e Anna Camacha",
+   "data": "Nascido a 30 de novembro de 1804; batizado a 9 de dezembro",
+   "local": "Marmelete, Monchique (Cotofo)",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B7, imagem 23, página esquerda, segundo assento",
+   "link": "https://digitarq.arquivos.pt/details?id=d582770ab5364363bce0e4548bd9f300",
+   "imagens": [
+    {
+     "f": "1804-batismo-sebastiao-filho-de-manoel-jose-perpetua-maria-marmelete-b7-img23.jpg",
+     "legenda": "Imagem 23 do livro B7 de batismos do Marmelete, página esquerda, ao meio: Sebastião, filho de Manoel José e de Perpétua Maria, do Cotofo; neto paterno de José Lourenço e de Anna Camacha, do Carvalhoso, e materno de Luiz Alves e de Suzana Maria. Nasceu a 30 de novembro de 1804 e foi batizado a 9 de dezembro pelo cura Joachim Palermo de Aragão. Padrinho: Sebastião do Rio, da Ribeira de Santa Maria."
+    }
+   ],
+   "pessoas": [
+    "p284",
+    "p285",
+    "p142"
+   ],
+   "parentes": [
+    "r-anna-camacha"
+   ],
+   "estado": "provável",
+   "nota": "Não é da linha direta. Irmão de Francisco (1798), António (1800) e José (1802): os mesmos pais, o mesmo Cotofo e os mesmos quatro avós. Anna Camacha é irmã provável de José Alves (142); Sebastião é assim bisneto provável de Manoel Luis e Maria Camacha (284 e 285). Tomou o nome do padrinho.",
+   "transcricao": [
+    "[margem:] Sebastião",
+    "Sebastião filho de legitimo Matrimonio de Manoel José, e de Perpetua Maria do sitio do Cotofo desta freguezia; Neto paterno de José Lourenço, e de Anna Camacha do sitio do Carvalhozo, e pela parte materna de Luiz Alves, e de Suzana Maria [...]; Nasceo aos trinta dias do mez de Novembro da era de mil oito centos e quatro, e foi baptizado, e posto os Santos oleos por mim o Padre Joachim Palermo de Aragão Cura desta Parochial Igreja de N. S.ra da Encarnação de Marmelete, aos nove dias do mez de Dezembro da mesma era asima; foi padrinho Sebastião do Rio da Ribeira de S. Maria. De que para constar fiz este termo, que assignei dia mes e era ut supra.",
+    "O Cura Joachim Palermo de Aragão"
+   ],
+   "duvidas": "Leio bem a criança, os pais, o Cotofo, os avós paternos, o Carvalhoso, a avó materna, as datas e o padrinho. Uma mancha de tinta tapa o princípio do nome do avô materno; leio «[Luiz] Alves», como nos irmãos. Não leio o sítio dos avós maternos."
+  },
+  {
    "id": "p-1805-casamento",
    "lado": "paterno",
    "ano": 1805,
@@ -46181,7 +46215,7 @@ window.DADOS = {
     [
      "Batismos dos parentes de 1803 a 1808",
      "Marmelete B7 (1803–1808), imagem a imagem",
-     "Em curso: lidas as imagens 3 a 22 (julho de 1803 a setembro de 1804). As imagens 3 a 8 são a cópia, mandada fazer em julho de 1803, dos assentos de novembro de 1802 a junho de 1803 do livro anterior, já lidos no B6. Na imagem 10: Josefa, filha de Joaquim de São José, neta de Paulo Vicente e Barbara Duarte (documento publicado). Ainda na imagem 10: Thereza, filha de Manoel Rodrigues e Maria da Encarnação, neta de José de Freitas e Francisca Rodrigues (documento publicado). Na imagem 11: Christina, filha de Francisco Paulo e Maria Joaquina, neta de Paulo Vicente e Barbara Duarte (documento publicado). Ainda na imagem 11: Anna, filha de António Fernandes, irmão de Ignácia Maria (35), e de Izabel Josefa (documento publicado). Na imagem 12: Maria, filha de José Duarte e Maria Thereza, neta de José António do Val de Leão e Izabel Duarte (documento publicado)."
+     "Em curso: lidas as imagens 3 a 23 (julho de 1803 a dezembro de 1804). As imagens 3 a 8 são a cópia, mandada fazer em julho de 1803, dos assentos de novembro de 1802 a junho de 1803 do livro anterior, já lidos no B6. Na imagem 10: Josefa, filha de Joaquim de São José, neta de Paulo Vicente e Barbara Duarte (documento publicado). Ainda na imagem 10: Thereza, filha de Manoel Rodrigues e Maria da Encarnação, neta de José de Freitas e Francisca Rodrigues (documento publicado). Na imagem 11: Christina, filha de Francisco Paulo e Maria Joaquina, neta de Paulo Vicente e Barbara Duarte (documento publicado). Ainda na imagem 11: Anna, filha de António Fernandes, irmão de Ignácia Maria (35), e de Izabel Josefa (documento publicado). Na imagem 12: Maria, filha de José Duarte e Maria Thereza, neta de José António do Val de Leão e Izabel Duarte (documento publicado)."
     ]
    ],
    "armadilhas": [
