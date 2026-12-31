@@ -5494,7 +5494,7 @@ window.DADOS = {
    "texto": [
     "[informação] É o avô paterno; a avó paterna é Isabel Maria Alves (lado paterno da avó, n.º 1). Está vivo: em dezembro de 2026 mandou ao filho o recado sobre os pais dele. Fonte: o neto, não um registo lido.",
     "[informação] Filho de Manuel Gomes de Figueiredo e de Maria do Céu, do clã dos Leandros do concelho de Viseu, pelo recado que ele próprio mandou ao filho.",
-    "[hipótese] O apelido Leandro deve vir da mãe, que pertencia aos Leandros.",
+    "[provável] O apelido Leandro vem da mãe: Maria do Céu era filha de Salvador Francisco Leandro e neta de Silvestre Francisco Leandro, de Mozellos, freguesia de Campo, Viseu (batismo dela, 1900).",
     "[informação] Nasceu nos anos 30, em Viseu, segundo o neto (resposta de 30 de dezembro de 2026).",
     "[não sei] Dia, ano e freguesia do nascimento. O assento é do registo civil e, com menos de 100 anos, só se lê por certidão de uma conservatória."
    ]
@@ -5504,14 +5504,16 @@ window.DADOS = {
    "lado": "avopaterno",
    "sosa": 2,
    "nome": "Manuel Gomes de Figueiredo",
-   "anos": "",
-   "estado": "informação",
+   "anos": "m. 1950",
+   "estado": "documentado",
    "aka": "",
-   "lugar": "",
+   "lugar": "Viseu",
    "texto": [
     "[informação] Pai do avô paterno, António Leandro de Figueiredo, pelo recado deste ao filho, em dezembro de 2026: «Carlitos, uns beijinhos para Vocês. O nome do teu Avô paterno era Manuel Gomes de Figueiredo, e o da tua Avó materna era Maria do Céu sem apelidos. Todavia ela pertencia ao clan dos Leandros do Concelho de Viseu.»",
     "[informação] O neto perguntou à família, a 31 de dezembro de 2026: ninguém sabe em que freguesia nasceram ou casaram Manuel Gomes de Figueiredo e Maria do Céu.",
-    "[não sei] Datas, lugar e pais. Nenhum registo lido ainda."
+    "[documentado] Casou com Maria do Céu, filha de Salvador Francisco Leandro, na Conservatória do Registo Civil de Viseu, a 25-2-1927 (assento n.º 145 desse dia), segundo o averbamento à margem do batismo dela.",
+    "[documentado] Morreu a 7-5-1950: outro averbamento no batismo da mulher diz que ela ficou viúva nesse dia (registo de óbito n.º 162, de 8-5-1950).",
+    "[não sei] Onde e quando nasceu, e quem foram os pais. O casamento de 1927 e o óbito de 1950 são registo civil e não estão em linha."
    ]
   },
   {
@@ -5519,14 +5521,106 @@ window.DADOS = {
    "lado": "avopaterno",
    "sosa": 3,
    "nome": "Maria do Céu",
-   "anos": "",
-   "estado": "informação",
-   "aka": "",
-   "lugar": "concelho de Viseu (família)",
+   "anos": "1900 – 1995",
+   "estado": "documentado",
+   "aka": "Maria do Ceo",
+   "lugar": "Mozellos, Campo (Viseu); Cabeção, Mora",
    "texto": [
     "[informação] Mãe do avô paterno, António Leandro de Figueiredo, e mulher de Manuel Gomes de Figueiredo. O recado do avô ao filho diz que era «Maria do Céu sem apelidos» e que «pertencia ao clan dos Leandros do Concelho de Viseu». O neto confirmou que é a mãe do avô paterno.",
     "[informação] O neto perguntou à família, a 31 de dezembro de 2026: ninguém sabe em que freguesia nasceram ou casaram Manuel Gomes de Figueiredo e Maria do Céu.",
-    "[não sei] Datas, freguesia e pais. Nenhum registo lido ainda."
+    "[documentado] Nasceu no lugar de Mozellos, freguesia de Campo, concelho de Viseu, a 25-7-1900, às cinco da manhã, e foi batizada na igreja de Campo a 5-8-1900, com o nome Maria do Ceo. Filha legítima de Salvador Francisco Leandro e de Maria Rosa, naturais e moradores em Mozellos.",
+    "[documentado] Neta paterna de Silvestre Francisco Leandro e de Maria José; materna de José Rodrigues Gonçalves e de Anna Francisca da Costa. Padrinhos: Adelino Francisco Leandro, seareiro, e a mulher, Maria da Costa, de Santo Estêvão, freguesia de Abraveses.",
+    "[documentado] O averbamento à margem do batismo diz que casou com Manuel Gomes de Figueiredo na Conservatória de Viseu a 25-2-1927 (assento n.º 145). É assim que se sabe que esta Maria do Céu é a da família.",
+    "[documentado] Ficou viúva a 7-5-1950. Morreu a 27-10(?)-1995 na freguesia de Cabeção, concelho de Mora (assento n.º 55 de 1995). O mês lê-se com dúvida.",
+    "[não sei] Porque morreu em Mora, no Alentejo. Os filhos além do avô António também não estão lidos."
+   ]
+  },
+  {
+   "id": "a6",
+   "lado": "avopaterno",
+   "sosa": 6,
+   "nome": "Salvador Francisco Leandro",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Mozellos, Campo (Viseu)",
+   "texto": [
+    "[documentado] Pai de Maria do Céu (3), nascida em 1900. Natural e morador em Mozellos, freguesia de Campo, Viseu, seareiro; casado com Maria Rosa (batismo da filha, 1900).",
+    "[documentado] Filho de Silvestre Francisco Leandro e de Maria José, pelo batismo da filha.",
+    "[provável] O índice de batismos de Campo dá-lhe, com Maria Rosa, mais estes filhos: Adelino (1899, n.º 14), Maria do Rosário (1904, n.º 3), António (1906, n.º 15) e Ângelo (1908, n.º 11). Os assentos ainda não estão lidos.",
+    "[hipótese] O mesmo índice tem um Salvador Francisco Leandro casado com Maria do Carmo, pais de Augusto (1895, n.º 20) e de João (1897, n.º 3). Pode ser ele, num primeiro casamento, ou outro homem com o mesmo nome. Não sei.",
+    "[não sei] Quando nasceu e morreu."
+   ]
+  },
+  {
+   "id": "a7",
+   "lado": "avopaterno",
+   "sosa": 7,
+   "nome": "Maria Rosa",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Mozellos, Campo (Viseu)",
+   "texto": [
+    "[documentado] Mãe de Maria do Céu (3), nascida em 1900. Natural e moradora em Mozellos, freguesia de Campo, Viseu; mulher de Salvador Francisco Leandro (batismo da filha, 1900).",
+    "[documentado] Filha de José Rodrigues Gonçalves e de Anna Francisca da Costa, pelo batismo da filha.",
+    "[não sei] Quando nasceu e morreu."
+   ]
+  },
+  {
+   "id": "a12",
+   "lado": "avopaterno",
+   "sosa": 12,
+   "nome": "Silvestre Francisco Leandro",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Campo (Viseu)",
+   "texto": [
+    "[documentado] Avô paterno de Maria do Céu (3) e pai de Salvador Francisco Leandro (6), pelo batismo de Maria do Céu em Campo, 1900. Casado com Maria José.",
+    "[não sei] Datas e lugar. Não sei mais nada."
+   ]
+  },
+  {
+   "id": "a13",
+   "lado": "avopaterno",
+   "sosa": 13,
+   "nome": "Maria José",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Campo (Viseu)",
+   "texto": [
+    "[documentado] Avó paterna de Maria do Céu (3), mulher de Silvestre Francisco Leandro, pelo batismo de Maria do Céu em Campo, 1900.",
+    "[não sei] Datas e lugar. Não sei mais nada."
+   ]
+  },
+  {
+   "id": "a14",
+   "lado": "avopaterno",
+   "sosa": 14,
+   "nome": "José Rodrigues Gonçalves",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Campo (Viseu)",
+   "texto": [
+    "[documentado] Avô materno de Maria do Céu (3) e pai de Maria Rosa (7), pelo batismo de Maria do Céu em Campo, 1900. Casado com Anna Francisca da Costa.",
+    "[não sei] Datas e lugar. Não sei mais nada."
+   ]
+  },
+  {
+   "id": "a15",
+   "lado": "avopaterno",
+   "sosa": 15,
+   "nome": "Anna Francisca da Costa",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Campo (Viseu)",
+   "texto": [
+    "[documentado] Avó materna de Maria do Céu (3), mulher de José Rodrigues Gonçalves, pelo batismo de Maria do Céu em Campo, 1900.",
+    "[não sei] Datas e lugar. Não sei mais nada."
    ]
   }
  ],
@@ -45447,6 +45541,62 @@ window.DADOS = {
     "O Encarregado da Freguesia = Padre Antonio Nunes Carreira."
    ],
    "duvidas": "O apelido da mãe lê-se «Tinoca», com dúvida; nos outros assentos chama-se Anna de Jesus ou Ana Ferreira. A idade (49 anos) não bate com o batismo de 1857 (53 anos)."
+  },
+  {
+   "id": "a-1900-maria-do-ceu",
+   "lado": "avopaterno",
+   "ano": 1900,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Maria do Céu, filha de Salvador Francisco Leandro",
+   "data": "5 de agosto de 1900 (nasceu a 25 de julho, às cinco da manhã)",
+   "local": "Campo, Viseu (lugar de Mozellos)",
+   "cota": "PT/ADVIS/PRQ/PVIS06/001/0006, 1900, n.º 27, fl. 192v–193, imagens m0386 e m0387",
+   "link": "https://digitarq.arquivos.pt/details?id=223a7ccf8eed47899de89555faae7deb",
+   "imagens": [
+    {
+     "f": "1900-batismo-maria-do-ceu-recorte-1.jpg",
+     "legenda": "Recorte do início do assento n.º 27 (imagem m0386)"
+    },
+    {
+     "f": "1900-batismo-maria-do-ceu-recorte-2.jpg",
+     "legenda": "Recorte com os avós e os padrinhos (imagem m0387)"
+    },
+    {
+     "f": "1900-batismo-maria-do-ceu-margem.jpg",
+     "legenda": "Recorte da margem: viuvez em 1950, casamento com Manuel Gomes de Figueiredo em 1927 e óbito em 1995"
+    },
+    {
+     "f": "1900-batismo-maria-do-ceu-campo-m0386.jpg",
+     "legenda": "Página do livro de batismos de Campo de 1900, fl. 192v (imagem m0386)"
+    },
+    {
+     "f": "1900-batismo-maria-do-ceu-campo-m0387.jpg",
+     "legenda": "Página seguinte, fl. 193 (imagem m0387)"
+    }
+   ],
+   "pessoas": [
+    "a1",
+    "a2",
+    "a3",
+    "a6",
+    "a7",
+    "a12",
+    "a13",
+    "a14",
+    "a15"
+   ],
+   "parentes": [],
+   "estado": "documentado",
+   "nota": "É a Maria do Céu da família, mãe do avô paterno: o averbamento à margem diz que casou com Manuel Gomes de Figueiredo em 1927, na Conservatória de Viseu. Os pais, Salvador Francisco Leandro e Maria Rosa, e o avô Silvestre Francisco Leandro confirmam o que a família dizia, que ela era dos Leandros do concelho de Viseu. Encontrei-a pelo índice de batismos de Campo (1900, n.º 27). O padrinho, Adelino Francisco Leandro, de Santo Estêvão (Abraveses), tem o mesmo apelido, mas o assento não diz se é parente. O avô António não é nomeado no assento: a ligação a ele continua a ser a informação da família.",
+   "transcricao": [
+    "À margem: «N.º 27 — Mozellos — M.ª do Ceo, f.ª de Salvador Fran.co Leandro e de M.ª Rosa».",
+    "Aos cinco dias do mez de agosto do anno de mil novecentos nesta Egreja parochial do Campo, concelho e Diocese de Vizeu, baptizei solemnemente um individuo do sexo feminino a quem dei o nome de Maria do Ceo e que nasceu no logar de Mozellos desta freguezia ás cinco horas da manhã do dia vinte e cinco de julho deste anno, filha legitima de Salvador Francisco Leandro e de Maria Rosa, seareiro, ambos naturaes e moradores do dito Mozellos, meus parochianos e recebidos nesta Egreja parochial; neta paterna de Silvestre Francisco Leandro e de Maria José e materna de José Rodrigues Gonçalves e de Anna Francisca da Costa. Foi padrinho Adelino Francisco Leandro, seareiro, e madrinha sua mulher Maria da Costa, moradores em Santo Estevão, freguezia de Abraveses desta Diocese, os quaes todos sei serem os proprios. E para constar lavrei em duplicado este assento que depois de lido e conferido perante os padrinhos só eu o assigno por elles não saberem escrever. Era ut supra.",
+    "O Parocho, [assinatura].",
+    "[margem, começa na fl. 192v:] «Viuva pelo fallecimento de seu marido Manuel Gomes de Figueiredo, ocorrido em 7/5/950. Reg.º de obito n.º 162 [ilegível], 8/5/950. O Conservador, [assinatura].»",
+    "[margem:] «2 — Havia casado com Manuel Gomes de Figueiredo, nesta Conservatória, em 25 de Fevereiro de 1927. Assento 145 daquela data. Em 6 de Dezembro de 1974. O Escriturário, [assinatura].»",
+    "[margem:] «N.º 3 — Faleceu em 27 de Outubro[?] de 1995, na freguesia de Cabeção, concelho de Mora. Assento n.º 55 de 1995 [ilegível] Conservatória [ilegível]. Boletim 235, maço 7, ano 1995. Em 9 de [?] de 1995. [assinatura].»"
+   ],
+   "duvidas": "No averbamento de 1995 o mês da morte lê-se «Outubro» com dúvida, e a conservatória e o mês da data final não se leem. No de 1950 não se lê a repartição que fez o registo de óbito. Omiti os nomes do pároco e dos funcionários do registo civil."
   }
  ],
  "pesquisa": {
@@ -46006,7 +46156,7 @@ window.DADOS = {
    "falta": [
     "Batismo de José Joaquim (16), nascido entre 1801 e 1804: não está no Marmelete de novembro de 1802 a abril de 1805 (B7, imagens 3–26); talvez numa página ilegível de Odiáxere ou noutra freguesia. Segundo casamento de Francisca Maria (33), entre 1804 e 1811: não está em Odiáxere C4 de 1805 a 1812; talvez em São Sebastião de Lagos, a freguesia do noivo.",
     "Assento de nascimento de Isabel Maria Alves (1), de 28 de dezembro de 1931: registo civil com menos de 100 anos, só por certidão de uma conservatória. Confirmaria onde nasceu (Olhão?).",
-    "[informação] Recado do avô paterno, António Leandro de Figueiredo, ao filho, em dezembro de 2026: «Carlitos, uns beijinhos para Vocês. O nome do teu Avô paterno era Manuel Gomes de Figueiredo, e o da tua Avó materna era Maria do Céu sem apelidos. Todavia ela pertencia ao clan dos Leandros do Concelho de Viseu.» Dito ao filho, «o teu Avô paterno» é o pai do avô, Manuel Gomes de Figueiredo; o neto confirmou que Maria do Céu é a mulher dele e mãe do avô paterno, não a mãe de Isabel Maria Alves. Estão na árvore no lado paterno do avô, como informação da família. Falta: o nascimento do avô e o casamento dos pais dele, provavelmente no concelho de Viseu; sem freguesia nem datas ainda não se encontraram nos livros.",
+    "[informação] Recado do avô paterno, António Leandro de Figueiredo, ao filho, em dezembro de 2026: «Carlitos, uns beijinhos para Vocês. O nome do teu Avô paterno era Manuel Gomes de Figueiredo, e o da tua Avó materna era Maria do Céu sem apelidos. Todavia ela pertencia ao clan dos Leandros do Concelho de Viseu.» Dito ao filho, «o teu Avô paterno» é o pai do avô, Manuel Gomes de Figueiredo; o neto confirmou que Maria do Céu é a mulher dele e mãe do avô paterno, não a mãe de Isabel Maria Alves. Estão na árvore no lado paterno do avô, como informação da família. Maria do Céu está agora documentada pelo batismo de 1900, em Campo, Viseu, cujo averbamento dá o casamento com Manuel Gomes de Figueiredo (Conservatória de Viseu, 25-2-1927, assento 145). Falta: o nascimento do avô, o nascimento e os pais de Manuel Gomes de Figueiredo; são registo civil, só por certidão.",
     "Batismo e data de nascimento de Teresa Joaquina (3) e os pais dela. Os livros de Bensafrim de 1906 a 1911 e o Registo Civil de Lagos não aparecem no DigitArq.",
     "Batismos dos filhos André(?) e Manoel, entre 1790 e 1802: não estão em linha. Casamento dos pais de Ignácia Maria (70, 71), da Gurina, no Marmelete, anterior a 1757 se a Maria batizada nesse ano for irmã de Ignácia: não está nas margens do Marmelete de 1733 a 1774 (C3); falta Bensafrim e a Mexilhoeira Grande. Casamento dos pais de 68 (136, 137): antes de 1733, no Marmelete C2 (em curso; um João Rodrigues casou com Joanna Maria em 1719, sem prova de que sejam 136 e 137). Batismos de Bartholomeu Dias (68) e Maria Pacheca (69), antes de 1736: Marmelete B1 a B3. Pais de 132 a 135: Marmelete e Montes Ruivos, em Odiáxere (os de 128 a 131 estão nos casamentos de 1721 e 1725). Pais de 68 a 79: Marmelete, Bordeira, Lagos, Cercal, Odemira e Alvor.",
     "Primeiro casamento de Jacinto d'Almeida (20). Batismos de Jacinto e de Joaquina Thereza (21). Pais de 40 a 43: livros de Aljezur, de Budens e de Bensafrim.",
@@ -46236,7 +46386,7 @@ window.DADOS = {
     [
      "Casamento civil dos pais do avô paterno, antes dos anos 30",
      "Conservatória do Registo Civil de Viseu, extratos de casamentos (1913–1958) e de nascimentos (1911–1978)",
-     "Só têm imagens em linha os extratos de casamentos de 1913 a 1916 e os de nascimentos de 1911 a 1916. Os livros paroquiais vão até 1911. Um casamento dos anos 20 ou 30 não se lê em linha."
+     "Só têm imagens em linha os extratos de casamentos de 1913 a 1916 e os de nascimentos de 1911 a 1916. Os livros paroquiais vão até 1911. Um casamento dos anos 20 ou 30 não se lê em linha. O averbamento no batismo de Maria do Céu (Campo, 1900) dá a data: 25-2-1927, assento n.º 145 da Conservatória de Viseu."
     ],
     [
      "Batismos dos filhos de Manoel Pacheco e Ignácia Maria (34, 35), dos irmãos deles e dos primos, de 1796 a 1803",
@@ -46247,6 +46397,11 @@ window.DADOS = {
      "Batismos dos parentes de 1803 a 1808",
      "Marmelete B7 (1803–1808), imagem a imagem",
      "Em curso: lidas as imagens 3 a 23 (julho de 1803 a dezembro de 1804). As imagens 3 a 8 são a cópia, mandada fazer em julho de 1803, dos assentos de novembro de 1802 a junho de 1803 do livro anterior, já lidos no B6. Na imagem 10: Josefa, filha de Joaquim de São José, neta de Paulo Vicente e Barbara Duarte (documento publicado). Ainda na imagem 10: Thereza, filha de Manoel Rodrigues e Maria da Encarnação, neta de José de Freitas e Francisca Rodrigues (documento publicado). Na imagem 11: Christina, filha de Francisco Paulo e Maria Joaquina, neta de Paulo Vicente e Barbara Duarte (documento publicado). Ainda na imagem 11: Anna, filha de António Fernandes, irmão de Ignácia Maria (35), e de Izabel Josefa (documento publicado). Na imagem 12: Maria, filha de José Duarte e Maria Thereza, neta de José António do Val de Leão e Izabel Duarte (documento publicado)."
+    ],
+    [
+     "Batismo de Maria do Céu, filha de Leandros, entre 1895 e 1911",
+     "Campo (Viseu): índice de batismos 1880–1911 (PT/ADVIS/PRQ/PVIS06/009/0001), imagens 2 e 22 a 44; batismos 1887–1900 (001/0006), imagens 385 a 387",
+     "Encontrado: no índice só há uma Maria do Céu filha de Leandros, a de 1900, n.º 27, filha de Salvador Francisco Leandro e Maria Rosa. O batismo, nas imagens 386 e 387, tem à margem o casamento com Manuel Gomes de Figueiredo em 1927 (documento publicado). As outras Marias do Céu do índice (1895 n.º 5, 1900 n.º 2 e n.º 51, 1904, 1906 n.º 24) têm pais sem o nome Leandro. Outros Leandros no índice: Jacob Francisco Leandro e Maria do Carmo, pais de Joaquina (1910, n.º 21), sem ligação provada. Uma Ana de Figueiredo, mulher de Miguel Francisco Queirela, teve filhos em 1903 e 1907; sem ligação provada ao apelido de Manuel Gomes de Figueiredo."
     ]
    ],
    "armadilhas": [
@@ -46421,9 +46576,19 @@ window.DADOS = {
      "Marmelete",
      "Casamentos 1710–1733, PT/TT/PRQ/PMCQ02/002/C2",
      "06a440034d1d4281963725c4891ec0e6"
+    ],
+    [
+     "Campo (Viseu)",
+     "Índice de batismos 1880–1911, PT/ADVIS/PRQ/PVIS06/009/0001",
+     "ef57df745235426b9da67e0f5e7a0a9c"
+    ],
+    [
+     "Campo (Viseu)",
+     "Batismos 1887–1900, PT/ADVIS/PRQ/PVIS06/001/0006",
+     "223a7ccf8eed47899de89555faae7deb"
     ]
    ]
   }
  },
- "atualizado": "30 de dezembro de 2026"
+ "atualizado": "31 de dezembro de 2026"
 };

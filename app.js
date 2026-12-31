@@ -683,7 +683,7 @@
       '<dt>' + rotulo('bloqueado') + '</dt><dd>a fonte existe mas não está acessível em linha</dd></dl>' +
       '<p>Só entram dados de assentos lidos. Quando um assento não diz tudo, a ligação fica como provável ou hipótese e o texto explica porquê.</p>' +
       '<h3>Pessoas vivas</h3><p>As pessoas vivas também aparecem. O que se sabe delas vem da família e está marcado como informação, porque os registos civis com menos de 100 anos não estão em linha. Nas transcrições não se copiaram os nomes de alguns párocos e funcionários do registo civil. Não há causas de morte.</p>' +
-      '<h3>Imagens e reprodução</h3><p>As imagens são reproduções de livros paroquiais guardados no Arquivo Nacional da Torre do Tombo e nos Arquivos Distritais do Porto e de Faro, consultados no DigitArq (digitarq.arquivos.pt). A reutilização está sujeita às condições desses arquivos (Despacho n.º 6852/2015). Cada documento indica o livro e, quando existe, a ligação para o abrir no DigitArq.</p>' +
+      '<h3>Imagens e reprodução</h3><p>As imagens são reproduções de livros paroquiais guardados no Arquivo Nacional da Torre do Tombo e nos Arquivos Distritais do Porto, de Faro e de Viseu, consultados no DigitArq (digitarq.arquivos.pt). A reutilização está sujeita às condições desses arquivos (Despacho n.º 6852/2015). Cada documento indica o livro e, quando existe, a ligação para o abrir no DigitArq.</p>' +
       '<h3>Correções</h3><p>Se encontrar um erro de leitura ou de ligação, ou se alguma pessoa aqui referida preferir não aparecer, diga-o a quem lhe enviou esta página para ser corrigido.</p></div>';
     el.innerHTML = h; el.dataset.feito = '1';
   }

@@ -44,7 +44,7 @@ com o mesmo formato das outras; as pessoas citadas vão pelo `id` (por exemplo `
   registos civis com menos de 100 anos não estão em linha. Nas transcrições não se copiaram os nomes de
   alguns párocos e funcionários do registo civil.
 - As imagens são reproduções de livros paroquiais do Arquivo Nacional da Torre do Tombo e dos
-  Arquivos Distritais do Porto e de Faro, consultados no DigitArq. A reutilização está sujeita às
+  Arquivos Distritais do Porto, de Faro e de Viseu, consultados no DigitArq. A reutilização está sujeita às
   condições desses arquivos (Despacho n.º 6852/2015); para uso privado e de estudo não há custo,
   mas uma publicação pede autorização.
 - Se alguém aqui referido, ou um familiar, pedir uma correção ou que um nome saia, basta editar
