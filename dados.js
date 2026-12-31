@@ -3539,7 +3539,8 @@ window.DADOS = {
     "[provável] Em julho de 1789 nasceu Ignácio, neto da irmã provável Ignácia Maria de Jesus e de João Fernandes, filho de Fernando José e Francisca Maria (Marmelete B5, imagem 81).",
     "[documentado] Viúva de Ponciano da Costa, casou com José Rodrigues Dias, do Pacil, filho de João Rodrigues e de Victoria Dias. Em dezembro de 1765 batizaram o filho João, neto materno de «Francisco Rodrigues e de Margarida Loppes do Pé do Frio» (Marmelete B4, imagem 62). Em março de 1775 era «mulher de José Rodrigues Dias, do Pacil» (Marmelete B4, imagem 119).",
     "[provável] Uma filha deste segundo casamento, Maria Duarte Pacheca, casada com Joaquim José, de São Teotónio, batizou o filho João em fevereiro de 1801; os padrinhos foram Manoel Rodrigues e Maria Vicência, do Pacil (Marmelete B6, imagem 59).",
-    "[documentado] O batismo da filha Thereza, em 1771, diz que Francisca Duarte está «do segundo matrimonio da parte della» (Marmelete B4, imagem 99)."
+    "[documentado] O batismo da filha Thereza, em 1771, diz que Francisca Duarte está «do segundo matrimonio da parte della» (Marmelete B4, imagem 99).",
+    "[provável] A filha Thereza, de 1771, deve ser a Thereza Izabel que casou com António Marreiros, da Corte Cibrão, filho da tia Suzana Maria: batizaram Izabel (1795), Manoel (1797), Francisca (1799) e outra Francisca (1801), todos netos maternos de «José Rodrigues e Francisca Duarte» (Marmelete B5, imagem 136, e B6, imagens 13, 35 e 59)."
    ]
   },
   {
@@ -6818,7 +6819,7 @@ window.DADOS = {
    ],
    "nome": "Izidora Maria, Anna Maria e Suzana Maria",
    "relacao": "irmãs de Bartholomeu Dias",
-   "texto": "Filhas de João Rodrigues e de Joanna Maria, do Val da Cerva, no Marmelete. Izidora Maria casou com António Justo, irmão de Maria Pacheca; os filhos João e Maria nasceram no Val da Cerva a 10 de fevereiro de 1757 e a 16 de janeiro de 1759. Em setembro de 1765 foi madrinha, com o marido, da sobrinha Angélica. Anna Maria, solteira, foi madrinha desse sobrinho; em novembro de 1760 já era casada com João Rodrigues Dias, outro irmão de Maria Pacheca, e batizou a filha Izabel no Monte Alegre. Suzana Maria, solteira, foi madrinha com o pai, já viúvo, em janeiro de 1758, e de novo em março de 1762: da sobrinha Izidora e, com o pai, de Lourenço, filho de José Fernandes e Maria Rodrigues, de «Gueyna». Em maio de 1766 estava casada com Manoel da Costa, filho de António Duarte e de Maria Fernandes, e batizou o filho Francisco na Corte Cibrão. Em janeiro de 1768 batizou o filho António, com o marido agora escrito Manoel Marreyro da Costa, filho de António da Costa e de Izabel Fernandes. Uma Izidora, filha de João Rodrigues e Joanna Maria, nasceu a 26 de março de 1727 e foi batizada no Marmelete a 1 de abril: deve ser Izidora Maria. Uma Anna, filha de Joanna Maria e de um pai escrito «José» Rodrigues, moradores em Val da Serva, nasceu a 18 de outubro de 1729: deve ser Anna Maria. Uma Suzana, filha de Joanna Maria e de um pai escrito «Jo.e» Rodrigues, moradores em Val da Cerva, nasceu a 5 de janeiro de 1734: deve ser Suzana Maria. Em fevereiro de 1755 Izidora Maria e António Justo batizaram a filha Beatriz no Val da Cerva (Marmelete B3, imagem 239). Em julho de 1761 Izidora Maria e António Justo, do Val da Cerva, batizaram a filha Anna, neta materna de «João Rodrigues e de Joanna Maria, de Val da Cerva» (Marmelete B4, imagem 36). Em setembro de 1763 Anna Maria e João Rodrigues Dias, do Monte Alegre, batizaram a filha Antónia, outra vez neta materna de João Rodrigues e Joanna Maria (Marmelete B4, imagem 48). Em novembro de 1763 Izidora Maria e António Justo batizaram a filha Joanna; os padrinhos foram dois irmãos de Izidora, «Pedro Antonio e Suzana Maria, solteyros, filhos de João Rodriguez e de Joanna Maria, de Val da Cerva» (Marmelete B4, imagem 49). Em novembro de 1764 Anna Maria e João Rodrigues Dias, do Monte Alegre, batizaram a filha Francisca, outra vez neta materna de «João Rodriguez e de Joanna Maria, de Val da Cerva» (Marmelete B4, imagem 54). Em abril de 1770 Suzana Maria e Manoel Marreyro da Costa, da Corte Cibrão, batizaram a filha Maria, outra vez neta materna de «João Rodriguez, e de Joanna Maria de Val da Cerva» e paterna de António da Costa e Izabel Fernandes, da Esmoitada; o cura escreveu «do segundo matrimonio», sem dizer de qual dos dois (Marmelete B4, imagem 91). Em junho de 1770 Anna Maria e João Rodrigues Dias, do Monte Alegre, batizaram a filha Maria, outra vez neta paterna de Manoel Dias e Maria Rodrigues, da Rua Nova, e materna de «João Rodriguez, e de Joanna Maria de Val da Cerva» (Marmelete B4, imagem 92). Em julho de 1771 Suzana Maria, «do segundo matrimonio da parte della», e Manoel Marreyro da Costa, da Corte Cibrão, batizaram mais uma filha, Izabel, outra vez neta materna de «João Rodriguez, e de Joanna Maria de Val da Cerva» (Marmelete B4, imagem 97). Em dezembro de 1773 Suzana Maria, outra vez «do segundo matrimonio da parte della», e Manoel Marreyro da Costa, da Corte Cibrão, batizaram mais uma filha, Thereza, outra vez neta materna de «João Rodriguez, e de Joanna Maria de Val da Cerva»; os padrinhos foram a irmã Izidora Maria e o marido, António Justo, do Val da Cerva (Marmelete B4, imagem 112). Em março de 1774 Izidora Maria e o marido, António Justo, do Val da Cerva, foram padrinhos de Roza, filha de José Fernandes e Maria Rodrigues, irmã de Ignácia Maria (Marmelete B4, imagem 115). Em setembro de 1776 a irmã Suzana Maria e Manoel Marreiro batizaram mais um filho, João, na Corte Cibrão, com Bartholomeu Dias e Maria Pacheca por padrinhos (Marmelete B4, imagem 134). Em outubro(?) de 1791 nasceu a neta Maria, filha de Ignacio Lourenço e de Joanna Maria, filha de Izidora Maria e António Justo, do Val da Cerva (Marmelete B5, imagem 99). Em novembro de 1791 os filhos de Suzana Maria, António Marreiro e Izabel Rodrigues, solteiros, «filhos de Manoel Marreiros e Suzana Maria da Corte Cibrão», foram padrinhos de Manoel, filho do tio Pedro da Costa Marreiros (Marmelete B5, imagem 101).",
+   "texto": "Filhas de João Rodrigues e de Joanna Maria, do Val da Cerva, no Marmelete. Izidora Maria casou com António Justo, irmão de Maria Pacheca; os filhos João e Maria nasceram no Val da Cerva a 10 de fevereiro de 1757 e a 16 de janeiro de 1759. Em setembro de 1765 foi madrinha, com o marido, da sobrinha Angélica. Anna Maria, solteira, foi madrinha desse sobrinho; em novembro de 1760 já era casada com João Rodrigues Dias, outro irmão de Maria Pacheca, e batizou a filha Izabel no Monte Alegre. Suzana Maria, solteira, foi madrinha com o pai, já viúvo, em janeiro de 1758, e de novo em março de 1762: da sobrinha Izidora e, com o pai, de Lourenço, filho de José Fernandes e Maria Rodrigues, de «Gueyna». Em maio de 1766 estava casada com Manoel da Costa, filho de António Duarte e de Maria Fernandes, e batizou o filho Francisco na Corte Cibrão. Em janeiro de 1768 batizou o filho António, com o marido agora escrito Manoel Marreyro da Costa, filho de António da Costa e de Izabel Fernandes. Uma Izidora, filha de João Rodrigues e Joanna Maria, nasceu a 26 de março de 1727 e foi batizada no Marmelete a 1 de abril: deve ser Izidora Maria. Uma Anna, filha de Joanna Maria e de um pai escrito «José» Rodrigues, moradores em Val da Serva, nasceu a 18 de outubro de 1729: deve ser Anna Maria. Uma Suzana, filha de Joanna Maria e de um pai escrito «Jo.e» Rodrigues, moradores em Val da Cerva, nasceu a 5 de janeiro de 1734: deve ser Suzana Maria. Em fevereiro de 1755 Izidora Maria e António Justo batizaram a filha Beatriz no Val da Cerva (Marmelete B3, imagem 239). Em julho de 1761 Izidora Maria e António Justo, do Val da Cerva, batizaram a filha Anna, neta materna de «João Rodrigues e de Joanna Maria, de Val da Cerva» (Marmelete B4, imagem 36). Em setembro de 1763 Anna Maria e João Rodrigues Dias, do Monte Alegre, batizaram a filha Antónia, outra vez neta materna de João Rodrigues e Joanna Maria (Marmelete B4, imagem 48). Em novembro de 1763 Izidora Maria e António Justo batizaram a filha Joanna; os padrinhos foram dois irmãos de Izidora, «Pedro Antonio e Suzana Maria, solteyros, filhos de João Rodriguez e de Joanna Maria, de Val da Cerva» (Marmelete B4, imagem 49). Em novembro de 1764 Anna Maria e João Rodrigues Dias, do Monte Alegre, batizaram a filha Francisca, outra vez neta materna de «João Rodriguez e de Joanna Maria, de Val da Cerva» (Marmelete B4, imagem 54). Em abril de 1770 Suzana Maria e Manoel Marreyro da Costa, da Corte Cibrão, batizaram a filha Maria, outra vez neta materna de «João Rodriguez, e de Joanna Maria de Val da Cerva» e paterna de António da Costa e Izabel Fernandes, da Esmoitada; o cura escreveu «do segundo matrimonio», sem dizer de qual dos dois (Marmelete B4, imagem 91). Em junho de 1770 Anna Maria e João Rodrigues Dias, do Monte Alegre, batizaram a filha Maria, outra vez neta paterna de Manoel Dias e Maria Rodrigues, da Rua Nova, e materna de «João Rodriguez, e de Joanna Maria de Val da Cerva» (Marmelete B4, imagem 92). Em julho de 1771 Suzana Maria, «do segundo matrimonio da parte della», e Manoel Marreyro da Costa, da Corte Cibrão, batizaram mais uma filha, Izabel, outra vez neta materna de «João Rodriguez, e de Joanna Maria de Val da Cerva» (Marmelete B4, imagem 97). Em dezembro de 1773 Suzana Maria, outra vez «do segundo matrimonio da parte della», e Manoel Marreyro da Costa, da Corte Cibrão, batizaram mais uma filha, Thereza, outra vez neta materna de «João Rodriguez, e de Joanna Maria de Val da Cerva»; os padrinhos foram a irmã Izidora Maria e o marido, António Justo, do Val da Cerva (Marmelete B4, imagem 112). Em março de 1774 Izidora Maria e o marido, António Justo, do Val da Cerva, foram padrinhos de Roza, filha de José Fernandes e Maria Rodrigues, irmã de Ignácia Maria (Marmelete B4, imagem 115). Em setembro de 1776 a irmã Suzana Maria e Manoel Marreiro batizaram mais um filho, João, na Corte Cibrão, com Bartholomeu Dias e Maria Pacheca por padrinhos (Marmelete B4, imagem 134). Em outubro(?) de 1791 nasceu a neta Maria, filha de Ignacio Lourenço e de Joanna Maria, filha de Izidora Maria e António Justo, do Val da Cerva (Marmelete B5, imagem 99). Em novembro de 1791 os filhos de Suzana Maria, António Marreiro e Izabel Rodrigues, solteiros, «filhos de Manoel Marreiros e Suzana Maria da Corte Cibrão», foram padrinhos de Manoel, filho do tio Pedro da Costa Marreiros (Marmelete B5, imagem 101). Em fevereiro de 1801 António Marreiros e a mulher, Thereza Izabel, batizaram outra Francisca, neta paterna de Manoel Marreiros e Suzana Maria e materna de José Rodrigues e Francisca Duarte (Marmelete B6, imagem 59). Thereza Izabel deve ser filha de Francisca Duarte (181), a mãe de Manoel Rodrigues (90), e do segundo marido, José Rodrigues Dias: veja o grupo dos meios-irmãos de Manoel Rodrigues.",
    "estado": "documentado",
    "membros": [
     {
@@ -6884,7 +6885,8 @@ window.DADOS = {
       "p-1791-batismo-manoel-filho-de-pedro-da-costa-marreiros-thereza-duarte-neto-de-antonio-da-costa-izabel-rodrigues",
       "p-1797-batismo-manoel-filho-de-antonio-marreiros-neto-de-manoel-marreiros-suzana-maria",
       "p-1795-batismo-izabel-filha-de-antonio-marreiros-neta-de-manoel-marreiros-suzana-maria",
-      "p-1799-batismo-francisca-filha-de-antonio-marreiros-neta-de-manoel-marreiros-suzana-maria"
+      "p-1799-batismo-francisca-filha-de-antonio-marreiros-neta-de-manoel-marreiros-suzana-maria",
+      "p-1801-batismo-francisca-filha-de-antonio-marreiros-thereza-izabel-neta-de-jose-rodrigues-francisca-duarte"
      ],
      "mesmosPais": true
     }
@@ -9244,7 +9246,7 @@ window.DADOS = {
    ],
    "nome": "Maria, João, Agostinho e Thereza",
    "relacao": "meios-irmãos de Manoel Rodrigues (90), pela mãe",
-   "texto": "Filhos de Francisca Duarte (181) e do segundo marido, José Rodrigues Dias, do Pacil, filho de João Rodrigues e de Victoria Dias. Ponciano da Costa, o primeiro marido, ainda vivia em janeiro de 1756 e já tinha morrido em 1780; não li o óbito dele nem o segundo casamento de Francisca. João nasceu no Pacil a 15 de dezembro de 1765 e foi batizado a 23; o assento dá-o neto materno de «Francisco Rodrigues e de Margarida Loppes do Pé do Frio», os pais de Francisca Duarte; os padrinhos foram Manoel Vicente e Catherina Adanja, do Pacil (Marmelete B4, imagem 62). Antes, os mesmos pais batizaram no Pacil Maria, nascida a 3 de maio de 1764 e batizada a 10, com os mesmos quatro avós; os padrinhos foram José Nunes e Anna Maria, do Corsino (Marmelete B4, imagem 52). Depois batizaram Agostinho, nascido a 29 de abril de 1769 e batizado a 8 de maio; os padrinhos foram António Gomes de Sá e Izabel de Oliveira, do lugar do Marmelete (Marmelete B4, imagem 84). Thereza nasceu a 26 de setembro de 1771; os padrinhos foram Luiz Gomes de Oliveira e Theodora de Sá, solteiros, filhos de António Gomes e de Izabel de Oliveira (Marmelete B4, imagem 99). O assento de Thereza diz que a mãe está «do segundo matrimonio da parte della», o que confirma o segundo casamento de Francisca Duarte. Em março de 1775 Francisca Duarte, «mulher de José Rodrigues Dias, do Pacil», foi madrinha de um filho da irmã, Ignácia Maria de Jesus (Marmelete B4, imagem 119). Em fevereiro de 1801 Maria Duarte Pacheca, filha de «José Rodrigues e de Francisca Duarte», casada com Joaquim José, de São Teotónio, batizou o filho João; os padrinhos foram Manoel Rodrigues e Maria Vicência, do Pacil (Marmelete B6, imagem 59). Deve ser a Maria de 1764, a única Maria deste casal que encontrei. Outros dois casais têm os mesmos avós maternos, José Rodrigues e Francisca Duarte, e podem ser também deste casamento: João Rodrigues e Joaquina Maria, do Besteirinho (filhos em 1793 e 1800), e António Marreiros e Thereza Izabel, da Corte Cibrão (filhos em 1797 e 1801; em 1797 os padrinhos foram também Manoel Rodrigues e Maria Vicência).",
+   "texto": "Filhos de Francisca Duarte (181) e do segundo marido, José Rodrigues Dias, do Pacil, filho de João Rodrigues e de Victoria Dias. Ponciano da Costa, o primeiro marido, ainda vivia em janeiro de 1756 e já tinha morrido em 1780; não li o óbito dele nem o segundo casamento de Francisca. João nasceu no Pacil a 15 de dezembro de 1765 e foi batizado a 23; o assento dá-o neto materno de «Francisco Rodrigues e de Margarida Loppes do Pé do Frio», os pais de Francisca Duarte; os padrinhos foram Manoel Vicente e Catherina Adanja, do Pacil (Marmelete B4, imagem 62). Antes, os mesmos pais batizaram no Pacil Maria, nascida a 3 de maio de 1764 e batizada a 10, com os mesmos quatro avós; os padrinhos foram José Nunes e Anna Maria, do Corsino (Marmelete B4, imagem 52). Depois batizaram Agostinho, nascido a 29 de abril de 1769 e batizado a 8 de maio; os padrinhos foram António Gomes de Sá e Izabel de Oliveira, do lugar do Marmelete (Marmelete B4, imagem 84). Thereza nasceu a 26 de setembro de 1771; os padrinhos foram Luiz Gomes de Oliveira e Theodora de Sá, solteiros, filhos de António Gomes e de Izabel de Oliveira (Marmelete B4, imagem 99). O assento de Thereza diz que a mãe está «do segundo matrimonio da parte della», o que confirma o segundo casamento de Francisca Duarte. Em março de 1775 Francisca Duarte, «mulher de José Rodrigues Dias, do Pacil», foi madrinha de um filho da irmã, Ignácia Maria de Jesus (Marmelete B4, imagem 119). Em fevereiro de 1801 Maria Duarte Pacheca, filha de «José Rodrigues e de Francisca Duarte», casada com Joaquim José, de São Teotónio, batizou o filho João; os padrinhos foram Manoel Rodrigues e Maria Vicência, do Pacil (Marmelete B6, imagem 59). Deve ser a Maria de 1764, a única Maria deste casal que encontrei. Thereza deve ser a Thereza Izabel que casou com António Marreiros, da Corte Cibrão, filho de Manoel Marreiros e de Suzana Maria, irmã de Bartholomeu Dias (68). Os quatro filhos deste casal que encontrei, batizados entre 1795 e 1801, têm por avós maternos «José Rodrigues e Francisca Duarte», e Thereza é a única filha com este nome que encontrei do casal do Pacil. Em 1795 e 1797 os avós maternos aparecem como moradores na Foz do Besteiro, não no Pacil. Em 1797 os padrinhos foram Manoel Rodrigues e Maria Vicência, do Pacil. Se for assim, estes filhos descendem duas vezes da família: de Suzana Maria, pelo pai, e de Francisca Duarte, pela mãe. Outro casal tem os mesmos avós maternos e pode ser também deste casamento: João Rodrigues e Joaquina Maria, do Besteirinho (filhos em 1793 e 1800).",
    "estado": "documentado",
    "membros": [
     {
@@ -9278,9 +9280,13 @@ window.DADOS = {
     {
      "nome": "Thereza",
      "anos": "1771",
-     "relacao": "meia-irmã de Manoel Rodrigues (90), pela mãe",
+     "relacao": "meia-irmã de Manoel Rodrigues (90), pela mãe; deve ser a Thereza Izabel, mulher de António Marreiros, da Corte Cibrão",
      "docs": [
-      "p-1771-batismo-thereza-filha-de-jose-rodrigues-dias-francisca-duarte-neta-de-francisco-rodrigues-margarida-lopes"
+      "p-1771-batismo-thereza-filha-de-jose-rodrigues-dias-francisca-duarte-neta-de-francisco-rodrigues-margarida-lopes",
+      "p-1795-batismo-izabel-filha-de-antonio-marreiros-neta-de-manoel-marreiros-suzana-maria",
+      "p-1797-batismo-manoel-filho-de-antonio-marreiros-neto-de-manoel-marreiros-suzana-maria",
+      "p-1799-batismo-francisca-filha-de-antonio-marreiros-neta-de-manoel-marreiros-suzana-maria",
+      "p-1801-batismo-francisca-filha-de-antonio-marreiros-thereza-izabel-neta-de-jose-rodrigues-francisca-duarte"
      ],
      "mesmosPais": false
     }
@@ -35213,13 +35219,16 @@ window.DADOS = {
    "pessoas": [
     "p136",
     "p137",
-    "p68"
+    "p68",
+    "p181",
+    "p90"
    ],
    "parentes": [
-    "r-irmas-bartholomeu"
+    "r-irmas-bartholomeu",
+    "r-meios-irmaos-manoel-rodrigues"
    ],
    "estado": "provável",
-   "nota": "Não é da linha direta. Irmã de Manoel (1797): os mesmos pais, a Corte Cibrão e os mesmos avós paternos, Manoel Marreyros e Suzana Maria, a tia Suzana Maria, irmã de Bartholomeu Dias (68). O pai, António Marreiros, deve ser o filho António nascido na Corte Cibrão em janeiro de 1768. Izabel é assim bisneta provável de João Rodrigues e Joanna Maria (136 e 137) e prima em segundo grau dos filhos de Manoel Pacheco (34). É o filho mais velho que encontrei do casal.",
+   "nota": "Não é da linha direta. Irmã de Manoel (1797): os mesmos pais, a Corte Cibrão e os mesmos avós paternos, Manoel Marreyros e Suzana Maria, a tia Suzana Maria, irmã de Bartholomeu Dias (68). O pai, António Marreiros, deve ser o filho António nascido na Corte Cibrão em janeiro de 1768. Izabel é assim bisneta provável de João Rodrigues e Joanna Maria (136 e 137) e prima em segundo grau dos filhos de Manoel Pacheco (34). É o filho mais velho que encontrei do casal. A mãe, Thereza Izabel, deve ser Thereza, filha de José Rodrigues Dias e de Francisca Duarte (181), nascida no Pacil em 1771 (Marmelete B4, imagem 99): por ela, a criança é também neta provável de Francisca Duarte, a mãe de Manoel Rodrigues (90).",
    "transcricao": [
     "[margem:] Izabel",
     "Izabel filha de Antonio Marreiros, e de sua legitima mulher Thereza Izabel(?) moradores na Corte Cibrão limite desta freguezia do Marmelete, netta paterna de Manoel Marreyros e de Suzana Maria do mesmo sitio, e materna de José Rodrigues e de Cecilia(?) Duarte da Foz do Besteiro todos desta freguezia; nasceo aos treze dias do mez de Agosto de mil e sete centos e noventa e sinco annos foi baptizada e posto os Santos Oleos por mim o Padre Salvador Fernandes Ayres Prior desta Igreja de Nossa Senhora da Encarnação Parochial de seus Pays aos vinte dias do dito mez e era acima: Forão Padrinhos Manoel [...](?) e sua mulher Izabel Fernandes da Villa de Aljezur, de que fiz este termo que assignei dia ut supra",
@@ -36177,13 +36186,16 @@ window.DADOS = {
    "pessoas": [
     "p136",
     "p137",
-    "p68"
+    "p68",
+    "p181",
+    "p90"
    ],
    "parentes": [
-    "r-irmas-bartholomeu"
+    "r-irmas-bartholomeu",
+    "r-meios-irmaos-manoel-rodrigues"
    ],
    "estado": "provável",
-   "nota": "Não é da linha direta. Os avós paternos, Manoel Marreyros e Suzana Maria, da Corte Cibrão, são a tia Suzana Maria, irmã de Bartholomeu Dias (68), e o marido, Manoel Marreyro da Costa, que ali batizaram seis filhos entre 1766 e 1776. O pai, António Marreyros, deve ser o filho António, nascido na Corte Cibrão em janeiro de 1768: o assento não o diz, mas o nome, os pais e o sítio coincidem. Manoel é assim bisneto provável de João Rodrigues e Joanna Maria (136 e 137) e primo em segundo grau dos filhos de Manoel Pacheco (34). Em agosto de 1795 o mesmo casal tinha batizado uma filha, Izabel (Marmelete B5, imagem 136, publicado). Os padrinhos, Manoel Rodrigues e Maria Vicência, do Pacil, devem ser 90 e 91, que moravam no Pacil. Em fevereiro de 1799 o casal batizou mais uma filha, Francisca (Marmelete B6, imagem 35).",
+   "nota": "Não é da linha direta. Os avós paternos, Manoel Marreyros e Suzana Maria, da Corte Cibrão, são a tia Suzana Maria, irmã de Bartholomeu Dias (68), e o marido, Manoel Marreyro da Costa, que ali batizaram seis filhos entre 1766 e 1776. O pai, António Marreyros, deve ser o filho António, nascido na Corte Cibrão em janeiro de 1768: o assento não o diz, mas o nome, os pais e o sítio coincidem. Manoel é assim bisneto provável de João Rodrigues e Joanna Maria (136 e 137) e primo em segundo grau dos filhos de Manoel Pacheco (34). Em agosto de 1795 o mesmo casal tinha batizado uma filha, Izabel (Marmelete B5, imagem 136, publicado). Os padrinhos, Manoel Rodrigues e Maria Vicência, do Pacil, devem ser 90 e 91, que moravam no Pacil. Em fevereiro de 1799 o casal batizou mais uma filha, Francisca (Marmelete B6, imagem 35). A mãe, Thereza Izabel, deve ser Thereza, filha de José Rodrigues Dias e de Francisca Duarte (181), nascida no Pacil em 1771 (Marmelete B4, imagem 99): por ela, a criança é também neta provável de Francisca Duarte, a mãe de Manoel Rodrigues (90).",
    "transcricao": [
     "[margem:] M.el",
     "Manoel filho de Antonio Marreyros, e de sua legitima mulher Thereza Izabel(?) moradores na Corte Cibrão limite desta freguezia do Marmelete, netto paterno de Manoel Marreyros e de Suzana Maria do mesmo sitio, e materno",
@@ -37274,13 +37286,16 @@ window.DADOS = {
    "pessoas": [
     "p136",
     "p137",
-    "p68"
+    "p68",
+    "p181",
+    "p90"
    ],
    "parentes": [
-    "r-irmas-bartholomeu"
+    "r-irmas-bartholomeu",
+    "r-meios-irmaos-manoel-rodrigues"
    ],
    "estado": "provável",
-   "nota": "Não é da linha direta. Irmã de Izabel (1795) e de Manoel (1797): os mesmos pais, a Corte Cibrão e os mesmos quatro avós. A avó paterna, Suzana Maria, é a tia Suzana, irmã de Bartholomeu Dias (68); Francisca é assim bisneta provável de João Rodrigues e Joanna Maria (136 e 137) e prima em segundo grau dos filhos de Manoel Pacheco (34). O padrinho, João Marreiros, solteiro, filho de Manoel Marreiros, deve ser o tio João, nascido na Corte Cibrão em 1776.",
+   "nota": "Não é da linha direta. Irmã de Izabel (1795) e de Manoel (1797): os mesmos pais, a Corte Cibrão e os mesmos quatro avós. A avó paterna, Suzana Maria, é a tia Suzana, irmã de Bartholomeu Dias (68); Francisca é assim bisneta provável de João Rodrigues e Joanna Maria (136 e 137) e prima em segundo grau dos filhos de Manoel Pacheco (34). O padrinho, João Marreiros, solteiro, filho de Manoel Marreiros, deve ser o tio João, nascido na Corte Cibrão em 1776. A mãe, Thereza Izabel, deve ser Thereza, filha de José Rodrigues Dias e de Francisca Duarte (181), nascida no Pacil em 1771 (Marmelete B4, imagem 99): por ela, a criança é também neta provável de Francisca Duarte, a mãe de Manoel Rodrigues (90).",
    "transcricao": [
     "[margem:] Fran.ca",
     "Francisca filha de Antonio Marreiros e de sua legitima mulher Roza(?) Izabel moradores na Corte Cibrão limite desta freguezia do Marmelete, netta paterna de Manoel Marreiros e de Suzana Maria do mesmo sitio, e materna de José Rodrigues e de Francisca Duarte dos do Besteiro; nasceo aos dezoito dias do mez de Fevereiro de mil e sete centos e noventa e nove annos, e foi baptizada e posto os Santos Oleos por mim o Padre Salvador Fernandes Ayres Prior desta Igreja de Nossa Senhora da Encarnação Parochial de seus Pays aos vinte e seis(?) dias do dito mez e era acima: Forão Padrinhos João Marreyros solteiro filho de Manoel Marreiros, e Izabel Fernandes mulher de [...] da [...] de Aljezur(?), de que fiz este termo que assignei dia ut supra",
@@ -38344,6 +38359,44 @@ window.DADOS = {
     "O Coadjutor Ricardo J.e Cabrita"
    ],
    "duvidas": "Leio bem todo o assento. O coadjutor escreveu primeiro «aos oito» e corrigiu para «aos dois dias». O assento não diz «Dias» depois de José Rodrigues; a ligação a José Rodrigues Dias e a Francisca Duarte (181) é provável, pelos padrinhos e pelo apelido Pacheca, mas não está escrita."
+  },
+  {
+   "id": "p-1801-batismo-francisca-filha-de-antonio-marreiros-thereza-izabel-neta-de-jose-rodrigues-francisca-duarte",
+   "lado": "paterno",
+   "ano": 1801,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Francisca, filha de António Marreiros e Thereza Izabel, neta de Manoel Marreiros e Suzana Maria e de José Rodrigues e Francisca Duarte",
+   "data": "Nascida a 2 de fevereiro de 1801; santos óleos a 9",
+   "local": "Marmelete (Monchique), sítio da Corte Cibrão",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B6, imagem 59, página esquerda, segundo assento",
+   "link": "https://digitarq.arquivos.pt/details?id=ade70ff4808941ee9fa1201554693a64",
+   "imagens": [
+    {
+     "f": "1801-batismo-francisca-filha-de-antonio-marreiros-thereza-izabel-marmelete-b6-img59.jpg",
+     "legenda": "Imagem 59 do livro B6 de batismos do Marmelete, página esquerda, em baixo: Francisca, filha de António Marreiros e da mulher, «Izabel, digo Thereza Izabel», moradores na Corte Cibrão; neta paterna de Manoel Marreiros e de Suzana Maria, e materna de José Rodrigues e de Francisca Duarte. Nasceu a 2 de fevereiro de 1801 e foi batizada pelo coadjutor, Ricardo José Cabrita, que lhe pôs os santos óleos a 9. Padrinhos: António de Carvalho e a mulher, Francisca Roza, deste povo."
+    }
+   ],
+   "pessoas": [
+    "p136",
+    "p137",
+    "p68",
+    "p181",
+    "p362",
+    "p363",
+    "p90"
+   ],
+   "parentes": [
+    "r-irmas-bartholomeu",
+    "r-meios-irmaos-manoel-rodrigues"
+   ],
+   "estado": "provável",
+   "nota": "Não é da linha direta. Irmã de Izabel (1795), Manoel (1797) e Francisca (1799): os mesmos pais, a Corte Cibrão e os mesmos quatro avós; a Francisca de 1799 deve ter morrido antes. A avó paterna, Suzana Maria, é a tia Suzana, irmã de Bartholomeu Dias (68). A avó materna, Francisca Duarte, deve ser Francisca Duarte (181), mãe de Manoel Rodrigues (90): a mãe, Thereza Izabel, deve ser a Thereza que ela e o segundo marido, José Rodrigues Dias, batizaram no Pacil em 1771 (Marmelete B4, imagem 99). O assento não diz o sítio dos avós maternos.",
+   "transcricao": [
+    "[margem:] Fran.ca",
+    "Filha Legitima de Antonio Marreiros, e de sua mulher Izabel, digo Thereza Izabel naturaes, e moradores na Corte Sibrão limite desta Freguezia de Marmelete; netta pella parte paterna de Manoel Marreiros, e de Suzana Maria, e pella materna de José Rodrigues, e de Francisca Duarte todos naturaes desta mesma Freguezia: nasceo aos dois dias do mez de Fevereiro de mil oito sentos e hum a quem eu o Padre Ricardo José Cabrita Coadjutor desta Igreja bauptizei, e lhe puz os Santos Oleos aos nove dias do dito mez, e era a sima: Forão padrinhos Antonio de Carvalho, e sua mulher Francisca Roza moradores neste Povo, de que fiz este termo que assignei dia mez e era ut supra =",
+    "O Coadjutor Ricardo J.e Cabritta"
+   ],
+   "duvidas": "Leio bem todo o assento. O próprio padre corrigiu o nome da mãe: «Izabel, digo Thereza Izabel»."
   },
   {
    "id": "p-1802-ignacia",
