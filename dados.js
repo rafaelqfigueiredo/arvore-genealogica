@@ -2344,7 +2344,8 @@ window.DADOS = {
     "[provável] O irmão Daniel casou com Alexandrina Maria; em dezembro de 1791 batizaram o filho Manoel, e os padrinhos foram «Manoel Roiz e Maria Vicencia», que devem ser Maria Vicência e o marido (Marmelete B5, imagem 102).",
     "[documentado] O primeiro filho que encontrei, José, nasceu no Pacil a 23 de agosto de 1781 (Marmelete B5, imagem 24).",
     "[provável, forte] A filha Thereza, que deve ser Thereza Maria Pacheca (45), nasceu no Pacil em novembro de 1783 e foi batizada a 9 (Marmelete B5, imagem 40).",
-    "[provável] O irmão Daniel e a mulher batizaram em novembro de 1789 o filho José, na Malhada Velha (Marmelete B5, imagem 82)."
+    "[provável] O irmão Daniel e a mulher batizaram em novembro de 1789 o filho José, na Malhada Velha (Marmelete B5, imagem 82).",
+    "[provável] O irmão Daniel batizou em dezembro de 1795 a filha Vicência; os padrinhos foram a irmã Claudina e o marido, António Simões (Marmelete B5, imagem 142)."
    ]
   },
   {
@@ -3407,7 +3408,8 @@ window.DADOS = {
     "[provável] Em fevereiro de 1792 nasceu o neto Francisco, filho de Claudina Maria e António Simões; o assento chama aos avós maternos «José Rodrigues Andrez e Vicencia Maria de Jesus da Rua nova» (Marmelete B5, imagem 103).",
     "[provável] Em dezembro de 1791 nasceu o neto Manoel, filho de Daniel Rodrigues e Alexandrina Maria; o assento chama aos avós paternos «José Rodrigues Andrez e Vicencia Maria da Rua nova» (Marmelete B5, imagem 102).",
     "[documentado] Em agosto de 1781 a filha Maria Vicência e Manoel Rodrigues batizaram o filho José, neto materno de «José Rodrigues e Vicencia Maria moradores na Rua nova» (Marmelete B5, imagem 24).",
-    "[provável] Em novembro de 1789 nasceu o neto José, filho de Daniel Rodrigues e Claudina(?) Maria, na Malhada Velha; o assento chama aos avós paternos «José Rodrigues e Vicencia Maria» (Marmelete B5, imagem 82)."
+    "[provável] Em novembro de 1789 nasceu o neto José, filho de Daniel Rodrigues e Claudina(?) Maria, na Malhada Velha; o assento chama aos avós paternos «José Rodrigues e Vicencia Maria» (Marmelete B5, imagem 82).",
+    "[provável] Em dezembro de 1795 nasceu a neta Vicência, filha de Daniel Rodrigues e Claudina Maria; o assento chama aos avós paternos «José Rodrigues Andrez» e «Vicencia Maria da Rua nova» (Marmelete B5, imagem 142)."
    ]
   },
   {
@@ -3442,7 +3444,8 @@ window.DADOS = {
     "[documentado] Em agosto de 1781 a filha Maria Vicência e Manoel Rodrigues batizaram o filho José, neto materno de «José Rodrigues e Vicencia Maria moradores na Rua nova» (Marmelete B5, imagem 24).",
     "[provável] Em fevereiro de 1789 nasceu Marianna, filha de João Fernandes e neta da irmã Marianna de Jesus, no Moinho de Cima (Marmelete B5, imagem 78).",
     "[provável] Em junho de 1789 nasceu João, neto da irmã provável Marianna de Jesus e de Manoel Fernandes, filho de José Fernandes e Victoria Maria, do Pacil (Marmelete B5, imagem 81).",
-    "[provável] Em novembro de 1789 nasceu o neto José, filho de Daniel Rodrigues e Claudina(?) Maria, na Malhada Velha; o assento chama aos avós paternos «José Rodrigues e Vicencia Maria» (Marmelete B5, imagem 82)."
+    "[provável] Em novembro de 1789 nasceu o neto José, filho de Daniel Rodrigues e Claudina(?) Maria, na Malhada Velha; o assento chama aos avós paternos «José Rodrigues e Vicencia Maria» (Marmelete B5, imagem 82).",
+    "[provável] Em dezembro de 1795 nasceu a neta Vicência, filha de Daniel Rodrigues e Claudina Maria; o assento chama aos avós paternos «José Rodrigues Andrez» e «Vicencia Maria da Rua nova» (Marmelete B5, imagem 142)."
    ]
   },
   {
@@ -6033,7 +6036,7 @@ window.DADOS = {
    ],
    "nome": "Ignacio, Claudina, Daniel, Manoel, Lucas e Joanna",
    "relacao": "irmãos de Maria Vicência",
-   "texto": "Ignacio (n. 1-3-1753, da primeira mulher do pai), Claudina (n. 10-1-1760), Daniel (n. 3-5-1765), Manoel (n. 24-1-1768), Lucas (n. 14-7-1771) e Joanna (n. 2-9-1774), batizados no Marmelete. Os padrinhos de Joanna foram Bartholomeu Dias e Maria Pacheca, do Val da Horta (68 e 69). Claudina casou com António Simões, do lugar do Marmelete; em maio de 1794 batizaram a filha Custódia, neta materna de «[José] Andrez e de Vicencia de Jesus da Rua Nova» (Marmelete B5, imagem 125). A primeira filha que encontrei de Claudina e António Simões é Maria, nascida a 8 de junho de 1790, neta materna de «José Rodrigues e de Vicencia Maria da Rua nova»; os avós paternos são Francisco Dias de Mello e Thereza de Souza e Oliveira, do lugar do Marmelete (Marmelete B5, imagem 86). O segundo filho que encontrei é Francisco, nascido a 27 de fevereiro de 1792, neto materno de «José Rodrigues Andrez e de Vicencia Maria de Jesus da Rua nova»; foi padrinho o prior da freguesia (Marmelete B5, imagem 103). Daniel casou com Alexandrina Maria; em dezembro de 1791 batizaram o filho Manoel, neto paterno de «José Rodrigues Andrez e de Vicencia Maria da Rua nova», e os padrinhos foram «Manoel Roiz e Maria Vicencia», que devem ser a irmã Maria Vicência (91) e o marido (Marmelete B5, imagem 102). Maria Vicência (91) e Manoel Rodrigues batizaram o filho José em agosto de 1781 (Marmelete B5, imagem 24). Daniel já tinha batizado em novembro de 1789 o filho José, na Malhada Velha; aqui a mãe lê-se «Claudina(?) Maria» (Marmelete B5, imagem 82).",
+   "texto": "Ignacio (n. 1-3-1753, da primeira mulher do pai), Claudina (n. 10-1-1760), Daniel (n. 3-5-1765), Manoel (n. 24-1-1768), Lucas (n. 14-7-1771) e Joanna (n. 2-9-1774), batizados no Marmelete. Os padrinhos de Joanna foram Bartholomeu Dias e Maria Pacheca, do Val da Horta (68 e 69). Claudina casou com António Simões, do lugar do Marmelete; em maio de 1794 batizaram a filha Custódia, neta materna de «[José] Andrez e de Vicencia de Jesus da Rua Nova» (Marmelete B5, imagem 125). A primeira filha que encontrei de Claudina e António Simões é Maria, nascida a 8 de junho de 1790, neta materna de «José Rodrigues e de Vicencia Maria da Rua nova»; os avós paternos são Francisco Dias de Mello e Thereza de Souza e Oliveira, do lugar do Marmelete (Marmelete B5, imagem 86). O segundo filho que encontrei é Francisco, nascido a 27 de fevereiro de 1792, neto materno de «José Rodrigues Andrez e de Vicencia Maria de Jesus da Rua nova»; foi padrinho o prior da freguesia (Marmelete B5, imagem 103). Daniel casou com Alexandrina Maria; em dezembro de 1791 batizaram o filho Manoel, neto paterno de «José Rodrigues Andrez e de Vicencia Maria da Rua nova», e os padrinhos foram «Manoel Roiz e Maria Vicencia», que devem ser a irmã Maria Vicência (91) e o marido (Marmelete B5, imagem 102). Maria Vicência (91) e Manoel Rodrigues batizaram o filho José em agosto de 1781 (Marmelete B5, imagem 24). Daniel já tinha batizado em novembro de 1789 o filho José, na Malhada Velha; aqui a mãe lê-se «Claudina(?) Maria» (Marmelete B5, imagem 82). Em dezembro de 1795 Daniel Rodrigues e Claudina Maria batizaram a filha Vicência, outra vez neta de José Rodrigues Andrez e Vicência Maria, da Rua Nova; os padrinhos foram António Simões e Claudina Maria (Marmelete B5, imagem 142).",
    "estado": "documentado",
    "membros": [
     {
@@ -6062,7 +6065,8 @@ window.DADOS = {
      "docs": [
       "p-1765-daniel",
       "p-1791-batismo-manoel-filho-de-daniel-rodrigues-alexandrina-maria-neto-de-jose-rodrigues-andrez-vicencia-maria",
-      "p-1789-batismo-jose-filho-de-daniel-rodrigues-claudina-maria-neto-de-jose-rodrigues-vicencia-maria"
+      "p-1789-batismo-jose-filho-de-daniel-rodrigues-claudina-maria-neto-de-jose-rodrigues-vicencia-maria",
+      "p-1795-batismo-vicencia-filha-de-daniel-rodrigues-claudina-maria-neta-de-jose-rodrigues-andrez-vicencia-maria"
      ]
     },
     {
@@ -31438,7 +31442,7 @@ window.DADOS = {
     "r-irmaos-vicencia"
    ],
    "estado": "provável",
-   "nota": "Não é da linha direta. O pai, Daniel Rodrigues, deve ser Daniel, nascido em 1765, irmão de Maria Vicência (91): os avós paternos são José Rodrigues e Vicência Maria (182 e 183), e os avós maternos, da Malhada Velha, são os mesmos de Manoel (1791), filho de Daniel Rodrigues e Alexandrina Maria. José é assim neto provável de 182 e 183, primo direito de Thereza Maria Pacheca (45) e sobrinho de Maria Vicência (91). O nome da mãe lê-se aqui «Claudina(?) Maria», e em 1791 «Alexandrina Maria»; Claudina é também o nome da irmã de Daniel, casada com António Simões. Pode ser engano do padre ou leitura minha. Na margem direita alguém escreveu a lápis 1789, 1812 e 23, uma conta de idade.",
+   "nota": "Não é da linha direta. O pai, Daniel Rodrigues, deve ser Daniel, nascido em 1765, irmão de Maria Vicência (91): os avós paternos são José Rodrigues e Vicência Maria (182 e 183), e os avós maternos, da Malhada Velha, são os mesmos de Manoel (1791), filho de Daniel Rodrigues e Alexandrina Maria. José é assim neto provável de 182 e 183, primo direito de Thereza Maria Pacheca (45) e sobrinho de Maria Vicência (91). O nome da mãe lê-se aqui «Claudina(?) Maria», e em 1791 «Alexandrina Maria»; Claudina é também o nome da irmã de Daniel, casada com António Simões. Pode ser engano do padre ou leitura minha. Na margem direita alguém escreveu a lápis 1789, 1812 e 23, uma conta de idade. Uma irmã, Vicência, nasceu em dezembro de 1795, outra vez com a mãe «Claudina Maria» (Marmelete B5, imagem 142).",
    "transcricao": [
     "[margem:] José",
     "José filho de Daniel Rodrigues e de sua legitima molher Claudina(?) Maria, moradores na Malhada Velha, netto digo desta freguezia do Marmellete, netto pella parte paterna de José Rodrigues e de Vicencia Maria, e pella materna de A[ntonio?] [...] da Costa e de Maria da Costa, da Malhada Velha, todos desta freguezia; nasceo aos dois dias do mez de Novembro de mil sette centos oitenta e nove annos; foi baptizado e posto os Santos Oleos pello Padre Salvador Fernandes Ayres, Prior desta Igreja de Nossa Senhora da Encarnação, Parrochial de seus Pays, aos nove dias do dito mez e era acima. Foi Padrinho Antonio Ferreira(?) [Caçador?], morador no sitio da Malhada Velha desta dita freguezia, de que fiz este termo que assignei dia ut supra.",
@@ -32118,7 +32122,7 @@ window.DADOS = {
     "r-irmaos-vicencia"
    ],
    "estado": "provável",
-   "nota": "O pai, Daniel Rodrigues, deve ser Daniel, nascido em 1765, irmão de Maria Vicência (91): os avós paternos são José Rodrigues Andrez e Vicência Maria, da Rua Nova (182 e 183). Os padrinhos, Manoel Rodrigues e Maria Vicência, devem ser Maria Vicência (91), tia do menino, e o marido, Manoel Rodrigues (90), os pais de Thereza Maria Pacheca (45). Não leio com certeza o que o assento diz deles depois dos nomes. Um irmão mais velho, José, nasceu na Malhada Velha a 2 de novembro de 1789; ali a mãe lê-se «Claudina(?) Maria» (Marmelete B5, imagem 82).",
+   "nota": "O pai, Daniel Rodrigues, deve ser Daniel, nascido em 1765, irmão de Maria Vicência (91): os avós paternos são José Rodrigues Andrez e Vicência Maria, da Rua Nova (182 e 183). Os padrinhos, Manoel Rodrigues e Maria Vicência, devem ser Maria Vicência (91), tia do menino, e o marido, Manoel Rodrigues (90), os pais de Thereza Maria Pacheca (45). Não leio com certeza o que o assento diz deles depois dos nomes. Um irmão mais velho, José, nasceu na Malhada Velha a 2 de novembro de 1789; ali a mãe lê-se «Claudina(?) Maria» (Marmelete B5, imagem 82). Uma irmã, Vicência, nasceu em dezembro de 1795; aí a mãe lê-se outra vez «Claudina Maria» (Marmelete B5, imagem 142).",
    "transcricao": [
     "[margem:] Manoel",
     "Manoel filho de Daniel Rodrigues e Alexandrina Maria, netto paterno de José Rodrigues Andrez e de Vicencia Maria da Rua nova, e pella materna de Antonio da Costa e de Maria da Costa da Malhada(?) [...](?) desta Freguezia; nasceo aos quinze(?) de Dezembro de mil e sette centos noventa e hum, e aos [...](?) do ditto mez e anno foi baptizado por mim o Coadjutor o Padre Matheus Francisco de Magalhães, e puz os Santos Oleos, sendo Padrinhos Manoel Roiz e Maria Vicencia [...](?) do Papel(?) desta Freguezia, de que fiz este termo dia mez e anno ut supra.",
@@ -33439,6 +33443,41 @@ window.DADOS = {
     "O Pr. Salv.or Fern.des Ayres"
    ],
    "duvidas": "Leio bem a criança, os pais, o Pacil, os avós paternos, o Moinho de Cima, a data do nascimento, o prior e os padrinhos. Leio mal o apelido do avô materno, o sítio dos avós maternos e o dia do batismo."
+  },
+  {
+   "id": "p-1795-batismo-vicencia-filha-de-daniel-rodrigues-claudina-maria-neta-de-jose-rodrigues-andrez-vicencia-maria",
+   "lado": "paterno",
+   "ano": 1795,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Vicência, filha de Daniel Rodrigues e Claudina Maria, neta de José Rodrigues Andrez e Vicência Maria, da Rua Nova",
+   "data": "Nascida a 27 de dezembro de 1795; batizada a 5(?) de janeiro de 1796",
+   "local": "Marmelete, Monchique",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B5, imagem 142, página esquerda, primeiro assento",
+   "link": "https://digitarq.arquivos.pt/details?id=29bc6a2f369e49de987dba1ad5faaf81",
+   "imagens": [
+    {
+     "f": "1795-batismo-vicencia-filha-de-daniel-rodrigues-claudina-maria-neta-de-jose-rodrigues-andrez-vicencia-maria-marmelete-b5-img142.jpg",
+     "legenda": "Imagem 142 do livro B5 de batismos do Marmelete, página esquerda, em cima: Vicência, filha de Daniel Rodrigues e Claudina Maria; neta paterna de José Rodrigues Andrez «digo» de Vicência Maria, da Rua Nova, e materna de Albino(?) da Costa e Maria da Costa, da Malhada Velha. Padrinhos: António Simões e a mulher, Claudina Maria."
+    }
+   ],
+   "pessoas": [
+    "p90",
+    "p91",
+    "p182",
+    "p183",
+    "p45"
+   ],
+   "parentes": [
+    "r-irmaos-vicencia"
+   ],
+   "estado": "provável",
+   "nota": "Não é da linha direta. Irmã de José (1789) e de Manoel (1791): o mesmo pai, Daniel Rodrigues, os mesmos avós paternos, José Rodrigues Andrez e Vicência Maria, da Rua Nova (182 e 183), e os mesmos avós maternos, da Malhada Velha. Vicência tem o nome da avó paterna. O prior escreveu primeiro só o avô paterno e corrigiu com «digo», acrescentando a avó. A mãe lê-se outra vez «Claudina Maria», como em 1789; em 1791 chamava-se «Alexandrina Maria». Os padrinhos, António Simões e Claudina Maria, são a tia paterna Claudina (nascida em 1760) e o marido. O avô materno lê-se «Albino(?) da Costa»; em 1791 li «Antonio da Costa». Vicência é sobrinha de Maria Vicência (91) e prima direita de Thereza Maria Pacheca (45).",
+   "transcricao": [
+    "[margem:] Vicencia",
+    "Vicencia filha de Daniel Rodrigues e de sua legitima mulher Claudina Maria moradores nos Lobeiros(?) limite desta freguezia do Marmelete; netta paterna de José Rodrigues Andrez da Rua nova, e materna de Albino(?) da Costa, digo netta paterna de Vicencia Maria da Rua nova, e materna de Albino(?) da Costa e de Maria da Costa da Malhada Velha, todos desta freguezia: nasceo aos vinte e sette(?) dias do mez de Dezembro de mil e sete centos e noventa e sinco annos; foi baptizada e posto os Santos Oleos por mim o Padre Salvador Fernandes Ayres, Prior desta Igreja de Nossa Senhora da Encarnação, Parochial de seus Pays, aos sinco(?) dias do mez de Janeiro de mil e sete centos e noventa e seis annos. Forão Padrinhos Antonio Simões e sua mulher Claudina Maria deste lugar, de que fiz este termo que assignei dia ut supra.",
+    "O Pr. Salv.or Fern.des Ayres"
+   ],
+   "duvidas": "Leio bem a criança, o pai, os avós paternos, a Rua Nova, a Malhada Velha, o mês e o ano, o prior e os padrinhos. Leio mal o sítio onde moravam os pais, o nome do avô materno e os dias do nascimento e do batismo."
   },
   {
    "id": "p-1801-casamento",
