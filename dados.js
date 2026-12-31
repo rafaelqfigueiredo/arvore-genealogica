@@ -5586,6 +5586,7 @@ window.DADOS = {
     "[documentado] Pai de Anna de Jesus, que casou em Campo em 1890 com Manuel Rodrigues Gonçalves, e avô de João (1897), filho de Salvador.",
     "[documentado] Pai de Salvador também pelo casamento dele, em Campo, a 22 de maio de 1888, onde a filha Anna foi testemunha.",
     "[documentado] Lavrador, morador em Mozellos em 1861, quando nasceu o filho Salvador; o assento chama-lhe só Silvestre Francisco. É filho de Manuel Francisco Leandro e de Antónia Francisca, de Mozellos.",
+    "[documentado] Pai também de Maria do Patrocínio, nascida em 1863 (batismo em Campo). No assento é natural de Mozellos e lavrador.",
     "[não sei] Quando nasceu e morreu."
    ]
   },
@@ -5604,6 +5605,7 @@ window.DADOS = {
     "[documentado] Mãe de Salvador também pelo casamento dele, em Campo, a 22 de maio de 1888.",
     "[documentado] Filha de José da Costa e de Jerónima Marques, do lugar de Moure, freguesia de Campo (batismo do filho Salvador, 1861). Morava em Mozellos.",
     "[documentado] Irmã de Anna Marques, mulher de Francisco Leandro, que tem os mesmos pais, José da Costa e Jerónima Marques (batismo de Henrique, sobrinho dela, Campo, 1863).",
+    "[documentado] Mãe também de Maria do Patrocínio, nascida em 1863 (batismo em Campo); o assento diz que Maria José era natural de Moure.",
     "[não sei] Quando nasceu e morreu."
    ]
   },
@@ -9852,6 +9854,30 @@ window.DADOS = {
      "docs": [
       "a-1863-henrique-leandro"
      ]
+    }
+   ]
+  },
+  {
+   "id": "r-maria-do-patrocinio",
+   "lado": "avopaterno",
+   "ancora": [
+    "a6",
+    "a12",
+    "a13"
+   ],
+   "nome": "Maria do Patrocínio",
+   "relacao": "irmã de Salvador",
+   "texto": "Filha legítima de Silvestre Francisco, lavrador, e de Maria José, com os mesmos quatro avós de Salvador. Nasceu na freguesia de Campo, Viseu, a 18 de março de 1863, e foi batizada a 6 de abril; os pais moravam em Mozellos. Não sei o que foi dela depois.",
+   "estado": "documentado",
+   "membros": [
+    {
+     "nome": "Maria do Patrocínio",
+     "anos": "1863",
+     "relacao": "irmã de Salvador",
+     "docs": [
+      "a-1863-maria-do-patrocinio"
+     ],
+     "mesmosPais": true
     }
    ]
   },
@@ -45784,6 +45810,52 @@ window.DADOS = {
    "duvidas": "O apelido do padrinho lê-se mal aqui; no batismo de Henrique, em 1863, o mesmo padrinho escreve-se claramente «Caado». O assento não diz quando nem onde casaram os pais, nem as idades dos avós."
   },
   {
+   "id": "a-1863-maria-do-patrocinio",
+   "lado": "avopaterno",
+   "ano": 1863,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Maria do Patrocínio, filha de Silvestre Francisco e Maria José",
+   "data": "6 de abril de 1863 (nasceu a 18 de março)",
+   "local": "Campo, Viseu (lugar de Mozellos)",
+   "cota": "PT/ADVIS/PRQ/PVIS06/001/0003, 1863, n.º 11, imagem m0088",
+   "link": "https://digitarq.arquivos.pt/details?id=903e414cfa01440e94332a51d607f1cb",
+   "imagens": [
+    {
+     "f": "1863-batismo-maria-do-patrocinio-recorte-1.jpg",
+     "legenda": "Recorte do princípio do assento n.º 11 de 1863, com a margem e os pais (imagem m0088, página da direita)"
+    },
+    {
+     "f": "1863-batismo-maria-do-patrocinio-recorte-2.jpg",
+     "legenda": "Recorte do fim do assento, com os avós, os padrinhos e as assinaturas (imagem m0088)"
+    },
+    {
+     "f": "1863-batismo-maria-do-patrocinio-campo-m0088.jpg",
+     "legenda": "Folhas do livro de batismos de Campo, março e abril de 1863; o assento está no alto da página da direita (imagem m0088)"
+    }
+   ],
+   "pessoas": [
+    "a12",
+    "a13",
+    "a24",
+    "a25",
+    "a26",
+    "a27"
+   ],
+   "parentes": [
+    "r-maria-do-patrocinio"
+   ],
+   "estado": "documentado",
+   "nota": "É o batismo de Maria do Patrocínio, irmã de Salvador Francisco Leandro. Os pais são Silvestre Francisco, lavrador, natural de Mozellos, e Maria José, natural de Moure, moradores em Mozellos, e os quatro avós são os mesmos do batismo de Salvador em 1861: Manuel Francisco Leandro e Antónia Francisca, José da Costa e Jerónima Marques. Nasceu dois anos depois de Salvador. Encontrei-a ao procurar o batismo de Maria Rosa, mulher de Salvador, que ainda não apareceu.",
+   "transcricao": [
+    "À margem: «Mozellos — N.º 11 — Dia 6, mez Abril, anno 1863 — Maria do Patrocinio, filha de Silvestre Francisco».",
+    "Aos seis dias do mez d'Abril de mil e oito centos e sessenta e trez, nesta Igreja Parochial do Campo, Concelho de Vizeu, Dioceze de Vizeu, baptizei solemnemente um individuo do sexo feminino a que dei o nome de Maria do Patrocinio, que nasceo nesta freguezia no dia de dia dezoito do mez de Março do ditto anno, filha legitima de Silvestre Francisco, natural do lugar de Mozellos, e Maria José, natural do lugar de Moure, e moradores no lugar de Mozellos, recebidos nesta freguezia; o pai he de profissão lavrador; neta paterna de Manuel Francisco Leandro e Antonia Francisca, e materna de José da Costa e Jeronima Marques. Foi padrinho o Rev.do Antonio Francisco Caado, do lugar de Mozellos, e Maria Gonçalves, solteira, filha de João Gonçalves Grillo, do lugar de Moure de Carvalhal[?], freguezia d'Abravezes, os quaes todos sei serem os proprios. E para constar lavrei este assento, que depois de ser lido e conferido perante os padrinhos commigo o assignarão. Era ut supra.",
+    "O Padrinho — O P.e Antonio Francisco Caado.",
+    "A madrinha não assignou por não saber escrever.",
+    "O Parocho Bernardino Roiz da Costa."
+   ],
+   "duvidas": "O padrinho é o Reverendo António Francisco Caado, de Mozellos. Nos batismos de Salvador (1861) e de Henrique (novembro de 1863) o padrinho com o mesmo nome é solteiro, filho de Maria de Jesus, e em 1863 alfaiate: não sei se é o mesmo homem. Leio «Moure de Carvalhal» com dúvida. «No dia de dia dezoito» está assim repetido no livro."
+  },
+  {
    "id": "a-1863-henrique-leandro",
    "lado": "avopaterno",
    "ano": 1863,
@@ -46849,8 +46921,8 @@ window.DADOS = {
     ],
     [
      "Batismos de Salvador Francisco Leandro (c. 1861) e de Maria Rosa (c. 1864)",
-     "Campo (Viseu): batismos 1858–1867 (PT/ADVIS/PRQ/PVIS06/001/0003), imagens 56 a 60 e 89 a 97",
-     "Salvador encontrado: nasceu em Mozellos a 13-5-1861 e foi batizado a 26-5-1861 (imagem 57, documento publicado); o assento dá os quatro avós dele, Manuel Francisco Leandro e Antónia Francisca, de Mozellos, e José da Costa e Jerónima Marques, de Moure. No mesmo livro, em julho de 1861, nasceu José Bernardino, filho de outro Silvestre Francisco (Apparicio) e de Anna de Jesus: é outro homem, porque a mulher é outra. Em junho de 1861, Custódio, de Mozellos, tem por avós maternos José Francisco Leandro e Maria da Costa, sem ligação provada. De abril a novembro de 1863 (imagens 89 a 97) não aparece Maria Rosa, filha de José Rodrigues Gonçalo; aparece Henrique, filho de Francisco Leandro e de Anna Marques, que tem os mesmos avós maternos de Salvador (documento publicado). Falta: Maria Rosa, de dezembro de 1863 a maio de 1864, no mesmo livro."
+     "Campo (Viseu): batismos 1858–1867 (PT/ADVIS/PRQ/PVIS06/001/0003), imagens 56 a 60 e 86 a 106",
+     "Salvador encontrado: nasceu em Mozellos a 13-5-1861 e foi batizado a 26-5-1861 (imagem 57, documento publicado); o assento dá os quatro avós dele, Manuel Francisco Leandro e Antónia Francisca, de Mozellos, e José da Costa e Jerónima Marques, de Moure. No mesmo livro, em julho de 1861, nasceu José Bernardino, filho de outro Silvestre Francisco (Apparicio) e de Anna de Jesus: é outro homem, porque a mulher é outra. Em junho de 1861, Custódio, de Mozellos, tem por avós maternos José Francisco Leandro e Maria da Costa, sem ligação provada. De abril a novembro de 1863 (imagens 89 a 97) não aparece Maria Rosa, filha de José Rodrigues Gonçalo; aparece Henrique, filho de Francisco Leandro e de Anna Marques, que tem os mesmos avós maternos de Salvador (documento publicado). Em abril de 1863 aparece Maria do Patrocínio, irmã de Salvador (documento publicado). De março de 1863 a junho de 1864 (imagens 86 a 106) não aparece Maria Rosa, filha de José Rodrigues Gonçalo, embora o casamento diga que foi batizada em Campo e tinha 24 anos em maio de 1888. Falta: procurar Maria Rosa antes de março de 1863 e depois de junho de 1864, no mesmo livro."
     ]
    ],
    "armadilhas": [
