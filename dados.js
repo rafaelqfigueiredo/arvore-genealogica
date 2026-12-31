@@ -7401,7 +7401,8 @@ window.DADOS = {
       "p-1802-batismo-izabel-filha-de-manoel-fernandes-delfina-maria-neta-de-francisco-fernandes-izabel-luiz",
       "p-1802-batismo-maria-filha-de-joao-duarte-maria-fernandes-neta-de-antonio-duarte-antonio-jose-margarida-marreira",
       "p-1803-batismo-manoel-filho-de-joao-fernandes-roza-maria-neto-de-francisco-fernandes-izabel-luiz",
-      "p-1804-batismo-jose-maria-gemeos-filhos-de-joao-fernandes-roza-maria-netos-de-francisco-fernandes-izabel-luiz"
+      "p-1804-batismo-jose-maria-gemeos-filhos-de-joao-fernandes-roza-maria-netos-de-francisco-fernandes-izabel-luiz",
+      "p-1804-batismo-manoel-filho-de-jacinto-duarte-izabel-fernandes-neto-de-pedro-duarte-faustina-marreira-jacinto-duarte"
      ],
      "mesmosPais": true
     },
@@ -8108,7 +8109,8 @@ window.DADOS = {
       "p-1783-batismo-jose-filho-de-pedro-duarte-faustina-maria-neto-de-manoel-luiz-maria-camacha",
       "p-1796-batismo-maria-filha-de-jacinto-duarte-izabel-fernandes-neta-de-pedro-duarte-faustina-marreira-jacinto-duarte",
       "p-1798-batismo-quiteria-filha-de-jacinto-duarte-izabel-fernandes-neta-de-pedro-duarte-faustina-marreira-jacinto-duarte",
-      "p-1800-batismo-maria-filha-de-jacinto-duarte-izabel-fernandes-neta-de-pedro-duarte-faustina-marreira-jacinto-duarte"
+      "p-1800-batismo-maria-filha-de-jacinto-duarte-izabel-fernandes-neta-de-pedro-duarte-faustina-marreira-jacinto-duarte",
+      "p-1804-batismo-manoel-filho-de-jacinto-duarte-izabel-fernandes-neto-de-pedro-duarte-faustina-marreira-jacinto-duarte"
      ],
      "mesmosPais": true
     },
@@ -40444,6 +40446,45 @@ window.DADOS = {
    "duvidas": "Leio bem a criança, os pais, os quatro avós, as datas e os padrinhos. A ligação do avô paterno, José Rodrigues Andrez, a José Rodrigues (182) é provável pelos nomes, pela Rua Nova e pelos irmãos, mas não está provada. Não leio com segurança a palavra antes de «filhos» (leio «solteiros») nem o sítio da avó paterna («do dito sítio»). A palavra «Pacil» é a forma que leio para o sítio dos padrinhos."
   },
   {
+   "id": "p-1804-batismo-manoel-filho-de-jacinto-duarte-izabel-fernandes-neto-de-pedro-duarte-faustina-marreira-jacinto-duarte",
+   "lado": "paterno",
+   "ano": 1804,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Manoel, filho de Jacinto Duarte e Izabel Fernandes, da Mariola, neto de Pedro Duarte e Faustina Marreira e de Jacinto Duarte e Maria Fernandes",
+   "data": "Nascido a 3 de junho de 1804; batizado a 10",
+   "local": "Marmelete, Monchique (Mariola)",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B7, imagem 20, página direita (folha 19), primeiro assento",
+   "link": "https://digitarq.arquivos.pt/details?id=d582770ab5364363bce0e4548bd9f300",
+   "imagens": [
+    {
+     "f": "1804-batismo-manoel-filho-de-jacinto-duarte-izabel-fernandes-marmelete-b7-img20.jpg",
+     "legenda": "Imagem 20 do livro B7 de batismos do Marmelete, página direita (folha 19), em cima: Manoel, filho de Jacinto Duarte e de Izabel Fernandes, moradores na Mariola; neto paterno de Pedro Duarte e de Faustina Marreira, do mesmo sítio, e materno de Jacinto Duarte e de Maria Fernandes, da Rocha. Nasceu a 3 de junho de 1804 e foi batizado a 10 pelo coadjutor António Xavier de Moura. A tinta da página seguinte passa para esta e tapa os nomes dos padrinhos."
+    }
+   ],
+   "pessoas": [
+    "p284",
+    "p285",
+    "p142",
+    "p276",
+    "p277",
+    "p138"
+   ],
+   "parentes": [
+    "r-anna-camacha",
+    "r-vicente-francisco"
+   ],
+   "estado": "provável",
+   "nota": "Não é da linha direta. Irmão de Maria (1796), Quitéria (1798) e Maria (1800): os mesmos pais, a mesma Mariola e os mesmos quatro avós. O pai, Jacinto Duarte, deve ser o filho de Pedro Duarte e Faustina Marreira nascido em 1769, neto de Manoel Luis e Maria Camacha (284 e 285). A mãe, Izabel Fernandes, deve ser a filha de Jacinto Duarte e Maria Fernandes nascida em 1767, bisneta de António Justo e Izabel Fernandes (276 e 277). Manoel é assim bisneto provável de 284 e 285 e trineto provável de 276 e 277.",
+   "transcricao": [
+    "[margem:] M.el",
+    "[canto:] 19",
+    "Manoel filho de Jacinto Duarte, e de sua legitima mulher Izabel Fernandes, moradores na Mariola limite desta freguezia de Marmelete: Netto paterno de Pedro Duarte, e de Faustina Marreira do mesmo sitio, e materno de Jacinto Duarte, e de Maria Fernandes da Roxa desta mesma freguezia de Marmelete, Pays e Avós todos lavradores; nasceo aos tres dias do mez de Junho de mil e oito centos e quatro annos, e foi solemnemente baptizado e ungido por mim abaixo assignado aos dez dias do dito mez e era supra nesta Igreja de Nossa Senhora da Encarnação Parochial de seus Pays; sendo Padrinhos [...] Duarte e sua mulher [...] desta mesma freguezia de Marmelete; de que para constar fiz este termo que assignei no mesmo dia supra.",
+    "Coadjutor",
+    "O P.e Antonio X.er de Moura"
+   ],
+   "duvidas": "Leio bem a criança, os pais, a Mariola, os quatro avós, a Rocha («Roxa») e as datas. A tinta da página seguinte passa para esta nas linhas dos padrinhos: leio só que são um casal, o marido com o apelido Duarte(?), e não leio os nomes próprios nem o sítio deles."
+  },
+  {
    "id": "p-1805-casamento",
    "lado": "paterno",
    "ano": 1805,
@@ -46065,7 +46106,7 @@ window.DADOS = {
     [
      "Batismos dos parentes de 1803 a 1808",
      "Marmelete B7 (1803–1808), imagem a imagem",
-     "Em curso: lidas as imagens 3 a 19 (julho de 1803 a maio de 1804). As imagens 3 a 8 são a cópia, mandada fazer em julho de 1803, dos assentos de novembro de 1802 a junho de 1803 do livro anterior, já lidos no B6. Na imagem 10: Josefa, filha de Joaquim de São José, neta de Paulo Vicente e Barbara Duarte (documento publicado). Ainda na imagem 10: Thereza, filha de Manoel Rodrigues e Maria da Encarnação, neta de José de Freitas e Francisca Rodrigues (documento publicado). Na imagem 11: Christina, filha de Francisco Paulo e Maria Joaquina, neta de Paulo Vicente e Barbara Duarte (documento publicado). Ainda na imagem 11: Anna, filha de António Fernandes, irmão de Ignácia Maria (35), e de Izabel Josefa (documento publicado). Na imagem 12: Maria, filha de José Duarte e Maria Thereza, neta de José António do Val de Leão e Izabel Duarte (documento publicado)."
+     "Em curso: lidas as imagens 3 a 20 (julho de 1803 a junho de 1804). As imagens 3 a 8 são a cópia, mandada fazer em julho de 1803, dos assentos de novembro de 1802 a junho de 1803 do livro anterior, já lidos no B6. Na imagem 10: Josefa, filha de Joaquim de São José, neta de Paulo Vicente e Barbara Duarte (documento publicado). Ainda na imagem 10: Thereza, filha de Manoel Rodrigues e Maria da Encarnação, neta de José de Freitas e Francisca Rodrigues (documento publicado). Na imagem 11: Christina, filha de Francisco Paulo e Maria Joaquina, neta de Paulo Vicente e Barbara Duarte (documento publicado). Ainda na imagem 11: Anna, filha de António Fernandes, irmão de Ignácia Maria (35), e de Izabel Josefa (documento publicado). Na imagem 12: Maria, filha de José Duarte e Maria Thereza, neta de José António do Val de Leão e Izabel Duarte (documento publicado)."
     ]
    ],
    "armadilhas": [
