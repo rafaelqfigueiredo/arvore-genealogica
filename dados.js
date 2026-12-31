@@ -1933,7 +1933,8 @@ window.DADOS = {
     "[provável] Em novembro de 1775 Domingas Maria, filha da irmã Maria de São José, batizou o filho Francisco, no Pé do Frio (Marmelete B4, imagens 123 e 124).",
     "[provável] Em março de 1776 André da Costa e Marianna Duarte batizaram no Espigueiro mais uma filha, Thereza, sobrinha dos dois lados (Marmelete B4, imagem 128).",
     "[provável] Uma sobrinha em 1777: Bibianna, filha da irmã Guiteria de Jesus e de Vicente Marreyro, da Mariola, nascida a 12 de janeiro (Marmelete B4, imagem 137).",
-    "[provável] Em novembro de 1786 Domingas Maria, filha da irmã Maria de São José, batizou a filha Thereza (Marmelete B5, imagem 65)."
+    "[provável] Em novembro de 1786 Domingas Maria, filha da irmã Maria de São José, batizou a filha Thereza (Marmelete B5, imagem 65).",
+    "[provável] Em novembro de 1788 Domingas Maria, filha da irmã Maria de São José, batizou o filho José (Marmelete B5, imagem 75)."
    ]
   },
   {
@@ -2600,7 +2601,8 @@ window.DADOS = {
     "[provável] Outro bisneto em 1775: Francisco, filho de Lourenço Rodrigues e de Domingas Maria, neto de Maria de São José, nascido no Pé do Frio em novembro (Marmelete B4, imagens 123 e 124).",
     "[provável] Outra neta em 1776: Thereza, filha de André da Costa e de Marianna Duarte, nascida no Espigueiro a 4 de março (Marmelete B4, imagem 128).",
     "[provável] Outra neta em 1777: Bibianna, filha de Vicente Marreyro e de Guiteria de Jesus, da Mariola, nascida a 12 de janeiro (Marmelete B4, imagem 137).",
-    "[provável] Outra bisneta em 1786: Thereza, filha de Lourenço Rodrigues e de Domingas Maria, neta de Maria de São José, nascida a 30 de novembro (Marmelete B5, imagem 65)."
+    "[provável] Outra bisneta em 1786: Thereza, filha de Lourenço Rodrigues e de Domingas Maria, neta de Maria de São José, nascida a 30 de novembro (Marmelete B5, imagem 65).",
+    "[provável] Outro bisneto em 1788: José, filho de Lourenço Rodrigues e de Domingas Maria, neto de Maria de São José, nascido a 2 de novembro (Marmelete B5, imagem 75)."
    ]
   },
   {
@@ -2679,7 +2681,8 @@ window.DADOS = {
     "[provável] Outra neta em 1776: Thereza, filha de André da Costa e de Marianna Duarte, nascida no Espigueiro a 4 de março (Marmelete B4, imagem 128).",
     "[provável] Um sobrinho-neto em 1776: Xavier, depois Francisco, filho de Luiz da Costa, neto da irmã Marianna de Freitas, nascido a 3 de junho (Marmelete B4, imagem 132).",
     "[provável] Outra neta em 1777: Bibianna, filha de Vicente Marreyro e de Guiteria de Jesus, da Mariola, nascida a 12 de janeiro (Marmelete B4, imagem 137).",
-    "[provável] Outra bisneta em 1786: Thereza, filha de Lourenço Rodrigues e de Domingas Maria, neta de Maria de São José, nascida a 30 de novembro (Marmelete B5, imagem 65)."
+    "[provável] Outra bisneta em 1786: Thereza, filha de Lourenço Rodrigues e de Domingas Maria, neta de Maria de São José, nascida a 30 de novembro (Marmelete B5, imagem 65).",
+    "[provável] Outro bisneto em 1788: José, filho de Lourenço Rodrigues e de Domingas Maria, neto de Maria de São José, nascido a 2 de novembro (Marmelete B5, imagem 75)."
    ]
   },
   {
@@ -7463,7 +7466,8 @@ window.DADOS = {
       "p-1775-batismo-francisco-filho-de-lourenco-rodrigues-domingas-maria-neto-de-antonio-pires-maria-de-sao-jose",
       "p-1783-batismo-ignacio-filho-de-ignacio-da-costa-barbara-maria-neto-de-antonio-pires-maria-de-sao-jose",
       "p-1783-batismo-luiz-filho-de-lourenco-rodrigues-domingas-maria-neto-de-antonio-pires-maria-de-sao-jose",
-      "p-1786-batismo-thereza-filha-de-lourenco-rodrigues-domingas-maria-neta-de-antonio-pires-maria-de-sao-jose"
+      "p-1786-batismo-thereza-filha-de-lourenco-rodrigues-domingas-maria-neta-de-antonio-pires-maria-de-sao-jose",
+      "p-1788-batismo-jose-filho-de-lourenco-rodrigues-domingas-maria-neto-de-antonio-pires-maria-de-sao-jose"
      ],
      "mesmosPais": true
     },
@@ -30076,7 +30080,7 @@ window.DADOS = {
     "r-albano"
    ],
    "estado": "provável",
-   "nota": "Não é da linha direta. Irmã de Joanna (1774), Francisco (1775) e Luiz (1783): os mesmos pais e os mesmos quatro avós. Aqui a família já não mora no Pé do Frio, mas na Ameixeira(?). A mãe, Domingas Maria, deve ser a Domingas nascida no Pé do Frio em 1750, filha de Maria de São José, irmã provável de Maria da Costa (65). Thereza é assim bisneta provável de António Pires e Izabel de Freitas (130 e 131).",
+   "nota": "Não é da linha direta. Irmã de Joanna (1774), Francisco (1775) e Luiz (1783): os mesmos pais e os mesmos quatro avós. Aqui a família já não mora no Pé do Frio, mas na Ameixeira(?). A mãe, Domingas Maria, deve ser a Domingas nascida no Pé do Frio em 1750, filha de Maria de São José, irmã provável de Maria da Costa (65). Thereza é assim bisneta provável de António Pires e Izabel de Freitas (130 e 131). Em novembro de 1788 os pais batizaram mais um filho, José (Marmelete B5, imagem 75).",
    "transcricao": [
     "[margem:] Thereza",
     "Thereza filha de Lourenço Rodrigues e de sua legitima molher Domingas Maria, moradores na [Ameixeira?], limite desta freguezia do Marmelete, netta pela parte paterna de Francisco Martins e de Maria da Costa dos Gralhos, e pela materna de Antonio Pires e de Maria de São José do Pé do Frio; nasceo aos trinta dias do mez de Novembro de mil e sette centos oitenta e seis annos, e foi baptizada por mim o Padre Salvador Fernandes Ayres, Prior desta Igreja de Nossa Senhora da Encarnação, Parochial de seus Pays, e lhe puz os Santos Oleos aos sette dias do mez de Dezembro da era acima. Foram Padrinhos José Verissimo [...] e sua molher Maria Joaquina, moradores neste Lugar, de que fiz este termo que asignei dia ut supra.",
@@ -30735,6 +30739,39 @@ window.DADOS = {
     "O Pr. Salv.or Fern.des Ayres"
    ],
    "duvidas": "Leio mal o apelido da avó paterna (em 1777 e 1791 Margarida da Costa) e a palavra a seguir. Também leio mal a frase dos padrinhos: «Joaquim Duarte e sua irmã(?) Josefa Maria»; não sei de quem são filhos."
+  },
+  {
+   "id": "p-1788-batismo-jose-filho-de-lourenco-rodrigues-domingas-maria-neto-de-antonio-pires-maria-de-sao-jose",
+   "lado": "paterno",
+   "ano": 1788,
+   "tipo": "Batismo",
+   "titulo": "Batismo de José, filho de Lourenço Rodrigues e Domingas Maria, da Ameixeira(?), neto materno de António Pires e Maria de São José",
+   "data": "2 de novembro de 1788 (nascimento); santos óleos a 12 de novembro de 1788",
+   "local": "Marmelete, Monchique (pais moradores na Ameixeira(?))",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B5, imagem 75, página direita (folha 72), segundo assento",
+   "link": "https://digitarq.arquivos.pt/details?id=29bc6a2f369e49de987dba1ad5faaf81",
+   "imagens": [
+    {
+     "f": "1788-batismo-jose-filho-de-lourenco-rodrigues-domingas-maria-marmelete-b5-img75.jpg",
+     "legenda": "Assento de batismo de José, filho de Lourenço Rodrigues e Domingas Maria (Marmelete, 1788)."
+    }
+   ],
+   "pessoas": [
+    "p130",
+    "p131",
+    "p65"
+   ],
+   "parentes": [
+    "r-albano"
+   ],
+   "estado": "provável",
+   "nota": "Não é da linha direta. Irmão de Joanna (1774), Francisco (1775), Luiz (1783) e Thereza (1786): os mesmos pais e os mesmos quatro avós. A mãe, Domingas Maria, deve ser a Domingas nascida no Pé do Frio em 1750, filha de Maria de São José, irmã provável de Maria da Costa (65). José é assim bisneto provável de António Pires e Izabel de Freitas (130 e 131).",
+   "transcricao": [
+    "[margem:] Jozé",
+    "José filho de Lourenço Rodrigues e de sua legitima molher Domingas Maria moradores na Ameixeira(?) limite desta freguezia do Marmelete, netto pella parte paterna de Francisco Martins e de Maria da Costa dos Gralhos, e pella materna de Antonio Pires(?) e de Maria de São José do Pé do Frio; nasceo aos dois dias do mez de Novembro de mil sette centos oitenta e oito annos, e foi Baptizado por mim o Padre Salvador Fernandes Ayres Prior desta Igreja de Nossa Senhora da Encarnação, Parrochial de seus Pays, e lhe puz os Santos Oleos aos doze dias do ditto mez e era asima. Foi Padrinho João Marreiros da Folga(?), freguezia da Senhora do Verde(?), de que fiz este termo que asignei dia ut supra.",
+    "O Pr. Salv.or Fern.des Ayres"
+   ],
+   "duvidas": "Leio mal o sítio onde os pais moravam (como em 1786), o apelido do avô materno (Pires ou Dias; os outros assentos dão Pires) e o sítio e a freguesia do padrinho."
   },
   {
    "id": "p-1789-casamento-pacheco",
