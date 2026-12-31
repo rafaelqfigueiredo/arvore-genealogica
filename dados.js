@@ -40594,6 +40594,37 @@ window.DADOS = {
    "duvidas": "Leio bem a criança, os pais, o Cotofo, os avós paternos, o Carvalhoso, a avó materna, as datas e o padrinho. Uma mancha de tinta tapa o princípio do nome do avô materno; leio «[Luiz] Alves», como nos irmãos. Não leio o sítio dos avós maternos."
   },
   {
+   "id": "p-1804-batismo-joao-filho-de-jose-rodrigues-maria-de-jesus-neto-de-manoel-rodrigues-pacheco-catharina-alvares",
+   "lado": "paterno",
+   "ano": 1804,
+   "tipo": "Batismo",
+   "titulo": "Batismo de João, filho de José Rodrigues e Maria de Jesus, do Val d'Água, neto de Manoel Rodrigues Pacheco e Catherina Alvares",
+   "data": "Nascido a 8 de dezembro de 1804; dia do batismo não sei (no mesmo mês)",
+   "local": "Marmelete, Monchique (Val d'Água)",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B7, imagem 23, página direita, segundo assento",
+   "link": "https://digitarq.arquivos.pt/details?id=d582770ab5364363bce0e4548bd9f300",
+   "imagens": [
+    {
+     "f": "1804-batismo-joao-filho-de-jose-rodrigues-val-dagua-marmelete-b7-img23.jpg",
+     "legenda": "Imagem 23 do livro B7 de batismos do Marmelete, página direita, ao meio: João, filho de José Rodrigues e de Maria de Jesus, do Val d'Água; neto paterno de Manoel Rodrigues Pacheco e de Catherina Alvares, do mesmo sítio, e materno de José Nunes e de Josefa Maria, da freguesia de Monchique. Nasceu a 8 de dezembro de 1804 e foi batizado no mesmo mês pelo cura Joachim Palermo de Aragão."
+    }
+   ],
+   "pessoas": [
+    "p279",
+    "p278",
+    "p139"
+   ],
+   "parentes": [],
+   "estado": "hipótese",
+   "nota": "Não é da linha direta. O pai deve ser o José batizado em 1776, filho de Manoel Rodrigues e Catharina Alvares, do Val d'Água de Baixo: o mesmo sítio e os mesmos avós paternos. Aqui o avô aparece com o apelido Pacheco, como no batismo do irmão Manoel (1775). A ligação a Maria Pacheca (279) continua a ser a hipótese desses batismos.",
+   "transcricao": [
+    "[margem:] João",
+    "João filho de legitimo Matrimonio de José Rodrigues, e de Maria de Jesus da Val d'Agua; Neto paterno de Manoel Rodrigues Pacheco, e de Catherina Alvares do mesmo sitio, e pela parte materna de José Nunes, e de Josefa Maria do sitio da [Mazieira?] freguezia de Monchique; que Nasceo aos oito dias do mez de Dezembro da era de mil oito centos e quatro, e foi baptizado, e posto os Santos oleos por mim o Padre Joachim Palermo de Aragão Cura desta Parochial Igreja de Marmelete aos [...] dias do dito mez e era; e forão padrinhos [José?] Martins da [Madeira?] [...] e sua filha [...] Nunes. De que para constar fiz este termo, que assignei dia ut supra.",
+    "O Cura Joachim Palermo de Aragão"
+   ],
+   "duvidas": "Leio bem a criança, o pai, o Val d'Água, os avós paternos, o avô materno José Nunes, a freguesia de Monchique e a data do nascimento. O nome da mãe («Maria de Jesus») e o sítio dos avós maternos estão borrados. Não leio o dia do batismo nem os nomes inteiros dos padrinhos, por causa da tinta que passa do outro lado da folha."
+  },
+  {
    "id": "p-1805-casamento",
    "lado": "paterno",
    "ano": 1805,
