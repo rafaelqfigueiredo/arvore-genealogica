@@ -4132,7 +4132,8 @@ window.DADOS = {
     "[provável] Outro bisneto em novembro de 1778: Manoel, filho de João Rodrigues e de Maria Duarte, filha de Vicente Francisco, «casados de segundo matrimonio» (Marmelete B5, imagem 5). Maria Duarte deve ser a viúva de Ignácio da Costa.",
     "[provável] Em dezembro de 1778 a filha provável Izabel Fernandes e o marido, António da Costa, ainda moravam na Esmoitada: foram padrinhos de Anna, filha de António Marreiros (Marmelete B5, imagem 6).",
     "[hipótese] Outro bisneto possível em 1779: Francisco, filho de José Rodrigues Justo e de Anna Maria, neto de João Rodrigues e Catharina de Jesus, nascido em março na Malhada Velha (Marmelete B5, imagem 8).",
-    "[provável] Outra bisneta em 1796: Joanna, filha de Julião Rodrigues e Francisca Maria, neta de João Rodrigues e Catharina de Jesus, nascida no Besteiro a 3 de dezembro (Marmelete B6, imagem 7)."
+    "[provável] Outra bisneta em 1796: Joanna, filha de Julião Rodrigues e Francisca Maria, neta de João Rodrigues e Catharina de Jesus, nascida no Besteiro a 3 de dezembro (Marmelete B6, imagem 7).",
+    "[provável] Outro bisneto em 1793: António, filho do neto Domingos Duarte, filho de Silvestre Dias, nascido na Corte Cibrão a 26 de janeiro (Marmelete B5, imagem 110)."
    ]
   },
   {
@@ -4236,7 +4237,8 @@ window.DADOS = {
     "[provável] Outro bisneto em novembro de 1778: Manoel, filho de João Rodrigues e de Maria Duarte, filha de Vicente Francisco, «casados de segundo matrimonio» (Marmelete B5, imagem 5). Maria Duarte deve ser a viúva de Ignácio da Costa.",
     "[provável] Em dezembro de 1778 a filha provável Izabel Fernandes e o marido, António da Costa, ainda moravam na Esmoitada: foram padrinhos de Anna, filha de António Marreiros (Marmelete B5, imagem 6).",
     "[hipótese] Outro bisneto possível em 1779: Francisco, filho de José Rodrigues Justo e de Anna Maria, neto de João Rodrigues e Catharina de Jesus, nascido em março na Malhada Velha (Marmelete B5, imagem 8).",
-    "[provável] Outra bisneta em 1796: Joanna, filha de Julião Rodrigues e Francisca Maria, neta de João Rodrigues e Catharina de Jesus, nascida no Besteiro a 3 de dezembro (Marmelete B6, imagem 7)."
+    "[provável] Outra bisneta em 1796: Joanna, filha de Julião Rodrigues e Francisca Maria, neta de João Rodrigues e Catharina de Jesus, nascida no Besteiro a 3 de dezembro (Marmelete B6, imagem 7).",
+    "[provável] Outro bisneto em 1793: António, filho do neto Domingos Duarte, filho de Silvestre Dias, nascido na Corte Cibrão a 26 de janeiro (Marmelete B5, imagem 110)."
    ]
   },
   {
@@ -7048,7 +7050,8 @@ window.DADOS = {
       "p-1772-batismo-maria-filha-de-jose-da-costa-victoria-maria-neta-de-manoel-luiz-sylvestre-dias",
       "p-1784-batismo-maria-filha-de-domingos-duarte-joanna-maria-neta-de-sylvestre-dias-marianna-duarte",
       "p-1787-batismo-manoel-filho-de-domingos-duarte-joanna-maria-neto-de-silvestre-dias-marianna-duarte",
-      "p-1796-batismo-izabel-filha-de-domingos-duarte-joanna-maria-neta-de-silvestre-dias-marianna-duarte"
+      "p-1796-batismo-izabel-filha-de-domingos-duarte-joanna-maria-neta-de-silvestre-dias-marianna-duarte",
+      "p-1793-batismo-antonio-filho-de-domingos-duarte-joanna-maria-neto-de-silvestre-dias-marianna-duarte"
      ],
      "mesmosPais": true
     }
@@ -30495,7 +30498,7 @@ window.DADOS = {
     "r-vicente-francisco"
    ],
    "estado": "provável",
-   "nota": "Não é da linha direta. O pai, Domingos Duarte, é dado por filho de Sylvestre Dias e Marianna Duarte: deve ser o Domingos nascido na Barreira em 1754 (hipótese: é o único Domingos destes pais que li). Sylvestre Dias é irmão provável de Manoel Dias (138), filho provável de António Justo e Izabel Fernandes (276 e 277). Maria é assim bisneta provável de 276 e 277. Em novembro de 1787 os pais batizaram outro filho, Manoel, com os mesmos quatro avós (Marmelete B5, imagem 70).",
+   "nota": "Não é da linha direta. O pai, Domingos Duarte, é dado por filho de Sylvestre Dias e Marianna Duarte: deve ser o Domingos nascido na Barreira em 1754 (hipótese: é o único Domingos destes pais que li). Sylvestre Dias é irmão provável de Manoel Dias (138), filho provável de António Justo e Izabel Fernandes (276 e 277). Maria é assim bisneta provável de 276 e 277. Em novembro de 1787 os pais batizaram outro filho, Manoel, com os mesmos quatro avós (Marmelete B5, imagem 70). Um irmão, António, nasceu a 26 de janeiro de 1793 (Marmelete B5, imagem 110).",
    "transcricao": [
     "[margem:] Maria",
     "Maria filha de Domingos Duarte e de sua legitima mulher Joanna Maria moradores na Corte Cibrão limite desta freguezia do Marmelete, netta pella parte paterna de Sylvestre Dias e de Marianna Duarte do mesmo sitio, e pella materna de Baptista Carvalho e de Margarida Dias do Enxameador desta mesma freguezia; nasceo aos oito dias do mez de Novembro da era de mil e sette centos oitenta e quatro annos; foi baptizada e postos os Santos Oleos por mim o Padre Salvador Fernandes Ayres Prior desta Igreja de Nossa Senhora da Encarnação, Parochial de seus Pays, aos [dezaseis?] dias do ditto mez e era a sima. Forão Padrinhos Manoel Rodrigues e sua mulher Catharina Alvares do sitio do Val d'Agua de baixo desta freguezia, de que fiz este termo que asignei dia ut supra.",
@@ -31585,7 +31588,7 @@ window.DADOS = {
     "r-vicente-francisco"
    ],
    "estado": "provável",
-   "nota": "Não é da linha direta. É irmão de Maria (1784): os mesmos pais, Domingos Duarte e Joanna Maria, e os mesmos quatro avós. Sylvestre Dias é irmão provável de Manoel Dias (138), filho provável de António Justo e Izabel Fernandes (276 e 277); Manoel é assim bisneto provável de 276 e 277. Os padrinhos, Ignacio Marreiros e Ignácia Duarte, da Malhada Velha, devem ser o casal que batizou o filho Manoel em 1786; Ignacio é filho de Izabel, irmã de Silvestre, e seria primo direito do pai. Uma irmã, Izabel, nasceu a 1 de fevereiro de 1796 (Marmelete B5, imagem 144).",
+   "nota": "Não é da linha direta. É irmão de Maria (1784): os mesmos pais, Domingos Duarte e Joanna Maria, e os mesmos quatro avós. Sylvestre Dias é irmão provável de Manoel Dias (138), filho provável de António Justo e Izabel Fernandes (276 e 277); Manoel é assim bisneto provável de 276 e 277. Os padrinhos, Ignacio Marreiros e Ignácia Duarte, da Malhada Velha, devem ser o casal que batizou o filho Manoel em 1786; Ignacio é filho de Izabel, irmã de Silvestre, e seria primo direito do pai. Uma irmã, Izabel, nasceu a 1 de fevereiro de 1796 (Marmelete B5, imagem 144). Um irmão, António, nasceu a 26 de janeiro de 1793 (Marmelete B5, imagem 110).",
    "transcricao": [
     "[margem:] Manoel",
     "Manoel filho legitimo de Domingos Duarte e de sua mulher Joanna Maria moradores da Corte Seirão(?), neto pela parte paterna de Silvestre Dias e Marianna Duarte do mesmo sitio, e pela materna de Baptista Carvalho e Margarida Dias do Enxameador, todos desta freguezia do Marmelete; nasceo a dezaseis de Novembro de mil sete centos oitenta e sete, e foi baptizado por mim Fr. João de Pedro(?), Con.[fessor?] Relig.[ioso] da Terceira Ordem, com licença do R.[everendo] Parocho Salvador Fernandes Ayres, que lhe puz os Santos Oleos nesta Igreja de Nossa Senhora da Encarnação do Marmelete aos vinte dias do dito mez e era; e forão Padrinhos Ignacio Marr[eiros] e Ignacia Duarte da Malhada Velha desta freguezia, de que fiz este termo no dito dia mez e era ut supra, que assignei.",
@@ -33575,6 +33578,39 @@ window.DADOS = {
    "duvidas": "Leio com clareza a criança, os pais, os quatro avós, o Covão e as datas. Leio com dúvida o nome da madrinha (Valência ou Vicência)."
   },
   {
+   "id": "p-1793-batismo-antonio-filho-de-domingos-duarte-joanna-maria-neto-de-silvestre-dias-marianna-duarte",
+   "lado": "paterno",
+   "ano": 1793,
+   "tipo": "Batismo",
+   "titulo": "Batismo de António, filho de Domingos Duarte e Joanna Maria, da Corte Cibrão, neto de Silvestre Dias e Marianna Duarte",
+   "data": "Nascido a 26 de janeiro de 1793; batizado a 2(?) de fevereiro",
+   "local": "Marmelete, Monchique",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B5, imagem 110, página esquerda, primeiro assento",
+   "link": "https://digitarq.arquivos.pt/details?id=29bc6a2f369e49de987dba1ad5faaf81",
+   "imagens": [
+    {
+     "f": "1793-batismo-antonio-filho-de-domingos-duarte-joanna-maria-marmelete-b5-img110.jpg",
+     "legenda": "Imagem 110 do livro B5 de batismos do Marmelete, página esquerda, em cima: António, filho de Domingos Duarte e de Joanna Maria, moradores na Corte Cibrão, neto paterno de Silvestre Dias e de Marianna Duarte e materno de Baptista Carvalho e de Margarida Dias. Nasceu a 26 de janeiro de 1793. Assina o prior Salvador Fernandes Ayres."
+    }
+   ],
+   "pessoas": [
+    "p276",
+    "p277",
+    "p138"
+   ],
+   "parentes": [
+    "r-vicente-francisco"
+   ],
+   "estado": "provável",
+   "nota": "Não é da linha direta. Irmão de Maria (1784), Manoel (1787) e Izabel (1796): os mesmos pais e os mesmos quatro avós. Silvestre Dias é irmão provável de Manoel Dias (138), filho provável de António Justo e Izabel Fernandes (276 e 277); António é assim bisneto provável de 276 e 277.",
+   "transcricao": [
+    "[margem:] Antonio",
+    "Antonio filho de Domingos Duarte e de sua legitima mulher Joanna Maria moradores na Corte Cibrão limite desta freguezia do Marmelete, neto paterno de Silvestre Dias e de Marianna Duarte, e pela materna de Baptista Carvalho e de Margarida Dias desta freguezia; naceo aos vinte e seis dias do mez de Janeiro de mil e sette centos e noventa e tres annos; foi baptizado e posto os Santos Oleos por mim o Padre Salvador Fernandes Ayres Prior desta Igreja de Nossa Senhora da Encarnação Parochial de seus Pays aos dois(?) dias do mez de Fevereiro da dita era asima. Forão Padrinhos Antonio Duarte e sua irmã Izabel Fernandes, filhos de Manoel Marreiros(?) e de [...] Maria, da Corte Cibrão desta freguezia, solteiros, de que fiz este termo que assignei dia ut supra.",
+    "O Pr. Salv.or Fr.z Ayres"
+   ],
+   "duvidas": "Leio com clareza a criança, os pais, os quatro avós, a Corte Cibrão e o dia do nascimento. Leio com dúvida o dia do batismo e os nomes dos pais dos padrinhos."
+  },
+  {
    "id": "p-1794-batismo-jose-filho-de-manoel-pacheco-ignacia-maria-neto-de-bartholomeu-dias-jose-fernandes",
    "lado": "paterno",
    "ano": 1794,
@@ -34684,7 +34720,7 @@ window.DADOS = {
     "r-vicente-francisco"
    ],
    "estado": "provável",
-   "nota": "Não é da linha direta. Irmã de Maria (1784) e de Manoel (1787): os mesmos pais e os mesmos avós paternos, Silvestre Dias e Marianna Duarte. Este assento diz que Silvestre Dias era natural da Esmoitada e que a mãe, Joanna Maria, era do Enxameador, filha de Baptista Carvalho e Margarida Dias. Sylvestre Dias é irmão provável de Manoel Dias (138), filho provável de António Justo e Izabel Fernandes (276 e 277); Izabel é assim bisneta provável de 276 e 277.",
+   "nota": "Não é da linha direta. Irmã de Maria (1784) e de Manoel (1787): os mesmos pais e os mesmos avós paternos, Silvestre Dias e Marianna Duarte. Este assento diz que Silvestre Dias era natural da Esmoitada e que a mãe, Joanna Maria, era do Enxameador, filha de Baptista Carvalho e Margarida Dias. Sylvestre Dias é irmão provável de Manoel Dias (138), filho provável de António Justo e Izabel Fernandes (276 e 277); Izabel é assim bisneta provável de 276 e 277. Um irmão, António, nasceu a 26 de janeiro de 1793 (Marmelete B5, imagem 110).",
    "transcricao": [
     "[margem:] Izabel",
     "Izabel filha legitima de Domingos Duarte, e de Joanna Maria, esta natural do Sitio do Enxamiador, e aquelle natural do Sitio da Corte Cibrão de Sima, onde são moradores, desta Freguezia do Marmelete; neta paterna de Silvestre Dias, natural do Sitio da Esmoitada, e de Marianna",
@@ -41116,7 +41152,7 @@ window.DADOS = {
     [
      "Batismos dos filhos de Manoel Pacheco e Ignácia Maria (34, 35), dos irmãos deles e dos primos, de 1796 a 1803",
      "Marmelete B6 (1796–1803), imagem a imagem",
-     "Em curso: lidas as imagens 1 a 8 (capa e agosto de 1796 a janeiro de 1797). Na imagem 3: António, filho de Pedro da Costa e Thereza Duarte, neto de António da Costa e Izabel Fernandes (documento publicado). Maria, filha de Francisco Rodrigues e Maria da Encarnação, do Pacil, neta de João Rodrigues e Victoria Dias e de Victoriano Vicente e Maria da Encarnação; José, filho de José da Costa e Maria da Silva; Francisco, filho de António Rodrigues e Anna Pereira, neto de José Rodrigues Cavaleiro e Genoveva Duarte; António, filho de Agostinho Gomes e Gracia Maria: sem ligação provada. Na imagem 5, em setembro de 1796: Thereza, filha de Manoel Justo e Roza Maria, sobrinha de Ignácia Maria, a segunda filha com esse nome (documento publicado). Também na imagem 5: Anna, filha de Joaquim José e Roza de Oliveira, neta de Francisco Nunes, do Besteiro, e de Maria de Jesus, «natural de Bensafrim»; os padrinhos são Francisco Nunes e a filha Thereza. Pode ser neta de Francisco Nunes e Maria de Jesus, filha de João Rodrigues e Catherina de Jesus, mas a naturalidade não bate e não publico. Domingas, filha de José Duarte e Izabel Pacheca: sem ligação provada. Nas imagens 5 e 6: José, filho de Ignacio Rodrigues e Josefa Maria, do Espigueiro, neto de João Rodrigues e Maria da Encarnação (128 e 129) (documento publicado). Na imagem 6, sem ligação provada: Bebianna, filha de Ignacio Martins e Antónia Maria; Francisco, filho do segundo casamento de José António de Leão; Ignácia, filha de José António e Anna Thereza. Na imagem 7: Joanna, filha de Julião Rodrigues e Francisca Maria, neta de João Rodrigues e Catharina de Jesus (documento publicado). Na imagem 7, sem ligação provada: Izabel, filha de Balthazar Rodrigues e Francisca Maria Marreira, da Mariola; Maria, filha de Manoel Fernandes e Margarida Maria. Na imagem 8: José, filho de Francisco Duarte, da Ribeira de Santa Maria, e Maria, filha de João Varella e Perpetua Maria, sem ligação provada (madrinha desta: Joanna Maria, filha de Xavier Duarte, já viúvo); Joanna, filha de Ignácio da Costa e Barbara Maria (documento publicado). Também na imagem 8: Thereza, filha de António Simões e Claudina Maria, neta de José Rodrigues e Vicência Maria, da Rua Nova (documento publicado). Ao ler a imagem 8 voltei ao livro B5 para os irmãos mais velhos de Joanna, filha de Ignácio da Costa: Maria, nascida em abril de 1780 (imagem 17, documento publicado). Thereza, nascida em março de 1785 (B5, imagem 52, documento publicado). José, nascido em novembro de 1786 (B5, imagem 64, documento publicado). Leonor, nascida em novembro de 1791 (B5, imagem 100, documento publicado). Outra Thereza, nascida em dezembro de 1793 (B5, imagem 118, documento publicado). Com estes, conheço oito filhos de Ignácio da Costa e Barbara Maria, de 1780 a 1797."
+     "Em curso: lidas as imagens 1 a 8 (capa e agosto de 1796 a janeiro de 1797). Na imagem 3: António, filho de Pedro da Costa e Thereza Duarte, neto de António da Costa e Izabel Fernandes (documento publicado). Maria, filha de Francisco Rodrigues e Maria da Encarnação, do Pacil, neta de João Rodrigues e Victoria Dias e de Victoriano Vicente e Maria da Encarnação; José, filho de José da Costa e Maria da Silva; Francisco, filho de António Rodrigues e Anna Pereira, neto de José Rodrigues Cavaleiro e Genoveva Duarte; António, filho de Agostinho Gomes e Gracia Maria: sem ligação provada. Na imagem 5, em setembro de 1796: Thereza, filha de Manoel Justo e Roza Maria, sobrinha de Ignácia Maria, a segunda filha com esse nome (documento publicado). Também na imagem 5: Anna, filha de Joaquim José e Roza de Oliveira, neta de Francisco Nunes, do Besteiro, e de Maria de Jesus, «natural de Bensafrim»; os padrinhos são Francisco Nunes e a filha Thereza. Pode ser neta de Francisco Nunes e Maria de Jesus, filha de João Rodrigues e Catherina de Jesus, mas a naturalidade não bate e não publico. Domingas, filha de José Duarte e Izabel Pacheca: sem ligação provada. Nas imagens 5 e 6: José, filho de Ignacio Rodrigues e Josefa Maria, do Espigueiro, neto de João Rodrigues e Maria da Encarnação (128 e 129) (documento publicado). Na imagem 6, sem ligação provada: Bebianna, filha de Ignacio Martins e Antónia Maria; Francisco, filho do segundo casamento de José António de Leão; Ignácia, filha de José António e Anna Thereza. Na imagem 7: Joanna, filha de Julião Rodrigues e Francisca Maria, neta de João Rodrigues e Catharina de Jesus (documento publicado). Na imagem 7, sem ligação provada: Izabel, filha de Balthazar Rodrigues e Francisca Maria Marreira, da Mariola; Maria, filha de Manoel Fernandes e Margarida Maria. Na imagem 8: José, filho de Francisco Duarte, da Ribeira de Santa Maria, e Maria, filha de João Varella e Perpetua Maria, sem ligação provada (madrinha desta: Joanna Maria, filha de Xavier Duarte, já viúvo); Joanna, filha de Ignácio da Costa e Barbara Maria (documento publicado). Também na imagem 8: Thereza, filha de António Simões e Claudina Maria, neta de José Rodrigues e Vicência Maria, da Rua Nova (documento publicado). Ao ler a imagem 8 voltei ao livro B5 para os irmãos mais velhos de Joanna, filha de Ignácio da Costa: Maria, nascida em abril de 1780 (imagem 17, documento publicado). Thereza, nascida em março de 1785 (B5, imagem 52, documento publicado). José, nascido em novembro de 1786 (B5, imagem 64, documento publicado). Leonor, nascida em novembro de 1791 (B5, imagem 100, documento publicado). Outra Thereza, nascida em dezembro de 1793 (B5, imagem 118, documento publicado). Com estes, conheço oito filhos de Ignácio da Costa e Barbara Maria, de 1780 a 1797. Também do B5: António, filho de Domingos Duarte e Joanna Maria, nascido em janeiro de 1793 (imagem 110, documento publicado)."
     ]
    ],
    "armadilhas": [
