@@ -3432,7 +3432,8 @@ window.DADOS = {
     "[provável] O filho José da Costa, da Barreira, ficou viúvo de Joanna Duarte em 1768 e casou outra vez com Victoria Maria, neta de António Justo e Izabel Fernandes; o filho Joaquim nasceu a 9 de dezembro de 1768 (Marmelete B4, imagem 82).",
     "[provável] Um bisneto em 1772: Francisco, filho de José Rodrigues e de Vicência Maria, dos Três Figos, neto materno de Christovão Duarte e da filha Guimar da Costa (Marmelete B4, imagem 104).",
     "[hipótese] Dois bisnetos prováveis, Manoel (1769) e José (1772), filhos de José da Costa e de Maria Marreyra, do Pé do Frio, netos maternos de Valerio Marreyro e da filha Margarida da Costa (Marmelete B4, imagem 105).",
-    "[provável] Outro bisneto em 1772: Manoel, filho de Lourenço Rodrigues Jorge e de Faustina da Rosa, neto da filha Izabel Luiz e de Lourenço Rodrigues Jorge, nascido a 9 de novembro (Marmelete B4, imagem 106)."
+    "[provável] Outro bisneto em 1772: Manoel, filho de Lourenço Rodrigues Jorge e de Faustina da Rosa, neto da filha Izabel Luiz e de Lourenço Rodrigues Jorge, nascido a 9 de novembro (Marmelete B4, imagem 106).",
+    "[provável] Outra neta em 1772: Maria, filha de José da Costa e de Victoria Maria, nascida na Barreira a 18 de dezembro (Marmelete B4, imagem 107)."
    ]
   },
   {
@@ -3471,7 +3472,8 @@ window.DADOS = {
     "[provável] O filho José da Costa, da Barreira, ficou viúvo de Joanna Duarte em 1768 e casou outra vez com Victoria Maria, neta de António Justo e Izabel Fernandes; o filho Joaquim nasceu a 9 de dezembro de 1768 (Marmelete B4, imagem 82).",
     "[provável] Um bisneto em 1772: Francisco, filho de José Rodrigues e de Vicência Maria, dos Três Figos, neto materno de Christovão Duarte e da filha Guimar da Costa (Marmelete B4, imagem 104).",
     "[hipótese] Dois bisnetos prováveis, Manoel (1769) e José (1772), filhos de José da Costa e de Maria Marreyra, do Pé do Frio, netos maternos de Valerio Marreyro e da filha Margarida da Costa (Marmelete B4, imagem 105).",
-    "[provável] Outro bisneto em 1772: Manoel, filho de Lourenço Rodrigues Jorge e de Faustina da Rosa, neto da filha Izabel Luiz e de Lourenço Rodrigues Jorge, nascido a 9 de novembro (Marmelete B4, imagem 106)."
+    "[provável] Outro bisneto em 1772: Manoel, filho de Lourenço Rodrigues Jorge e de Faustina da Rosa, neto da filha Izabel Luiz e de Lourenço Rodrigues Jorge, nascido a 9 de novembro (Marmelete B4, imagem 106).",
+    "[provável] Outra neta em 1772: Maria, filha de José da Costa e de Victoria Maria, nascida na Barreira a 18 de dezembro (Marmelete B4, imagem 107)."
    ]
   },
   {
@@ -6016,7 +6018,8 @@ window.DADOS = {
       "p-1771-batismo-manoel-filho-de-jose-dias-andreza-maria-neto-de-manoel-dias-maria-rodrigues",
       "p-1771-batismo-izabel-filha-de-manoel-marreyro-da-costa-suzana-maria-neta-de-joao-rodrigues-joanna-maria",
       "p-1772-batismo-maria-filha-de-paulo-duarte-theodora-maria-padrinho-jose-rodrigues-enteado-de-catherina-duarte",
-      "p-1772-batismo-antonio-filho-de-jose-fernandes-maria-rodrigues"
+      "p-1772-batismo-antonio-filho-de-jose-fernandes-maria-rodrigues",
+      "p-1772-batismo-maria-filha-de-jose-da-costa-victoria-maria-neta-de-manoel-luiz-sylvestre-dias"
      ],
      "mesmosPais": true
     },
@@ -6277,7 +6280,8 @@ window.DADOS = {
       "p-1754-batismo-domingos-filho-de-silvestre-dias-marianna-duarte-neto-de-antonio-justo",
       "p-1762-batismo-manoel-filho-de-silvestre-dias-marianna-duarte-neto-de-antonio-justo",
       "p-1768-batismo-joaquim-filho-de-jose-da-costa-victoria-maria-neto-de-manoel-luiz-sylvestre-dias",
-      "p-1770-batismo-manoel-filho-de-jose-da-costa-victoria-maria-neto-de-manoel-luiz-sylvestre-dias"
+      "p-1770-batismo-manoel-filho-de-jose-da-costa-victoria-maria-neto-de-manoel-luiz-sylvestre-dias",
+      "p-1772-batismo-maria-filha-de-jose-da-costa-victoria-maria-neta-de-manoel-luiz-sylvestre-dias"
      ],
      "mesmosPais": true
     }
@@ -6977,7 +6981,7 @@ window.DADOS = {
    ],
    "nome": "Domingas Alves, Suzana Maria, Margarida da Costa, Izabel Luis, Guimar da Costa e José da Costa",
    "relacao": "irmãos prováveis de Ponciano da Costa",
-   "texto": "Filha de Manoel Luis, já defunto, e de Catharina da Costa, do Pacil(?), no Marmelete. Casou solteira em fevereiro de 1746 com Manoel Vicente, viúvo de Maria Rodrigues, também do Pacil(?). Suzana Maria, mulher de Manoel Rodrigues Dias, filho de Manoel Dias e Maria Rodrigues (138 e 139), batizou a filha Maria em agosto de 1749; o assento dá a criança por neta materna de «M.el Luiz e de Catherina da Costa, moradores no Pacil». Não li o batismo nem o casamento de Suzana (Marmelete B3, imagem 204). Margarida da Costa, mulher de Valerio Marreiro, da Foz do Besteiro, batizou a filha Maria em setembro de 1750; o assento dá a criança por neta materna de «Manoel Luiz e Catherina da Costa, do Pacil de Baixo» (Marmelete B3, imagem 213). Izabel Luis, mulher de Lourenço Rodrigues Jorge, batizou o filho Manoel em novembro de 1751; o assento dá a criança por neta materna de «Manoel Luis e de Catherina da Costa, do Pacil», e a madrinha foi Suzana Maria (Marmelete B3, imagem 219). Em março de 1745 Lourenço Rodrigues e Izabel Luis já tinham batizado um filho, Lourenço, com os mesmos quatro avós, mas esse assento não diz o sítio dos avós (Marmelete B3, imagem 174). Em novembro de 1746 batizaram outro filho, Ignacio, com os mesmos avós e também sem o sítio deles (Marmelete B3, imagem 185). Em dezembro de 1751 Suzana Maria e Manoel Rodrigues Dias batizaram outra filha, Domingas, de novo neta de «Manoel Luiz e de Catherina da Costa, do Pacil» (Marmelete B3, imagem 220). Em dezembro de 1752 Suzana Maria e Manoel Rodrigues Dias batizaram a filha Ignacia, que o assento dá outra vez por neta materna de «Manoel Luiz e de Catherina da Costa, do Pacil» (Marmelete B3, imagem 226). Em setembro de 1753 Suzana Maria e o marido foram padrinhos de Manoel, filho de Ponciano da Costa, que deve ser Manoel Rodrigues (90) (Marmelete B3, imagem 230). Guimar da Costa, mulher de Christovão Duarte, de Val d'Horta, batizou o filho Manoel em agosto de 1754; o assento dá a criança por neto materno de «Manoel Luiz e de Catherina da Costa, do Pacil» (Marmelete B3, imagem 235). Em junho de 1755 Suzanna Maria e Manoel Rodrigues Dias batizaram no Sogueiro o filho Ponciano, neto materno de «Manoel Luiz e de Catherina da Costa, do Pacil» (Marmelete B3, imagem 241). Em setembro de 1755 Margarida da Costa e Valerio Marreyro, agora no Arroio, batizaram a filha Theodora, de novo neta materna de «Manoel Luiz e de Catherina da Costa, do Pacil» (Marmelete B3, imagem 242). Em agosto de 1757 José da Costa e Joanna Duarte, do Pacil, batizaram a filha Maria, que o assento dá por neta paterna de Manoel Luiz e Catherina da Costa; os padrinhos foram a irmã Izabel Luiz e o marido, Lourenço Rodrigues Jorge (Marmelete B4, imagem 10). Em janeiro de 1761 Suzana Maria e Manoel Rodrigues Dias, do Sogueiro, batizaram a filha Angélica, neta materna de «Manoel Luiz e de Catherina da Costa, do Pacil» (Marmelete B4, imagem 32). Em maio de 1761 José da Costa e Joanna Duarte batizaram o filho Domingos, de novo neto paterno de «Manoel Luiz e de Catherina da Costa, do Passil» (Marmelete B4, imagem 35). Em novembro de 1762 Suzana Maria e Manoel Rodrigues Dias, do Tojeiro, batizaram a filha Izabel, outra vez neta materna de «Manoel Luiz e de Catharina da Costa, do Pasil» (Marmelete B4, imagem 43). Em janeiro de 1763 José da Costa e Joanna Duarte batizaram a filha Ignácia, outra vez neta paterna de «Manoel Luiz e de Catherina da Costa, do Pasil»; os padrinhos foram a irmã Suzana Maria e o marido, Manoel Rodrigues Dias, do Tojeiro (Marmelete B4, imagem 45). Em março de 1765 Suzana Maria e Manoel Rodrigues Dias, do Tojeiro, batizaram o filho Francisco, outra vez neto materno de «Manoel Luiz e de Catherina da Costa, do Pasil» (Marmelete B4, imagem 58). Em julho de 1765 José da Costa e Joanna Duarte, já moradores na Barreira, batizaram o filho Francisco, outra vez neto paterno de «Manoel Luiz e de Catherina da Costa, do Pasil» (Marmelete B4, imagem 59). Em agosto de 1772 José Rodrigues e Vicência Maria, dos Três Figos, batizaram o filho Francisco, neto materno de «Christovão Duarte, e de Guimar da Costa de Val d'Orta»: Vicência Maria deve ser filha de Guimar da Costa (Marmelete B4, imagem 104). Em janeiro de 1769 e em outubro de 1772 José da Costa e Maria Marreyra, do Pé do Frio, batizaram os filhos Manoel e José, netos maternos de «Valerio Marreyro, e de Margarida da Costa do Pasil»: Maria Marreyra deve ser a filha Maria batizada em 1750 (Marmelete B4, imagens 82 e 105). Em novembro de 1772 Lourenço Rodrigues Jorge e Faustina da Rosa batizaram o filho Manoel, neto paterno de «Lourenço Rodriguez Jorge e de Izabel Luiz»: o pai deve ser o filho Lourenço, nascido em 1745 (Marmelete B4, imagem 106).",
+   "texto": "Filha de Manoel Luis, já defunto, e de Catharina da Costa, do Pacil(?), no Marmelete. Casou solteira em fevereiro de 1746 com Manoel Vicente, viúvo de Maria Rodrigues, também do Pacil(?). Suzana Maria, mulher de Manoel Rodrigues Dias, filho de Manoel Dias e Maria Rodrigues (138 e 139), batizou a filha Maria em agosto de 1749; o assento dá a criança por neta materna de «M.el Luiz e de Catherina da Costa, moradores no Pacil». Não li o batismo nem o casamento de Suzana (Marmelete B3, imagem 204). Margarida da Costa, mulher de Valerio Marreiro, da Foz do Besteiro, batizou a filha Maria em setembro de 1750; o assento dá a criança por neta materna de «Manoel Luiz e Catherina da Costa, do Pacil de Baixo» (Marmelete B3, imagem 213). Izabel Luis, mulher de Lourenço Rodrigues Jorge, batizou o filho Manoel em novembro de 1751; o assento dá a criança por neta materna de «Manoel Luis e de Catherina da Costa, do Pacil», e a madrinha foi Suzana Maria (Marmelete B3, imagem 219). Em março de 1745 Lourenço Rodrigues e Izabel Luis já tinham batizado um filho, Lourenço, com os mesmos quatro avós, mas esse assento não diz o sítio dos avós (Marmelete B3, imagem 174). Em novembro de 1746 batizaram outro filho, Ignacio, com os mesmos avós e também sem o sítio deles (Marmelete B3, imagem 185). Em dezembro de 1751 Suzana Maria e Manoel Rodrigues Dias batizaram outra filha, Domingas, de novo neta de «Manoel Luiz e de Catherina da Costa, do Pacil» (Marmelete B3, imagem 220). Em dezembro de 1752 Suzana Maria e Manoel Rodrigues Dias batizaram a filha Ignacia, que o assento dá outra vez por neta materna de «Manoel Luiz e de Catherina da Costa, do Pacil» (Marmelete B3, imagem 226). Em setembro de 1753 Suzana Maria e o marido foram padrinhos de Manoel, filho de Ponciano da Costa, que deve ser Manoel Rodrigues (90) (Marmelete B3, imagem 230). Guimar da Costa, mulher de Christovão Duarte, de Val d'Horta, batizou o filho Manoel em agosto de 1754; o assento dá a criança por neto materno de «Manoel Luiz e de Catherina da Costa, do Pacil» (Marmelete B3, imagem 235). Em junho de 1755 Suzanna Maria e Manoel Rodrigues Dias batizaram no Sogueiro o filho Ponciano, neto materno de «Manoel Luiz e de Catherina da Costa, do Pacil» (Marmelete B3, imagem 241). Em setembro de 1755 Margarida da Costa e Valerio Marreyro, agora no Arroio, batizaram a filha Theodora, de novo neta materna de «Manoel Luiz e de Catherina da Costa, do Pacil» (Marmelete B3, imagem 242). Em agosto de 1757 José da Costa e Joanna Duarte, do Pacil, batizaram a filha Maria, que o assento dá por neta paterna de Manoel Luiz e Catherina da Costa; os padrinhos foram a irmã Izabel Luiz e o marido, Lourenço Rodrigues Jorge (Marmelete B4, imagem 10). Em janeiro de 1761 Suzana Maria e Manoel Rodrigues Dias, do Sogueiro, batizaram a filha Angélica, neta materna de «Manoel Luiz e de Catherina da Costa, do Pacil» (Marmelete B4, imagem 32). Em maio de 1761 José da Costa e Joanna Duarte batizaram o filho Domingos, de novo neto paterno de «Manoel Luiz e de Catherina da Costa, do Passil» (Marmelete B4, imagem 35). Em novembro de 1762 Suzana Maria e Manoel Rodrigues Dias, do Tojeiro, batizaram a filha Izabel, outra vez neta materna de «Manoel Luiz e de Catharina da Costa, do Pasil» (Marmelete B4, imagem 43). Em janeiro de 1763 José da Costa e Joanna Duarte batizaram a filha Ignácia, outra vez neta paterna de «Manoel Luiz e de Catherina da Costa, do Pasil»; os padrinhos foram a irmã Suzana Maria e o marido, Manoel Rodrigues Dias, do Tojeiro (Marmelete B4, imagem 45). Em março de 1765 Suzana Maria e Manoel Rodrigues Dias, do Tojeiro, batizaram o filho Francisco, outra vez neto materno de «Manoel Luiz e de Catherina da Costa, do Pasil» (Marmelete B4, imagem 58). Em julho de 1765 José da Costa e Joanna Duarte, já moradores na Barreira, batizaram o filho Francisco, outra vez neto paterno de «Manoel Luiz e de Catherina da Costa, do Pasil» (Marmelete B4, imagem 59). Em agosto de 1772 José Rodrigues e Vicência Maria, dos Três Figos, batizaram o filho Francisco, neto materno de «Christovão Duarte, e de Guimar da Costa de Val d'Orta»: Vicência Maria deve ser filha de Guimar da Costa (Marmelete B4, imagem 104). Em janeiro de 1769 e em outubro de 1772 José da Costa e Maria Marreyra, do Pé do Frio, batizaram os filhos Manoel e José, netos maternos de «Valerio Marreyro, e de Margarida da Costa do Pasil»: Maria Marreyra deve ser a filha Maria batizada em 1750 (Marmelete B4, imagens 82 e 105). Em novembro de 1772 Lourenço Rodrigues Jorge e Faustina da Rosa batizaram o filho Manoel, neto paterno de «Lourenço Rodriguez Jorge e de Izabel Luiz»: o pai deve ser o filho Lourenço, nascido em 1745 (Marmelete B4, imagem 106). Em dezembro de 1772 José da Costa e Victoria Maria, da Barreira, batizaram mais uma filha, Maria, outra vez neta paterna de «Manoel Luiz e de Catherina da Costa do Pasil» (Marmelete B4, imagem 107).",
    "estado": "provável",
    "membros": [
     {
@@ -7052,7 +7056,8 @@ window.DADOS = {
       "p-1765-batismo-francisco-filho-de-jose-da-costa-joanna-duarte-neto-de-manoel-luiz-catherina-da-costa",
       "p-1768-batismo-maria-filha-de-jose-da-costa-joanna-duarte-neta-de-manoel-luiz-catherina-da-costa",
       "p-1768-batismo-joaquim-filho-de-jose-da-costa-victoria-maria-neto-de-manoel-luiz-sylvestre-dias",
-      "p-1770-batismo-manoel-filho-de-jose-da-costa-victoria-maria-neto-de-manoel-luiz-sylvestre-dias"
+      "p-1770-batismo-manoel-filho-de-jose-da-costa-victoria-maria-neto-de-manoel-luiz-sylvestre-dias",
+      "p-1772-batismo-maria-filha-de-jose-da-costa-victoria-maria-neta-de-manoel-luiz-sylvestre-dias"
      ],
      "mesmosPais": true
     }
@@ -24458,6 +24463,44 @@ window.DADOS = {
     "O Cura Dom.os Coelho de Almeyda"
    ],
    "duvidas": "Lê-se bem. Como nas irmãs, a ligação a Maria da Costa (65) vem dos avós paternos; o assento não fala dela."
+  },
+  {
+   "id": "p-1772-batismo-maria-filha-de-jose-da-costa-victoria-maria-neta-de-manoel-luiz-sylvestre-dias",
+   "lado": "paterno",
+   "ano": 1772,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Maria, filha do segundo casamento de José da Costa com Victoria Maria, da Barreira, neta de Manoel Luiz e Catherina da Costa e de Sylvestre Dias e Marianna Duarte",
+   "data": "Nascida a 18 de dezembro de 1772; santos óleos a 25",
+   "local": "Marmelete, Monchique (pais moradores na Barreira)",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B4, imagem 107, página esquerda, terceiro assento",
+   "link": "https://digitarq.arquivos.pt/details?id=21d4b04cf3834d848bf996fc720c27e4",
+   "imagens": [
+    {
+     "f": "1772-batismo-maria-filha-de-jose-da-costa-victoria-maria-marmelete-b4-img107.jpg",
+     "legenda": "Imagem 107 do livro B4 de batismos do Marmelete, página esquerda, em baixo: batismo de Maria, filha de José da Costa e de Victoria Maria, moradores na Barreira, nascida a 18 de dezembro de 1772, neta paterna de «Manoel Luiz e de Catherina da Costa do Pasil» e materna de «Sylvestre Dias, e de Marianna Duarte da Parreyra». Padrinho: Manoel Marreyro da Costa, da Corte Cibrão."
+    }
+   ],
+   "pessoas": [
+    "p360",
+    "p361",
+    "p180",
+    "p276",
+    "p277",
+    "p138"
+   ],
+   "parentes": [
+    "r-domingas-alves",
+    "r-vicente-francisco",
+    "r-antonio-justo"
+   ],
+   "estado": "provável",
+   "nota": "Não é da linha direta. Irmã de Joaquim (1768) e de Manoel (1770): os mesmos pais e os mesmos quatro avós. É neta de Manoel Luiz e Catherina da Costa (360 e 361) e, pela mãe, bisneta provável de António Justo e Izabel Fernandes (276 e 277). Desta vez o assento não diz «do segundo matrimonio», mas os pais, a morada e os avós são os mesmos. O padrinho, Manoel Marreyro da Costa, da Corte Cibrão, é provavelmente o pai de Izabel (1771), que morava no mesmo sítio, neta de João Rodrigues e Joanna Maria.",
+   "transcricao": [
+    "[margem:] Maria",
+    "Maria, filha de Jozé da Costa, e de sua legitima mulher Victoria Maria, moradores na Parreyra, limite desta freguezia do Marmelete, netta pela parte paterna de Manoel Luiz, e de Catherina da Costa do Pasil, e pela materna de Sylvestre Dias, e de Marianna Duarte da Parreyra, todos desta mesma freguezia: nasceo aos dezouto dias do mez de Dezembro de mil sete centos e setenta e dous annos, e foy baptizada por mim o Padre Domingos Coelho de Almeyda, Cura desta Igreja de Nossa Senhora da Encarnação, Parochial de seos Pays, e lhe puz os Santos Oleos aos vinte e cinco dias do dito mez e era asima. Foy Padrinho Manoel Marreyro da Costa, morador na Corte Cibrão, limite desta mesma freguezia do Marmelete: de que fiz este termo, que asigney dia ut supra.",
+    "O Cura Dom.os Coelho de Almeyda"
+   ],
+   "duvidas": "Lê-se bem. Não há madrinha. A ligação de Victoria Maria a António Justo (276 e 277) vem dos irmãos dela e continua provável."
   },
   {
    "id": "m-1773-joao",
