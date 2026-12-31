@@ -3686,7 +3686,8 @@ window.DADOS = {
     "[provável] Um bisneto em 1787: José, filho do neto Domingos da Costa e de Joanna Maria, nascido na Rua Nova a 25 de fevereiro (Marmelete B5, imagem 66).",
     "[provável] Outro bisneto em 1787: José, filho de Theodora de Sena, neta de Margarida da Costa, e de Vicente Freire, nascido nos Barrancos a 6 de agosto (Marmelete B5, imagem 68).",
     "[provável] Outra bisneta em 1789: Maria, filha de Theodora de Sena, neta de Margarida da Costa, e de Vicente Freire, nascida a 20 de janeiro (Marmelete B5, imagem 77).",
-    "[provável] Outro bisneto em 1789: Lourenço, filho de Domingos Rodrigues Jorge e de Angela(?) Maria, neto da filha Izabel Luiz e de Lourenço Rodrigues Jorge, nascido a 7 de abril (Marmelete B5, imagem 79)."
+    "[provável] Outro bisneto em 1789: Lourenço, filho de Domingos Rodrigues Jorge e de Angela(?) Maria, neto da filha Izabel Luiz e de Lourenço Rodrigues Jorge, nascido a 7 de abril (Marmelete B5, imagem 79).",
+    "[provável] Outro bisneto em 1789: José, filho do neto Domingos da Costa e de Joanna Maria, nascido na Rua Nova a 19 de outubro (Marmelete B5, imagem 82)."
    ]
   },
   {
@@ -3732,7 +3733,8 @@ window.DADOS = {
     "[provável] Um bisneto em 1787: José, filho do neto Domingos da Costa e de Joanna Maria, nascido na Rua Nova a 25 de fevereiro (Marmelete B5, imagem 66).",
     "[provável] Outro bisneto em 1787: José, filho de Theodora de Sena, neta de Margarida da Costa, e de Vicente Freire, nascido nos Barrancos a 6 de agosto (Marmelete B5, imagem 68).",
     "[provável] Outra bisneta em 1789: Maria, filha de Theodora de Sena, neta de Margarida da Costa, e de Vicente Freire, nascida a 20 de janeiro (Marmelete B5, imagem 77).",
-    "[provável] Outro bisneto em 1789: Lourenço, filho de Domingos Rodrigues Jorge e de Angela(?) Maria, neto da filha Izabel Luiz e de Lourenço Rodrigues Jorge, nascido a 7 de abril (Marmelete B5, imagem 79)."
+    "[provável] Outro bisneto em 1789: Lourenço, filho de Domingos Rodrigues Jorge e de Angela(?) Maria, neto da filha Izabel Luiz e de Lourenço Rodrigues Jorge, nascido a 7 de abril (Marmelete B5, imagem 79).",
+    "[provável] Outro bisneto em 1789: José, filho do neto Domingos da Costa e de Joanna Maria, nascido na Rua Nova a 19 de outubro (Marmelete B5, imagem 82)."
    ]
   },
   {
@@ -4484,7 +4486,8 @@ window.DADOS = {
     "[provável] Uma bisneta em 1786: Maria, filha de Francisco Manoel, neta do filho Manoel Rodrigues e de Leonor Maria, do Enxameador, nascida a 19 de janeiro (Marmelete B5, imagem 60).",
     "[provável] Um bisneto em 1787: José, filho de Joanna Maria, filha de Manoel Rodrigues e Leonor Maria, e de Domingos da Costa, nascido na Rua Nova a 25 de fevereiro (Marmelete B5, imagem 66).",
     "[provável] Outra bisneta em 1788: Joanna, nascida a 1 de novembro, filha de José António e Marianna Duarte, neta de Simão Duarte e Catharina Vicente (Marmelete B5, imagem 75).",
-    "[provável] Um bisneto em 1788: Manoel, filho de Manoel Vicente, neto de Paulo Vicente e Barbara Duarte, e de Ignácia Maria, nascido a 27 de novembro (Marmelete B5, imagem 76)."
+    "[provável] Um bisneto em 1788: Manoel, filho de Manoel Vicente, neto de Paulo Vicente e Barbara Duarte, e de Ignácia Maria, nascido a 27 de novembro (Marmelete B5, imagem 76).",
+    "[provável] Outro bisneto em 1789: José, filho de Joanna Maria, filha de Manoel Rodrigues e Leonor Maria, e de Domingos da Costa, nascido na Rua Nova a 19 de outubro (Marmelete B5, imagem 82)."
    ]
   },
   {
@@ -4544,7 +4547,8 @@ window.DADOS = {
     "[provável] Uma bisneta em 1786: Maria, filha de Francisco Manoel, neta do filho Manoel Rodrigues e de Leonor Maria, do Enxameador, nascida a 19 de janeiro (Marmelete B5, imagem 60).",
     "[provável] Um bisneto em 1787: José, filho de Joanna Maria, filha de Manoel Rodrigues e Leonor Maria, e de Domingos da Costa, nascido na Rua Nova a 25 de fevereiro (Marmelete B5, imagem 66).",
     "[provável] Outra bisneta em 1788: Joanna, nascida a 1 de novembro, filha de José António e Marianna Duarte, neta de Simão Duarte e Catharina Vicente (Marmelete B5, imagem 75).",
-    "[provável] Um bisneto em 1788: Manoel, filho de Manoel Vicente, neto de Paulo Vicente e Barbara Duarte, e de Ignácia Maria, nascido a 27 de novembro (Marmelete B5, imagem 76)."
+    "[provável] Um bisneto em 1788: Manoel, filho de Manoel Vicente, neto de Paulo Vicente e Barbara Duarte, e de Ignácia Maria, nascido a 27 de novembro (Marmelete B5, imagem 76).",
+    "[provável] Outro bisneto em 1789: José, filho de Joanna Maria, filha de Manoel Rodrigues e Leonor Maria, e de Domingos da Costa, nascido na Rua Nova a 19 de outubro (Marmelete B5, imagem 82)."
    ]
   },
   {
@@ -7236,7 +7240,8 @@ window.DADOS = {
       "p-1782-batismo-leonor-filha-de-timotheo-rodrigues-joanna-maria-neta-de-domingos-da-costa-manoel-rodrigues",
       "p-1785-batismo-anna-postuma-filha-de-timotheo-rodrigues-joanna-maria-neta-de-domingos-da-costa-manoel-rodrigues",
       "p-1786-batismo-maria-filha-de-francisco-manoel-neta-de-manoel-rodrigues-leonor-maria",
-      "p-1787-batismo-jose-filho-de-domingos-da-costa-joanna-maria-neto-de-jose-da-costa-joanna-duarte-manoel-rodrigues-leonor-maria"
+      "p-1787-batismo-jose-filho-de-domingos-da-costa-joanna-maria-neto-de-jose-da-costa-joanna-duarte-manoel-rodrigues-leonor-maria",
+      "p-1789-batismo-jose-filho-de-domingos-da-costa-joanna-maria-neto-de-jose-da-costa-joanna-duarte-manoel-rodrigues-leonor-maria"
      ],
      "mesmosPais": true
     },
@@ -7736,7 +7741,8 @@ window.DADOS = {
       "p-1772-batismo-maria-filha-de-jose-da-costa-victoria-maria-neta-de-manoel-luiz-sylvestre-dias",
       "p-1774-batismo-maria-filha-de-jose-da-costa-brazia-maria-neta-de-manoel-luiz-catherina-da-costa",
       "p-1775-batismo-ignacio-filho-de-jose-da-costa-brazia-maria-neto-de-manoel-luiz-catherina-da-costa",
-      "p-1787-batismo-jose-filho-de-domingos-da-costa-joanna-maria-neto-de-jose-da-costa-joanna-duarte-manoel-rodrigues-leonor-maria"
+      "p-1787-batismo-jose-filho-de-domingos-da-costa-joanna-maria-neto-de-jose-da-costa-joanna-duarte-manoel-rodrigues-leonor-maria",
+      "p-1789-batismo-jose-filho-de-domingos-da-costa-joanna-maria-neto-de-jose-da-costa-joanna-duarte-manoel-rodrigues-leonor-maria"
      ],
      "mesmosPais": true
     }
@@ -29479,7 +29485,7 @@ window.DADOS = {
     "r-maria-alvares"
    ],
    "estado": "hipótese",
-   "nota": "Não é da linha direta. Irmã de José (1775) e Leonor (1782): os mesmos pais e os mesmos quatro avós. «Póstuma» quer dizer que o pai, Timotheo Rodrigues, morreu antes de ela nascer, entre 1782 e janeiro de 1785; não li o óbito. A mãe, Joanna Maria, deve ser a Joanna de 1751, neta de Vicente Francisco e Maria Rodrigues (286 e 287). Como nos irmãos, a ligação fica por provar.",
+   "nota": "Não é da linha direta. Irmã de José (1775) e Leonor (1782): os mesmos pais e os mesmos quatro avós. «Póstuma» quer dizer que o pai, Timotheo Rodrigues, morreu antes de ela nascer, entre 1782 e janeiro de 1785; não li o óbito. A mãe, Joanna Maria, deve ser a Joanna de 1751, neta de Vicente Francisco e Maria Rodrigues (286 e 287). Como nos irmãos, a ligação fica por provar. Em outubro de 1789 uma Joanna Maria, filha de Manoel Rodrigues e Leonor Maria, já no segundo casamento, com Domingos da Costa, batizou um filho na Rua Nova: deve ser esta viúva (Marmelete B5, imagem 82).",
    "transcricao": [
     "[margem:] Anna · 1785 · 1811 · 26",
     "Anna postuma filha de Timotheo Rodrigues [defunto?] da parte paterna e de sua legitima mulher Joanna Maria da Rua Nova limite desta freguezia do Marmelete, netta pella parte paterna de Domingos da Costa e de Maria Duarte dos Gralhos, e pella materna de Manoel Rodrigues e de Leonor Maria do Enxameador desta mesma freguezia; nasceo aos vinte e dous dias do mez de Janeiro da era de mil e sette centos oitenta e cinco annos; foi baptizada e postos os Santos Oleos por mim o Padre Salvador Fernandes Ayres Prior desta Igreja de Nossa Senhora da Encarnação, Parochial de seus Pays, digo foi baptizada pelo Reverendo Padre Fr. [Ignacio?] de [Balieiro?], religioso da Provincia da [Piedade?], de minha licença, aos vinte e nove dias do ditto mez e era a sima, e fui Padrinho, de que fiz este termo que asignei dia ut supra.",
@@ -30333,7 +30339,7 @@ window.DADOS = {
     "r-antonio-irmao-de-margarida-vicente"
    ],
    "estado": "provável",
-   "nota": "Não é da linha direta, mas liga dois ramos já publicados. O pai, Domingos da Costa, filho de José da Costa e Joanna Duarte, deve ser o Domingos nascido em maio de 1761; José da Costa é irmão provável de Ponciano da Costa (180), filho de Manoel Luiz e Catherina da Costa (360 e 361). A mãe, Joanna Maria, é filha de Manoel Rodrigues e Leonor Maria, do Enxameador; Manoel Rodrigues é irmão provável de Margarida Vicente (143), filho de Vicente Francisco e Maria Rodrigues (286 e 287). Pode ser a Joanna nascida em julho de 1751, dez anos mais velha do que o marido, ou outra filha do casal que não li. José é assim bisneto provável dos dois casais. Não li o casamento de Domingos e Joanna Maria.",
+   "nota": "Não é da linha direta, mas liga dois ramos já publicados. O pai, Domingos da Costa, filho de José da Costa e Joanna Duarte, deve ser o Domingos nascido em maio de 1761; José da Costa é irmão provável de Ponciano da Costa (180), filho de Manoel Luiz e Catherina da Costa (360 e 361). A mãe, Joanna Maria, é filha de Manoel Rodrigues e Leonor Maria, do Enxameador; Manoel Rodrigues é irmão provável de Margarida Vicente (143), filho de Vicente Francisco e Maria Rodrigues (286 e 287). Pode ser a Joanna nascida em julho de 1751, dez anos mais velha do que o marido, ou outra filha do casal que não li. José é assim bisneto provável dos dois casais. Não li o casamento de Domingos e Joanna Maria. Em outubro de 1789 o casal batizou outro José, com os mesmos quatro avós; esse assento diz que Joanna Maria estava no segundo casamento, o que a aproxima da viúva de Timotheo Rodrigues (Marmelete B5, imagem 82).",
    "transcricao": [
     "[margem:] José",
     "José filho de Domingos da Costa e de sua legitima molher Joanna Maria, moradores na Rua Nova, limite desta freguezia do Marmellete, netto pela parte paterna de José da Costa e de Joanna Duarte, e pela materna de Manoel Rodrigues e de Leonor Maria do Enxamiador; nasceo aos vinte e sinco dias do mez de Fevereiro de mil e sette centos oitenta e sette annos, e foi baptizado por mim o Padre Salvador Fernandes Ayres, Prior desta Igreja de Nossa Senhora da Encarnação, Parrochial de seus Pays, e lhe puz os Santos Oleos aos quatro dias do ditto [...] do mez de Março da era acima. Foram Padrinhos Amaro Dias e Izabel Luiz, molher do ditto, dos Tres Figos, desta mesma freguezia, de que fiz este termo que asignei dia ut supra.",
@@ -31265,6 +31271,43 @@ window.DADOS = {
     "O Pr. Salv.or Fern.des Ayres"
    ],
    "duvidas": "Leio bem a criança, os pais, os avós maternos, o Val de Lobo e os padrinhos. Leio mal o sítio dos pais, o nome do avô paterno, o sítio dos avós paternos e os dias."
+  },
+  {
+   "id": "p-1789-batismo-jose-filho-de-domingos-da-costa-joanna-maria-neto-de-jose-da-costa-joanna-duarte-manoel-rodrigues-leonor-maria",
+   "lado": "paterno",
+   "ano": 1789,
+   "tipo": "Batismo",
+   "titulo": "Batismo de José, filho de Domingos da Costa e Joanna Maria, da Rua Nova, neto de José da Costa e Joanna Duarte e de Manoel Rodrigues e Leonor Maria",
+   "data": "Nascido a 19 de outubro de 1789; santos óleos a 23(?)",
+   "local": "Marmelete, Monchique (pais moradores na Rua Nova)",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B5, imagem 82, página esquerda, terceiro assento",
+   "link": "https://digitarq.arquivos.pt/details?id=29bc6a2f369e49de987dba1ad5faaf81",
+   "imagens": [
+    {
+     "f": "1789-batismo-jose-filho-de-domingos-da-costa-joanna-maria-marmelete-b5-img82.jpg",
+     "legenda": "Imagem 82 do livro B5 de batismos do Marmelete, página esquerda, em baixo: José, filho de Domingos da Costa e Joanna Maria, «do segundo matrimonio pela parte materna», moradores na Rua Nova; neto paterno de José da Costa e Joanna Duarte, da Corte Cibrão, e materno de Manoel Rodrigues e Leonor Maria, do Enxameador. Nasceu a 19 de outubro de 1789."
+    }
+   ],
+   "pessoas": [
+    "p360",
+    "p361",
+    "p180",
+    "p143",
+    "p286",
+    "p287"
+   ],
+   "parentes": [
+    "r-domingas-alves",
+    "r-antonio-irmao-de-margarida-vicente"
+   ],
+   "estado": "provável",
+   "nota": "Não é da linha direta. Irmão do José de 1787: os mesmos pais, a Rua Nova e os mesmos quatro avós; repetir o nome sugere que o primeiro José já tinha morrido (hipótese; não li o óbito). Este assento diz que Joanna Maria estava no segundo casamento. Isso ajusta-se à Joanna Maria, filha de Manoel Rodrigues e Leonor Maria, que ficou viúva de Timotheo Rodrigues antes de janeiro de 1785 e morava na Rua Nova: deve ser a mesma mulher, a Joanna nascida em 1751. José é assim bisneto provável de Manoel Luiz e Catherina da Costa (360 e 361) e de Vicente Francisco e Maria Rodrigues (286 e 287).",
+   "transcricao": [
+    "[margem:] José",
+    "José filho de Domingos da Costa e de sua legitima molher Joanna Maria, viuva(?), do segundo Matrimonio pela parte Materna, moradores na Rua Nova, limite desta freguezia do Marmellete, netto pella parte paterna de José da Costa e de Joanna Duarte, da Corte Sibrão, e pella materna de Manoel Rodrigues e de Leonor Maria, do Enxamiador; nasceo aos dezanove dias do mez de Outubro de mil sette centos oitenta e nove annos, e foi Baptizado pello Reverendo Padre Matheus Francisco Magalhães, Coadjutor desta Igreja, e lhe pus os Santos Oleos aos vinte e tres(?) dias do ditto mez e era. Foram Padrinhos José Rodrigues e sua molher Marianna de Jesus(?), da Pereira(?), freguezia da Mexilhoeira Grande, de que fiz este termo que assignei dia ut supra.",
+    "O Pr. Salv.or Fern.des Ayres"
+   ],
+   "duvidas": "Leio bem a criança, os pais, os quatro avós, a Rua Nova e o dia do nascimento. Leio com dúvida a palavra «viuva», o dia dos santos óleos, o nome da madrinha e o sítio dos padrinhos."
   },
   {
    "id": "p-1790-batismo-maria-filha-de-manoel-vicente-ignacia-maria-neta-de-paulo-vicente-barbara-duarte",
