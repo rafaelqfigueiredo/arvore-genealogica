@@ -3958,7 +3958,8 @@ window.DADOS = {
     "[provável] Mais dois bisnetos: Manoel (abril de 1784) e Maria (setembro de 1786), filhos de André Nunes e de Francisca Maria, neta da filha Ignácia Maria e de João Fernandes, de Val de Lobo (Marmelete B5, imagens 43 e 63).",
     "[provável] Outro bisneto em 1788: Ignacio, filho de Manoel Fernandes e Roza Maria, neto da filha Ignácia Maria e de João Fernandes, de Val de Lobo, nascido a 25 de maio (Marmelete B5, imagem 74).",
     "[provável] Outro bisneto em 1789: Ignácio, filho de Fernando José e de Francisca Maria, neto de João Fernandes e Ignácia Maria de Jesus, do Val de Lobo (Marmelete B5, imagem 81).",
-    "[documentado] Outro neto em 1765: João, filho da filha Francisca Duarte e do segundo marido, José Rodrigues Dias, nascido no Pacil a 15 de dezembro (Marmelete B4, imagem 62)."
+    "[documentado] Outro neto em 1765: João, filho da filha Francisca Duarte e do segundo marido, José Rodrigues Dias, nascido no Pacil a 15 de dezembro (Marmelete B4, imagem 62).",
+    "[documentado] Outra neta em 1764: Maria, filha da filha Francisca Duarte e do segundo marido, José Rodrigues Dias, nascida no Pacil a 3 de maio (Marmelete B4, imagem 52)."
    ]
   },
   {
@@ -3984,7 +3985,8 @@ window.DADOS = {
     "[provável] Mais dois bisnetos: Manoel (abril de 1784) e Maria (setembro de 1786), filhos de André Nunes e de Francisca Maria, neta da filha Ignácia Maria e de João Fernandes, de Val de Lobo (Marmelete B5, imagens 43 e 63).",
     "[provável] Outro bisneto em 1788: Ignacio, filho de Manoel Fernandes e Roza Maria, neto da filha Ignácia Maria e de João Fernandes, de Val de Lobo, nascido a 25 de maio (Marmelete B5, imagem 74).",
     "[provável] Outro bisneto em 1789: Ignácio, filho de Fernando José e de Francisca Maria, neto de João Fernandes e Ignácia Maria de Jesus, do Val de Lobo (Marmelete B5, imagem 81).",
-    "[documentado] Outro neto em 1765: João, filho da filha Francisca Duarte e do segundo marido, José Rodrigues Dias, nascido no Pacil a 15 de dezembro (Marmelete B4, imagem 62)."
+    "[documentado] Outro neto em 1765: João, filho da filha Francisca Duarte e do segundo marido, José Rodrigues Dias, nascido no Pacil a 15 de dezembro (Marmelete B4, imagem 62).",
+    "[documentado] Outra neta em 1764: Maria, filha da filha Francisca Duarte e do segundo marido, José Rodrigues Dias, nascida no Pacil a 3 de maio (Marmelete B4, imagem 52)."
    ]
   },
   {
@@ -9237,24 +9239,25 @@ window.DADOS = {
    ],
    "nome": "João e Maria Duarte Pacheca",
    "relacao": "meios-irmãos de Manoel Rodrigues (90), pela mãe",
-   "texto": "Filhos de Francisca Duarte (181) e do segundo marido, José Rodrigues Dias, do Pacil, filho de João Rodrigues e de Victoria Dias. Ponciano da Costa, o primeiro marido, ainda vivia em janeiro de 1756 e já tinha morrido em 1780; não li o óbito dele nem o segundo casamento de Francisca. João nasceu no Pacil a 15 de dezembro de 1765 e foi batizado a 23; o assento dá-o neto materno de «Francisco Rodrigues e de Margarida Loppes do Pé do Frio», os pais de Francisca Duarte; os padrinhos foram Manoel Vicente e Catherina Adanja, do Pacil (Marmelete B4, imagem 62). Os mesmos pais batizaram no Pacil Maria, nascida a 3 de maio de 1764, com os mesmos quatro avós (Marmelete B4, imagem 52), Agostinho, em abril de 1769 (imagem 84), e Thereza, em setembro de 1771 (imagem 99); li estes três assentos, mas ainda não os pus no site com imagem. Em março de 1775 Francisca Duarte, «mulher de José Rodrigues Dias, do Pacil», foi madrinha de um filho da irmã, Ignácia Maria de Jesus (Marmelete B4, imagem 119). Em fevereiro de 1801 Maria Duarte Pacheca, filha de «José Rodrigues e de Francisca Duarte», casada com Joaquim José, de São Teotónio, batizou o filho João; os padrinhos foram Manoel Rodrigues e Maria Vicência, do Pacil (Marmelete B6, imagem 59). Pode ser a Maria de 1764. Outros dois casais têm os mesmos avós maternos, José Rodrigues e Francisca Duarte, e podem ser também deste casamento: João Rodrigues e Joaquina Maria, do Besteirinho (filhos em 1793 e 1800), e António Marreiros e Thereza Izabel, da Corte Cibrão (filhos em 1797 e 1801; em 1797 os padrinhos foram também Manoel Rodrigues e Maria Vicência).",
+   "texto": "Filhos de Francisca Duarte (181) e do segundo marido, José Rodrigues Dias, do Pacil, filho de João Rodrigues e de Victoria Dias. Ponciano da Costa, o primeiro marido, ainda vivia em janeiro de 1756 e já tinha morrido em 1780; não li o óbito dele nem o segundo casamento de Francisca. João nasceu no Pacil a 15 de dezembro de 1765 e foi batizado a 23; o assento dá-o neto materno de «Francisco Rodrigues e de Margarida Loppes do Pé do Frio», os pais de Francisca Duarte; os padrinhos foram Manoel Vicente e Catherina Adanja, do Pacil (Marmelete B4, imagem 62). Antes, os mesmos pais batizaram no Pacil Maria, nascida a 3 de maio de 1764 e batizada a 10, com os mesmos quatro avós; os padrinhos foram José Nunes e Anna Maria, do Corsino (Marmelete B4, imagem 52). Depois batizaram Agostinho, em abril de 1769 (imagem 84), e Thereza, em setembro de 1771 (imagem 99); li estes dois assentos, mas ainda não os pus no site com imagem. Em março de 1775 Francisca Duarte, «mulher de José Rodrigues Dias, do Pacil», foi madrinha de um filho da irmã, Ignácia Maria de Jesus (Marmelete B4, imagem 119). Em fevereiro de 1801 Maria Duarte Pacheca, filha de «José Rodrigues e de Francisca Duarte», casada com Joaquim José, de São Teotónio, batizou o filho João; os padrinhos foram Manoel Rodrigues e Maria Vicência, do Pacil (Marmelete B6, imagem 59). Deve ser a Maria de 1764, a única Maria deste casal que encontrei. Outros dois casais têm os mesmos avós maternos, José Rodrigues e Francisca Duarte, e podem ser também deste casamento: João Rodrigues e Joaquina Maria, do Besteirinho (filhos em 1793 e 1800), e António Marreiros e Thereza Izabel, da Corte Cibrão (filhos em 1797 e 1801; em 1797 os padrinhos foram também Manoel Rodrigues e Maria Vicência).",
    "estado": "documentado",
    "membros": [
+    {
+     "nome": "Maria Duarte Pacheca",
+     "anos": "1764",
+     "relacao": "meia-irmã de Manoel Rodrigues (90), pela mãe; deve ser a Maria Duarte Pacheca, mãe em 1801",
+     "docs": [
+      "p-1764-batismo-maria-filha-de-jose-rodrigues-dias-francisca-duarte-neta-de-francisco-rodrigues-margarida-lopes",
+      "p-1801-batismo-joao-filho-de-joaquim-jose-maria-duarte-pacheca-neto-de-jose-rodrigues-francisca-duarte"
+     ],
+     "mesmosPais": false
+    },
     {
      "nome": "João",
      "anos": "1765",
      "relacao": "meio-irmão de Manoel Rodrigues (90), pela mãe",
      "docs": [
       "p-1765-batismo-joao-filho-de-jose-rodrigues-dias-francisca-duarte-neto-de-francisco-rodrigues-margarida-lopes"
-     ],
-     "mesmosPais": false
-    },
-    {
-     "nome": "Maria Duarte Pacheca",
-     "anos": "mãe em 1801",
-     "relacao": "meia-irmã provável de Manoel Rodrigues (90), pela mãe",
-     "docs": [
-      "p-1801-batismo-joao-filho-de-joaquim-jose-maria-duarte-pacheca-neto-de-jose-rodrigues-francisca-duarte"
      ],
      "mesmosPais": false
     }
@@ -22145,6 +22148,40 @@ window.DADOS = {
     "O Cura Dom.os Coelho de Almeyda"
    ],
    "duvidas": "Lê-se bem; leio com dúvida o sítio dos padrinhos. É o segundo José destes pais; em 1771 batizaram um terceiro, o que faz pensar que os dois primeiros morreram pequenos. Não li os óbitos."
+  },
+  {
+   "id": "p-1764-batismo-maria-filha-de-jose-rodrigues-dias-francisca-duarte-neta-de-francisco-rodrigues-margarida-lopes",
+   "lado": "paterno",
+   "ano": 1764,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Maria, filha de José Rodrigues Dias e Francisca Duarte, neta de Francisco Rodrigues e Margarida Lopes",
+   "data": "Nascida a 3 de maio de 1764; batizada a 10",
+   "local": "Marmelete (Monchique), sítio do Pacil",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B4, imagem 52, página esquerda, terceiro assento",
+   "link": "https://digitarq.arquivos.pt/details?id=21d4b04cf3834d848bf996fc720c27e4",
+   "imagens": [
+    {
+     "f": "1764-batismo-maria-filha-de-jose-rodrigues-dias-francisca-duarte-marmelete-b4-img52.jpg",
+     "legenda": "Imagem 52 do livro B4 de batismos do Marmelete, página esquerda, em baixo: Maria, filha de José Rodrigues Dias e da mulher, Francisca Duarte, moradores no Pacil; neta paterna de João Rodrigues e de Victoria Dias, do Moinho do Meio, e materna de Francisco Rodrigues e de Margarida Lopes, do Pé do Frio. Nasceu a 3 de maio de 1764 e foi batizada a 10 pelo cura, Domingos Coelho de Almeida. Padrinhos: José Nunes e a mulher, Anna Maria, do Corsino."
+    }
+   ],
+   "pessoas": [
+    "p181",
+    "p362",
+    "p363",
+    "p90"
+   ],
+   "parentes": [
+    "r-meios-irmaos-manoel-rodrigues"
+   ],
+   "estado": "documentado",
+   "nota": "Não é da linha direta. A mãe, Francisca Duarte, é a mãe de Manoel Rodrigues (90), no segundo casamento, com José Rodrigues Dias: os mesmos avós maternos e o mesmo sítio que o batismo de João (1765). Maria é a filha mais velha deste casamento que encontrei, meia-irmã de Manoel Rodrigues (90), pela mãe. Deve ser a Maria Duarte Pacheca que em 1801 batizou o filho João com Manoel Rodrigues e Maria Vicência por padrinhos.",
+   "transcricao": [
+    "[margem:] Maria",
+    "Maria filha de José Rodrigues Dias, e de sua Legitima mulher Francisca Duarte, moradores no Passil limite desta freguezia do Marmelete, netta pela parte paterna de João Rodrigues, e de Victoria Dias do Moinho do Meyo, e pela materna de Francisco Rodrigues, e de Margarida Loppes do Pé do Frio: nasceo aos tres dias do mez de Mayo de mil sete centos e sesenta e quatro annos, e foy baptizada por mim o Padre Domingos Coelho de Almeyda Cura desta Igreja de Nossa Senhora da Encarnação Parochial de seus Pays, e lhe puz os Santos oleos aos dez dias do dito mez e era asima. Forão Padrinhos José Nunes, e sua mulher Anna Maria moradores no Corcino limite desta freguezia do Marmelete: de que fiz este termo, que assigney dia ut supra",
+    "O Cura Dom.os Coelho de Almeyda"
+   ],
+   "duvidas": "Leio bem todo o assento. Não li nenhum documento que diga que esta Maria é a Maria Duarte Pacheca de 1801; é a única Maria deste casal que encontrei."
   },
   {
    "id": "p-1765-daniel",
