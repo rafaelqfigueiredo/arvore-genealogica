@@ -3742,7 +3742,7 @@ window.DADOS = {
     "[provável] Outro bisneto em 1774: José, filho de Jacinto Duarte e Maria Fernandes, neto da filha Izabel, nascido na Rocha Amarela a 31 de janeiro (Marmelete B4, imagem 113).",
     "[hipótese] Uma bisneta em 1774: Maria, filha de José Rodrigues Justo e de Anna Maria, neta de João Rodrigues e Catherina de Jesus, nascida no Besteiro a 27 de abril (Marmelete B4, imagem 115).",
     "[provável] Outra bisneta em 1773: Marcelina, filha de Manoel Vicente e de Thereza de Jesus, neta de João Rodrigues e Catherina de Jesus, nascida no Besteiro a 29 de dezembro (Marmelete B4, imagem 112).",
-    "[provável] Um bisneto em dezembro de 1774: António, filho de Ignácio da Costa e de Maria Duarte, neta de Vicente Francisco, do Moinho de Cima (Marmelete B4, imagem 118)."
+    "[provável] Um bisneto em dezembro de 1774: António, filho de Ignácio da Costa e de Maria Duarte, filha de Vicente Francisco, do Moinho de Cima (Marmelete B4, imagem 118)."
    ]
   },
   {
@@ -3820,7 +3820,7 @@ window.DADOS = {
     "[provável] Outro bisneto em 1774: José, filho de Jacinto Duarte e Maria Fernandes, neto da filha Izabel, nascido na Rocha Amarela a 31 de janeiro (Marmelete B4, imagem 113).",
     "[hipótese] Uma bisneta em 1774: Maria, filha de José Rodrigues Justo e de Anna Maria, neta de João Rodrigues e Catherina de Jesus, nascida no Besteiro a 27 de abril (Marmelete B4, imagem 115).",
     "[provável] Outra bisneta em 1773: Marcelina, filha de Manoel Vicente e de Thereza de Jesus, neta de João Rodrigues e Catherina de Jesus, nascida no Besteiro a 29 de dezembro (Marmelete B4, imagem 112).",
-    "[provável] Um bisneto em dezembro de 1774: António, filho de Ignácio da Costa e de Maria Duarte, neta de Vicente Francisco, do Moinho de Cima (Marmelete B4, imagem 118)."
+    "[provável] Um bisneto em dezembro de 1774: António, filho de Ignácio da Costa e de Maria Duarte, filha de Vicente Francisco, do Moinho de Cima (Marmelete B4, imagem 118)."
    ]
   },
   {
