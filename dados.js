@@ -5540,18 +5540,19 @@ window.DADOS = {
    "lado": "avopaterno",
    "sosa": 6,
    "nome": "Salvador Francisco Leandro",
-   "anos": "c. 1861",
+   "anos": "1861",
    "estado": "documentado",
    "aka": "",
    "lugar": "Mozellos, Campo (Viseu)",
    "texto": [
     "[documentado] Pai de Maria do Céu (3), nascida em 1900. Natural e morador em Mozellos, freguesia de Campo, Viseu, seareiro; casou em Campo a 22 de maio de 1888, com 27 anos, com Maria Rosa, também de Mozellos (assento de casamento e batismo da filha).",
+    "[documentado] Nasceu no lugar de Mozellos, freguesia de Campo, Viseu, a 13 de maio de 1861, às sete da noite, e foi batizado em Campo a 26 de maio, filho legítimo, o primeiro com este nome, de Silvestre Francisco, lavrador, e de Maria José.",
     "[documentado] Filho de Silvestre Francisco Leandro e de Maria José, pelo casamento e pelo batismo da filha.",
     "[documentado] Os noivos tiveram dispensa de parentesco de quarto grau de consanguinidade. A irmã de Salvador, Anna de Jesus, foi testemunha do casamento e casou em 1890 com Manuel Rodrigues Gonçalves, filho dos pais de Maria Rosa, também com dispensa de quarto grau: as duas famílias já eram aparentadas.",
     "[provável] O índice de batismos de Campo dá-lhe, com Maria Rosa, mais estes filhos: Adelino (1899, n.º 14), Maria do Rosário (1904, n.º 3), António (1906, n.º 15) e Ângelo (1908, n.º 11). Os assentos ainda não estão lidos.",
     "[documentado] Em 1897 aparece com «sua mulher Maria do Carmo»: são os pais de João, nascido em Mozellos a 17 de janeiro de 1897. Esse assento dá-lhe os mesmos pais, Silvestre Francisco Leandro e Maria José, e chama-lhe lavrador; é o mesmo Salvador. Como estava casado com Maria Rosa desde 1888 e ela ainda era a mulher dele em 1900, Maria do Carmo é provavelmente Maria Rosa com outro nome.",
     "[provável] O índice dá-lhe também, com Maria do Carmo, um filho Augusto (1895, n.º 20). O assento ainda não está lido.",
-    "[não sei] Quando morreu. Pela idade no casamento, nasceu por volta de 1861; o batismo não está lido."
+    "[não sei] Quando e onde morreu."
    ]
   },
   {
@@ -5579,12 +5580,13 @@ window.DADOS = {
    "anos": "",
    "estado": "documentado",
    "aka": "",
-   "lugar": "Campo (Viseu)",
+   "lugar": "Mozellos, Campo (Viseu)",
    "texto": [
     "[documentado] Avô paterno de Maria do Céu (3) e pai de Salvador Francisco Leandro (6), pelo batismo de Maria do Céu em Campo, 1900. Casado com Maria José.",
     "[documentado] Pai de Anna de Jesus, que casou em Campo em 1890 com Manuel Rodrigues Gonçalves, e avô de João (1897), filho de Salvador.",
     "[documentado] Pai de Salvador também pelo casamento dele, em Campo, a 22 de maio de 1888, onde a filha Anna foi testemunha.",
-    "[não sei] Datas e lugar. Não sei mais nada."
+    "[documentado] Lavrador, morador em Mozellos em 1861, quando nasceu o filho Salvador; o assento chama-lhe só Silvestre Francisco. É filho de Manuel Francisco Leandro e de Antónia Francisca, de Mozellos.",
+    "[não sei] Quando nasceu e morreu."
    ]
   },
   {
@@ -5595,12 +5597,13 @@ window.DADOS = {
    "anos": "",
    "estado": "documentado",
    "aka": "",
-   "lugar": "Campo (Viseu)",
+   "lugar": "Moure e Mozellos, Campo (Viseu)",
    "texto": [
     "[documentado] Avó paterna de Maria do Céu (3), mulher de Silvestre Francisco Leandro, pelo batismo de Maria do Céu em Campo, 1900.",
     "[documentado] Mãe de Anna de Jesus, que casou em Campo em 1890 com Manuel Rodrigues Gonçalves, e avó de João (1897), filho de Salvador.",
     "[documentado] Mãe de Salvador também pelo casamento dele, em Campo, a 22 de maio de 1888.",
-    "[não sei] Datas e lugar. Não sei mais nada."
+    "[documentado] Filha de José da Costa e de Jerónima Marques, do lugar de Moure, freguesia de Campo (batismo do filho Salvador, 1861). Morava em Mozellos.",
+    "[não sei] Quando nasceu e morreu."
    ]
   },
   {
@@ -5633,6 +5636,62 @@ window.DADOS = {
     "[documentado] Mãe de Manuel Rodrigues Gonçalves, de Mozellos, que casou em 1890 com Anna de Jesus, irmã de Salvador.",
     "[documentado] Mãe de Maria Rosa também pelo casamento dela com Salvador, em Campo, a 22 de maio de 1888.",
     "[não sei] Datas e lugar. Não sei mais nada."
+   ]
+  },
+  {
+   "id": "a24",
+   "lado": "avopaterno",
+   "sosa": 24,
+   "nome": "Manuel Francisco Leandro",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Mozellos, Campo (Viseu)",
+   "texto": [
+    "[documentado] Avô paterno de Salvador Francisco Leandro (6) e pai de Silvestre Francisco (12), pelo batismo de Salvador em Campo, 1861. Do lugar de Mozellos. Casado com Antónia Francisca.",
+    "[não sei] Datas. Não sei mais nada."
+   ]
+  },
+  {
+   "id": "a25",
+   "lado": "avopaterno",
+   "sosa": 25,
+   "nome": "Antónia Francisca",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Mozellos, Campo (Viseu)",
+   "texto": [
+    "[documentado] Avó paterna de Salvador Francisco Leandro (6) e mãe de Silvestre Francisco (12), pelo batismo de Salvador em Campo, 1861. Do lugar de Mozellos; mulher de Manuel Francisco Leandro.",
+    "[não sei] Datas e pais. Não sei mais nada."
+   ]
+  },
+  {
+   "id": "a26",
+   "lado": "avopaterno",
+   "sosa": 26,
+   "nome": "José da Costa",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Moure, Campo (Viseu)",
+   "texto": [
+    "[documentado] Avô materno de Salvador Francisco Leandro (6) e pai de Maria José (13), pelo batismo de Salvador em Campo, 1861. Do lugar de Moure, freguesia de Campo. Casado com Jerónima Marques.",
+    "[não sei] Datas e pais. Não sei mais nada."
+   ]
+  },
+  {
+   "id": "a27",
+   "lado": "avopaterno",
+   "sosa": 27,
+   "nome": "Jerónima Marques",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "Moure, Campo (Viseu)",
+   "texto": [
+    "[documentado] Avó materna de Salvador Francisco Leandro (6) e mãe de Maria José (13), pelo batismo de Salvador em Campo, 1861. Do lugar de Moure; mulher de José da Costa. O assento escreve «Jeronima».",
+    "[não sei] Datas e pais. Não sei mais nada."
    ]
   }
  ],
@@ -45630,6 +45689,51 @@ window.DADOS = {
    "duvidas": "O apelido da mãe lê-se «Tinoca», com dúvida; nos outros assentos chama-se Anna de Jesus ou Ana Ferreira. A idade (49 anos) não bate com o batismo de 1857 (53 anos)."
   },
   {
+   "id": "a-1861-salvador",
+   "lado": "avopaterno",
+   "ano": 1861,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Salvador, filho de Silvestre Francisco e Maria José",
+   "data": "26 de maio de 1861 (nasceu a 13 de maio)",
+   "local": "Campo, Viseu (lugar de Mozellos)",
+   "cota": "PT/ADVIS/PRQ/PVIS06/001/0003, 1861, n.º 21, fl. 49v, imagem m0057",
+   "link": "https://digitarq.arquivos.pt/details?id=903e414cfa01440e94332a51d607f1cb",
+   "imagens": [
+    {
+     "f": "1861-batismo-salvador-recorte-1.jpg",
+     "legenda": "Recorte do princípio do assento n.º 21 de 1861, com a margem e os pais (imagem m0057, página da esquerda)"
+    },
+    {
+     "f": "1861-batismo-salvador-recorte-2.jpg",
+     "legenda": "Recorte do fim do assento, com os avós, os padrinhos e as assinaturas (imagem m0057)"
+    },
+    {
+     "f": "1861-batismo-salvador-campo-m0057.jpg",
+     "legenda": "Folhas do livro de batismos de Campo, maio e junho de 1861; o assento é o da página da esquerda (imagem m0057)"
+    }
+   ],
+   "pessoas": [
+    "a6",
+    "a12",
+    "a13",
+    "a24",
+    "a25",
+    "a26",
+    "a27"
+   ],
+   "parentes": [],
+   "estado": "documentado",
+   "nota": "É o batismo de Salvador Francisco Leandro, pai de Maria do Céu. Nasceu em Mozellos a 13 de maio de 1861 e tinha 27 anos quando casou, em maio de 1888, como diz o assento de casamento. Os pais são Silvestre Francisco, lavrador, e Maria José, os mesmos do casamento; aqui o pai ainda não tem o apelido Leandro, mas o avô paterno chama-se Manuel Francisco Leandro. O assento dá pela primeira vez os quatro avós de Salvador: Manuel Francisco Leandro e Antónia Francisca, de Mozellos, e José da Costa e Jerónima Marques, do lugar de Moure.",
+   "transcricao": [
+    "À margem: «Mozellos — N.º 21 — Dia 26, mez Maio, anno 1861 — Salvador, filho de Silvestre Francisco».",
+    "Aos vinte e seis dias do mez de Maio do anno de mil oito centos e sessenta e hum, pelas oito horas da manhã, na Igreja Parochial do Campo, Concelho de Vizeu, Districto Ecclesiastico do primeiro Arcyprestado do Aro, Dioceze de Vizeu, Eu o Presbytero Bernardino Roiz da Costa, Cura da mesma freguezia, baptizei solemnemente e puz os Santos Oleos a huma criança do sexo masculino a que dei o nome de Salvador, que nasceo no dia treze pelas sette horas da noite, filho legitimo, primeiro do nome, de Silvestre Francisco, de profissão lavrador, e de Maria José, recebidos na freguezia do Campo, parochianos da mesma, e moradores no lugar de Mozellos; neto paterno de Manuel Francisco Leandro e Antonia Francisca, do lugar de Mozellos, e materno de José da Costa e Jeronima Marques, do lugar de Moure. Padrinhos Antonio Francisco Caiado[?], solteiro, filho de Maria de Jesus, viuva, e Maria Joaquina de Jesus, solteira, filha de Antonio Roiz Coelho, ambos moradores no lugar de Mozellos, os quaes conheço serem os proprios. E para constar lavrei em duplicado o prezente assento de baptismo, que depois de ser lido e conferido perante os padrinhos commigo o assignarão. Era ut supra.",
+    "O Padrinho Antonio + Francisco Caiado[?].",
+    "A rogo da Madrinha, por não saber escrever, José + Alexandre Marques.",
+    "O Parocho Bernardino Roiz da Costa."
+   ],
+   "duvidas": "O apelido do padrinho lê-se «Caiado» ou «Coado»; não tenho a certeza. O assento não diz quando nem onde casaram os pais, nem as idades dos avós."
+  },
+  {
    "id": "a-1888-casamento-salvador-maria-rosa",
    "lado": "avopaterno",
    "ano": 1888,
@@ -46644,7 +46748,12 @@ window.DADOS = {
     [
      "Casamento de Salvador Francisco Leandro, pai de Maria do Céu, e os outros filhos dele",
      "Campo (Viseu): casamentos 1871–1893 (PT/ADVIS/PRQ/PVIS06/002/0002), imagens 82 a 99; casamentos 1894–1911 (002/0003), imagens 3 a 18 e 34 a 60; batismos 1887–1900 (001/0006), imagens 276, 277 e 282",
-     "Encontrado: Salvador Francisco Leandro casou com Maria Rosa em Campo a 22 de maio de 1888 (002/0002, imagem 83, documento publicado), com dispensa de quarto grau. Li os casamentos para trás desde janeiro de 1893 até janeiro de 1888. Encontrei também o casamento da irmã dele, Anna de Jesus, com Manuel Rodrigues Gonçalves, filho dos pais de Maria Rosa, a 16-2-1890, e o batismo de João, filho de Salvador e de «sua mulher Maria do Carmo», nascido a 17-1-1897 (documentos publicados). Como Maria Rosa é a mulher de Salvador em 1888 e em 1900, Maria do Carmo deve ser ela com outro nome. Outros Leandros, sem ligação provada: Anna de Lima Leandra casou com Manuel d'Almeida em 1894; Jacob Francisco Leandro, filho de Francisco Leandro e Anna Marques, casou com Maria do Carmo d'Almeida em 1895; Luiza de Jesus, irmã de Jacob, casou com Manuel da Silveira em 1891; Henrique Francisco Leandro casou com Maria Adelaide em 1895; Henrique Francisco Coelho Leandro, alfaiate natural de Mozellos, foi testemunha em 1897. António de Figueiredo, seareiro casado de Mozellos, foi testemunha em 1891 e pai da noiva Maria Joaquina em 1897; sem ligação provada. Falta: os batismos de Salvador (c. 1861) e de Maria Rosa (c. 1864), em Campo, e o de Augusto (1895, n.º 20)."
+     "Encontrado: Salvador Francisco Leandro casou com Maria Rosa em Campo a 22 de maio de 1888 (002/0002, imagem 83, documento publicado), com dispensa de quarto grau. Li os casamentos para trás desde janeiro de 1893 até janeiro de 1888. Encontrei também o casamento da irmã dele, Anna de Jesus, com Manuel Rodrigues Gonçalves, filho dos pais de Maria Rosa, a 16-2-1890, e o batismo de João, filho de Salvador e de «sua mulher Maria do Carmo», nascido a 17-1-1897 (documentos publicados). Como Maria Rosa é a mulher de Salvador em 1888 e em 1900, Maria do Carmo deve ser ela com outro nome. Outros Leandros, sem ligação provada: Anna de Lima Leandra casou com Manuel d'Almeida em 1894; Jacob Francisco Leandro, filho de Francisco Leandro e Anna Marques, casou com Maria do Carmo d'Almeida em 1895; Luiza de Jesus, irmã de Jacob, casou com Manuel da Silveira em 1891; Henrique Francisco Leandro casou com Maria Adelaide em 1895; Henrique Francisco Coelho Leandro, alfaiate natural de Mozellos, foi testemunha em 1897. António de Figueiredo, seareiro casado de Mozellos, foi testemunha em 1891 e pai da noiva Maria Joaquina em 1897; sem ligação provada. Falta o batismo de Augusto (1895, n.º 20)."
+    ],
+    [
+     "Batismos de Salvador Francisco Leandro (c. 1861) e de Maria Rosa (c. 1864)",
+     "Campo (Viseu): batismos 1858–1867 (PT/ADVIS/PRQ/PVIS06/001/0003), imagens 56 a 60",
+     "Salvador encontrado: nasceu em Mozellos a 13-5-1861 e foi batizado a 26-5-1861 (imagem 57, documento publicado); o assento dá os quatro avós dele, Manuel Francisco Leandro e Antónia Francisca, de Mozellos, e José da Costa e Jerónima Marques, de Moure. No mesmo livro, em julho de 1861, nasceu José Bernardino, filho de outro Silvestre Francisco (Apparicio) e de Anna de Jesus: é outro homem, porque a mulher é outra. Em junho de 1861, Custódio, de Mozellos, tem por avós maternos José Francisco Leandro e Maria da Costa, sem ligação provada. Falta: Maria Rosa, por volta de 1863–1864, no mesmo livro."
     ]
    ],
    "armadilhas": [
@@ -46824,6 +46933,11 @@ window.DADOS = {
      "Campo (Viseu)",
      "Índice de batismos 1880–1911, PT/ADVIS/PRQ/PVIS06/009/0001",
      "ef57df745235426b9da67e0f5e7a0a9c"
+    ],
+    [
+     "Campo (Viseu)",
+     "Batismos 1858–1867, PT/ADVIS/PRQ/PVIS06/001/0003",
+     "903e414cfa01440e94332a51d607f1cb"
     ],
     [
      "Campo (Viseu)",
