@@ -7698,7 +7698,8 @@ window.DADOS = {
       "p-1800-batismo-jose-filho-de-ignacio-da-costa-joanna-thereza-neto-de-jose-da-costa-brazia-maria-francisco-nunes-maria-de-jesus",
       "p-1802-batismo-maria-filha-de-ignacio-da-costa-joanna-thereza-neta-de-jose-da-costa-brazia-maria-francisco-nunes-maria-de-jesus",
       "p-1803-batismo-gabriel-filho-de-jose-nunes-thereza-de-oliveira-neto-de-francisco-nunes-maria-de-jesus",
-      "p-1805-batismo-gabriel-filho-de-joachim-jose-roza-de-oliveira-neto-de-francisco-nunes-maria-de-jesus"
+      "p-1805-batismo-gabriel-filho-de-joachim-jose-roza-de-oliveira-neto-de-francisco-nunes-maria-de-jesus",
+      "p-1805-batismo-antonio-filho-de-jose-francisco-nunes-marcellina-de-oliveira-neto-de-francisco-nunes-maria-de-jesus"
      ],
      "mesmosPais": true
     },
@@ -8095,7 +8096,8 @@ window.DADOS = {
       "p-1800-batismo-jose-filho-de-ignacio-da-costa-joanna-thereza-neto-de-jose-da-costa-brazia-maria-francisco-nunes-maria-de-jesus",
       "p-1802-batismo-maria-filha-de-ignacio-da-costa-joanna-thereza-neta-de-jose-da-costa-brazia-maria-francisco-nunes-maria-de-jesus",
       "p-1803-batismo-gabriel-filho-de-jose-nunes-thereza-de-oliveira-neto-de-francisco-nunes-maria-de-jesus",
-      "p-1805-batismo-gabriel-filho-de-joachim-jose-roza-de-oliveira-neto-de-francisco-nunes-maria-de-jesus"
+      "p-1805-batismo-gabriel-filho-de-joachim-jose-roza-de-oliveira-neto-de-francisco-nunes-maria-de-jesus",
+      "p-1805-batismo-antonio-filho-de-jose-francisco-nunes-marcellina-de-oliveira-neto-de-francisco-nunes-maria-de-jesus"
      ],
      "mesmosPais": false
     },
@@ -8461,7 +8463,8 @@ window.DADOS = {
       "p-1802-batismo-thereza-filha-de-ignacio-luiz-maria-neta-de-manoel-luiz-roza-maria-andre-da-costa-marianna-duarte",
       "p-1805-batismo-jose-filho-de-ignacio-luiz-joachina-roza-neto-de-manoel-luiz-roza-maria-andre-da-costa-marianna-duarte",
       "p-1805-batismo-manoel-filho-de-ignacio-jose-maria-thereza-neto-de-andre-da-costa-marianna-duarte-gregorio-jose",
-      "p-1805-batismo-maria-filha-de-ignacio-jose-thereza-maria-neta-de-jose-martins-maria-de-sao-jose-andre-da-costa-marianna-duarte"
+      "p-1805-batismo-maria-filha-de-ignacio-jose-thereza-maria-neta-de-jose-martins-maria-de-sao-jose-andre-da-costa-marianna-duarte",
+      "p-1805-batismo-ignacio-filho-de-verissimo-da-costa-anna-dos-santos-neto-de-andre-da-costa-marianna-duarte"
      ],
      "mesmosPais": true
     },
@@ -8870,7 +8873,8 @@ window.DADOS = {
       "p-1803-batismo-francisco-filho-de-vicente-xavier-maria-de-sintra-neto-de-xavier-duarte-vicencia-maria",
       "p-1804-batismo-francisca-filha-de-jose-antonio-de-val-de-leao-ignacia-maria-neta-de-xavier-duarte-vicencia-maria",
       "p-1804-batismo-jose-filho-de-ignacio-duarte-bibiana-maria-neto-de-xavier-duarte-vicencia-maria-jose-dias-andreza-maria",
-      "p-1805-batismo-francisco-filho-de-antonio-xavier-anna-maria-neto-de-xavier-duarte-vicencia-maria"
+      "p-1805-batismo-francisco-filho-de-antonio-xavier-anna-maria-neto-de-xavier-duarte-vicencia-maria",
+      "p-1805-batismo-ignacio-filho-de-francisco-da-costa-joana-maria-neto-de-pedro-francisco-marina-da-costa-xavier-duarte-vicencia-maria"
      ],
      "mesmosPais": true
     },
@@ -9187,7 +9191,8 @@ window.DADOS = {
       "p-1802-batismo-thereza-filha-de-ignacio-luiz-maria-neta-de-manoel-luiz-roza-maria-andre-da-costa-marianna-duarte",
       "p-1805-batismo-jose-filho-de-ignacio-luiz-joachina-roza-neto-de-manoel-luiz-roza-maria-andre-da-costa-marianna-duarte",
       "p-1805-batismo-manoel-filho-de-ignacio-jose-maria-thereza-neto-de-andre-da-costa-marianna-duarte-gregorio-jose",
-      "p-1805-batismo-maria-filha-de-ignacio-jose-thereza-maria-neta-de-jose-martins-maria-de-sao-jose-andre-da-costa-marianna-duarte"
+      "p-1805-batismo-maria-filha-de-ignacio-jose-thereza-maria-neta-de-jose-martins-maria-de-sao-jose-andre-da-costa-marianna-duarte",
+      "p-1805-batismo-ignacio-filho-de-verissimo-da-costa-anna-dos-santos-neto-de-andre-da-costa-marianna-duarte"
      ],
      "mesmosPais": true
     },
@@ -41540,6 +41545,111 @@ window.DADOS = {
    "duvidas": "Leio bem a criança, os pais, os quatro avós, Gueina, as datas e o padrinho. A avó paterna está escrita «Izadora», como «Izedora» em 1802: é Izidora Maria. O sítio está escrito «Val da Serva», que é o Val da Cerva de 1797. Leio com dúvida o sítio dos padrinhos («Corte Sibrão»)."
   },
   {
+   "id": "p-1805-batismo-antonio-filho-de-jose-francisco-nunes-marcellina-de-oliveira-neto-de-francisco-nunes-maria-de-jesus",
+   "lado": "paterno",
+   "ano": 1805,
+   "tipo": "Batismo",
+   "titulo": "Batismo de António, filho de José Francisco Nunes e Marcellina de Oliveira, do Montinho, neto de Francisco Nunes e Maria de Jesus",
+   "data": "Nascido a 20 de outubro de 1805; batizado a 28",
+   "local": "Montinho, Marmelete (Monchique)",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B7, imagem 29, página da esquerda, segundo assento",
+   "link": "https://digitarq.arquivos.pt/details?id=d582770ab5364363bce0e4548bd9f300",
+   "imagens": [
+    {
+     "f": "1805-batismo-antonio-filho-de-jose-francisco-nunes-marcellina-de-oliveira-marmelete-b7-img29.jpg",
+     "legenda": "Imagem 29 do livro B7 de batismos do Marmelete, página da esquerda: António, filho de José Francisco Nunes e de Marcellina de Oliveira, do Montinho; neto paterno de Francisco Nunes e de Maria de Jesus, do Besteiro, e materno de José Duarte de S. Francisco e de Anna de Oliveira, do Montinho. Nasceu a 20 de outubro de 1805 e foi batizado a 28. Padrinhos: Manoel José, deste povo, e a mulher, Anna Thereza."
+    }
+   ],
+   "pessoas": [
+    "p276",
+    "p277",
+    "p138",
+    "p286",
+    "p287"
+   ],
+   "parentes": [
+    "r-vicente-francisco",
+    "r-antonio-irmao-de-margarida-vicente"
+   ],
+   "estado": "provável",
+   "nota": "Não é da linha direta. Tem os mesmos quatro avós que os dois Gabrieis, o de abril de 1803 (filho de José Nunes e Thereza de Oliveira) e o de julho de 1805 (filho de Joachim José e Roza de Oliveira): Francisco Nunes e Maria de Jesus, e José Duarte (aqui «José Duarte de S. Francisco») e Anna de Oliveira. É primo direito deles pelos dois lados. Não sei se o pai, José Francisco Nunes, é o José Nunes de 1803, viúvo de Thereza e casado depois com a irmã dela, ou outro filho de Francisco Nunes. Maria de Jesus é filha de José (ou João) Rodrigues e Catherina de Jesus, do Besteiro, e José Rodrigues é filho provável de António Justo e Izabel Fernandes (276 e 277): António é assim trineto provável deles.",
+   "transcricao": [
+    "Antonio filho de legitimo Matrimonio de José Francisco Nunes, e de Marcellina de Oliveira do Montinho. Neto paterno de Francisco Nunes, e de Maria de Jesus do Besteiro, e materno de José Duarte de S. Francisco, e de Anna de Oliveira do Montinho. Nasceo aos vinte dias do mez de Outubro da era de mil oito centos e sinco, e foi baptizado por mim o Padre Joachim Palermo de Aragão Cura desta Parochial de Nossa Senhora da Encarnação do Marmelete aos vinte e oito dias do dito mez, e era. Forão padrinhos Manoel José deste povo, e sua mulher Anna Thereza. De que para constar fiz este termo que assignei dia ut supra."
+   ],
+   "duvidas": "Leio bem a criança, os pais, os quatro avós, os sítios, as datas e os padrinhos. Não li o nome na margem nem a assinatura, que ficam fora do recorte."
+  },
+  {
+   "id": "p-1805-batismo-ignacio-filho-de-verissimo-da-costa-anna-dos-santos-neto-de-andre-da-costa-marianna-duarte",
+   "lado": "paterno",
+   "ano": 1805,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Ignácio, filho de Veríssimo da Costa e Anna dos Santos, do Pé do Frio, neto de André da Costa e Marianna Duarte",
+   "data": "Nascido a 27 de outubro de 1805; batizado a 3 de novembro",
+   "local": "Pé do Frio, Marmelete (Monchique)",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B7, imagem 29, página da direita, primeiro assento",
+   "link": "https://digitarq.arquivos.pt/details?id=d582770ab5364363bce0e4548bd9f300",
+   "imagens": [
+    {
+     "f": "1805-batismo-ignacio-filho-de-verissimo-da-costa-anna-dos-santos-marmelete-b7-img29.jpg",
+     "legenda": "Imagem 29 do livro B7 de batismos do Marmelete, página da direita, em cima: Ignácio, filho de Veríssimo da Costa e de Anna dos Santos, «moradores no Pé do frio» (acrescentado à margem com a rubrica do cura); neto paterno de André da Costa e de Mariana Duarte, do Espigueiro, e materno de João Rodrigues e de Victoria Dias, do Pacil. Nasceu a 27 de outubro de 1805 e foi batizado a 3 de novembro. Padrinhos: Elias Fernandes e a mulher, Maria Vicência, do Moinho de Cima."
+    }
+   ],
+   "pessoas": [
+    "p130",
+    "p131",
+    "p128",
+    "p129",
+    "p64",
+    "p65",
+    "p32"
+   ],
+   "parentes": [
+    "r-albano",
+    "r-maria-irma-de-manoel-duarte"
+   ],
+   "estado": "provável",
+   "nota": "Não é da linha direta. Irmão de António (1796), Thereza (1798) e Francisco (1800): os mesmos pais e os mesmos quatro avós. O pai, Veríssimo, nascido em 1763, é filho de André da Costa, irmão provável de Maria da Costa (65), e de Marianna Duarte, irmã provável de Manoel Duarte (64): Ignácio é filho de um primo direito de Joaquim Duarte (32) pelos dois lados. Os padrinhos, Elias Fernandes e Maria Vicência, do Moinho de Cima, foram os mesmos dos dois Ignácios desta página; Elias pode ser o filho de Manoel Fernandes e Marianna de Jesus nascido no Moinho de Cima em 1762, mas o assento não o diz.",
+   "transcricao": [
+    "[margem:] Ignacio",
+    "Ignacio filho de legitimo Matrimonio de Verissimo da Costa, e de Anna dos Santos [à margem: moradores no Pé do frio. Aragão]. Neto pela parte paterna de André da Costa, e de Mariana Duarte do Espigueiro, e pela parte materna de João Rodrigues, e de Victoria Dias do Pacil. Nasceo aos vinte e sete dias do mez de Outubro da era de mil oito centos e sinco, e foi baptizado, e postos os Santos oleos por mim o Padre Joachim Palermo de Aragão Cura desta Parochial Igreja de Nossa Senhora da Encarnação do Marmelete aos tres dias do mez de Novembro da sobredita era. Forão padrinhos Elias Fernandes, e sua mulher Maria Vicencia do Moinho de sima. De que para constar fiz este termo que assignei dia ut supra.",
+    "O Cura Joachim Palermo de Aragão"
+   ],
+   "duvidas": "Leio bem a criança, os pais, os quatro avós, as datas e os padrinhos. A morada dos pais foi acrescentada à margem, com a rubrica «Aragão»; leio-a «moradores no Pé do frio». Leio com alguma dúvida o sítio dos avós paternos, «Espigueiro»."
+  },
+  {
+   "id": "p-1805-batismo-ignacio-filho-de-francisco-da-costa-joana-maria-neto-de-pedro-francisco-marina-da-costa-xavier-duarte-vicencia-maria",
+   "lado": "paterno",
+   "ano": 1805,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Ignácio, filho de Francisco da Costa e Joana Maria, de Marianes, neto de Pedro Francisco e Marina da Costa e de Xavier Duarte e Vicência Maria",
+   "data": "Nascido a 30 de outubro de 1805; batizado a 6 de novembro",
+   "local": "Marianes, Marmelete (Monchique)",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B7, imagem 29, página da direita, segundo assento",
+   "link": "https://digitarq.arquivos.pt/details?id=d582770ab5364363bce0e4548bd9f300",
+   "imagens": [
+    {
+     "f": "1805-batismo-ignacio-filho-de-francisco-da-costa-joana-maria-marmelete-b7-img29.jpg",
+     "legenda": "Imagem 29 do livro B7 de batismos do Marmelete, página da direita, em baixo: Ignácio, filho de Francisco da Costa e de Joana Maria, de Marianes; neto paterno de Pedro Francisco e de Marina da Costa, de Padescas, e materno (o escrivão escreveu «paterna» duas vezes) de Xavier Duarte e de Vicência Maria, de Marianes. Nasceu a 30 de outubro de 1805 e foi batizado a 6 de novembro. Padrinhos: Elias Fernandes e a mulher, Maria Vicência, do Moinho de Cima."
+    }
+   ],
+   "pessoas": [
+    "p282",
+    "p283",
+    "p131"
+   ],
+   "parentes": [
+    "r-maria-de-freitas"
+   ],
+   "estado": "provável",
+   "nota": "Não é da linha direta. Irmão de José (1803): os mesmos pais, Francisco da Costa e Joanna Maria, de Marianes, e os mesmos avós maternos, Xavier Duarte e Vicência Maria. A mãe deve ser a gémea Joanna nascida em 1767, irmã de Ignácia Maria. Vicência Maria é filha de José da Costa e Mariana de Freitas, irmã provável de Izabel de Freitas (131); Ignácio é assim trineto provável de Domingos Alvares e Maria de Freitas (282 e 283). Os avós paternos não batem com 1803: lá li «Catharina da Costa, das Pedras», aqui «Marina da Costa, de Padescas». Não sei qual dos dois assentos está certo. Os padrinhos, Elias Fernandes e Maria Vicência, do Moinho de Cima, foram os mesmos dos dois Ignácios desta página; Elias pode ser o filho de Manoel Fernandes e Marianna de Jesus nascido no Moinho de Cima em 1762, mas o assento não o diz.",
+   "transcricao": [
+    "[margem:] Ignacio",
+    "Ignacio filho de legitimo Matrimonio de Francisco da Costa, e de Joana Maria do sitio de Marianes. Neto pela parte paterna de Pedro Francisco, e de Marina da Costa de Padescas, e pela parte paterna [sic] de Xavier Duarte, e de Vicencia Maria de Marianes. Nasceo aos trinta dias do mez de Outubro da era de mil oito centos e sinco Annos, e foi baptizado, e postos os Santos oleos por mim o Padre Joachim Palermo de Aragão Cura desta Parochial Igreja de Nossa Senhora da Encarnação do Marmelete aos seis dias do mez de Novembro da dita era. Forão padrinhos Elias Fernandes, e sua mulher Maria Vicencia do Moinho de sima. De que para constar fiz este termo que assignei dia ut supra.",
+    "O Cura Joachim Palermo de Aragão"
+   ],
+   "duvidas": "Leio bem a criança, os pais, os avós maternos, as datas e os padrinhos. O escrivão escreveu «pela parte paterna» também antes dos avós maternos. Leio com alguma dúvida «Marina» e «Padescas»."
+  },
+  {
    "id": "p-1805-casamento",
    "lado": "paterno",
    "ano": 1805,
@@ -47612,7 +47722,7 @@ window.DADOS = {
     [
      "Batismos dos parentes de 1803 a 1808",
      "Marmelete B7 (1803–1808), imagem a imagem",
-     "Em curso: lidas as imagens 3 a 28 (julho de 1803 a outubro de 1805). As imagens 3 a 8 são a cópia, mandada fazer em julho de 1803, dos assentos de novembro de 1802 a junho de 1803 do livro anterior, já lidos no B6. Na imagem 10: Josefa, filha de Joaquim de São José, neta de Paulo Vicente e Barbara Duarte (documento publicado). Ainda na imagem 10: Thereza, filha de Manoel Rodrigues e Maria da Encarnação, neta de José de Freitas e Francisca Rodrigues (documento publicado). Na imagem 11: Christina, filha de Francisco Paulo e Maria Joaquina, neta de Paulo Vicente e Barbara Duarte (documento publicado). Ainda na imagem 11: Anna, filha de António Fernandes, irmão de Ignácia Maria (35), e de Izabel Josefa (documento publicado). Na imagem 12: Maria, filha de José Duarte e Maria Thereza, neta de José António do Val de Leão e Izabel Duarte (documento publicado). Na imagem 24: José, filho de Ignácio Luiz e Joachina Roza, irmão de Thereza (1802), neto de André da Costa e Marianna Duarte (documento publicado). Também na imagem 24, sem ligação de sangue encontrada: Francisco, filho de José [Roza?] e Joanna Thimotea, do Giraldo, neto de José Gonçalves e Catherina Maria, do Besteirinho, e de João de Oliveira e Juliana Maria; Joachim, filho de Balthazar Rodrigues e Francisca Marreira, da Mariola; Monica, exposta; Manoel, filho de António José e Anna Duarte, da Gestreira, neto de José António e Ignácia Maria, do mesmo sítio; e Domingas, filha de José Duarte e Antónia Maria, de Gueina, neta de António Duarte e Izabel Fernandes. Na imagem 25: Manoel, filho de Ignácio José e Maria Thereza, neto de André da Costa e Marianna Duarte (documento publicado), e Francisco, filho de José António e Felicidade Maria, da Rocha Amarela, neto de Jacinto Duarte e Maria Fernandes (documento publicado), e Francisco, filho de Joachim José e Maria Joachina, neto de José Nunes e Feliciana Maria, de Aljezur, e de Manoel Duarte Costa e Anna Maria do Nascimento, dos Gralhos (documento publicado, hipótese). Talvez da família, sem documento publicado: Manoel, filho de Manoel da Silva e Maria Joachina, do Selão, nascido a 20 de fevereiro, neto de Manoel da Silva e Guiteria Duarte, de S. Teotónio, e de José Lourenço e Josefa Maria; o pai, o Selão e o avô materno coincidem com os filhos de Manoel da Silva e Joaquina de São José, filha de José Lourenço e Anna Camacha (Maria 1792, Anna 1796, Manoel 1799, José 1800), mas aqui a mãe chama-se Maria Joachina, a avó materna Josefa Maria, e já há um Manoel de 1799. Também na imagem 25, sem ligação de sangue encontrada: Marianna, filha de Manoel Fernandes e Anna Maria, dos Picos, neta de Ignácio Fernandes e Maria Brava, de Aljezur, e de Albino da Costa e Maria da Costa, da Malhada Velha. Na imagem 26: Maria, filha de Manoel Pacheco e Ignácia Maria, irmã de Francisca Maria (já publicada antes); Francisco, filho de José da Costa e Roza Maria, dos Gralhos; Francisco, filho de António Xavier e Anna Maria, neto de Xavier Duarte e Vicência Maria; Mathias, filho de Daniel Rodrigues e Claudina Maria; e o começo do batismo de José, filho de Manoel Rodrigues e Maria da Encarnação (documentos publicados). A imagem 27 começa a meio de um assento de julho de 1805: falta nas imagens pelo menos uma folha, com o fim do batismo de José e os batismos de maio e junho de 1805. Na imagem 27: o fim de um assento de julho de 1805, sem o nome da criança (padrinhos Francisco Duarte e Jacinta Maria, da Ribeira de Santa Maria); Ignácio, filho de Ignácio Marreiro e Maria Thereza, neto de Lourenço Rodrigues e Domingas Maria; Gabriel, filho de Joachim José e Roza de Oliveira, neto de Francisco Nunes e Maria de Jesus; e Maria, filha de Ignácio José e Thereza Maria, neta de José Martins e Maria de São José e de André da Costa e Mariana Duarte, que acaba na imagem 28 (documentos publicados). Sem ligação que eu conheça: Victoria, filha de um Gonçalves(?) e Maria Joana, neta de Francisco Pereira e de Ignácio Martins e Joana Maria; e Izabel, filha de António Francisco e Maria da Roza, neta de Florêncio Francisco e Maria Fernandes, de Marianes, e de Silvestre Duarte e Roza Maria, de Aljezur. Na imagem 28: o fim do batismo de Maria (agosto de 1805); Catherina, filha póstuma de João Fernandes e Roza Maria, dos Três Figos; e Francisco, filho de Manoel Justo e Roza Maria, sobrinho de Ignácia Maria (documentos publicados). Sem ligação que eu conheça: José, filho de Domingos António e Maria Thereza, de Marianes, neto de António Duarte e Izabel Marreiro e de Ignácio Furtado e Izabel de Sousa, de Aljezur, com padrinhos Thomé Lourenço e Genoveva Maria (parentes, mas só padrinhos); e Maria, filha de José Rodrigues Cavaleiro e Izabel Joachina, neta de José Rodrigues Cavaleiro e Genoveva Duarte e de Vicente Gonçalves e Ursula Maria, do Besteirinho."
+     "Em curso: lidas as imagens 3 a 29 (julho de 1803 a novembro de 1805). As imagens 3 a 8 são a cópia, mandada fazer em julho de 1803, dos assentos de novembro de 1802 a junho de 1803 do livro anterior, já lidos no B6. Na imagem 10: Josefa, filha de Joaquim de São José, neta de Paulo Vicente e Barbara Duarte (documento publicado). Ainda na imagem 10: Thereza, filha de Manoel Rodrigues e Maria da Encarnação, neta de José de Freitas e Francisca Rodrigues (documento publicado). Na imagem 11: Christina, filha de Francisco Paulo e Maria Joaquina, neta de Paulo Vicente e Barbara Duarte (documento publicado). Ainda na imagem 11: Anna, filha de António Fernandes, irmão de Ignácia Maria (35), e de Izabel Josefa (documento publicado). Na imagem 12: Maria, filha de José Duarte e Maria Thereza, neta de José António do Val de Leão e Izabel Duarte (documento publicado). Na imagem 24: José, filho de Ignácio Luiz e Joachina Roza, irmão de Thereza (1802), neto de André da Costa e Marianna Duarte (documento publicado). Também na imagem 24, sem ligação de sangue encontrada: Francisco, filho de José [Roza?] e Joanna Thimotea, do Giraldo, neto de José Gonçalves e Catherina Maria, do Besteirinho, e de João de Oliveira e Juliana Maria; Joachim, filho de Balthazar Rodrigues e Francisca Marreira, da Mariola; Monica, exposta; Manoel, filho de António José e Anna Duarte, da Gestreira, neto de José António e Ignácia Maria, do mesmo sítio; e Domingas, filha de José Duarte e Antónia Maria, de Gueina, neta de António Duarte e Izabel Fernandes. Na imagem 25: Manoel, filho de Ignácio José e Maria Thereza, neto de André da Costa e Marianna Duarte (documento publicado), e Francisco, filho de José António e Felicidade Maria, da Rocha Amarela, neto de Jacinto Duarte e Maria Fernandes (documento publicado), e Francisco, filho de Joachim José e Maria Joachina, neto de José Nunes e Feliciana Maria, de Aljezur, e de Manoel Duarte Costa e Anna Maria do Nascimento, dos Gralhos (documento publicado, hipótese). Talvez da família, sem documento publicado: Manoel, filho de Manoel da Silva e Maria Joachina, do Selão, nascido a 20 de fevereiro, neto de Manoel da Silva e Guiteria Duarte, de S. Teotónio, e de José Lourenço e Josefa Maria; o pai, o Selão e o avô materno coincidem com os filhos de Manoel da Silva e Joaquina de São José, filha de José Lourenço e Anna Camacha (Maria 1792, Anna 1796, Manoel 1799, José 1800), mas aqui a mãe chama-se Maria Joachina, a avó materna Josefa Maria, e já há um Manoel de 1799. Também na imagem 25, sem ligação de sangue encontrada: Marianna, filha de Manoel Fernandes e Anna Maria, dos Picos, neta de Ignácio Fernandes e Maria Brava, de Aljezur, e de Albino da Costa e Maria da Costa, da Malhada Velha. Na imagem 26: Maria, filha de Manoel Pacheco e Ignácia Maria, irmã de Francisca Maria (já publicada antes); Francisco, filho de José da Costa e Roza Maria, dos Gralhos; Francisco, filho de António Xavier e Anna Maria, neto de Xavier Duarte e Vicência Maria; Mathias, filho de Daniel Rodrigues e Claudina Maria; e o começo do batismo de José, filho de Manoel Rodrigues e Maria da Encarnação (documentos publicados). A imagem 27 começa a meio de um assento de julho de 1805: falta nas imagens pelo menos uma folha, com o fim do batismo de José e os batismos de maio e junho de 1805. Na imagem 27: o fim de um assento de julho de 1805, sem o nome da criança (padrinhos Francisco Duarte e Jacinta Maria, da Ribeira de Santa Maria); Ignácio, filho de Ignácio Marreiro e Maria Thereza, neto de Lourenço Rodrigues e Domingas Maria; Gabriel, filho de Joachim José e Roza de Oliveira, neto de Francisco Nunes e Maria de Jesus; e Maria, filha de Ignácio José e Thereza Maria, neta de José Martins e Maria de São José e de André da Costa e Mariana Duarte, que acaba na imagem 28 (documentos publicados). Sem ligação que eu conheça: Victoria, filha de um Gonçalves(?) e Maria Joana, neta de Francisco Pereira e de Ignácio Martins e Joana Maria; e Izabel, filha de António Francisco e Maria da Roza, neta de Florêncio Francisco e Maria Fernandes, de Marianes, e de Silvestre Duarte e Roza Maria, de Aljezur. Na imagem 28: o fim do batismo de Maria (agosto de 1805); Catherina, filha póstuma de João Fernandes e Roza Maria, dos Três Figos; e Francisco, filho de Manoel Justo e Roza Maria, sobrinho de Ignácia Maria (documentos publicados). Sem ligação que eu conheça: José, filho de Domingos António e Maria Thereza, de Marianes, neto de António Duarte e Izabel Marreiro e de Ignácio Furtado e Izabel de Sousa, de Aljezur, com padrinhos Thomé Lourenço e Genoveva Maria (parentes, mas só padrinhos); e Maria, filha de José Rodrigues Cavaleiro e Izabel Joachina, neta de José Rodrigues Cavaleiro e Genoveva Duarte e de Vicente Gonçalves e Ursula Maria, do Besteirinho. Na imagem 29: António, filho de José Francisco Nunes e Marcellina de Oliveira, neto de Francisco Nunes e Maria de Jesus; Ignácio, filho de Veríssimo da Costa e Anna dos Santos; e Ignácio, filho de Francisco da Costa e Joana Maria (documentos publicados). Sem ligação de sangue que eu conheça: Manoel, filho de José Vicente e Maria Roza, da Malhada Velha, neto de Domingos Vicente e Marcelina de Jesus; João, filho de José Correia e Thereza do Espírito Santo, neto materno de Vicente Duarte e Francisca do Espírito Santo, da Rua Nova; e Joachim, filho de António de Oliveira e Jacinta Maria, do Geraldo, neto de João de Oliveira e Juliana Maria e de Vicente Gonçalves e Ursula Maria, do Besteirinho (continua na imagem 30)."
     ],
     [
      "Batismo de Maria do Céu, filha de Leandros, entre 1895 e 1911",
