@@ -6531,7 +6531,7 @@ window.DADOS = {
    ],
    "nome": "Maria de Freitas, Mariana de Freitas e Domingos Alvares",
    "relacao": "irmãos prováveis de Catherina Fella e de Izabel de Freitas",
-   "texto": "Filha de Domingos Alvares e de Maria de Freitas, como Catherina Fella (141). Casou no Marmelete em outubro de 1719 com Gregório Lourenço, viúvo de Izabel Dias, morador na Bordeira(?). Era também irmã de Izabel de Freitas (131), que casou em 1725. Mariana de Freitas, solteira, filha de Domingos Alvares, dos Grelhos, foi madrinha em novembro de 1727 de André, filho de Izabel de Freitas: deve ser outra irmã. Em outubro de 1728 foi também madrinha de Marianna, filha de Catherina Fella. Em fevereiro de 1730 Mariana de Freitas foi madrinha outra vez, nos Grelhos, com um irmão, Domingos Alvares, solteiro: o assento dá os dois como filhos de Domingos Alvares. Domingos Alvares, solteiro, dos Grelhos, foi outra vez padrinho em novembro de 1731, de um filho de Manoel Alvares e Maria Nunes, e em fevereiro de 1732, da sobrinha Guiomar. Em janeiro de 1734 Gracia Dias, de Domingos Alvares, da Rua Nova, foi madrinha da sobrinha Maria; não sei se este Domingos Alvares é o irmão. Em junho de 1735 Mariana de Freitas, ainda solteira e moradora nos Gralhos, foi madrinha de Maria, filha de Domingos Alvares e Gracia Dias; o assento dá-a filha de Domingos Alvares, já defunto, e de Maria de Freitas. A 18 de julho de 1735 Marianna de Freitas casou nos Gralhos com José da Costa, filho de António Pires «o velho» e de Maria Correira; o assento dá-a filha de Domingos Alvares, já defunto, e de Maria de Freitas. Em abril de 1736 batizaram a filha Vicência. Em janeiro de 1738 batizaram o filho Manoel, com padrinhos Manoel Dias e Maria Rodrigues, da Rua Nova. Em janeiro de 1740 batizaram o filho José, com padrinhos Manoel Alvares e Maria Nunes. Em janeiro de 1742 batizaram o filho António, em casa, no dia em que nasceu. Em março e abril de 1741 José da Costa e Marianna de Freitas, dos Grelhos, foram padrinhos de dois filhos de vizinhos. Em maio de 1742 Domingos Alvares e Gracia Dias, já moradores nos Grelhos, batizaram a filha Francisca; o lugar reforça que este Domingos Alvares seja o irmão, mas nenhum assento o diz. Em dezembro de 1744 Domingos Alvares e Gracia Dias, dos Gralhos, batizaram os gémeos António e Domingas; o assento dá-os por netos, pela parte paterna, de Domingos Alvares e Maria de Freitas. Fica assim provado que o pai é o irmão, e que a Francisca de 1742 é filha do mesmo casal. Gracia Dias era filha de Lourenço Rodrigues e de Maria Pachela. Em março de 1745 batizaram o filho Luiz; o assento dá-o neto, pela parte materna, de Domingos Alvares e Maria de Freitas. Em novembro de 1746 Mariana de Freitas e o marido, José da Costa, dos Gralhos, foram padrinhos de José, neto de Manoel Duarte e Maria Alvares. Em maio de 1751 Mariana de Freitas e José da Costa batizaram a filha Maria, nos Gralhos; o assento dá José da Costa por filho de António Pires e de Maria Cordeira (Marmelete B3, imagem 216). Em junho de 1758 Ignacio Rodrigues e Maria Pacheca batizaram a filha Suzana; o assento dá-a por neta materna de «Domingos Alves e de Graça Dias, dos Grallos». Os padrinhos foram Manoel Rodrigues Dias e Suzana Maria (Marmelete B4, imagem 16).",
+   "texto": "Filha de Domingos Alvares e de Maria de Freitas, como Catherina Fella (141). Casou no Marmelete em outubro de 1719 com Gregório Lourenço, viúvo de Izabel Dias, morador na Bordeira(?). Era também irmã de Izabel de Freitas (131), que casou em 1725. Mariana de Freitas, solteira, filha de Domingos Alvares, dos Grelhos, foi madrinha em novembro de 1727 de André, filho de Izabel de Freitas: deve ser outra irmã. Em outubro de 1728 foi também madrinha de Marianna, filha de Catherina Fella. Em fevereiro de 1730 Mariana de Freitas foi madrinha outra vez, nos Grelhos, com um irmão, Domingos Alvares, solteiro: o assento dá os dois como filhos de Domingos Alvares. Domingos Alvares, solteiro, dos Grelhos, foi outra vez padrinho em novembro de 1731, de um filho de Manoel Alvares e Maria Nunes, e em fevereiro de 1732, da sobrinha Guiomar. Em janeiro de 1734 Gracia Dias, de Domingos Alvares, da Rua Nova, foi madrinha da sobrinha Maria; não sei se este Domingos Alvares é o irmão. Em junho de 1735 Mariana de Freitas, ainda solteira e moradora nos Gralhos, foi madrinha de Maria, filha de Domingos Alvares e Gracia Dias; o assento dá-a filha de Domingos Alvares, já defunto, e de Maria de Freitas. A 18 de julho de 1735 Marianna de Freitas casou nos Gralhos com José da Costa, filho de António Pires «o velho» e de Maria Correira; o assento dá-a filha de Domingos Alvares, já defunto, e de Maria de Freitas. Em abril de 1736 batizaram a filha Vicência. Em janeiro de 1738 batizaram o filho Manoel, com padrinhos Manoel Dias e Maria Rodrigues, da Rua Nova. Em janeiro de 1740 batizaram o filho José, com padrinhos Manoel Alvares e Maria Nunes. Em janeiro de 1742 batizaram o filho António, em casa, no dia em que nasceu. Em março e abril de 1741 José da Costa e Marianna de Freitas, dos Grelhos, foram padrinhos de dois filhos de vizinhos. Em maio de 1742 Domingos Alvares e Gracia Dias, já moradores nos Grelhos, batizaram a filha Francisca; o lugar reforça que este Domingos Alvares seja o irmão, mas nenhum assento o diz. Em dezembro de 1744 Domingos Alvares e Gracia Dias, dos Gralhos, batizaram os gémeos António e Domingas; o assento dá-os por netos, pela parte paterna, de Domingos Alvares e Maria de Freitas. Fica assim provado que o pai é o irmão, e que a Francisca de 1742 é filha do mesmo casal. Gracia Dias era filha de Lourenço Rodrigues e de Maria Pachela. Em março de 1745 batizaram o filho Luiz; o assento dá-o neto, pela parte materna, de Domingos Alvares e Maria de Freitas. Em novembro de 1746 Mariana de Freitas e o marido, José da Costa, dos Gralhos, foram padrinhos de José, neto de Manoel Duarte e Maria Alvares. Em maio de 1751 Mariana de Freitas e José da Costa batizaram a filha Maria, nos Gralhos; o assento dá José da Costa por filho de António Pires e de Maria Cordeira (Marmelete B3, imagem 216). Em junho de 1758 Ignacio Rodrigues e Maria Pacheca batizaram a filha Suzana; o assento dá-a por neta materna de «Domingos Alves e de Graça Dias, dos Grallos». Os padrinhos foram Manoel Rodrigues Dias e Suzana Maria (Marmelete B4, imagem 16). Em fevereiro de 1759 Xavier Duarte e Vicência Maria batizaram o filho José, neto materno de «Jozé da Costa e de Mariana de Freitas, dos Gralhos» (Marmelete B4, imagem 21). Em outubro de 1759 Domingos Alves e Maria de São João, dos Gralhos, batizaram a filha Ignácia; leio, com dúvida, que era neta paterna de Domingos Alvares e Maria de Freitas. Se for assim, Domingos Alvares, o irmão, casou outra vez depois de Gracia Dias (hipótese).",
    "estado": "provável",
    "membros": [
     {
@@ -6559,7 +6559,8 @@ window.DADOS = {
       "p-1742-batismo-antonio-filho-de-jose-da-costa-marianna-de-freitas",
       "p-1745-batismo-luiz-filho-de-jose-da-costa-marianna-de-freitas",
       "p-1746-batismo-jose-filho-de-domingos-da-costa-maria-duarte-neto-de-manoel-duarte-maria-alvares",
-      "p-1751-batismo-maria-filha-de-jose-da-costa-marianna-de-freitas"
+      "p-1751-batismo-maria-filha-de-jose-da-costa-marianna-de-freitas",
+      "p-1759-batismo-jose-filho-de-xavier-duarte-vicencia-maria-neto-de-jose-da-costa-marianna-de-freitas"
      ],
      "mesmosPais": true
     },
@@ -6572,7 +6573,8 @@ window.DADOS = {
       "p-1732-batismo-guiomar-filha-de-antonio-pires-izabel-de-freitas",
       "p-1742-batismo-francisca-filha-de-domingos-alvares-gracia-dias",
       "p-1744-batismo-antonio-domingas-gemeos-filhos-de-domingos-alvares-gracia-dias",
-      "p-1758-batismo-suzana-filha-de-ignacio-rodrigues-maria-pacheca-neta-de-domingos-alvares-gracia-dias"
+      "p-1758-batismo-suzana-filha-de-ignacio-rodrigues-maria-pacheca-neta-de-domingos-alvares-gracia-dias",
+      "p-1759-batismo-ignacia-filha-de-domingos-alves-maria-de-sao-joao-neta-de-domingos-alvares-maria-de-freitas"
      ],
      "mesmosPais": true
     }
@@ -17275,6 +17277,72 @@ window.DADOS = {
    "duvidas": "Há uma mancha de tinta sobre «mil sette», mas o ano lê-se. Não sei se o pai se chamava João ou José: o assento de 1750 escreve José."
   },
   {
+   "id": "p-1759-batismo-jose-filho-de-xavier-duarte-vicencia-maria-neto-de-jose-da-costa-marianna-de-freitas",
+   "lado": "paterno",
+   "ano": 1759,
+   "tipo": "Batismo",
+   "titulo": "Batismo de José, filho de Xavier Duarte e Vicência Maria, neto de José da Costa e Mariana de Freitas, dos Gralhos",
+   "data": "Nascido a 2 de fevereiro de 1759; santos óleos a 8",
+   "local": "Marmelete, Monchique (pais moradores em Marianes(?))",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B4, imagem 21, página esquerda, primeiro assento",
+   "link": "https://digitarq.arquivos.pt/details?id=21d4b04cf3834d848bf996fc720c27e4",
+   "imagens": [
+    {
+     "f": "1759-batismo-jose-filho-de-xavier-duarte-vicencia-maria-marmelete-b4-img021.jpg",
+     "legenda": "Imagem 21 do livro B4 de batismos do Marmelete, página esquerda, em cima: batismo de José, filho de Xavier Duarte e de Vicência Maria, nascido a 2 de fevereiro de 1759, neto paterno de João Rodrigues e Maria Martins e materno de «Jozé da Costa e de Mariana de Freitas, dos Gralhos». Padrinho: o prior da igreja, Domingos Coelho de Almeida."
+    }
+   ],
+   "pessoas": [
+    "p282",
+    "p283",
+    "p131"
+   ],
+   "parentes": [
+    "r-maria-de-freitas"
+   ],
+   "estado": "provável",
+   "nota": "Não é da linha direta. A mãe, Vicência Maria, deve ser a Vicência batizada em abril de 1736, filha de José da Costa e Mariana de Freitas. Mariana de Freitas é irmã de Izabel de Freitas (131); José é assim primo em segundo grau de Joaquim Duarte (32).",
+   "transcricao": [
+    "[margem:] José",
+    "José, filho de Xavier Duarte e de sua legitima mulher Vicencia Maria, moradores em Marianes(?), limite desta freguezia do Marmelete, netto pella parte paterna de João Rodrigues e de Maria Martins, do mesmo sitio, e pella materna de José da Costa e de Mariana de Freitas, dos Grallos: nasceo aos dous dias do mez de Fevereiro de mil e sete centos e sincoenta e nove annos; foi baptizado por mim o Coadjutor Manoel Ferreyra de [...](?) desta Igreja de Nossa Senhora da Encarnação, Parochial de seus pais, e lhe pus os Santos Oleos aos oito dias do ditto mez e era asima. Foi padrinho o Reverendo Prior desta Igreja, Domingos Coelho de Almeida: de que fiz este termo, em que assignei dia, mez e era ut supra.",
+    "O Coadjutor Manoel Ferreyra de [...](?)"
+   ],
+   "duvidas": "A letra é de outro padre e mais difícil. Leio «Marianes» para o sítio e «dous dias» para o dia, com dúvida. Não leio o último apelido do coadjutor."
+  },
+  {
+   "id": "p-1759-batismo-ignacia-filha-de-domingos-alves-maria-de-sao-joao-neta-de-domingos-alvares-maria-de-freitas",
+   "lado": "paterno",
+   "ano": 1759,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Ignácia, filha de Domingos Alves e Maria de São João, neta paterna de Domingos Alvares e Maria de Freitas(?), dos Gralhos",
+   "data": "Nascida a 10(?) de outubro de 1759",
+   "local": "Marmelete, Monchique (sítio dos Gralhos)",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B4, imagem 21, página direita, último assento",
+   "link": "https://digitarq.arquivos.pt/details?id=21d4b04cf3834d848bf996fc720c27e4",
+   "imagens": [
+    {
+     "f": "1759-batismo-ignacia-filha-de-domingos-alves-maria-de-sao-joao-marmelete-b4-img021.jpg",
+     "legenda": "Imagem 21 do livro B4 de batismos do Marmelete, página direita, em baixo: batismo de Ignácia, filha de Domingos Alves e de Maria de São João, dos Gralhos, nascida em outubro de 1759, neta paterna de «Domingos Alvres e de Maria de Fre[i]tas(?)» e materna de António Afonso e Bárbara. Padrinhos: Domingos Marreiro e a mulher, Catherina Pacheca. A letra é difícil."
+    }
+   ],
+   "pessoas": [
+    "p282",
+    "p283"
+   ],
+   "parentes": [
+    "r-maria-de-freitas"
+   ],
+   "estado": "hipótese",
+   "nota": "Não é da linha direta. Se a leitura «Maria de Freitas» estiver certa, o pai é filho de Domingos Alvares e Maria de Freitas (282 e 283): seria o irmão Domingos Alvares, dos Gralhos, viúvo de Gracia Dias e casado outra vez com Maria de São João. Nenhum assento que li o diz; não li o óbito de Gracia Dias nem este segundo casamento.",
+   "transcricao": [
+    "[margem:] Ignacia",
+    "Ignacia, filha de Domingos Alves de Sam Joam(?), do sitio dos Grallos, legitima(?) filha de Domingos Alves e de Maria de Sam Joam, desta freguezia do Marmelete, netta pella parte paterna de Domingos Alvres e de Maria de Fre[i]tas(?), deste sitio, e pella materna de Antonio Affonso e de Barbara [...](?), de [...] de Sima, desta freguezia: nasceo aos dez(?) de Outubro de mil e sete centos e sincoenta e nove annos; e foi baptizada e posto os Santos Oleos por mim, Coadjutor abaixo assignado. Foram padrinhos Domingos Marreyro e sua mulher Catherina Pacheca, de Val [...](?), desta freguezia: de que fiz este termo, que assignei dia, mez e era ut supra.",
+    "O Coadjutor Manoel Ferreyra de [...](?)",
+    "[nota à margem direita, quase ilegível:] Foi baptizada e posto os Santos Oleos [...] do mez de Outubro."
+   ],
+   "duvidas": "A letra é muito difícil e o assento repete-se no princípio. Leio «Maria de Fre-» no fim de uma linha e «tas» no princípio da seguinte, com dúvida. O dia do nascimento lê-se «dez», com dúvida. Por isso fica como hipótese."
+  },
+  {
    "id": "p-1760-claudina",
    "lado": "paterno",
    "ano": 1760,
@@ -24719,7 +24787,7 @@ window.DADOS = {
     [
      "Batismos dos filhos de 64 e 65, entre eles Joaquim Duarte (32), e dos primos, depois de 1756",
      "Marmelete B4 (1756–1778), relido imagem a imagem com estes nomes; falta março e abril de 1756 entre o B3 e o B4",
-     "Em curso (imagens 1 a 20, de maio de 1756 a fevereiro de 1759). Na imagem 3: Ignacio, filho de António da Costa e de Izabel Fernandes, neto de António Justo e Izabel Fernandes (276 e 277), nascido na Esmoitada a 5 de setembro de 1756 (documento publicado). Na imagem 4: Domingas, filha de Alexandre Duarte e Izabel Maria, bisneta de António Justo e Izabel Fernandes, nascida no Enxameador a 9 de dezembro de 1756 (documento publicado). Na imagem 5: Manoel, filho de Pedro Duarte e Faustina Marreyra, neto de Manoel Luiz e Maria Camacha (284 e 285), nascido na Mariola a 25 de dezembro de 1756 (documento publicado). Na imagem 6: Vicente, neto de Vicente Francisco e Ignez Duarte; Izabel, filha de Albano da Costa, prima direita de Joaquim Duarte; e Francisco, filho de Anna Camacha, neto de Manoel Luiz e Maria Camacha (documentos publicados). Na imagem 8: André, filho de Manoel de Freitas e Feliciana Duarte, duplamente primo direito de Joaquim Duarte, e Ignacio, bisneto de António Justo e Izabel Fernandes (documentos publicados). Na imagem 9: Marianna, filha de Simão Duarte e Catherina Vicente, neta de Manoel Luiz e Maria Camacha e de Vicente Francisco e Maria Rodrigues (documento publicado). Na imagem 10: Maria, filha de José da Costa, irmão provável de Ponciano da Costa (documento publicado). Na imagem 11: Izabel, filha de Guiteria de Jesus e Vicente Marreyro, e uma filha de André da Costa e Marianna Duarte, talvez Innocencia, ambas primas direitas de Joaquim Duarte (documentos publicados). Na imagem 12: Domingos, filho de Manoel Duarte e Maria da Costa, irmão de Joaquim Duarte, nascido a 6 de novembro de 1757, e o fim do batismo de Maria, filha de Paulo Vicente e Barbara Duarte (documentos publicados). Na imagem 13: Manoel, filho de Jacinto Duarte e Maria Fernandes, bisneto de António Justo e Izabel Fernandes (documento publicado). Na imagem 14: Maria, filha de José da Costa de Freitas, prima direita de Joaquim Duarte (documento publicado). Na imagem 16: Suzana, neta de Domingos Alvares e Gracia Dias, e Gertrudes, neta de António da Costa e Izabel Fernandes (documentos publicados). Na imagem 19: Barbara, neta de António da Costa e Izabel Fernandes (documento publicado). Na imagem 20: Julião, neto de António Justo e Izabel Fernandes (documento publicado)."
+     "Em curso (imagens 1 a 21, de maio de 1756 a outubro de 1759; a imagem 21 salta de fevereiro, na página esquerda, para setembro, na direita). Na imagem 3: Ignacio, filho de António da Costa e de Izabel Fernandes, neto de António Justo e Izabel Fernandes (276 e 277), nascido na Esmoitada a 5 de setembro de 1756 (documento publicado). Na imagem 4: Domingas, filha de Alexandre Duarte e Izabel Maria, bisneta de António Justo e Izabel Fernandes, nascida no Enxameador a 9 de dezembro de 1756 (documento publicado). Na imagem 5: Manoel, filho de Pedro Duarte e Faustina Marreyra, neto de Manoel Luiz e Maria Camacha (284 e 285), nascido na Mariola a 25 de dezembro de 1756 (documento publicado). Na imagem 6: Vicente, neto de Vicente Francisco e Ignez Duarte; Izabel, filha de Albano da Costa, prima direita de Joaquim Duarte; e Francisco, filho de Anna Camacha, neto de Manoel Luiz e Maria Camacha (documentos publicados). Na imagem 8: André, filho de Manoel de Freitas e Feliciana Duarte, duplamente primo direito de Joaquim Duarte, e Ignacio, bisneto de António Justo e Izabel Fernandes (documentos publicados). Na imagem 9: Marianna, filha de Simão Duarte e Catherina Vicente, neta de Manoel Luiz e Maria Camacha e de Vicente Francisco e Maria Rodrigues (documento publicado). Na imagem 10: Maria, filha de José da Costa, irmão provável de Ponciano da Costa (documento publicado). Na imagem 11: Izabel, filha de Guiteria de Jesus e Vicente Marreyro, e uma filha de André da Costa e Marianna Duarte, talvez Innocencia, ambas primas direitas de Joaquim Duarte (documentos publicados). Na imagem 12: Domingos, filho de Manoel Duarte e Maria da Costa, irmão de Joaquim Duarte, nascido a 6 de novembro de 1757, e o fim do batismo de Maria, filha de Paulo Vicente e Barbara Duarte (documentos publicados). Na imagem 13: Manoel, filho de Jacinto Duarte e Maria Fernandes, bisneto de António Justo e Izabel Fernandes (documento publicado). Na imagem 14: Maria, filha de José da Costa de Freitas, prima direita de Joaquim Duarte (documento publicado). Na imagem 16: Suzana, neta de Domingos Alvares e Gracia Dias, e Gertrudes, neta de António da Costa e Izabel Fernandes (documentos publicados). Na imagem 19: Barbara, neta de António da Costa e Izabel Fernandes (documento publicado). Na imagem 20: Julião, neto de António Justo e Izabel Fernandes (documento publicado). Na imagem 21: José, neto de José da Costa e Mariana de Freitas, e Ignácia, filha de Domingos Alves e Maria de São João (documentos publicados)."
     ],
     [
      "Manuel Gomes de Figueiredo e Maria do Céu, pais do avô paterno",
