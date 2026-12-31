@@ -4768,7 +4768,9 @@ window.DADOS = {
     "[provável] Outra bisneta em 1801: Joaquina, filha de Francisco Paulo, o filho de Paulo Vicente e Barbara Duarte, e de Maria Joaquina, nascida a 6 de agosto (Marmelete B6, imagem 63).",
     "[provável] Outro bisneto provável em 1802: José, filho de Manoel José e Perpétua Maria, do Cotofo, neto paterno de «José Lourenço e de Anna Camacha»; irmão de Francisco (1798) e de António (1800) (Marmelete B6, imagem 70).",
     "[provável] Outro bisneto em 1802: António, filho de Ignácio Lourenço (filho de José Lourenço e Anna Camacha) e de Suzana Maria, irmão de Francisco (1800), nascido no Corsino a 8 de dezembro (Marmelete B6, imagem 77).",
-    "[provável] Outro trineto em fevereiro de 1803: José, filho de Thomé Lourenço e Genoveva Maria, do Zebro, neto de José António e Izabel Duarte (Marmelete B6, imagem 79)."
+    "[provável] Outro trineto em fevereiro de 1803: José, filho de Thomé Lourenço e Genoveva Maria, do Zebro, neto de José António e Izabel Duarte (Marmelete B6, imagem 79).",
+    "[provável] Outra bisneta em 1803: Josefa, filha de Joaquim de São José, filho de Paulo Vicente e Barbara Duarte, nascida na Bottoreira a 6 de setembro; o assento chama à mãe «Marianna Maria» (Marmelete B7, imagem 10).",
+    "[provável] Outra bisneta em 1803: Christina, filha de Francisco Paulo, filho de Paulo Vicente e Barbara Duarte, e de Maria Joaquina, nascida na Bottoreira a 1 de outubro (Marmelete B7, imagem 11)."
    ]
   },
   {
@@ -4879,7 +4881,9 @@ window.DADOS = {
     "[provável] Outra bisneta em 1801: Joaquina, filha de Francisco Paulo, o filho de Paulo Vicente e Barbara Duarte, e de Maria Joaquina, nascida a 6 de agosto (Marmelete B6, imagem 63).",
     "[provável] Outro bisneto provável em 1802: José, filho de Manoel José e Perpétua Maria, do Cotofo, neto paterno de «José Lourenço e de Anna Camacha»; irmão de Francisco (1798) e de António (1800) (Marmelete B6, imagem 70).",
     "[provável] Outro bisneto em 1802: António, filho de Ignácio Lourenço (filho de José Lourenço e Anna Camacha) e de Suzana Maria, irmão de Francisco (1800), nascido no Corsino a 8 de dezembro (Marmelete B6, imagem 77).",
-    "[provável] Outro trineto em fevereiro de 1803: José, filho de Thomé Lourenço e Genoveva Maria, do Zebro, neto de José António e Izabel Duarte (Marmelete B6, imagem 79)."
+    "[provável] Outro trineto em fevereiro de 1803: José, filho de Thomé Lourenço e Genoveva Maria, do Zebro, neto de José António e Izabel Duarte (Marmelete B6, imagem 79).",
+    "[provável] Outra bisneta em 1803: Josefa, filha de Joaquim de São José, filho de Paulo Vicente e Barbara Duarte, nascida na Bottoreira a 6 de setembro; o assento chama à mãe «Marianna Maria» (Marmelete B7, imagem 10).",
+    "[provável] Outra bisneta em 1803: Christina, filha de Francisco Paulo, filho de Paulo Vicente e Barbara Duarte, e de Maria Joaquina, nascida na Bottoreira a 1 de outubro (Marmelete B7, imagem 11)."
    ]
   },
   {
@@ -4976,7 +4980,9 @@ window.DADOS = {
     "[hipótese] Uma trineta possível em janeiro de 1803: Maria, filha de José da Costa e de Anna Maria, filha de Timotheo Rodrigues e Joanna Maria, nascida na Malhada Velha a 18 de janeiro (Marmelete B6, imagem 78).",
     "[provável] Outro trineto em fevereiro de 1803: José, filho de Thomé Lourenço e Genoveva Maria, do Zebro, neto de José António e Izabel Duarte (Marmelete B6, imagem 79).",
     "[hipótese] Outro trineto possível em março de 1803: Manoel, filho de Francisco Gonçalves e Ignácia Maria, se Ignácia for filha de António Fernandes e Suzana Maria, do Carvalhoso (Marmelete B6, imagem 80).",
-    "[provável] Outra bisneta em abril de 1803: Domingas, filha de Manoel Vicente e Ignácia Maria, das Marias (Marmelete B6, imagem 80)."
+    "[provável] Outra bisneta em abril de 1803: Domingas, filha de Manoel Vicente e Ignácia Maria, das Marias (Marmelete B6, imagem 80).",
+    "[provável] Outra bisneta em 1803: Josefa, filha de Joaquim de São José, filho de Paulo Vicente e Barbara Duarte, nascida na Bottoreira a 6 de setembro; o assento chama à mãe «Marianna Maria» (Marmelete B7, imagem 10).",
+    "[provável] Outra bisneta em 1803: Christina, filha de Francisco Paulo, filho de Paulo Vicente e Barbara Duarte, e de Maria Joaquina, nascida na Bottoreira a 1 de outubro (Marmelete B7, imagem 11)."
    ]
   },
   {
@@ -5060,7 +5066,9 @@ window.DADOS = {
     "[hipótese] Uma trineta possível em janeiro de 1803: Maria, filha de José da Costa e de Anna Maria, filha de Timotheo Rodrigues e Joanna Maria, nascida na Malhada Velha a 18 de janeiro (Marmelete B6, imagem 78).",
     "[provável] Outro trineto em fevereiro de 1803: José, filho de Thomé Lourenço e Genoveva Maria, do Zebro, neto de José António e Izabel Duarte (Marmelete B6, imagem 79).",
     "[hipótese] Outro trineto possível em março de 1803: Manoel, filho de Francisco Gonçalves e Ignácia Maria, se Ignácia for filha de António Fernandes e Suzana Maria, do Carvalhoso (Marmelete B6, imagem 80).",
-    "[provável] Outra bisneta em abril de 1803: Domingas, filha de Manoel Vicente e Ignácia Maria, das Marias (Marmelete B6, imagem 80)."
+    "[provável] Outra bisneta em abril de 1803: Domingas, filha de Manoel Vicente e Ignácia Maria, das Marias (Marmelete B6, imagem 80).",
+    "[provável] Outra bisneta em 1803: Josefa, filha de Joaquim de São José, filho de Paulo Vicente e Barbara Duarte, nascida na Bottoreira a 6 de setembro; o assento chama à mãe «Marianna Maria» (Marmelete B7, imagem 10).",
+    "[provável] Outra bisneta em 1803: Christina, filha de Francisco Paulo, filho de Paulo Vicente e Barbara Duarte, e de Maria Joaquina, nascida na Bottoreira a 1 de outubro (Marmelete B7, imagem 11)."
    ]
   },
   {
@@ -7890,7 +7898,8 @@ window.DADOS = {
       "p-1801-batismo-violante-filha-de-manoel-vicente-ignacia-maria-neta-de-paulo-vicente-barbara-duarte",
       "p-1801-batismo-joaquina-filha-de-francisco-paulo-maria-joaquina-neta-de-paulo-duarte-barbara-duarte",
       "p-1803-batismo-domingas-filha-de-manoel-vicente-ignacia-maria-neta-de-paulo-vicente-barbara-duarte",
-      "p-1803-batismo-josefa-filha-de-joaquim-de-sao-jose-anna-maria-neta-de-paulo-vicente-barbara-duarte"
+      "p-1803-batismo-josefa-filha-de-joaquim-de-sao-jose-anna-maria-neta-de-paulo-vicente-barbara-duarte",
+      "p-1803-batismo-christina-filha-de-francisco-paulo-maria-joaquina-neta-de-paulo-vicente-barbara-duarte"
      ],
      "mesmosPais": true
     },
@@ -8046,7 +8055,8 @@ window.DADOS = {
       "p-1801-batismo-violante-filha-de-manoel-vicente-ignacia-maria-neta-de-paulo-vicente-barbara-duarte",
       "p-1801-batismo-joaquina-filha-de-francisco-paulo-maria-joaquina-neta-de-paulo-duarte-barbara-duarte",
       "p-1803-batismo-domingas-filha-de-manoel-vicente-ignacia-maria-neta-de-paulo-vicente-barbara-duarte",
-      "p-1803-batismo-josefa-filha-de-joaquim-de-sao-jose-anna-maria-neta-de-paulo-vicente-barbara-duarte"
+      "p-1803-batismo-josefa-filha-de-joaquim-de-sao-jose-anna-maria-neta-de-paulo-vicente-barbara-duarte",
+      "p-1803-batismo-christina-filha-de-francisco-paulo-maria-joaquina-neta-de-paulo-vicente-barbara-duarte"
      ],
      "mesmosPais": true
     },
@@ -38958,7 +38968,7 @@ window.DADOS = {
     "r-antonio-irmao-de-margarida-vicente"
    ],
    "estado": "provável",
-   "nota": "Não é da linha direta. Irmã de Genoveva (1795), Manoel (1797) e Francisca (1799): os mesmos pais e os mesmos avós maternos. O avô paterno vem aqui escrito «Paulo Duarte», como em 1797 no assento de Thereza, filha de Manoel Vicente; nos outros assentos é Paulo Vicente. Os padrinhos, Joaquim de São José e a mulher, do Corticeiro, devem ser os tios: a mulher dele, Marianna Maria, é filha de Paulo Vicente e Barbara Duarte. Joaquina é bisneta provável de Vicente Francisco e Maria Rodrigues (286 e 287) e de Manoel Luis e Maria Camacha (284 e 285).",
+   "nota": "Não é da linha direta. Irmã de Genoveva (1795), Manoel (1797) e Francisca (1799): os mesmos pais e os mesmos avós maternos. O avô paterno vem aqui escrito «Paulo Duarte», como em 1797 no assento de Thereza, filha de Manoel Vicente; nos outros assentos é Paulo Vicente. Os padrinhos, Joaquim de São José e a mulher, do Corticeiro, devem ser os tios: a mulher dele, Marianna Maria, é filha de Paulo Vicente e Barbara Duarte. Joaquina é bisneta provável de Vicente Francisco e Maria Rodrigues (286 e 287) e de Manoel Luis e Maria Camacha (284 e 285). Uma irmã, Christina, nasceu na Bottoreira a 1 de outubro de 1803 (Marmelete B7, imagem 11).",
    "transcricao": [
     "[margem:] Joaq.na  [mais abaixo, outra mão:] 1791 / 1811",
     "Joaquina filha de Francisco Paulo e de Maria Joaquina moradores [?] Limite desta freguezia, netta paterna de Paulo Duarte e de Barbara Duarte da Boteria(?) e materna de José Duarte e de Joanna Maria dos Palheiros freguezia de Monchique; nasceo aos seis dias do mez de Agosto de mil e sete centos [ano mal escrito] annos foi baptizada com os Santos Oleos por mim o Padre Salvador Fernandes Ayres Prior desta Igreja de Nossa Senhora da Encarnação Parochial de seus Pays aos treze dias do dito mez e era a sima = Forão Padrinhos Joaquim de Sam José e sua mulher [nome mal lido] do Corticeiro desta freguezia de que fiz este termo que assignei dia ut supra",
@@ -39980,7 +39990,7 @@ window.DADOS = {
    "transcricao": [
     "[margem:] Josefa",
     "Josefa filha de Joaquim de S. José e de sua legittima mulher Marianna Maria, moradores na Abotoreira limite desta freguezia; netta paterna de Paulo Vicente e Barbara Duarte desse mesmo sitio, e materna de José Nunes e Josefa Maria da Ameixeira freguezia de Monchique: nasceo aos seis dias do mez de Setembro de mil e oito centos e tres annos, e foi solemnemente baptizada e ungida por mim abaixo assignado aos quatorze dias do dito mez e era asima nesta Igreja Parochial de Nossa Senhora da Encarnação deste mesmo Paiz(?); sendo Padrinhos José Rodrigues Pacheco e Maria Josefa(?) sua mulher do Val d'Agua(?) de Baixo(?), limite desta mesma freguezia: de que fiz este termo, que assignei dia ut supra",
-    "O Coadjutor Antonio L.do(?) de Moura"
+    "O Coadjutor Antonio X.er de Moura"
    ],
    "duvidas": "Leio bem a criança, o pai, os quatro avós, a Bottoreira, a Ameixeira e as datas. Não sei se «Marianna Maria» é um erro por Anna Maria ou outro nome dela. Leio com dúvida o nome da madrinha e o sítio dos padrinhos."
   },
@@ -40013,9 +40023,46 @@ window.DADOS = {
    "transcricao": [
     "[margem:] Thereza",
     "Thereza filha de Manoel Roiz e de sua legitima mulher Maria da Encarnação, moradores no Pé do Frio, limite desta freguezia de Marmelete; netta paterna de José de Freitas e de Francisca Roiz, e materna de Manoel Luiz, e Roza Maria, todos desta freguezia: nasceo aos dezanove dias do mez de Setembro de mil oito centos e tres annos, e foi baptizada e posto os santos ollios por mim o P.e Salvador Fernandes Ayres, Prior desta Igreja de Nossa Senhora da Encarnação, Parochial de seus Pays, aos vinte e sete dias do dito mez e era asima. Forão Padrinhos Domingos Roiz solteiro, filho de Faustino Roiz, e sua May Maria Canella(?), moradores na freguezia de Monchique; de que fiz este termo, que assignei dia ut supra = O Prior Salvador Fernandes Ayres = e mais não continha o dito termo",
-    "O Coadjutor Antonio L.do(?) de Moura"
+    "O Coadjutor Antonio X.er de Moura"
    ],
    "duvidas": "Leio bem a criança, os pais, os quatro avós, o Pé do Frio e as datas. Leio com dúvida o apelido da madrinha, «Canella». Não sei se a madrinha é a mãe do padrinho ou a mãe da criança; leio «sua May», que deve ser a mãe do padrinho."
+  },
+  {
+   "id": "p-1803-batismo-christina-filha-de-francisco-paulo-maria-joaquina-neta-de-paulo-vicente-barbara-duarte",
+   "lado": "paterno",
+   "ano": 1803,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Christina, filha de Francisco Paulo e Maria Joaquina, da Bottoreira, neta de Paulo Vicente e Barbara Duarte",
+   "data": "Nasceu a 1 de outubro de 1803; batizada a 9 de outubro de 1803",
+   "local": "Bottoreira, Marmelete (Monchique)",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B7, imagem 11, página da esquerda, segundo registo",
+   "link": "https://digitarq.arquivos.pt/details?id=d582770ab5364363bce0e4548bd9f300",
+   "imagens": [
+    {
+     "f": "1803-batismo-christina-filha-de-francisco-paulo-maria-joaquina-marmelete-b7-img11.jpg",
+     "legenda": "Registo de batismo de Christina, filha de Francisco Paulo e Maria Joaquina, da Bottoreira (Marmelete, 9 de outubro de 1803)"
+    }
+   ],
+   "pessoas": [
+    "p284",
+    "p285",
+    "p286",
+    "p287",
+    "p142",
+    "p143"
+   ],
+   "parentes": [
+    "r-anna-camacha",
+    "r-antonio-irmao-de-margarida-vicente"
+   ],
+   "estado": "provável",
+   "nota": "Não é da linha direta. Irmã de Genoveva (1795), Manoel (1797), Francisca (1799) e Joaquina (1801): os mesmos pais, a Bottoreira e os mesmos quatro avós, Paulo Vicente e Barbara Duarte, e José Duarte e Joanna Maria, de Monchique. Christina é assim bisneta provável de Vicente Francisco e Maria Rodrigues (286 e 287) e de Manoel Luis e Maria Camacha (284 e 285).",
+   "transcricao": [
+    "[margem:] Christina",
+    "Christina filha de Francisco Paulo e de sua legitima mulher Maria Joaquina, moradores na Abotoreira, limite desta freguezia; Netta paterna de Paulo Vicente e de Barbara Duarte do mesmo sitio, e materna de José Duarte, e de Joanna Maria, da freguezia de Monchique: nasceo ao primeiro dia do mez de Outubro de mil oito centos e tres annos, e foi baptizada e posto os santos oleos por mim o P.e Antonio Xavier de Moura, Coadjutor desta Igreja de Nossa Senhora da Encarnação, Parochial de seus Pays, aos nove dias do dito mez e era asima. Foi Padrinho Francisco Vicente, soldado(?) de Lagos(?); de que fiz este termo, que assignei dia ut supra",
+    "O Coadjutor Antonio X.er de Moura"
+   ],
+   "duvidas": "Leio bem a criança, os pais, os quatro avós, a Bottoreira e as datas. Leio com dúvida o que se diz do padrinho, «soldado de Lagos». A assinatura está no fundo da folha, meio cortada na imagem."
   },
   {
    "id": "p-1804-casamento",
@@ -45708,7 +45755,7 @@ window.DADOS = {
     [
      "Batismos dos parentes de 1803 a 1808",
      "Marmelete B7 (1803–1808), imagem a imagem",
-     "Em curso: lidas as imagens 3 a 10 (julho a setembro de 1803). As imagens 3 a 8 são a cópia, mandada fazer em julho de 1803, dos assentos de novembro de 1802 a junho de 1803 do livro anterior, já lidos no B6. Na imagem 10: Josefa, filha de Joaquim de São José, neta de Paulo Vicente e Barbara Duarte (documento publicado). Ainda na imagem 10: Thereza, filha de Manoel Rodrigues e Maria da Encarnação, neta de José de Freitas e Francisca Rodrigues (documento publicado)."
+     "Em curso: lidas as imagens 3 a 11 (julho a outubro de 1803). As imagens 3 a 8 são a cópia, mandada fazer em julho de 1803, dos assentos de novembro de 1802 a junho de 1803 do livro anterior, já lidos no B6. Na imagem 10: Josefa, filha de Joaquim de São José, neta de Paulo Vicente e Barbara Duarte (documento publicado). Ainda na imagem 10: Thereza, filha de Manoel Rodrigues e Maria da Encarnação, neta de José de Freitas e Francisca Rodrigues (documento publicado). Na imagem 11: Christina, filha de Francisco Paulo e Maria Joaquina, neta de Paulo Vicente e Barbara Duarte (documento publicado)."
     ]
    ],
    "armadilhas": [
