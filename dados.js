@@ -5548,7 +5548,8 @@ window.DADOS = {
     "[documentado] Pai de Maria do Céu (3), nascida em 1900. Natural e morador em Mozellos, freguesia de Campo, Viseu, seareiro; casado com Maria Rosa (batismo da filha, 1900).",
     "[documentado] Filho de Silvestre Francisco Leandro e de Maria José, pelo batismo da filha.",
     "[provável] O índice de batismos de Campo dá-lhe, com Maria Rosa, mais estes filhos: Adelino (1899, n.º 14), Maria do Rosário (1904, n.º 3), António (1906, n.º 15) e Ângelo (1908, n.º 11). Os assentos ainda não estão lidos.",
-    "[hipótese] O mesmo índice tem um Salvador Francisco Leandro casado com Maria do Carmo, pais de Augusto (1895, n.º 20) e de João (1897, n.º 3). Pode ser ele, num primeiro casamento, ou outro homem com o mesmo nome. Não sei.",
+    "[documentado] Antes de Maria Rosa aparece com Maria do Carmo: são os pais de João, nascido em Mozellos a 17 de janeiro de 1897. Esse assento dá-lhe os mesmos pais, Silvestre Francisco Leandro e Maria José, e chama-lhe lavrador; é o mesmo Salvador.",
+    "[provável] O índice dá-lhe também, com Maria do Carmo, um filho Augusto (1895, n.º 20). O assento ainda não está lido.",
     "[não sei] Quando nasceu e morreu."
    ]
   },
@@ -5564,6 +5565,7 @@ window.DADOS = {
    "texto": [
     "[documentado] Mãe de Maria do Céu (3), nascida em 1900. Natural e moradora em Mozellos, freguesia de Campo, Viseu; mulher de Salvador Francisco Leandro (batismo da filha, 1900).",
     "[documentado] Filha de José Rodrigues Gonçalves e de Anna Francisca da Costa, pelo batismo da filha.",
+    "[hipótese] Em 1897 a mãe de João, filho de Salvador, chama-se Maria do Carmo e é filha de José Rodrigues Gonçalves e de Anna Rodrigues da Costa, quase os mesmos nomes dos pais de Maria Rosa. Maria do Carmo e Maria Rosa podem ser a mesma mulher com dois nomes, ou duas irmãs. Não sei: falta o casamento de Salvador.",
     "[não sei] Quando nasceu e morreu."
    ]
   },
@@ -9706,6 +9708,28 @@ window.DADOS = {
       "p-1781-batismo-jose-filho-de-manoel-rodrigues-maria-vicencia-neto-de-ponciano-da-costa-jose-rodrigues"
      ],
      "mesmosPais": true
+    }
+   ]
+  },
+  {
+   "id": "r-joao-leandro",
+   "lado": "avopaterno",
+   "ancora": [
+    "a3",
+    "a6"
+   ],
+   "nome": "João",
+   "relacao": "irmão ou meio-irmão de Maria do Céu",
+   "texto": "Filho de Salvador Francisco Leandro e de Maria do Carmo. Nasceu em Mozellos, freguesia de Campo, Viseu, a 17 de janeiro de 1897, às onze da noite, e foi batizado a 24. Os avós paternos são os mesmos de Maria do Céu. Se Maria do Carmo for Maria Rosa com outro nome, é irmão inteiro; se não, é meio-irmão. Não sei.",
+   "estado": "documentado",
+   "membros": [
+    {
+     "nome": "João",
+     "anos": "1897",
+     "relacao": "irmão ou meio-irmão de Maria do Céu",
+     "docs": [
+      "a-1897-joao"
+     ]
     }
    ]
   }
@@ -45543,6 +45567,57 @@ window.DADOS = {
    "duvidas": "O apelido da mãe lê-se «Tinoca», com dúvida; nos outros assentos chama-se Anna de Jesus ou Ana Ferreira. A idade (49 anos) não bate com o batismo de 1857 (53 anos)."
   },
   {
+   "id": "a-1897-joao",
+   "lado": "avopaterno",
+   "ano": 1897,
+   "tipo": "Batismo",
+   "titulo": "Batismo de João, filho de Salvador Francisco Leandro e de Maria do Carmo",
+   "data": "24 de janeiro de 1897 (nasceu a 17 de janeiro, às onze da noite)",
+   "local": "Campo, Viseu (lugar de Mozellos)",
+   "cota": "PT/ADVIS/PRQ/PVIS06/001/0006, 1897, n.º 3, fl. 136v–137, imagens m0276 e m0277",
+   "link": "https://digitarq.arquivos.pt/details?id=223a7ccf8eed47899de89555faae7deb",
+   "imagens": [
+    {
+     "f": "1897-batismo-joao-recorte-1.jpg",
+     "legenda": "Recorte do início do assento n.º 3 (imagem m0276)"
+    },
+    {
+     "f": "1897-batismo-joao-recorte-2.jpg",
+     "legenda": "Recorte com os avós e os padrinhos (imagem m0277)"
+    },
+    {
+     "f": "1897-batismo-joao-margem.jpg",
+     "legenda": "Recorte da margem: número, lugar, nome do pai e número da cédula"
+    },
+    {
+     "f": "1897-batismo-joao-campo-m0276.jpg",
+     "legenda": "Página do livro de batismos de Campo de 1897, fl. 136v (imagem m0276)"
+    },
+    {
+     "f": "1897-batismo-joao-campo-m0277.jpg",
+     "legenda": "Página seguinte, fl. 137 (imagem m0277)"
+    }
+   ],
+   "pessoas": [
+    "a3",
+    "a6",
+    "a12",
+    "a13"
+   ],
+   "parentes": [
+    "r-joao-leandro"
+   ],
+   "estado": "documentado",
+   "nota": "Procurei no índice de Campo os outros filhos de Salvador Francisco Leandro para saber se o Salvador casado com Maria do Carmo era o pai de Maria do Céu. É o mesmo: este assento dá-lhe os mesmos pais, Silvestre Francisco Leandro e Maria José. A mãe, Maria do Carmo, é filha de José Rodrigues Gonçalves e de Anna Rodrigues da Costa; os pais de Maria Rosa, em 1900, são José Rodrigues Gonçalves e Anna Francisca da Costa. Por isso Maria do Carmo e Maria Rosa podem ser a mesma mulher, mas o assento não o diz. A madrinha, Maria da Costa, de Santo Estêvão, é a mesma de Maria do Céu em 1900.",
+   "transcricao": [
+    "À margem: «N.º 3 — Mozellos — João, filho de Salvador Francisco Leandro». Mais abaixo, noutra letra: «Cédula n.º 443251 [ilegível]».",
+    "Aos vinte e quatro dias do mez de janeiro do anno de mil oito centos noventa e sete nesta parochial Egreja do Campo, concelho e diocese de Vizeu, baptisei solemnemente um individuo do sexo masculino a quem dei o nome de João, que nasceu em Mozellos no dia dezasete do dito mez de janeiro ás onze horas da noite, filho legitimo de Salvador Francisco Leandro, de profissão lavrador, e de sua mulher Maria do Carmo, naturaes e moradores em Mozellos, freguezia do Campo, neto paterno de Silvestre Francisco Leandro e de sua mulher Maria José e materno de José Rodrigues Gonçalves e de sua mulher Anna Rodrigues da Costa. Foram padrinhos João Rodrigues Gonçalves, casado, proprietario, tambem do logar de Mozellos, e Maria da Costa, casada, do logar de Santo Estevão, freguezia de Abraveses, os quaes todos sei serem os proprios. E para constar lavrei este assento em duplicado, que depois de lido e conferido perante os padrinhos commigo assignou o padrinho. Era ut supra.",
+    "O padrinho, João Roiz Gonçal[ves?].",
+    "O parocho, José Lopes de Carvalho."
+   ],
+   "duvidas": "No fim do número da cédula, à margem, há uma palavra que não leio. A assinatura do padrinho lê-se «João Roiz Gonçal…»; o fim do apelido não é claro. O assento não diz se o padrinho João Rodrigues Gonçalves é parente do avô materno José Rodrigues Gonçalves."
+  },
+  {
    "id": "a-1900-maria-do-ceu",
    "lado": "avopaterno",
    "ano": 1900,
@@ -46402,6 +46477,11 @@ window.DADOS = {
      "Batismo de Maria do Céu, filha de Leandros, entre 1895 e 1911",
      "Campo (Viseu): índice de batismos 1880–1911 (PT/ADVIS/PRQ/PVIS06/009/0001), imagens 2 e 22 a 44; batismos 1887–1900 (001/0006), imagens 385 a 387",
      "Encontrado: no índice só há uma Maria do Céu filha de Leandros, a de 1900, n.º 27, filha de Salvador Francisco Leandro e Maria Rosa. O batismo, nas imagens 386 e 387, tem à margem o casamento com Manuel Gomes de Figueiredo em 1927 (documento publicado). As outras Marias do Céu do índice (1895 n.º 5, 1900 n.º 2 e n.º 51, 1904, 1906 n.º 24) têm pais sem o nome Leandro. Outros Leandros no índice: Jacob Francisco Leandro e Maria do Carmo, pais de Joaquina (1910, n.º 21), sem ligação provada. Uma Ana de Figueiredo, mulher de Miguel Francisco Queirela, teve filhos em 1903 e 1907; sem ligação provada ao apelido de Manuel Gomes de Figueiredo."
+    ],
+    [
+     "Casamento de Salvador Francisco Leandro, pai de Maria do Céu, e os outros filhos dele",
+     "Campo (Viseu): casamentos 1893–1911 (PT/ADVIS/PRQ/PVIS06/002/0003), imagens 34 a 60; batismos 1887–1900 (001/0006), imagens 276, 277 e 282",
+     "Em curso. Li os casamentos de Campo de 1897 (n.º 4 a 9), de todo o ano de 1898 e de 1899 (n.º 1 a 7): nenhum é de Salvador Francisco Leandro. Encontrei o batismo de João, filho de Salvador e de Maria do Carmo, nascido a 17-1-1897 (documento publicado): tem os mesmos avós paternos de Maria do Céu, por isso é o mesmo Salvador. A mãe tem pais com quase os mesmos nomes dos de Maria Rosa. Pistas sem ligação provada: António de Figueiredo, seareiro de Mozellos, pai de Maria Joaquina, que casou em 1897 (n.º 9); Henrique Francisco Coelho Leandro, alfaiate natural de Mozellos, testemunha em 1897 (n.º 4). O casamento de Salvador deve ser anterior a 1895; falta ler o livro de casamentos anterior (002/0002)."
     ]
    ],
    "armadilhas": [
