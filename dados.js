@@ -2345,7 +2345,8 @@ window.DADOS = {
     "[documentado] O primeiro filho que encontrei, José, nasceu no Pacil a 23 de agosto de 1781 (Marmelete B5, imagem 24).",
     "[provável, forte] A filha Thereza, que deve ser Thereza Maria Pacheca (45), nasceu no Pacil em novembro de 1783 e foi batizada a 9 (Marmelete B5, imagem 40).",
     "[provável] O irmão Daniel e a mulher batizaram em novembro de 1789 o filho José, na Malhada Velha (Marmelete B5, imagem 82).",
-    "[provável] O irmão Daniel batizou em dezembro de 1795 a filha Vicência; os padrinhos foram a irmã Claudina e o marido, António Simões (Marmelete B5, imagem 142)."
+    "[provável] O irmão Daniel batizou em dezembro de 1795 a filha Vicência; os padrinhos foram a irmã Claudina e o marido, António Simões (Marmelete B5, imagem 142).",
+    "[provável] Em fevereiro de 1796 os irmãos Manoel e Joanna, ainda solteiros, foram padrinhos de Manoel, filho de Domingos Gonçalves (Marmelete B5, imagem 145)."
    ]
   },
   {
@@ -3409,7 +3410,8 @@ window.DADOS = {
     "[provável] Em dezembro de 1791 nasceu o neto Manoel, filho de Daniel Rodrigues e Alexandrina Maria; o assento chama aos avós paternos «José Rodrigues Andrez e Vicencia Maria da Rua nova» (Marmelete B5, imagem 102).",
     "[documentado] Em agosto de 1781 a filha Maria Vicência e Manoel Rodrigues batizaram o filho José, neto materno de «José Rodrigues e Vicencia Maria moradores na Rua nova» (Marmelete B5, imagem 24).",
     "[provável] Em novembro de 1789 nasceu o neto José, filho de Daniel Rodrigues e Claudina(?) Maria, na Malhada Velha; o assento chama aos avós paternos «José Rodrigues e Vicencia Maria» (Marmelete B5, imagem 82).",
-    "[provável] Em dezembro de 1795 nasceu a neta Vicência, filha de Daniel Rodrigues e Claudina Maria; o assento chama aos avós paternos «José Rodrigues Andrez» e «Vicencia Maria da Rua nova» (Marmelete B5, imagem 142)."
+    "[provável] Em dezembro de 1795 nasceu a neta Vicência, filha de Daniel Rodrigues e Claudina Maria; o assento chama aos avós paternos «José Rodrigues Andrez» e «Vicencia Maria da Rua nova» (Marmelete B5, imagem 142).",
+    "[provável] Em fevereiro de 1796 os filhos Manoel e Joanna Maria, solteiros, foram padrinhos no Marmelete; o assento nomeia os pais, «José Rodriguez e Vicencia Maria, moradores no Sitio da Rua Nova», sem os dar por defuntos (Marmelete B5, imagem 145)."
    ]
   },
   {
@@ -3445,7 +3447,8 @@ window.DADOS = {
     "[provável] Em fevereiro de 1789 nasceu Marianna, filha de João Fernandes e neta da irmã Marianna de Jesus, no Moinho de Cima (Marmelete B5, imagem 78).",
     "[provável] Em junho de 1789 nasceu João, neto da irmã provável Marianna de Jesus e de Manoel Fernandes, filho de José Fernandes e Victoria Maria, do Pacil (Marmelete B5, imagem 81).",
     "[provável] Em novembro de 1789 nasceu o neto José, filho de Daniel Rodrigues e Claudina(?) Maria, na Malhada Velha; o assento chama aos avós paternos «José Rodrigues e Vicencia Maria» (Marmelete B5, imagem 82).",
-    "[provável] Em dezembro de 1795 nasceu a neta Vicência, filha de Daniel Rodrigues e Claudina Maria; o assento chama aos avós paternos «José Rodrigues Andrez» e «Vicencia Maria da Rua nova» (Marmelete B5, imagem 142)."
+    "[provável] Em dezembro de 1795 nasceu a neta Vicência, filha de Daniel Rodrigues e Claudina Maria; o assento chama aos avós paternos «José Rodrigues Andrez» e «Vicencia Maria da Rua nova» (Marmelete B5, imagem 142).",
+    "[provável] Em fevereiro de 1796 os filhos Manoel e Joanna Maria, solteiros, foram padrinhos no Marmelete; o assento nomeia os pais, «José Rodriguez e Vicencia Maria, moradores no Sitio da Rua Nova», sem os dar por defuntos (Marmelete B5, imagem 145)."
    ]
   },
   {
@@ -6042,7 +6045,7 @@ window.DADOS = {
    ],
    "nome": "Ignacio, Claudina, Daniel, Manoel, Lucas e Joanna",
    "relacao": "irmãos de Maria Vicência",
-   "texto": "Ignacio (n. 1-3-1753, da primeira mulher do pai), Claudina (n. 10-1-1760), Daniel (n. 3-5-1765), Manoel (n. 24-1-1768), Lucas (n. 14-7-1771) e Joanna (n. 2-9-1774), batizados no Marmelete. Os padrinhos de Joanna foram Bartholomeu Dias e Maria Pacheca, do Val da Horta (68 e 69). Claudina casou com António Simões, do lugar do Marmelete; em maio de 1794 batizaram a filha Custódia, neta materna de «[José] Andrez e de Vicencia de Jesus da Rua Nova» (Marmelete B5, imagem 125). A primeira filha que encontrei de Claudina e António Simões é Maria, nascida a 8 de junho de 1790, neta materna de «José Rodrigues e de Vicencia Maria da Rua nova»; os avós paternos são Francisco Dias de Mello e Thereza de Souza e Oliveira, do lugar do Marmelete (Marmelete B5, imagem 86). O segundo filho que encontrei é Francisco, nascido a 27 de fevereiro de 1792, neto materno de «José Rodrigues Andrez e de Vicencia Maria de Jesus da Rua nova»; foi padrinho o prior da freguesia (Marmelete B5, imagem 103). Daniel casou com Alexandrina Maria; em dezembro de 1791 batizaram o filho Manoel, neto paterno de «José Rodrigues Andrez e de Vicencia Maria da Rua nova», e os padrinhos foram «Manoel Roiz e Maria Vicencia», que devem ser a irmã Maria Vicência (91) e o marido (Marmelete B5, imagem 102). Maria Vicência (91) e Manoel Rodrigues batizaram o filho José em agosto de 1781 (Marmelete B5, imagem 24). Daniel já tinha batizado em novembro de 1789 o filho José, na Malhada Velha; aqui a mãe lê-se «Claudina(?) Maria» (Marmelete B5, imagem 82). Em dezembro de 1795 Daniel Rodrigues e Claudina Maria batizaram a filha Vicência, outra vez neta de José Rodrigues Andrez e Vicência Maria, da Rua Nova; os padrinhos foram António Simões e Claudina Maria (Marmelete B5, imagem 142).",
+   "texto": "Ignacio (n. 1-3-1753, da primeira mulher do pai), Claudina (n. 10-1-1760), Daniel (n. 3-5-1765), Manoel (n. 24-1-1768), Lucas (n. 14-7-1771) e Joanna (n. 2-9-1774), batizados no Marmelete. Os padrinhos de Joanna foram Bartholomeu Dias e Maria Pacheca, do Val da Horta (68 e 69). Claudina casou com António Simões, do lugar do Marmelete; em maio de 1794 batizaram a filha Custódia, neta materna de «[José] Andrez e de Vicencia de Jesus da Rua Nova» (Marmelete B5, imagem 125). A primeira filha que encontrei de Claudina e António Simões é Maria, nascida a 8 de junho de 1790, neta materna de «José Rodrigues e de Vicencia Maria da Rua nova»; os avós paternos são Francisco Dias de Mello e Thereza de Souza e Oliveira, do lugar do Marmelete (Marmelete B5, imagem 86). O segundo filho que encontrei é Francisco, nascido a 27 de fevereiro de 1792, neto materno de «José Rodrigues Andrez e de Vicencia Maria de Jesus da Rua nova»; foi padrinho o prior da freguesia (Marmelete B5, imagem 103). Daniel casou com Alexandrina Maria; em dezembro de 1791 batizaram o filho Manoel, neto paterno de «José Rodrigues Andrez e de Vicencia Maria da Rua nova», e os padrinhos foram «Manoel Roiz e Maria Vicencia», que devem ser a irmã Maria Vicência (91) e o marido (Marmelete B5, imagem 102). Maria Vicência (91) e Manoel Rodrigues batizaram o filho José em agosto de 1781 (Marmelete B5, imagem 24). Daniel já tinha batizado em novembro de 1789 o filho José, na Malhada Velha; aqui a mãe lê-se «Claudina(?) Maria» (Marmelete B5, imagem 82). Em dezembro de 1795 Daniel Rodrigues e Claudina Maria batizaram a filha Vicência, outra vez neta de José Rodrigues Andrez e Vicência Maria, da Rua Nova; os padrinhos foram António Simões e Claudina Maria (Marmelete B5, imagem 142). Em fevereiro de 1796 Manoel Rodrigues e a irmã Joanna Maria, solteiros, «filhos de maior idade de José Rodriguez e Vicencia Maria», da Rua Nova, foram padrinhos de Manoel, filho de Domingos Gonçalves e Sebastiana de Jesus (Marmelete B5, imagem 145).",
    "estado": "documentado",
    "membros": [
     {
@@ -6080,7 +6083,8 @@ window.DADOS = {
      "anos": "1768",
      "relacao": "irmão de Maria Vicência",
      "docs": [
-      "p-1768-manoel"
+      "p-1768-manoel",
+      "p-1796-batismo-manoel-filho-de-domingos-goncalves-padrinhos-manoel-rodrigues-joanna-maria-filhos-de-jose-rodrigues-vicencia-maria"
      ]
     },
     {
@@ -6096,7 +6100,8 @@ window.DADOS = {
      "anos": "1774",
      "relacao": "irmã de Maria Vicência",
      "docs": [
-      "p-1774-batismo-joanna-irma-de-maria-vicencia"
+      "p-1774-batismo-joanna-irma-de-maria-vicencia",
+      "p-1796-batismo-manoel-filho-de-domingos-goncalves-padrinhos-manoel-rodrigues-joanna-maria-filhos-de-jose-rodrigues-vicencia-maria"
      ]
     }
    ]
@@ -33594,6 +33599,40 @@ window.DADOS = {
     "O P.e José Caetano Avellino da Motta"
    ],
    "duvidas": "Leio bem todo o assento: a letra do coadjutor é clara."
+  },
+  {
+   "id": "p-1796-batismo-manoel-filho-de-domingos-goncalves-padrinhos-manoel-rodrigues-joanna-maria-filhos-de-jose-rodrigues-vicencia-maria",
+   "lado": "paterno",
+   "ano": 1796,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Manoel, filho de Domingos Gonçalves: padrinhos Manoel Rodrigues e a irmã Joanna Maria, filhos de José Rodrigues e Vicência Maria, da Rua Nova",
+   "data": "Nascido a 16 de fevereiro de 1796; batizado a 23",
+   "local": "Marmelete, Monchique",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B5, imagem 144, fim da página direita, e imagem 145, página esquerda",
+   "link": "https://digitarq.arquivos.pt/details?id=29bc6a2f369e49de987dba1ad5faaf81",
+   "imagens": [
+    {
+     "f": "1796-batismo-manoel-filho-de-domingos-goncalves-padrinhos-manoel-rodrigues-joanna-maria-filhos-de-jose-rodrigues-vicencia-maria-marmelete-b5-img145.jpg",
+     "legenda": "Imagem 145 do livro B5 de batismos do Marmelete, página esquerda, em cima: fim do assento de Manoel, filho de Domingos Gonçalves e Sebastiana de Jesus. Padrinhos: «Manoel Rodriguez e sua Irmã Joanna Maria, ambos Solteiros, e filhos de maior idade de José Rodriguez e Vicencia Maria, moradores no Sitio da Rua Nova»."
+    }
+   ],
+   "pessoas": [
+    "p91",
+    "p182",
+    "p183"
+   ],
+   "parentes": [
+    "r-irmaos-vicencia"
+   ],
+   "estado": "provável",
+   "nota": "Não é da linha direta, e a criança não é parente. O assento importa pelos padrinhos: Manoel Rodrigues e a irmã Joanna Maria, solteiros, filhos de José Rodrigues e Vicência Maria, da Rua Nova (182 e 183). Devem ser Manoel, nascido em 1768, e Joanna, nascida em 1774, irmãos de Maria Vicência (91). Mostra que em fevereiro de 1796 ambos estavam vivos e por casar, e que José Rodrigues e Vicência Maria são nomeados sem «defuntos». O começo do assento está no fim da página direita da imagem 144; não pus essa parte, que só tem os pais e os avós paternos da criança.",
+   "transcricao": [
+    "[imagem 144, resumo:] Manoel filho legitimo de Domingos Gonçalves, e de sua mulher Sebastiana de Jesus, esta natural do Sitio do Besteiro, e aquelle natural do Sitio dos Gralhos, onde são moradores, desta Freguezia do Marmelete; neto paterno de outro Domingos Gonçalves, natural da Villa e Freguezia de Monchique, e de Monica Maria, natural do ditto",
+    "[imagem 145:] Sitio dos Gralhos, onde forão moradores; e Materno de Joaquim de São José, natural do Sitio do Besteiro, e de Catharina de Jesus, natural do Sitio da Ameixieira, e moradores que forão no mesmo Sitio do Besteiro, ambos desta ditta Freguezia: Nasceo aos dezaseis dias do mez de Fevereiro do anno de mil sette centos noventa e seis, e no dia vinte e tres do mesmo mez foi solemnemente baptizado e ungido por mim abaixo assignado nesta Igreja de Nossa Senhora da Incarnação, Paroquial de seus Paiz; sendo Padrinhos Manoel Rodriguez, e sua Irmã Joanna Maria, ambos Solteiros, e filhos de maior idade de José Rodriguez e Vicencia Maria, moradores no Sitio da Rua Nova desta mesma Freguezia; de que fiz este assento que assignei no dia supra.",
+    "Coadjutor local desta Freg.a",
+    "O P.e José Caetano Avellino da Motta"
+   ],
+   "duvidas": "Leio bem a parte da imagem 145: a letra do coadjutor é clara. A parte da imagem 144 li-a na página direita, em resolução reduzida. Não sei se são o Manoel e a Joanna batizados em 1768 e 1774: o assento não dá idades."
   },
   {
    "id": "p-1801-casamento",
