@@ -1793,8 +1793,9 @@ window.DADOS = {
    "lugar": "Marmelete; Bensafrim",
    "texto": [
     "[documentado] Do Marmelete, solteira em 1805, filha de Manoel Rodrigues e Maria Vicência, moradores no monte do Pocil.",
-    "[não sei] Nasceu depois de fevereiro de 1780. Os batismos do Marmelete de 1778 a 1796 estão em linha (livro B5) e estou a lê-los à procura do batismo dela; ainda não o encontrei. De onde vem o apelido Pacheca.",
-    "[hipótese] Em 1774 a madrinha de Joanna, irmã mais nova da mãe, Maria Vicência, foi Maria Pacheca (69), do Val da Horta (Marmelete B4, imagem 117). Pode haver aqui uma ligação ao apelido Pacheca; não li nada que o mostre."
+    "[não sei] Quando nasceu. Os pais casaram em fevereiro de 1780; li os batismos do Marmelete de março de 1780 a agosto de 1781 (livro B5, imagens 17 a 24) e ela não está lá. Continuo a ler o livro B5 à procura do batismo dela. De onde vem o apelido Pacheca.",
+    "[hipótese] Em 1774 a madrinha de Joanna, irmã mais nova da mãe, Maria Vicência, foi Maria Pacheca (69), do Val da Horta (Marmelete B4, imagem 117). Pode haver aqui uma ligação ao apelido Pacheca; não li nada que o mostre.",
+    "[documentado] Um irmão, José, nasceu no Pacil a 23 de agosto de 1781; o assento dá os mesmos pais e os mesmos quatro avós que se sabem dela (Marmelete B5, imagem 24)."
    ]
   },
   {
@@ -2287,7 +2288,8 @@ window.DADOS = {
     "[provável] Batismo de Manoel, nascido no Pacil a 28 de setembro de 1753, filho de Ponciano da Costa e de Francisca Duarte; os quatro avós são os mesmos que o site já tinha. Padrinhos: os tios Manoel Rodrigues Dias e Suzana Maria (Marmelete B3, imagem 230).",
     "[provável] Uma irmã mais nova, Domingas, nasceu no Pacil a 21 de janeiro de 1756 (Marmelete B3, imagem 245).",
     "[provável] Um primo direito, Francisco, filho da tia Ignácia Maria de Jesus e de João Fernandes, nasceu em Vale de Lobo a 10 de março de 1775 (Marmelete B4, imagem 119).",
-    "[provável] Em dezembro de 1791 «Manoel Roiz e Maria Vicencia» foram padrinhos de Manoel, filho de Daniel Rodrigues, irmão de Maria Vicência (Marmelete B5, imagem 102)."
+    "[provável] Em dezembro de 1791 «Manoel Roiz e Maria Vicencia» foram padrinhos de Manoel, filho de Daniel Rodrigues, irmão de Maria Vicência (Marmelete B5, imagem 102).",
+    "[documentado] O primeiro filho que encontrei, José, nasceu no Pacil a 23 de agosto de 1781 (Marmelete B5, imagem 24)."
    ]
   },
   {
@@ -2305,7 +2307,8 @@ window.DADOS = {
     "[provável] A irmã Claudina casou com António Simões; em maio de 1794 batizaram a filha Custódia (Marmelete B5, imagem 125).",
     "[provável] A primeira filha que encontrei da irmã Claudina e de António Simões é Maria, nascida a 8 de junho de 1790 (Marmelete B5, imagem 86).",
     "[provável] Outro filho da irmã Claudina e de António Simões é Francisco, nascido a 27 de fevereiro de 1792 (Marmelete B5, imagem 103).",
-    "[provável] O irmão Daniel casou com Alexandrina Maria; em dezembro de 1791 batizaram o filho Manoel, e os padrinhos foram «Manoel Roiz e Maria Vicencia», que devem ser Maria Vicência e o marido (Marmelete B5, imagem 102)."
+    "[provável] O irmão Daniel casou com Alexandrina Maria; em dezembro de 1791 batizaram o filho Manoel, e os padrinhos foram «Manoel Roiz e Maria Vicencia», que devem ser Maria Vicência e o marido (Marmelete B5, imagem 102).",
+    "[documentado] O primeiro filho que encontrei, José, nasceu no Pacil a 23 de agosto de 1781 (Marmelete B5, imagem 24)."
    ]
   },
   {
@@ -3274,7 +3277,8 @@ window.DADOS = {
     "[provável] Em janeiro de 1763 o irmão José da Costa batizou a filha Ignácia (Marmelete B4, imagem 45).",
     "[provável] Em agosto de 1772 nasceu Francisco, neto da irmã provável Guimar da Costa e de Christovão Duarte, filho de Vicência Maria e de José Rodrigues, dos Três Figos (Marmelete B4, imagem 104).",
     "[provável] O irmão José da Costa casou uma terceira vez, com Brazia Maria, e batizou a filha Maria em 1774 e o filho Ignácio em 1775 (Marmelete B4, imagens 114 e 120).",
-    "[provável] Em outubro de 1775 nasceu Ignácio, neto da irmã provável Izabel Luiz e de Lourenço Rodrigues, filho de Lourenço Rodrigues e Faustina da Rosa, do Corsino (Marmelete B4, imagem 123)."
+    "[provável] Em outubro de 1775 nasceu Ignácio, neto da irmã provável Izabel Luiz e de Lourenço Rodrigues, filho de Lourenço Rodrigues e Faustina da Rosa, do Corsino (Marmelete B4, imagem 123).",
+    "[documentado] Em agosto de 1781 o filho Manoel Rodrigues e Maria Vicência batizaram o filho José, neto paterno de Ponciano da Costa e Francisca Duarte (Marmelete B5, imagem 24)."
    ]
   },
   {
@@ -3293,7 +3297,8 @@ window.DADOS = {
     "[provável] Mãe de Manoel, nascido no Pacil a 28 de setembro de 1753, que deve ser Manoel Rodrigues (90); o assento repete os pais dela, «Francisco Rodrigues e Margarida Loppes, do Pé do Frio» (Marmelete B3, imagem 230).",
     "[documentado] Em janeiro de 1756, moradores no Pacil, batizaram a filha Domingas, nascida a 21; o assento repete os quatro avós dos batismos de 1751 e 1753 (Marmelete B3, imagem 245).",
     "[provável] Uma irmã, Ignácia Maria de Jesus, casada com João Fernandes, de Vale de Lobo, batizou o filho Francisco em março de 1775 (Marmelete B4, imagem 119).",
-    "[provável] Sobrinhos, filhos da irmã Ignácia Maria de Jesus e de João Fernandes, de Vale de Lobo: Manoel (1758), Francisca (1760), Francisco (1761), José (1762), José (1764), Antónia (1767), Joaquina (1769) e José (1771) (Marmelete B4, imagens 15, 26, 37, 44, 53, 70, 83 e 96)."
+    "[provável] Sobrinhos, filhos da irmã Ignácia Maria de Jesus e de João Fernandes, de Vale de Lobo: Manoel (1758), Francisca (1760), Francisco (1761), José (1762), José (1764), Antónia (1767), Joaquina (1769) e José (1771) (Marmelete B4, imagens 15, 26, 37, 44, 53, 70, 83 e 96).",
+    "[documentado] Em agosto de 1781 o filho Manoel Rodrigues e Maria Vicência batizaram o filho José, neto paterno de Ponciano da Costa e Francisca Duarte (Marmelete B5, imagem 24)."
    ]
   },
   {
@@ -3316,7 +3321,8 @@ window.DADOS = {
     "[provável] Em maio de 1794 foi batizada a neta Custódia, filha de Claudina Maria e António Simões; o assento chama aos avós maternos «[José] Andrez e Vicencia de Jesus da Rua Nova» (Marmelete B5, imagem 125).",
     "[provável] Em junho de 1790 foi batizada a neta Maria, filha de Claudina Maria e António Simões; o assento chama aos avós maternos «José Rodrigues e Vicencia Maria da Rua nova» (Marmelete B5, imagem 86).",
     "[provável] Em fevereiro de 1792 nasceu o neto Francisco, filho de Claudina Maria e António Simões; o assento chama aos avós maternos «José Rodrigues Andrez e Vicencia Maria de Jesus da Rua nova» (Marmelete B5, imagem 103).",
-    "[provável] Em dezembro de 1791 nasceu o neto Manoel, filho de Daniel Rodrigues e Alexandrina Maria; o assento chama aos avós paternos «José Rodrigues Andrez e Vicencia Maria da Rua nova» (Marmelete B5, imagem 102)."
+    "[provável] Em dezembro de 1791 nasceu o neto Manoel, filho de Daniel Rodrigues e Alexandrina Maria; o assento chama aos avós paternos «José Rodrigues Andrez e Vicencia Maria da Rua nova» (Marmelete B5, imagem 102).",
+    "[documentado] Em agosto de 1781 a filha Maria Vicência e Manoel Rodrigues batizaram o filho José, neto materno de «José Rodrigues e Vicencia Maria moradores na Rua nova» (Marmelete B5, imagem 24)."
    ]
   },
   {
@@ -3347,7 +3353,8 @@ window.DADOS = {
     "[provável] Em maio de 1794 foi batizada a neta Custódia, filha de Claudina Maria e António Simões; o assento chama aos avós maternos «[José] Andrez e Vicencia de Jesus da Rua Nova» (Marmelete B5, imagem 125).",
     "[provável] Em junho de 1790 foi batizada a neta Maria, filha de Claudina Maria e António Simões; o assento chama aos avós maternos «José Rodrigues e Vicencia Maria da Rua nova» (Marmelete B5, imagem 86).",
     "[provável] Em fevereiro de 1792 nasceu o neto Francisco, filho de Claudina Maria e António Simões; o assento chama aos avós maternos «José Rodrigues Andrez e Vicencia Maria de Jesus da Rua nova» (Marmelete B5, imagem 103).",
-    "[provável] Em dezembro de 1791 nasceu o neto Manoel, filho de Daniel Rodrigues e Alexandrina Maria; o assento chama aos avós paternos «José Rodrigues Andrez e Vicencia Maria da Rua nova» (Marmelete B5, imagem 102)."
+    "[provável] Em dezembro de 1791 nasceu o neto Manoel, filho de Daniel Rodrigues e Alexandrina Maria; o assento chama aos avós paternos «José Rodrigues Andrez e Vicencia Maria da Rua nova» (Marmelete B5, imagem 102).",
+    "[documentado] Em agosto de 1781 a filha Maria Vicência e Manoel Rodrigues batizaram o filho José, neto materno de «José Rodrigues e Vicencia Maria moradores na Rua nova» (Marmelete B5, imagem 24)."
    ]
   },
   {
@@ -5832,7 +5839,7 @@ window.DADOS = {
    ],
    "nome": "Ignacio, Claudina, Daniel, Manoel, Lucas e Joanna",
    "relacao": "irmãos de Maria Vicência",
-   "texto": "Ignacio (n. 1-3-1753, da primeira mulher do pai), Claudina (n. 10-1-1760), Daniel (n. 3-5-1765), Manoel (n. 24-1-1768), Lucas (n. 14-7-1771) e Joanna (n. 2-9-1774), batizados no Marmelete. Os padrinhos de Joanna foram Bartholomeu Dias e Maria Pacheca, do Val da Horta (68 e 69). Claudina casou com António Simões, do lugar do Marmelete; em maio de 1794 batizaram a filha Custódia, neta materna de «[José] Andrez e de Vicencia de Jesus da Rua Nova» (Marmelete B5, imagem 125). A primeira filha que encontrei de Claudina e António Simões é Maria, nascida a 8 de junho de 1790, neta materna de «José Rodrigues e de Vicencia Maria da Rua nova»; os avós paternos são Francisco Dias de Mello e Thereza de Souza e Oliveira, do lugar do Marmelete (Marmelete B5, imagem 86). O segundo filho que encontrei é Francisco, nascido a 27 de fevereiro de 1792, neto materno de «José Rodrigues Andrez e de Vicencia Maria de Jesus da Rua nova»; foi padrinho o prior da freguesia (Marmelete B5, imagem 103). Daniel casou com Alexandrina Maria; em dezembro de 1791 batizaram o filho Manoel, neto paterno de «José Rodrigues Andrez e de Vicencia Maria da Rua nova», e os padrinhos foram «Manoel Roiz e Maria Vicencia», que devem ser a irmã Maria Vicência (91) e o marido (Marmelete B5, imagem 102).",
+   "texto": "Ignacio (n. 1-3-1753, da primeira mulher do pai), Claudina (n. 10-1-1760), Daniel (n. 3-5-1765), Manoel (n. 24-1-1768), Lucas (n. 14-7-1771) e Joanna (n. 2-9-1774), batizados no Marmelete. Os padrinhos de Joanna foram Bartholomeu Dias e Maria Pacheca, do Val da Horta (68 e 69). Claudina casou com António Simões, do lugar do Marmelete; em maio de 1794 batizaram a filha Custódia, neta materna de «[José] Andrez e de Vicencia de Jesus da Rua Nova» (Marmelete B5, imagem 125). A primeira filha que encontrei de Claudina e António Simões é Maria, nascida a 8 de junho de 1790, neta materna de «José Rodrigues e de Vicencia Maria da Rua nova»; os avós paternos são Francisco Dias de Mello e Thereza de Souza e Oliveira, do lugar do Marmelete (Marmelete B5, imagem 86). O segundo filho que encontrei é Francisco, nascido a 27 de fevereiro de 1792, neto materno de «José Rodrigues Andrez e de Vicencia Maria de Jesus da Rua nova»; foi padrinho o prior da freguesia (Marmelete B5, imagem 103). Daniel casou com Alexandrina Maria; em dezembro de 1791 batizaram o filho Manoel, neto paterno de «José Rodrigues Andrez e de Vicencia Maria da Rua nova», e os padrinhos foram «Manoel Roiz e Maria Vicencia», que devem ser a irmã Maria Vicência (91) e o marido (Marmelete B5, imagem 102). Maria Vicência (91) e Manoel Rodrigues batizaram o filho José em agosto de 1781 (Marmelete B5, imagem 24).",
    "estado": "documentado",
    "membros": [
     {
@@ -8462,6 +8469,30 @@ window.DADOS = {
       "p-1769-batismo-joaquina-filha-de-joao-fernandes-ignacia-maria-de-jesus-neta-de-francisco-rodrigues-margarida-lopes",
       "p-1771-batismo-jose-filho-de-joao-fernandes-ignacia-maria-de-jesus-neto-de-francisco-rodrigues-margarida-lopes",
       "p-1775-batismo-francisco-filho-de-joao-fernandes-ignacia-maria-de-jesus-neto-de-francisco-rodrigues-margarida-lopes"
+     ],
+     "mesmosPais": true
+    }
+   ]
+  },
+  {
+   "id": "r-irmaos-thereza",
+   "lado": "paterno",
+   "ancora": [
+    "p45",
+    "p90",
+    "p91"
+   ],
+   "nome": "José",
+   "relacao": "irmão de Thereza Maria Pacheca (45)",
+   "texto": "Filhos de Manoel Rodrigues e de Maria Vicência (90 e 91), batizados no Marmelete. José nasceu a 23 de agosto de 1781, neto paterno de Ponciano da Costa e Francisca Duarte e materno de «José Rodrigues e Vicencia Maria moradores na Rua nova»; os pais moravam no Pacil; os padrinhos foram Luiz de Mello e Theodora Jacinta, do lugar do Marmelete (Marmelete B5, imagem 24).",
+   "estado": "documentado",
+   "membros": [
+    {
+     "nome": "José",
+     "anos": "1781",
+     "relacao": "irmão de Thereza Maria Pacheca (45)",
+     "docs": [
+      "p-1781-batismo-jose-filho-de-manoel-rodrigues-maria-vicencia-neto-de-ponciano-da-costa-jose-rodrigues"
      ],
      "mesmosPais": true
     }
@@ -28271,6 +28302,43 @@ window.DADOS = {
    "duvidas": "Leio bem a criança, os pais, os quatro avós, o Carvalhoso, as datas e o nome do padrinho, Domingos Lourenço, escrito depois de um «José Lourenço digo». Leio com dúvida o sítio dos pais, o nome da madrinha e o sítio dos padrinhos."
   },
   {
+   "id": "p-1781-batismo-jose-filho-de-manoel-rodrigues-maria-vicencia-neto-de-ponciano-da-costa-jose-rodrigues",
+   "lado": "paterno",
+   "ano": 1781,
+   "tipo": "Batismo",
+   "titulo": "Batismo de José, filho de Manoel Rodrigues e Maria Vicência, do Pacil, irmão de Thereza Maria Pacheca",
+   "data": "Nascido a 23 de agosto de 1781; batizado e santos óleos a 30",
+   "local": "Marmelete, Monchique (pais moradores no Pacil)",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B5, imagem 24, página direita, primeiro assento",
+   "link": "https://digitarq.arquivos.pt/details?id=29bc6a2f369e49de987dba1ad5faaf81",
+   "imagens": [
+    {
+     "f": "1781-batismo-jose-filho-de-manoel-rodrigues-maria-vicencia-marmelete-b5-img24.jpg",
+     "legenda": "Imagem 24 do livro B5 de batismos do Marmelete, página direita, em cima: José, filho de Manoel Rodrigues e de Maria Vicência, moradores no Pacil, neto paterno de Ponciano da Costa e Francisca Duarte e materno de «José Rodrigues e Vicencia Maria moradores na Rua nova», nascido a 23 de agosto de 1781. Padrinhos: Luiz de Mello e a mulher, Theodora Jacinta, do lugar do Marmelete. Assina o coadjutor Diogo Pires Aguiar(?)."
+    }
+   ],
+   "pessoas": [
+    "p90",
+    "p91",
+    "p180",
+    "p181",
+    "p182",
+    "p183",
+    "p45"
+   ],
+   "parentes": [
+    "r-irmaos-thereza"
+   ],
+   "estado": "documentado",
+   "nota": "Não é da linha direta, mas é irmão de Thereza Maria Pacheca (45): os pais são Manoel Rodrigues e Maria Vicência (90 e 91), casados no Marmelete em fevereiro de 1780, e os quatro avós são os de Thereza (180, 181, 182 e 183). É o primeiro filho do casal que encontrei. Nasceu 18 meses depois do casamento.",
+   "transcricao": [
+    "[margem:] José",
+    "José filho de Manoel Rodrigues e de sua legitima mulher Maria Vicencia moradores no Pacil(?) limitte desta freguezia do Marmelete, netto pella parte paterna de Ponciano da Costa e Francisca Duarte e pella materna de José Rodrigues e Vicencia Maria moradores na Rua nova desta freguezia: naceo aos vinte e tres dias do mez de Agosto de mil sette centos e oitenta e hum annos, e foi baptizado e posto os Santos Oleos por mim o Padre Diogo Pires(?) Aguiar(?) Coadjutor desta Igreja de Nossa Senhora da Encarnação do Lugar do Marmelete aos trinta dias do ditto mez e era supra. Forão Padrinhos Luiz de Mello e sua mulher Theodora Jacinta deste Lugar, e para constar fiz este termo que asignei dia ut supra.",
+    "O Coadj.or Diogo Pires(?) Aguiar(?)"
+   ],
+   "duvidas": "Lê-se bem: a criança, os pais, os quatro avós, a Rua Nova, as datas e os padrinhos. Leio com dúvida o nome do sítio dos pais, que parece «Pacil» (o casamento de 1805 de Thereza diz «Pocil»), e o apelido do coadjutor."
+  },
+  {
    "id": "p-1789-casamento-pacheco",
    "lado": "paterno",
    "ano": 1789,
@@ -35376,7 +35444,7 @@ window.DADOS = {
     [
      "Batismos dos filhos de Manoel Pacheco e Ignácia Maria (34, 35), dos irmãos mais novos deles e dos primos, de 1778 a 1796",
      "Marmelete B5 (1778–1796), imagem a imagem",
-     "Em curso: lidas as imagens 84 a 125 (dezembro de 1789 a junho de 1794); as imagens 1 a 83 (1778 a 1789) ficam para depois. Na imagem 85, em março de 1790, um Manoel Pacheco é padrinho de Maria, filha de José Fernandes e Leonor Maria; não leio a palavra seguinte e não sei se é o 34. Na imagem 86, em abril de 1790, Maria, filha de Manoel Vicente e Ignácia Maria, neta de Paulo Vicente e Barbara Duarte (documento publicado). Na mesma imagem, em junho de 1790, João, filho de «Manoel Rodrigues Pacheco» e «Maria Fernandes», com os quatro avós de 34 e 35: deve ser o primeiro filho deles (documento publicado). Na imagem 88, em setembro de 1790, «Manoel Rodrigues Pacheco e sua mulher Ignacia Maria» são padrinhos de Manoel, filho de José Duarte e Isabel Pacheca (documento publicado). Na imagem 93, em abril de 1791, outro «Manoel Rodrigues Pacheco», casado com Catharina Alvares, do Val d'Água de Baixo, é padrinho: o nome não basta para identificar o 34. Na mesma imagem, José, neto de José Lourenço e Anna Camacha (documento publicado). Nas imagens 89 a 93 não encontro outro filho de 34 e 35. Na imagem 97, em julho de 1791, José, filho de António José e Maria Fernandes, de Gueina, neto materno de José Fernandes e Maria Rodrigues: sobrinho de Ignácia (documento publicado). Nas imagens 94 a 97 não encontro outro filho de 34 e 35. Na imagem 98, de julho a setembro de 1791, três batismos de primos (documentos publicados): António, bisneto de Simão Duarte e Catharina Vicente; Francisco, neto de Simão Pacheco e Guiomar da Costa; Francisca, neta de Simão Duarte e Catharina Vicente. Não encontro outro filho de 34 e 35. Na imagem 99, de setembro a novembro de 1791: Matheus, filho de Izidora Maria, irmã de Manoel Pacheco; Maria, neta de António Justo e Izidora Maria; e os padrinhos Manoel Duarte e Barbara Maria, «filhos de Alexandre Duarte e de sua molher Izabel Fernandes» (documentos publicados). Não encontro outro filho de 34 e 35. Na imagem 100, em dezembro de 1791, encontrei Manoel, filho de Manoel Pacheco e Ignácia Maria, do Val d'Orta (documento publicado): deve ser o Manoel crismado em 1803. Na imagem 101: Manoel, neto de António da Costa e Izabel Rodrigues, com padrinhos filhos de Suzana Maria; e Manoel Duarte e Barbara Maria, «filhos solteiros de Alexandre Duarte e Izabel Maria» (documentos publicados). Nas imagens 102 a 104 não há filhos de Manoel Pacheco; na imagem 104 Izidora Maria e o marido José António dos Santos são padrinhos de Anna (documento publicado). Na imagem 105: Maria, neta de José Lourenço e Anna Camacha (documento publicado). Na imagem 106: Maria, neta de José Lourenço e Anna Camacha pela mãe, Joaquina de São José (documento publicado). Na imagem 109: Joaquim, neto de António da Costa e Izabel Fernandes, Custódia, neta de José da Costa e Marianna de Freitas, e Thereza, neta de José Fernandes e Maria Rodrigues de Gueina (documentos publicados). Nas imagens 110 a 115 não há filhos de Manoel Pacheco; na imagem 115 Manoel da Costa e a mulher Maria Jacinta, dos Gralhos, são padrinhos de José (documento publicado). Na imagem 116: Manoel, neto de Simão Duarte e Catharina Vicente (documento publicado). Na imagem 117: Francisco, neto de Manoel Fernandes e Marianna de Jesus, do Moinho de Cima (documento publicado). Nas imagens 118 e 119 não há filhos de Manoel Pacheco. Na imagem 120, em janeiro de 1794, encontrei José, filho de Manoel Pacheco e Ignácia Maria, do Val d'Orta (documento publicado). Também na imagem 120: Maria, neta de Manoel Fernandes e Marianna de Jesus, do Moinho de Cima (documento publicado). Na imagem 121: Joaquim, neto de José Lourenço e Anna Camacha (documento publicado). Na imagem 122, em março de 1794, Manoel Pacheco e Ignácia Maria são padrinhos de António, filho de Manoel Justo e de Thereza Maria, irmã de Ignácia (documento publicado). Na imagem 123: Maria, neta de António Justo e Izidora Maria, filha do segundo casamento de Joanna Maria (documento publicado). Na imagem 124: Anna, filha de Manoel Vicente e Ignácia Maria, com padrinhos Izidora, irmã de Manoel Pacheco, e o marido (documento publicado). Na imagem 125: Custódia, filha de Claudina Maria, irmã de Maria Vicência (91), e de António Simões (documento publicado). Voltei à imagem 86: Maria, de 1790, filha de Claudina Maria, irmã de Maria Vicência (91), e de António Simões (documento publicado). Voltei à imagem 103: Francisco, de 1792, irmão de Maria e de Custódia (documento publicado). Voltei à imagem 102: Manoel, de 1791, filho de Daniel, irmão de Maria Vicência (91); padrinhos Manoel Rodrigues e Maria Vicência (documento publicado). Comecei a ler o princípio do livro B5 (1778 a 1789), à procura do batismo de Thereza Maria Pacheca (45) e de mais irmãos: na imagem 22, Manoel, de 1781, irmão provável de Ignácia Maria (documento publicado). Imagem 17 (março e abril de 1780): Salvador, filho de José Dias, primo direito de Manoel Pacheco, e Manoel, neto de Manoel Fernandes e Marianna de Jesus, do Moinho de Cima. Imagens 18 e 19 (maio e junho de 1780): Quitéria, neta de Manoel Luis e Maria Camacha (documento publicado)."
+     "Em curso: lidas as imagens 84 a 125 (dezembro de 1789 a junho de 1794); as imagens 1 a 83 (1778 a 1789) ficam para depois. Na imagem 85, em março de 1790, um Manoel Pacheco é padrinho de Maria, filha de José Fernandes e Leonor Maria; não leio a palavra seguinte e não sei se é o 34. Na imagem 86, em abril de 1790, Maria, filha de Manoel Vicente e Ignácia Maria, neta de Paulo Vicente e Barbara Duarte (documento publicado). Na mesma imagem, em junho de 1790, João, filho de «Manoel Rodrigues Pacheco» e «Maria Fernandes», com os quatro avós de 34 e 35: deve ser o primeiro filho deles (documento publicado). Na imagem 88, em setembro de 1790, «Manoel Rodrigues Pacheco e sua mulher Ignacia Maria» são padrinhos de Manoel, filho de José Duarte e Isabel Pacheca (documento publicado). Na imagem 93, em abril de 1791, outro «Manoel Rodrigues Pacheco», casado com Catharina Alvares, do Val d'Água de Baixo, é padrinho: o nome não basta para identificar o 34. Na mesma imagem, José, neto de José Lourenço e Anna Camacha (documento publicado). Nas imagens 89 a 93 não encontro outro filho de 34 e 35. Na imagem 97, em julho de 1791, José, filho de António José e Maria Fernandes, de Gueina, neto materno de José Fernandes e Maria Rodrigues: sobrinho de Ignácia (documento publicado). Nas imagens 94 a 97 não encontro outro filho de 34 e 35. Na imagem 98, de julho a setembro de 1791, três batismos de primos (documentos publicados): António, bisneto de Simão Duarte e Catharina Vicente; Francisco, neto de Simão Pacheco e Guiomar da Costa; Francisca, neta de Simão Duarte e Catharina Vicente. Não encontro outro filho de 34 e 35. Na imagem 99, de setembro a novembro de 1791: Matheus, filho de Izidora Maria, irmã de Manoel Pacheco; Maria, neta de António Justo e Izidora Maria; e os padrinhos Manoel Duarte e Barbara Maria, «filhos de Alexandre Duarte e de sua molher Izabel Fernandes» (documentos publicados). Não encontro outro filho de 34 e 35. Na imagem 100, em dezembro de 1791, encontrei Manoel, filho de Manoel Pacheco e Ignácia Maria, do Val d'Orta (documento publicado): deve ser o Manoel crismado em 1803. Na imagem 101: Manoel, neto de António da Costa e Izabel Rodrigues, com padrinhos filhos de Suzana Maria; e Manoel Duarte e Barbara Maria, «filhos solteiros de Alexandre Duarte e Izabel Maria» (documentos publicados). Nas imagens 102 a 104 não há filhos de Manoel Pacheco; na imagem 104 Izidora Maria e o marido José António dos Santos são padrinhos de Anna (documento publicado). Na imagem 105: Maria, neta de José Lourenço e Anna Camacha (documento publicado). Na imagem 106: Maria, neta de José Lourenço e Anna Camacha pela mãe, Joaquina de São José (documento publicado). Na imagem 109: Joaquim, neto de António da Costa e Izabel Fernandes, Custódia, neta de José da Costa e Marianna de Freitas, e Thereza, neta de José Fernandes e Maria Rodrigues de Gueina (documentos publicados). Nas imagens 110 a 115 não há filhos de Manoel Pacheco; na imagem 115 Manoel da Costa e a mulher Maria Jacinta, dos Gralhos, são padrinhos de José (documento publicado). Na imagem 116: Manoel, neto de Simão Duarte e Catharina Vicente (documento publicado). Na imagem 117: Francisco, neto de Manoel Fernandes e Marianna de Jesus, do Moinho de Cima (documento publicado). Nas imagens 118 e 119 não há filhos de Manoel Pacheco. Na imagem 120, em janeiro de 1794, encontrei José, filho de Manoel Pacheco e Ignácia Maria, do Val d'Orta (documento publicado). Também na imagem 120: Maria, neta de Manoel Fernandes e Marianna de Jesus, do Moinho de Cima (documento publicado). Na imagem 121: Joaquim, neto de José Lourenço e Anna Camacha (documento publicado). Na imagem 122, em março de 1794, Manoel Pacheco e Ignácia Maria são padrinhos de António, filho de Manoel Justo e de Thereza Maria, irmã de Ignácia (documento publicado). Na imagem 123: Maria, neta de António Justo e Izidora Maria, filha do segundo casamento de Joanna Maria (documento publicado). Na imagem 124: Anna, filha de Manoel Vicente e Ignácia Maria, com padrinhos Izidora, irmã de Manoel Pacheco, e o marido (documento publicado). Na imagem 125: Custódia, filha de Claudina Maria, irmã de Maria Vicência (91), e de António Simões (documento publicado). Voltei à imagem 86: Maria, de 1790, filha de Claudina Maria, irmã de Maria Vicência (91), e de António Simões (documento publicado). Voltei à imagem 103: Francisco, de 1792, irmão de Maria e de Custódia (documento publicado). Voltei à imagem 102: Manoel, de 1791, filho de Daniel, irmão de Maria Vicência (91); padrinhos Manoel Rodrigues e Maria Vicência (documento publicado). Comecei a ler o princípio do livro B5 (1778 a 1789), à procura do batismo de Thereza Maria Pacheca (45) e de mais irmãos: na imagem 22, Manoel, de 1781, irmão provável de Ignácia Maria (documento publicado). Imagem 17 (março e abril de 1780): Salvador, filho de José Dias, primo direito de Manoel Pacheco, e Manoel, neto de Manoel Fernandes e Marianna de Jesus, do Moinho de Cima. Imagens 18 e 19 (maio e junho de 1780): Quitéria, neta de Manoel Luis e Maria Camacha (documento publicado). Imagens 20 a 24 (agosto de 1780 a agosto de 1781): na imagem 24, José, filho de Manoel Rodrigues e Maria Vicência (90 e 91), irmão de Thereza Maria Pacheca (documento publicado). O batismo dela ainda não apareceu."
     ],
     [
      "Manuel Gomes de Figueiredo e Maria do Céu, pais do avô paterno",
