@@ -3178,7 +3178,8 @@ window.DADOS = {
     "[provável] Outro neto em 1781: Domingos, filho da filha Catharina Vicente e de Manoel da Costa, nascido em novembro (Marmelete B5, imagem 26).",
     "[provável] Outra neta em 1785: Izabel, filha de Lourenço Alvares, do segundo casamento dele, com Brizida(?) Maria, nascida em junho (Marmelete B5, imagem 54).",
     "[provável] Outra neta em 1785: Maria, filha da filha Catharina Vicente e de Manoel da Costa, nascida a 19 de setembro (Marmelete B5, imagem 56).",
-    "[provável] Mais duas bisnetas de Manoel Luiz e Maria Camacha em março de 1788, netas de José Lourenço e Anna Camacha: Maria, filha de Ignez Maria e Ignacio Tello(?), e Anna, filha de Maria de São José e do segundo marido, Domingos Luiz (Marmelete B5, imagem 72)."
+    "[provável] Mais duas bisnetas de Manoel Luiz e Maria Camacha em março de 1788, netas de José Lourenço e Anna Camacha: Maria, filha de Ignez Maria e Ignacio Tello(?), e Anna, filha de Maria de São José e do segundo marido, Domingos Luiz (Marmelete B5, imagem 72).",
+    "[provável] Em novembro de 1788 nasceu outra Joanna, filha de José António e Marianna Duarte, neta de Simão Duarte e Catharina Vicente (Marmelete B5, imagem 75)."
    ]
   },
   {
@@ -3243,7 +3244,8 @@ window.DADOS = {
     "[provável] Em outubro de 1793 nasceu Manoel, filho de José António e Marianna Duarte, neto de Simão Duarte e Catharina Vicente, irmãos prováveis de José Alves e de Margarida Vicente (Marmelete B5, imagem 116).",
     "[provável] Outro neto em 1781: Domingos, filho da filha Catharina Vicente e de Manoel da Costa, nascido em novembro (Marmelete B5, imagem 26).",
     "[provável] Outra neta em 1785: Izabel, filha de Lourenço Alvares, do segundo casamento dele, com Brizida(?) Maria, nascida em junho (Marmelete B5, imagem 54).",
-    "[provável] Outra neta em 1785: Maria, filha da filha Catharina Vicente e de Manoel da Costa, nascida a 19 de setembro (Marmelete B5, imagem 56)."
+    "[provável] Outra neta em 1785: Maria, filha da filha Catharina Vicente e de Manoel da Costa, nascida a 19 de setembro (Marmelete B5, imagem 56).",
+    "[provável] Em novembro de 1788 nasceu outra Joanna, filha de José António e Marianna Duarte, neta de Simão Duarte e Catharina Vicente (Marmelete B5, imagem 75)."
    ]
   },
   {
@@ -4303,7 +4305,8 @@ window.DADOS = {
     "[provável] Em setembro de 1792 nasceu Maria, filha de Joaquina de São José e neta de José Lourenço e Anna Camacha, do Carvalhoso: bisneta provável de Manoel Luis e Maria Camacha (Marmelete B5, imagem 106).",
     "[provável] Mais uma neta em 1780: Quitéria, filha do filho Pedro Duarte e de Faustina Marreira, da Mariola (Marmelete B5, imagem 19).",
     "[provável] Mais duas bisnetas de Manoel Luiz e Maria Camacha em março de 1788, netas de José Lourenço e Anna Camacha: Maria, filha de Ignez Maria e Ignacio Tello(?), e Anna, filha de Maria de São José e do segundo marido, Domingos Luiz (Marmelete B5, imagem 72).",
-    "[provável] Outro bisneto em 1788: Manoel, filho de Ignacio Lourenço e Suzana Maria, neto de José Lourenço e Anna Camacha, nascido a 14 de maio (Marmelete B5, imagem 73)."
+    "[provável] Outro bisneto em 1788: Manoel, filho de Ignacio Lourenço e Suzana Maria, neto de José Lourenço e Anna Camacha, nascido a 14 de maio (Marmelete B5, imagem 73).",
+    "[provável] Outra bisneta em 1788: Joanna, nascida a 1 de novembro, filha de José António e Marianna Duarte, neta de Simão Duarte e Catharina Vicente (Marmelete B5, imagem 75)."
    ]
   },
   {
@@ -4374,7 +4377,8 @@ window.DADOS = {
     "[provável] Em setembro de 1792 nasceu Maria, filha de Joaquina de São José e neta de José Lourenço e Anna Camacha, do Carvalhoso: bisneta provável de Manoel Luis e Maria Camacha (Marmelete B5, imagem 106).",
     "[provável] Mais uma neta em 1780: Quitéria, filha do filho Pedro Duarte e de Faustina Marreira, da Mariola (Marmelete B5, imagem 19).",
     "[provável] Mais duas bisnetas de Manoel Luiz e Maria Camacha em março de 1788, netas de José Lourenço e Anna Camacha: Maria, filha de Ignez Maria e Ignacio Tello(?), e Anna, filha de Maria de São José e do segundo marido, Domingos Luiz (Marmelete B5, imagem 72).",
-    "[provável] Outro bisneto em 1788: Manoel, filho de Ignacio Lourenço e Suzana Maria, neto de José Lourenço e Anna Camacha, nascido a 14 de maio (Marmelete B5, imagem 73)."
+    "[provável] Outro bisneto em 1788: Manoel, filho de Ignacio Lourenço e Suzana Maria, neto de José Lourenço e Anna Camacha, nascido a 14 de maio (Marmelete B5, imagem 73).",
+    "[provável] Outra bisneta em 1788: Joanna, nascida a 1 de novembro, filha de José António e Marianna Duarte, neta de Simão Duarte e Catharina Vicente (Marmelete B5, imagem 75)."
    ]
   },
   {
@@ -4444,7 +4448,8 @@ window.DADOS = {
     "[provável] Uma bisneta em 1790: Maria, filha de Manoel Vicente, neto de Paulo Vicente e Barbara Duarte, e de Ignácia Maria, nascida a 20 de abril (Marmelete B5, imagem 86).",
     "[provável] Uma bisneta em 1782: Leonor, filha de Joanna Maria e Timotheo Rodrigues, neta de Manoel Rodrigues e Leonor Maria, do Enxameador, que foram os padrinhos (Marmelete B5, imagem 30).",
     "[provável] Uma bisneta em 1786: Maria, filha de Francisco Manoel, neta do filho Manoel Rodrigues e de Leonor Maria, do Enxameador, nascida a 19 de janeiro (Marmelete B5, imagem 60).",
-    "[provável] Um bisneto em 1787: José, filho de Joanna Maria, filha de Manoel Rodrigues e Leonor Maria, e de Domingos da Costa, nascido na Rua Nova a 25 de fevereiro (Marmelete B5, imagem 66)."
+    "[provável] Um bisneto em 1787: José, filho de Joanna Maria, filha de Manoel Rodrigues e Leonor Maria, e de Domingos da Costa, nascido na Rua Nova a 25 de fevereiro (Marmelete B5, imagem 66).",
+    "[provável] Outra bisneta em 1788: Joanna, nascida a 1 de novembro, filha de José António e Marianna Duarte, neta de Simão Duarte e Catharina Vicente (Marmelete B5, imagem 75)."
    ]
   },
   {
@@ -4502,7 +4507,8 @@ window.DADOS = {
     "[provável] Uma bisneta em 1790: Maria, filha de Manoel Vicente, neto de Paulo Vicente e Barbara Duarte, e de Ignácia Maria, nascida a 20 de abril (Marmelete B5, imagem 86).",
     "[provável] Uma bisneta em 1782: Leonor, filha de Joanna Maria e Timotheo Rodrigues, neta de Manoel Rodrigues e Leonor Maria, do Enxameador, que foram os padrinhos (Marmelete B5, imagem 30).",
     "[provável] Uma bisneta em 1786: Maria, filha de Francisco Manoel, neta do filho Manoel Rodrigues e de Leonor Maria, do Enxameador, nascida a 19 de janeiro (Marmelete B5, imagem 60).",
-    "[provável] Um bisneto em 1787: José, filho de Joanna Maria, filha de Manoel Rodrigues e Leonor Maria, e de Domingos da Costa, nascido na Rua Nova a 25 de fevereiro (Marmelete B5, imagem 66)."
+    "[provável] Um bisneto em 1787: José, filho de Joanna Maria, filha de Manoel Rodrigues e Leonor Maria, e de Domingos da Costa, nascido na Rua Nova a 25 de fevereiro (Marmelete B5, imagem 66).",
+    "[provável] Outra bisneta em 1788: Joanna, nascida a 1 de novembro, filha de José António e Marianna Duarte, neta de Simão Duarte e Catharina Vicente (Marmelete B5, imagem 75)."
    ]
   },
   {
@@ -7137,7 +7143,8 @@ window.DADOS = {
       "p-1793-batismo-manoel-filho-de-jose-antonio-marianna-duarte-neto-de-simao-duarte-catharina-vicente",
       "p-1782-batismo-agostinho-filho-de-jose-duarte-marianna-duarte-neto-de-domingos-alvares-margarida-da-costa-simao-duarte-catharina-vicente",
       "p-1784-batismo-joanna-filha-de-jose-antonio-marianna-duarte-neta-de-simao-duarte-catharina-vicente",
-      "p-1785-batismo-jose-filho-de-jose-antonio-de-leao-izabel-duarte-neto-de-simao-duarte-catharina-vicente"
+      "p-1785-batismo-jose-filho-de-jose-antonio-de-leao-izabel-duarte-neto-de-simao-duarte-catharina-vicente",
+      "p-1788-batismo-joanna-filha-de-jose-antonio-marianna-duarte-neta-de-simao-duarte-catharina-vicente"
      ],
      "mesmosPais": true
     },
@@ -7336,7 +7343,8 @@ window.DADOS = {
       "p-1793-batismo-manoel-filho-de-jose-antonio-marianna-duarte-neto-de-simao-duarte-catharina-vicente",
       "p-1782-batismo-agostinho-filho-de-jose-duarte-marianna-duarte-neto-de-domingos-alvares-margarida-da-costa-simao-duarte-catharina-vicente",
       "p-1784-batismo-joanna-filha-de-jose-antonio-marianna-duarte-neta-de-simao-duarte-catharina-vicente",
-      "p-1785-batismo-jose-filho-de-jose-antonio-de-leao-izabel-duarte-neto-de-simao-duarte-catharina-vicente"
+      "p-1785-batismo-jose-filho-de-jose-antonio-de-leao-izabel-duarte-neto-de-simao-duarte-catharina-vicente",
+      "p-1788-batismo-joanna-filha-de-jose-antonio-marianna-duarte-neta-de-simao-duarte-catharina-vicente"
      ],
      "mesmosPais": true
     }
@@ -27937,7 +27945,7 @@ window.DADOS = {
     "r-antonio-irmao-de-margarida-vicente"
    ],
    "estado": "provável",
-   "nota": "Não é da linha direta. A mãe, Marianna Duarte, deve ser a Marianna nascida no Carvalhoso em 1757, filha de Simão Duarte e Catherina Vicente; teria 20 anos. É a segunda mulher de José António, filho de Domingos Alvares e Margarida da Costa, da Ribeira de Santa Maria, que em 1771 batizou um filho com Josefa de Oliveira. Os padrinhos, José António de Leão e Izabel Duarte, são a irmã da mãe e o marido. Maria é assim bisneta de Manoel Luiz e Maria Camacha (284 e 285) e de Vicente Francisco e Maria Rodrigues (286 e 287). Um irmão, Agostinho, nasceu a 4 de novembro de 1782; nesse assento o pai vem escrito José Duarte (Marmelete B5, imagem 32). Em novembro de 1784 os pais batizaram mais uma filha, Joanna (Marmelete B5, imagem 48).",
+   "nota": "Não é da linha direta. A mãe, Marianna Duarte, deve ser a Marianna nascida no Carvalhoso em 1757, filha de Simão Duarte e Catherina Vicente; teria 20 anos. É a segunda mulher de José António, filho de Domingos Alvares e Margarida da Costa, da Ribeira de Santa Maria, que em 1771 batizou um filho com Josefa de Oliveira. Os padrinhos, José António de Leão e Izabel Duarte, são a irmã da mãe e o marido. Maria é assim bisneta de Manoel Luiz e Maria Camacha (284 e 285) e de Vicente Francisco e Maria Rodrigues (286 e 287). Um irmão, Agostinho, nasceu a 4 de novembro de 1782; nesse assento o pai vem escrito José Duarte (Marmelete B5, imagem 32). Em novembro de 1784 os pais batizaram mais uma filha, Joanna (Marmelete B5, imagem 48). Em novembro de 1788 os pais batizaram outra Joanna (Marmelete B5, imagem 75).",
    "transcricao": [
     "[margem:] Maria",
     "Maria filha legitima de José Antonio e de sua segunda mulher Marianna Duarte moradores na Ribeira de Santa Maria limite desta freguezia do Marmelete: netta pela parte paterna de Domingos Alvares e de Margarida da Costa, e pela materna de Simão Duarte e de Catharina Vicente do Carvalhozo todos desta dita freguezia: nasceo aos nove dias do mez de Setembro da era de mil e sette centos e setenta e sette annos; foi baptizada e posto os Santos Oleos por mim o Padre Salvador Fernandes Ayres Cura desta Parochial de Nossa Senhora da Encarnação de seus Pays aos dezaseis dias do dito mez e era asima. Forão Padrinhos José Antonio de Leão e sua mulher Marianna(?) Duarte do sitio do Zebro desta mesma freguezia de que fiz este termo dia e era ut supra.",
@@ -29319,7 +29327,7 @@ window.DADOS = {
     "r-antonio-irmao-de-margarida-vicente"
    ],
    "estado": "provável",
-   "nota": "Não é da linha direta. Irmã de Maria (1777), Agostinho (1782), Francisca (1791) e Manoel (1793): os mesmos pais e os mesmos quatro avós. A mãe, Marianna Duarte, deve ser a Marianna nascida no Carvalhoso em 1757, filha de Simão Duarte e Catherina Vicente. Joanna é assim bisneta de Manoel Luiz e Maria Camacha (284 e 285) e de Vicente Francisco e Maria Rodrigues (286 e 287).",
+   "nota": "Não é da linha direta. Irmã de Maria (1777), Agostinho (1782), Francisca (1791) e Manoel (1793): os mesmos pais e os mesmos quatro avós. A mãe, Marianna Duarte, deve ser a Marianna nascida no Carvalhoso em 1757, filha de Simão Duarte e Catherina Vicente. Joanna é assim bisneta de Manoel Luiz e Maria Camacha (284 e 285) e de Vicente Francisco e Maria Rodrigues (286 e 287). Em novembro de 1788 os pais batizaram outra Joanna (Marmelete B5, imagem 75).",
    "transcricao": [
     "[margem:] Joanna",
     "Joanna filha de José Antonio e de sua legitima mulher Marianna Duarte do sitio da Ribeira de Santa Maria, netta pella parte paterna de Domingos Alvares e de Margarida da Costa, e pella materna de Simão Duarte e Catharina Vicente do Carvalhozo; nasceo ao primeiro(?) dia do mez de Novembro da era de mil e sette centos oitenta e quatro annos; foi baptizada e postos os Santos Oleos por mim o Padre Salvador Fernandes Ayres Prior desta Igreja de Nossa Senhora da Encarnação do Marmelete, Parochial de seus Pays, aos nove dias do ditto mez era a sima. Forão Padrinhos José Duarte e sua mulher Maria de São José do [...] desta mesma freguezia, de que fiz este termo que asignei dia ut supra.",
@@ -30690,6 +30698,43 @@ window.DADOS = {
     "O Pr. Salv.or Fern.des Ayres"
    ],
    "duvidas": "Leio «Julião» com dúvida: a primeira letra parece um T. O nome do avô paterno está abreviado e leio-o como João, como nos batismos de 1750 a 1778; em 1786 e em fevereiro de 1788 o mesmo avô aparece como José. Não sei o nome do sítio dos padrinhos («Marianes»)."
+  },
+  {
+   "id": "p-1788-batismo-joanna-filha-de-jose-antonio-marianna-duarte-neta-de-simao-duarte-catharina-vicente",
+   "lado": "paterno",
+   "ano": 1788,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Joanna, filha de José António e Marianna Duarte, da Ribeira de Santa Maria, neta de Simão Duarte e Catharina Vicente",
+   "data": "1 de novembro de 1788 (nascimento); santos óleos a 8 de novembro de 1788",
+   "local": "Marmelete, Monchique (pais moradores na Ribeira de Santa Maria)",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B5, imagem 75, página direita (folha 72), primeiro assento",
+   "link": "https://digitarq.arquivos.pt/details?id=29bc6a2f369e49de987dba1ad5faaf81",
+   "imagens": [
+    {
+     "f": "1788-batismo-joanna-filha-de-jose-antonio-marianna-duarte-marmelete-b5-img75.jpg",
+     "legenda": "Assento de batismo de Joanna, filha de José António e Marianna Duarte, da Ribeira de Santa Maria (Marmelete, 1788)."
+    }
+   ],
+   "pessoas": [
+    "p284",
+    "p285",
+    "p286",
+    "p287",
+    "p142",
+    "p143"
+   ],
+   "parentes": [
+    "r-anna-camacha",
+    "r-antonio-irmao-de-margarida-vicente"
+   ],
+   "estado": "provável",
+   "nota": "Não é da linha direta. Irmã de Maria (1777), Agostinho (1782), Joanna (1784), Francisca (1791) e Manoel (1793): os mesmos pais e os mesmos avós maternos. Os pais voltam a dar o nome Joanna, por isso a Joanna de 1784 deve ter morrido antes; não li o óbito. A mãe, Marianna Duarte, deve ser a Marianna nascida no Carvalhoso em 1757, filha de Simão Duarte e Catherina Vicente; Simão Duarte é irmão provável de José Alves (142) e Catherina Vicente irmã provável de Margarida Vicente (143). Joanna é assim bisneta de Manoel Luiz e Maria Camacha (284 e 285) e de Vicente Francisco e Maria Rodrigues (286 e 287).",
+   "transcricao": [
+    "[margem:] Joanna",
+    "Joanna filha de José Antonio e de sua legitima molher Marianna Duarte moradores na Ribeira de Santa [Maria](?) limite desta freguezia do Marmelete, netta pella parte paterna de Domingos Alvares e de Margarida da Costa(?) [...](?), e pella materna de Simão Duarte e de Catharina Vicente do Carvalhoso desta mesma freguezia; naceo ao primeiro dia do mez de Novembro de mil sette centos oitenta e oito annos, e foi Baptizada por mim o Padre Salvador Fernandes Ayres Prior desta Igreja de Nossa Senhora da Encarnação, Parrochial de seus Pays, e lhe puz os Santos Oleos aos oito dias do mesmo mez e era asima. Forão Padrinhos Joaquim Duarte e sua irmã(?) Josefa Maria, solteiros(?), filhos [...](?) desta mesma freguezia, de que fiz este termo que asignei dia ut supra.",
+    "O Pr. Salv.or Fern.des Ayres"
+   ],
+   "duvidas": "Leio mal o apelido da avó paterna (em 1777 e 1791 Margarida da Costa) e a palavra a seguir. Também leio mal a frase dos padrinhos: «Joaquim Duarte e sua irmã(?) Josefa Maria»; não sei de quem são filhos."
   },
   {
    "id": "p-1789-casamento-pacheco",
