@@ -1642,7 +1642,8 @@ window.DADOS = {
     "[provável] Em março de 1774 nasceu outra provável irmã, Roza, filha de José Fernandes e Maria Rodrigues, com os mesmos quatro avós; os padrinhos foram António Justo e Izidora Maria, tios de Manoel Pacheco (Marmelete B4, imagem 115).",
     "[provável] Em fevereiro de 1777 nasceu outro provável irmão, João, filho de José Fernandes e Maria Rodrigues, com os mesmos quatro avós (Marmelete B4, imagem 138).",
     "[provável] O primeiro filho que encontro, João, nasceu em Gueina a 21 de junho de 1790, nove meses depois do casamento. O assento dá os quatro avós do casamento, chama ao pai «Manoel Rodrigues Pacheco» e à mãe «Maria Fernandes»; os padrinhos foram José Dias e Andreza Maria, tios de Manoel (Marmelete B5, imagem 86).",
-    "[provável] Em setembro de 1790 «Manoel Rodrigues Pacheco e sua mulher Ignacia Maria», moradores em Gueina(?), foram padrinhos de Manoel, filho de José Duarte e Isabel Pacheca, do Monte Alegre (Marmelete B5, imagem 88). Isto apoia que o pai de João, em junho, seja o mesmo Manoel, casado com Ignácia."
+    "[provável] Em setembro de 1790 «Manoel Rodrigues Pacheco e sua mulher Ignacia Maria», moradores em Gueina(?), foram padrinhos de Manoel, filho de José Duarte e Isabel Pacheca, do Monte Alegre (Marmelete B5, imagem 88). Isto apoia que o pai de João, em junho, seja o mesmo Manoel, casado com Ignácia.",
+    "[provável] Em julho de 1791 a irmã Maria Fernandes, casada com António José e moradora em Gueina, batizou o filho José, com os mesmos padrinhos do João de Ignácia de 1790 (Marmelete B5, imagem 97)."
    ]
   },
   {
@@ -2067,7 +2068,8 @@ window.DADOS = {
     "[provável] Em agosto de 1772 nasceu outro filho, António, com os mesmos quatro avós (Marmelete B4, imagem 104).",
     "[provável] Em março de 1774 nasceu outra filha, Roza, com os mesmos quatro avós (Marmelete B4, imagem 115).",
     "[provável] Em fevereiro de 1777 nasceu outro filho, João, com os mesmos quatro avós (Marmelete B4, imagem 138).",
-    "[provável] Um neto em 1790: João, filho de Manoel Pacheco e de Ignácia Maria (aqui «Maria Fernandes»), nascido em Gueina a 21 de junho (Marmelete B5, imagem 86)."
+    "[provável] Um neto em 1790: João, filho de Manoel Pacheco e de Ignácia Maria (aqui «Maria Fernandes»), nascido em Gueina a 21 de junho (Marmelete B5, imagem 86).",
+    "[provável] Em julho de 1791 nasceu em Gueina o neto José, filho de António José e da filha Maria Fernandes (Marmelete B5, imagem 97)."
    ]
   },
   {
@@ -2104,7 +2106,8 @@ window.DADOS = {
     "[provável] Uma irmã, Catharina Vicente, casada com Manoel da Costa, do Carvalhoso, batizou o filho Lourenço em setembro de 1775 (Marmelete B4, imagem 121).",
     "[provável] Em janeiro de 1776 o irmão provável Lourenço Alves e Izabel Joaquina batizaram no Carvalhoso mais uma filha, Joaquina (Marmelete B4, imagens 127 e 128).",
     "[provável] Em fevereiro de 1777 nasceu outro filho, João, com os mesmos quatro avós (Marmelete B4, imagem 138).",
-    "[provável] Um neto em 1790: João, filho de Manoel Pacheco e de Ignácia Maria (aqui «Maria Fernandes»), nascido em Gueina a 21 de junho (Marmelete B5, imagem 86)."
+    "[provável] Um neto em 1790: João, filho de Manoel Pacheco e de Ignácia Maria (aqui «Maria Fernandes»), nascido em Gueina a 21 de junho (Marmelete B5, imagem 86).",
+    "[provável] Em julho de 1791 nasceu em Gueina o neto José, filho de António José e da filha Maria Fernandes (Marmelete B5, imagem 97)."
    ]
   },
   {
@@ -6350,7 +6353,8 @@ window.DADOS = {
       "p-1774-batismo-jose-filho-de-jose-dias-andreza-maria-neto-de-manoel-dias-maria-rodrigues",
       "p-1776-batismo-maria-filha-de-jose-rodrigues-dias-andreza-maria-neta-de-manoel-dias-maria-rodrigues",
       "p-1778-batismo-joao-filho-de-francisco-fernandes-izabel-luiz-padrinhos-jose-dias-andreza-maria",
-      "p-1790-batismo-joao-filho-de-manoel-rodrigues-pacheco-neto-de-bartholomeu-dias-jose-fernandes"
+      "p-1790-batismo-joao-filho-de-manoel-rodrigues-pacheco-neto-de-bartholomeu-dias-jose-fernandes",
+      "p-1791-batismo-jose-filho-de-antonio-jose-maria-fernandes-neto-de-jose-fernandes-maria-rodrigues"
      ],
      "mesmosPais": true
     },
@@ -6570,7 +6574,7 @@ window.DADOS = {
    ],
    "nome": "Maria, Ignacio, Lourenço, António, Joaquim, António, Roza e João",
    "relacao": "irmãos prováveis de Ignácia Maria",
-   "texto": "Filhos de José Fernandes e de Maria Rodrigues, moradores em «Gueyna», no Marmelete. Maria nasceu a 12 de março de 1757, Ignacio a 13 de dezembro de 1759, Lourenço a 15 de março de 1762 e António a 6 de fevereiro de 1765; os padrinhos de Lourenço foram João Rodrigues e a filha Suzana Maria, do Val da Cerva, avô e tia de Manoel Pacheco. Os nomes dos pais, os mesmos quatro avós nos quatro assentos e o sítio, que deve ser a Gurina, apontam para irmãos mais velhos de Ignácia Maria. Ignácia, nascida a 2 de fevereiro de 1768, tem os mesmos pais, o mesmo sítio e os mesmos quatro avós; é muito provavelmente Ignácia Maria. Joaquim, filho dos mesmos pais e com os mesmos quatro avós, nasceu a 30 de dezembro de 1769; os padrinhos foram Bartholomeu Dias e Maria Pacheca, do Cotofo, os pais de Manoel Pacheco (Marmelete B4, imagem 89). Outro António, filho dos mesmos pais e com os mesmos quatro avós, nasceu a 19 de agosto de 1772; os padrinhos foram José Rodrigues, solteiro, filho de Manoel Rodrigues Dias e de Catharina Jorge, e a madrasta, Catharina Duarte, do Tojeiro (Marmelete B4, imagem 104). Roza, filha dos mesmos pais e com os mesmos quatro avós, nasceu em Gueina a 2 de março de 1774; os padrinhos foram António Justo e Izidora Maria, do Val da Cerva, tio de Manoel Pacheco pelo lado da mãe e tia pelo lado do pai (Marmelete B4, imagem 115). João, filho dos mesmos pais e com os mesmos quatro avós, nasceu em Gueina a 25 de fevereiro de 1777; os padrinhos foram João Rodrigues e Anna Maria, do Monte Alegre(?) (Marmelete B4, imagem 138).",
+   "texto": "Filhos de José Fernandes e de Maria Rodrigues, moradores em «Gueyna», no Marmelete. Maria nasceu a 12 de março de 1757, Ignacio a 13 de dezembro de 1759, Lourenço a 15 de março de 1762 e António a 6 de fevereiro de 1765; os padrinhos de Lourenço foram João Rodrigues e a filha Suzana Maria, do Val da Cerva, avô e tia de Manoel Pacheco. Os nomes dos pais, os mesmos quatro avós nos quatro assentos e o sítio, que deve ser a Gurina, apontam para irmãos mais velhos de Ignácia Maria. Ignácia, nascida a 2 de fevereiro de 1768, tem os mesmos pais, o mesmo sítio e os mesmos quatro avós; é muito provavelmente Ignácia Maria. Joaquim, filho dos mesmos pais e com os mesmos quatro avós, nasceu a 30 de dezembro de 1769; os padrinhos foram Bartholomeu Dias e Maria Pacheca, do Cotofo, os pais de Manoel Pacheco (Marmelete B4, imagem 89). Outro António, filho dos mesmos pais e com os mesmos quatro avós, nasceu a 19 de agosto de 1772; os padrinhos foram José Rodrigues, solteiro, filho de Manoel Rodrigues Dias e de Catharina Jorge, e a madrasta, Catharina Duarte, do Tojeiro (Marmelete B4, imagem 104). Roza, filha dos mesmos pais e com os mesmos quatro avós, nasceu em Gueina a 2 de março de 1774; os padrinhos foram António Justo e Izidora Maria, do Val da Cerva, tio de Manoel Pacheco pelo lado da mãe e tia pelo lado do pai (Marmelete B4, imagem 115). João, filho dos mesmos pais e com os mesmos quatro avós, nasceu em Gueina a 25 de fevereiro de 1777; os padrinhos foram João Rodrigues e Anna Maria, do Monte Alegre(?) (Marmelete B4, imagem 138). Em julho de 1791 Maria Fernandes, casada com António José, morava em Gueina; batizou o filho José, «netto pella materna de José Frz e Maria Roiz de Gueina», com os padrinhos José Dias e Andreza Maria, da Rua Nova (Marmelete B5, imagem 97). Os avós paternos do menino, José Luis e Rosa Maria, moravam em Monchique. Deve ser a Maria batizada em 1757.",
    "estado": "provável",
    "membros": [
     {
@@ -6578,7 +6582,8 @@ window.DADOS = {
      "anos": "1757",
      "relacao": "irmã provável de Ignácia Maria",
      "docs": [
-      "p-1757-maria-fernandes"
+      "p-1757-maria-fernandes",
+      "p-1791-batismo-jose-filho-de-antonio-jose-maria-fernandes-neto-de-jose-fernandes-maria-rodrigues"
      ],
      "mesmosPais": true
     },
@@ -28069,7 +28074,7 @@ window.DADOS = {
     "r-antonio-justo"
    ],
    "estado": "provável",
-   "nota": "Deve ser o primeiro filho de Manoel Pacheco (34) e Ignácia Maria (35), nascido nove meses depois do casamento de setembro de 1789: os quatro avós são exatamente os do casamento, e o casal morava então em Gueina, o sítio dos pais dela. O padrinho, José Dias, da Rua Nova, é irmão de Maria Pacheca (69) e tio de Manoel. A dúvida é o nome da mãe: o padre escreveu «Maria Fernandes», e não Ignácia Maria. Fernandes é o apelido do pai dela; a única Maria filha de José Fernandes e Maria Rodrigues que conheço nasceu em 1757, doze anos antes de Manoel, e ele casou solteiro com Ignácia em 1789. Leio o nome da mãe como um engano do padre ou como outra forma do nome de Ignácia, mas isso é dedução. Pode ser o filho de nome abreviado «Joad.º»(?) da lista de crismados de 1803. Em setembro de 1790 o mesmo nome, «Manoel Rodrigues Pacheco», aparece como padrinho com «sua mulher Ignacia Maria» (imagem 88), o que apoia a leitura. Atenção: em abril de 1791 outro casal, «Manoel Rodrigues Pacheco e sua mulher Catharina Alvares», do Val d'Água de Baixo, foi padrinho de Manoel, filho de Francisco Xavier (Marmelete B5, imagem 93). Havia portanto mais de um homem com este nome; o que distingue o 34 é a mulher, Ignácia Maria, e, no batismo de João, os avós.",
+   "nota": "Deve ser o primeiro filho de Manoel Pacheco (34) e Ignácia Maria (35), nascido nove meses depois do casamento de setembro de 1789: os quatro avós são exatamente os do casamento, e o casal morava então em Gueina, o sítio dos pais dela. O padrinho, José Dias, da Rua Nova, é irmão de Maria Pacheca (69) e tio de Manoel. A dúvida é o nome da mãe: o padre escreveu «Maria Fernandes», e não Ignácia Maria. Fernandes é o apelido do pai dela; a única Maria filha de José Fernandes e Maria Rodrigues que conheço nasceu em 1757, doze anos antes de Manoel, e ele casou solteiro com Ignácia em 1789. Leio o nome da mãe como um engano do padre ou como outra forma do nome de Ignácia, mas isso é dedução. Pode ser o filho de nome abreviado «Joad.º»(?) da lista de crismados de 1803. Em setembro de 1790 o mesmo nome, «Manoel Rodrigues Pacheco», aparece como padrinho com «sua mulher Ignacia Maria» (imagem 88), o que apoia a leitura. Atenção: em abril de 1791 outro casal, «Manoel Rodrigues Pacheco e sua mulher Catharina Alvares», do Val d'Água de Baixo, foi padrinho de Manoel, filho de Francisco Xavier (Marmelete B5, imagem 93). Havia portanto mais de um homem com este nome; o que distingue o 34 é a mulher, Ignácia Maria, e, no batismo de João, os avós. Em julho de 1791 aparece em Gueina uma Maria Fernandes, filha dos mesmos José Fernandes e Maria Rodrigues, casada com António José (Marmelete B5, imagem 97). Havia portanto uma irmã de Ignácia com este nome, viva e casada: o padre pode ter escrito o nome dela por engano.",
    "transcricao": [
     "[margem:] João",
     "[à direita:] 1790 / 1811 / 0.21",
@@ -28185,6 +28190,42 @@ window.DADOS = {
     "O Pr. Salv.or Fern.des Ayres"
    ],
    "duvidas": "Leio com clareza «Ignacio Lourenço», «José Lourenço e de Anna Camacha de Carvalhoso» e as datas. Leio com dúvida o nome da mãe (Suzana?) e o sítio onde moravam (Corgino?)."
+  },
+  {
+   "id": "p-1791-batismo-jose-filho-de-antonio-jose-maria-fernandes-neto-de-jose-fernandes-maria-rodrigues",
+   "lado": "paterno",
+   "ano": 1791,
+   "tipo": "Batismo",
+   "titulo": "Batismo de José, filho de António José e Maria Fernandes, neto de José Fernandes e Maria Rodrigues, de Gueina",
+   "data": "Nascido a 12 de julho(?) de 1791; batizado a 20 do mesmo mês",
+   "local": "Marmelete, Monchique (pais moradores em Gueina)",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B5, imagem 97, página direita (folha 94), segundo assento",
+   "link": "https://digitarq.arquivos.pt/details?id=29bc6a2f369e49de987dba1ad5faaf81",
+   "imagens": [
+    {
+     "f": "1791-batismo-jose-filho-de-antonio-jose-maria-fernandes-neto-de-jose-fernandes-maria-rodrigues-marmelete-b5-img97.jpg",
+     "legenda": "Imagem 97 do livro B5 de batismos do Marmelete, página direita, em baixo: José, filho de António José e de Maria Fernandes, moradores em Gueina, «netto paterno de José Luis e de Rosa Maria moradores em Monchique e pella materna de José Frz e Maria Roiz de Gueina», nascido em julho de 1791. Padrinhos: José Dias e a mulher Andreza Maria, da Rua Nova. Assina o coadjutor Matheus Francisco de Magalhães."
+    }
+   ],
+   "pessoas": [
+    "p35",
+    "p70",
+    "p71"
+   ],
+   "parentes": [
+    "r-maria-1757",
+    "r-antonio-justo"
+   ],
+   "estado": "provável",
+   "nota": "Não é da linha direta. A mãe, Maria Fernandes, é filha de José Fernandes e Maria Rodrigues, de Gueina (70 e 71): deve ser a Maria batizada em 1757, irmã mais velha de Ignácia Maria (35). José é assim sobrinho de Ignácia e primo direito de João (1790) e dos outros filhos de Manoel Pacheco. Os padrinhos, José Dias e Andreza Maria, da Rua Nova, são os mesmos do batismo de João em 1790; José Dias é irmão de Maria Pacheca (69). Este assento mostra que em 1791 havia em Gueina uma Maria Fernandes casada, filha dos mesmos pais de Ignácia: no batismo de João, em 1790, o padre pode ter escrito o nome desta irmã em vez do de Ignácia.",
+   "transcricao": [
+    "[margem:] José",
+    "[à direita:] 1791 / 1815 / 0024",
+    "José filho de Antonio José e de Maria Frz natural desta freguezia moradores em Gaina, netto paterno de José Luis e de Rosa Maria moradores em Monchique e pella materna de José Frz e Maria Roiz de Gueina desta mesma freguezia; nasceo aos doze dias do mez de Julho(?) de mil e sette sentos e noventa e hum e em vinte do ditto mez e anno foi baptizado por mim o Padre Coadjutor Matheus Francisco de Magalhães e puz os Santos Oleos sendo Padrinhos José Dias e sua Mulher Andreza Maria da Rua nova desta mesma freguezia de que fiz este termo que asinei dia mez e anno ut supra.",
+    "O Coadjutor",
+    "O P.e Matheus Francisco de Magalhães"
+   ],
+   "duvidas": "Leio com clareza «Antonio José», «Maria Frz», Gaina, os avós paternos e maternos, o dia 20 do batismo e os padrinhos. O mês do nascimento está abreviado: leio «do mez de Julho(?)», o que bate com o assento anterior, de 9 de julho. Não sei se Maria Fernandes é a Maria de 1757: o assento dá-lhe os pais, não a idade."
   },
   {
    "id": "m-1795-gertrudes",
@@ -34055,7 +34096,7 @@ window.DADOS = {
     [
      "Batismos dos filhos de Manoel Pacheco e Ignácia Maria (34, 35), dos irmãos mais novos deles e dos primos, de 1778 a 1796",
      "Marmelete B5 (1778–1796), imagem a imagem",
-     "Em curso: lidas as imagens 84 a 93 (dezembro de 1789 a abril de 1791); as imagens 1 a 83 (1778 a 1789) ficam para depois. Na imagem 85, em março de 1790, um Manoel Pacheco é padrinho de Maria, filha de José Fernandes e Leonor Maria; não leio a palavra seguinte e não sei se é o 34. Na imagem 86, em abril de 1790, Maria, filha de Manoel Vicente e Ignácia Maria, neta de Paulo Vicente e Barbara Duarte (documento publicado). Na mesma imagem, em junho de 1790, João, filho de «Manoel Rodrigues Pacheco» e «Maria Fernandes», com os quatro avós de 34 e 35: deve ser o primeiro filho deles (documento publicado). Na imagem 88, em setembro de 1790, «Manoel Rodrigues Pacheco e sua mulher Ignacia Maria» são padrinhos de Manoel, filho de José Duarte e Isabel Pacheca (documento publicado). Na imagem 93, em abril de 1791, outro «Manoel Rodrigues Pacheco», casado com Catharina Alvares, do Val d'Água de Baixo, é padrinho: o nome não basta para identificar o 34. Na mesma imagem, José, neto de José Lourenço e Anna Camacha (documento publicado). Nas imagens 89 a 93 não encontro outro filho de 34 e 35."
+     "Em curso: lidas as imagens 84 a 97 (dezembro de 1789 a julho de 1791); as imagens 1 a 83 (1778 a 1789) ficam para depois. Na imagem 85, em março de 1790, um Manoel Pacheco é padrinho de Maria, filha de José Fernandes e Leonor Maria; não leio a palavra seguinte e não sei se é o 34. Na imagem 86, em abril de 1790, Maria, filha de Manoel Vicente e Ignácia Maria, neta de Paulo Vicente e Barbara Duarte (documento publicado). Na mesma imagem, em junho de 1790, João, filho de «Manoel Rodrigues Pacheco» e «Maria Fernandes», com os quatro avós de 34 e 35: deve ser o primeiro filho deles (documento publicado). Na imagem 88, em setembro de 1790, «Manoel Rodrigues Pacheco e sua mulher Ignacia Maria» são padrinhos de Manoel, filho de José Duarte e Isabel Pacheca (documento publicado). Na imagem 93, em abril de 1791, outro «Manoel Rodrigues Pacheco», casado com Catharina Alvares, do Val d'Água de Baixo, é padrinho: o nome não basta para identificar o 34. Na mesma imagem, José, neto de José Lourenço e Anna Camacha (documento publicado). Nas imagens 89 a 93 não encontro outro filho de 34 e 35. Na imagem 97, em julho de 1791, José, filho de António José e Maria Fernandes, de Gueina, neto materno de José Fernandes e Maria Rodrigues: sobrinho de Ignácia (documento publicado). Nas imagens 94 a 97 não encontro outro filho de 34 e 35."
     ],
     [
      "Manuel Gomes de Figueiredo e Maria do Céu, pais do avô paterno",
