@@ -4457,7 +4457,7 @@ window.DADOS = {
     "[hipótese] Uma trineta possível em 1776: Maria, filha de Manoel Duarte da Costa e de Anna Maria do Nascimento, neta de Domingos da Costa e Maria Duarte, nascida nos Gralhos a 9 de fevereiro (Marmelete B4, imagem 128).",
     "[hipótese] Outra trineta possível em 1776: Maria, filha de Domingos da Costa e de Maria Carvalha, neta de Domingos da Costa e Maria Duarte, dos Gralhos, nascida a 21 de abril (Marmelete B4, imagem 130).",
     "[hipótese] Outro trineto possível em 1779: Joaquim, filho de Domingos da Costa e de Maria Carvalha, das Marias, neto de Domingos da Costa e Maria Duarte, dos Gralhos, nascido a 14 de novembro (Marmelete B5, imagem 13).",
-    "[hipótese] Talvez outro tetraneto em 1801: José, filho de António Rodrigues e Maria Roza, neto paterno de «Alexandre Duarte e de Catharina Furtada dos Gralhos», nascido no Marmelete a 26 de agosto (Marmelete B6, imagem 64)."
+    "[hipótese] Talvez um tetraneto em 1801: José, filho de António Rodrigues (que deve ser o António de 1760) e de Maria Roza, neto paterno de «Alexandre Duarte e de Catharina Furtada dos Gralhos», nascido no Marmelete a 26 de agosto; irmão de José (1795) e António (1798) (Marmelete B6, imagem 64)."
    ]
   },
   {
@@ -4485,7 +4485,7 @@ window.DADOS = {
     "[hipótese] Uma trineta possível em 1776: Maria, filha de Manoel Duarte da Costa e de Anna Maria do Nascimento, neta de Domingos da Costa e Maria Duarte, nascida nos Gralhos a 9 de fevereiro (Marmelete B4, imagem 128).",
     "[hipótese] Outra trineta possível em 1776: Maria, filha de Domingos da Costa e de Maria Carvalha, neta de Domingos da Costa e Maria Duarte, dos Gralhos, nascida a 21 de abril (Marmelete B4, imagem 130).",
     "[hipótese] Outro trineto possível em 1779: Joaquim, filho de Domingos da Costa e de Maria Carvalha, das Marias, neto de Domingos da Costa e Maria Duarte, dos Gralhos, nascido a 14 de novembro (Marmelete B5, imagem 13).",
-    "[hipótese] Talvez outro tetraneto em 1801: José, filho de António Rodrigues e Maria Roza, neto paterno de «Alexandre Duarte e de Catharina Furtada dos Gralhos», nascido no Marmelete a 26 de agosto (Marmelete B6, imagem 64)."
+    "[hipótese] Talvez um tetraneto em 1801: José, filho de António Rodrigues (que deve ser o António de 1760) e de Maria Roza, neto paterno de «Alexandre Duarte e de Catharina Furtada dos Gralhos», nascido no Marmelete a 26 de agosto; irmão de José (1795) e António (1798) (Marmelete B6, imagem 64)."
    ]
   },
   {
