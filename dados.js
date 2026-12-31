@@ -4063,6 +4063,7 @@ window.DADOS = {
    "lugar": "",
    "texto": [
     "[informação] Pai do avô paterno, António Leandro de Figueiredo, pelo recado deste ao filho, em dezembro de 2026: «Carlitos, uns beijinhos para Vocês. O nome do teu Avô paterno era Manuel Gomes de Figueiredo, e o da tua Avó materna era Maria do Céu sem apelidos. Todavia ela pertencia ao clan dos Leandros do Concelho de Viseu.»",
+    "[informação] O neto perguntou à família, a 31 de dezembro de 2026: ninguém sabe em que freguesia nasceram ou casaram Manuel Gomes de Figueiredo e Maria do Céu.",
     "[não sei] Datas, lugar e pais. Nenhum registo lido ainda."
    ]
   },
@@ -4077,6 +4078,7 @@ window.DADOS = {
    "lugar": "concelho de Viseu (família)",
    "texto": [
     "[informação] Mãe do avô paterno, António Leandro de Figueiredo, e mulher de Manuel Gomes de Figueiredo. O recado do avô ao filho diz que era «Maria do Céu sem apelidos» e que «pertencia ao clan dos Leandros do Concelho de Viseu». O neto confirmou que é a mãe do avô paterno.",
+    "[informação] O neto perguntou à família, a 31 de dezembro de 2026: ninguém sabe em que freguesia nasceram ou casaram Manuel Gomes de Figueiredo e Maria do Céu.",
     "[não sei] Datas, freguesia e pais. Nenhum registo lido ainda."
    ]
   }
@@ -22765,7 +22767,7 @@ window.DADOS = {
     [
      "Manuel Gomes de Figueiredo e Maria do Céu, pais do avô paterno",
      "Índices do DigitArq, com os nomes e com Viseu; descrições dos pedidos de passaporte do Governo Civil de Viseu (1859–1960) de quem se chama Leandro ou Gomes de Figueiredo",
-     "Nenhum registo com estes nomes no Arquivo Distrital de Viseu, nem um pedido de passaporte do avô. Pista, não ligação: dos quatro pedidos de passaporte de Leandros do concelho de Viseu, três são de Moselos, freguesia de Campo (1868, 1910 e 1913), e um de Lourosa de Baixo, freguesia de São João de Lourosa (1911). Os Gomes de Figueiredo com passaporte são de Tondela, São Pedro do Sul, Carregal do Sal, Nelas e Castro Daire, nenhum do concelho de Viseu."
+     "Nenhum registo com estes nomes no Arquivo Distrital de Viseu, nem um pedido de passaporte do avô. Pista, não ligação: dos quatro pedidos de passaporte de Leandros do concelho de Viseu, três são de Moselos, freguesia de Campo (1868, 1910 e 1913), e um de Lourosa de Baixo, freguesia de São João de Lourosa (1911). Os Gomes de Figueiredo com passaporte são de Tondela, São Pedro do Sul, Carregal do Sal, Nelas e Castro Daire, nenhum do concelho de Viseu. A família não sabe a freguesia (resposta de 31 de dezembro de 2026). Próximo passo: os batismos de Campo, por volta de 1895 a 1911, à procura de uma Maria do Céu filha de Leandros."
     ],
     [
      "Casamento civil dos pais do avô paterno, antes dos anos 30",
