@@ -2874,7 +2874,8 @@ window.DADOS = {
     "[documentado] Outro neto em 1776: João, filho da filha Suzana Maria e de Manoel Marreiro, nascido na Corte Cibrão a 30 de setembro; os padrinhos foram o filho Bartholomeu Dias e a mulher, Maria Pacheca (Marmelete B4, imagem 134).",
     "[provável] Em outubro de 1776 a neta Brittes Maria, provavelmente a Beatriz de 1755, filha de António Justo e Izidora Maria, do Val da Cerva, foi madrinha com o pai (Marmelete B4, imagem 134).",
     "[documentado] Outro neto em 1776: Mathias, filho de Bartholomeu Dias e de Maria Pacheca, do Val de Orta, nascido a 21 de outubro (Marmelete B4, imagem 135).",
-    "[provável] Um bisneto em 1797: Manoel, filho de António Marreyros, o neto nascido na Corte Cibrão em 1768, filho de Suzana Maria; nasceu na Corte Cibrão a 19 de abril (Marmelete B6, imagens 12 e 13)."
+    "[provável] Um bisneto em 1797: Manoel, filho de António Marreyros, o neto nascido na Corte Cibrão em 1768, filho de Suzana Maria; nasceu na Corte Cibrão a 19 de abril (Marmelete B6, imagens 12 e 13).",
+    "[provável] Uma bisneta em 1795: Izabel, filha de António Marreiros, o neto nascido na Corte Cibrão em 1768, filho de Suzana Maria; nasceu na Corte Cibrão a 13 de agosto (Marmelete B5, imagem 136)."
    ]
   },
   {
@@ -2921,7 +2922,8 @@ window.DADOS = {
     "[documentado] Outro neto em 1776: João, filho da filha Suzana Maria e de Manoel Marreiro, nascido na Corte Cibrão a 30 de setembro; os padrinhos foram o filho Bartholomeu Dias e a mulher, Maria Pacheca (Marmelete B4, imagem 134).",
     "[provável] Em outubro de 1776 a neta Brittes Maria, provavelmente a Beatriz de 1755, filha de António Justo e Izidora Maria, do Val da Cerva, foi madrinha com o pai (Marmelete B4, imagem 134).",
     "[documentado] Outro neto em 1776: Mathias, filho de Bartholomeu Dias e de Maria Pacheca, do Val de Orta, nascido a 21 de outubro (Marmelete B4, imagem 135).",
-    "[provável] Um bisneto em 1797: Manoel, filho de António Marreyros, o neto nascido na Corte Cibrão em 1768, filho de Suzana Maria; nasceu na Corte Cibrão a 19 de abril (Marmelete B6, imagens 12 e 13)."
+    "[provável] Um bisneto em 1797: Manoel, filho de António Marreyros, o neto nascido na Corte Cibrão em 1768, filho de Suzana Maria; nasceu na Corte Cibrão a 19 de abril (Marmelete B6, imagens 12 e 13).",
+    "[provável] Uma bisneta em 1795: Izabel, filha de António Marreiros, o neto nascido na Corte Cibrão em 1768, filho de Suzana Maria; nasceu na Corte Cibrão a 13 de agosto (Marmelete B5, imagem 136)."
    ]
   },
   {
@@ -6651,7 +6653,8 @@ window.DADOS = {
       "p-1773-batismo-thereza-filha-de-manoel-marreyro-da-costa-suzana-maria-neta-de-joao-rodrigues-joanna-maria",
       "p-1776-batismo-joao-filho-de-manoel-marreyro-suzana-maria-neto-de-joao-rodrigues-joanna-maria",
       "p-1791-batismo-manoel-filho-de-pedro-da-costa-marreiros-thereza-duarte-neto-de-antonio-da-costa-izabel-rodrigues",
-      "p-1797-batismo-manoel-filho-de-antonio-marreiros-neto-de-manoel-marreiros-suzana-maria"
+      "p-1797-batismo-manoel-filho-de-antonio-marreiros-neto-de-manoel-marreiros-suzana-maria",
+      "p-1795-batismo-izabel-filha-de-antonio-marreiros-neta-de-manoel-marreiros-suzana-maria"
      ],
      "mesmosPais": true
     }
@@ -23204,7 +23207,7 @@ window.DADOS = {
     "r-vicente-francisco"
    ],
    "estado": "documentado",
-   "nota": "Segundo filho encontrado da tia Suzana Maria, na Corte Cibrão. Os avós maternos são outra vez João Rodrigues e Joanna Maria, do Val da Cerva, os pais de Bartholomeu Dias. António é primo direito de Manoel Pacheco. Aqui o marido chama-se Manoel Marreyro da Costa e os pais dele são António da Costa e Izabel Fernandes; em 1766 o cura escreveu Manoel da Costa, filho de António Duarte e de Maria Fernandes. Pelo lado do pai, António é também bisneto provável de António Justo e Izabel Fernandes (276 e 277): a avó paterna, Izabel Fernandes, mulher de António da Costa, da Esmoitada, é a irmã provável de Manoel Dias (138). Manoel Marreyro da Costa é assim irmão de Margarida Marreyra, mulher de António José Duarte; foi padrinho do sobrinho Joaquim em setembro de 1767 (Marmelete B4, imagem 73). Em abril de 1797 um António Marreyros, da Corte Cibrão, batizou o filho Manoel, neto paterno de Manoel Marreyros e Suzana Maria: deve ser este António (Marmelete B6, imagens 12 e 13, publicado).",
+   "nota": "Segundo filho encontrado da tia Suzana Maria, na Corte Cibrão. Os avós maternos são outra vez João Rodrigues e Joanna Maria, do Val da Cerva, os pais de Bartholomeu Dias. António é primo direito de Manoel Pacheco. Aqui o marido chama-se Manoel Marreyro da Costa e os pais dele são António da Costa e Izabel Fernandes; em 1766 o cura escreveu Manoel da Costa, filho de António Duarte e de Maria Fernandes. Pelo lado do pai, António é também bisneto provável de António Justo e Izabel Fernandes (276 e 277): a avó paterna, Izabel Fernandes, mulher de António da Costa, da Esmoitada, é a irmã provável de Manoel Dias (138). Manoel Marreyro da Costa é assim irmão de Margarida Marreyra, mulher de António José Duarte; foi padrinho do sobrinho Joaquim em setembro de 1767 (Marmelete B4, imagem 73). Em abril de 1797 um António Marreyros, da Corte Cibrão, batizou o filho Manoel, neto paterno de Manoel Marreyros e Suzana Maria: deve ser este António (Marmelete B6, imagens 12 e 13, publicado). Em agosto de 1795 este António batizou também a filha Izabel (Marmelete B5, imagem 136, publicado).",
    "transcricao": [
     "[margem:] Antonio",
     "Antonio filho de Manoel Marreyro da Costa e de sua legitima mulher Suzana Maria, moradores na Corte Cibrão, limite desta freguezia do Marmelete, netto pela parte paterna de Antonio da Costa e de Izabel Fernandes da Asmoytada(?), e pela materna de João Rodrigues e de Joanna Maria de Val da Cerva, todos desta mesma freguezia: nasceo aos vinte e quatro dias do mez de Janeyro de mil sete centos e sessenta e outo annos, e foy baptizado por mim o Padre Domingos Coelho de Almeyda, Cura desta Igreja de Nossa Senhora da Encarnação Parochial de Seus Pays, e lhe puz os Santos Oleos aos trinta e hum dias do dito mez e era assima. Forão Padrinhos Alexandre Duarte e sua mulher Maria Joaquina de São José, moradores no Enxarmador(?): de que fiz este termo, que assigney dia ut supra.",
@@ -34702,6 +34705,39 @@ window.DADOS = {
    "duvidas": "Leio bem a criança, o pai, os avós paternos, a Rua Nova, a Malhada Velha, o mês e o ano, o prior e os padrinhos. Leio mal o sítio onde moravam os pais, o nome do avô materno e os dias do nascimento e do batismo."
   },
   {
+   "id": "p-1795-batismo-izabel-filha-de-antonio-marreiros-neta-de-manoel-marreiros-suzana-maria",
+   "lado": "paterno",
+   "ano": 1795,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Izabel, filha de António Marreiros, da Corte Cibrão, neta de Manoel Marreyros e Suzana Maria",
+   "data": "Nascida a 13 de agosto de 1795; batizada a 20",
+   "local": "Marmelete, Monchique (Corte Cibrão)",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B5, imagem 136, página esquerda, segundo assento",
+   "link": "https://digitarq.arquivos.pt/details?id=29bc6a2f369e49de987dba1ad5faaf81",
+   "imagens": [
+    {
+     "f": "1795-batismo-izabel-filha-de-antonio-marreiros-marmelete-b5-img136.jpg",
+     "legenda": "Imagem 136 do livro B5 de batismos do Marmelete, página esquerda, em baixo: Izabel, filha de António Marreiros e de Thereza Izabel(?), moradores na Corte Cibrão; neta paterna de Manoel Marreyros e de Suzana Maria, do mesmo sítio, e materna de José Rodrigues e de Cecília(?) Duarte, da Foz do Besteiro. Nasceu a 13 de agosto de 1795. Padrinhos: Manoel [...](?) e a mulher, Izabel Fernandes, da vila de Aljezur. Assina o prior Salvador Fernandes Ayres."
+    }
+   ],
+   "pessoas": [
+    "p136",
+    "p137",
+    "p68"
+   ],
+   "parentes": [
+    "r-irmas-bartholomeu"
+   ],
+   "estado": "provável",
+   "nota": "Não é da linha direta. Irmã de Manoel (1797): os mesmos pais, a Corte Cibrão e os mesmos avós paternos, Manoel Marreyros e Suzana Maria, a tia Suzana Maria, irmã de Bartholomeu Dias (68). O pai, António Marreiros, deve ser o filho António nascido na Corte Cibrão em janeiro de 1768. Izabel é assim bisneta provável de João Rodrigues e Joanna Maria (136 e 137) e prima em segundo grau dos filhos de Manoel Pacheco (34). É o filho mais velho que encontrei do casal.",
+   "transcricao": [
+    "[margem:] Izabel",
+    "Izabel filha de Antonio Marreiros, e de sua legitima mulher Thereza Izabel(?) moradores na Corte Cibrão limite desta freguezia do Marmelete, netta paterna de Manoel Marreyros e de Suzana Maria do mesmo sitio, e materna de José Rodrigues e de Cecilia(?) Duarte da Foz do Besteiro todos desta freguezia; nasceo aos treze dias do mez de Agosto de mil e sete centos e noventa e sinco annos foi baptizada e posto os Santos Oleos por mim o Padre Salvador Fernandes Ayres Prior desta Igreja de Nossa Senhora da Encarnação Parochial de seus Pays aos vinte dias do dito mez e era acima: Forão Padrinhos Manoel [...](?) e sua mulher Izabel Fernandes da Villa de Aljezur, de que fiz este termo que assignei dia ut supra",
+    "O P.e Salv.or Fern.des Ayres"
+   ],
+   "duvidas": "Leio bem a criança, o pai, a Corte Cibrão, os avós paternos, o avô materno, a Foz do Besteiro, as datas e a madrinha. O nome da mãe lê-se «Thereza Izabel» ou «Thereza Rabel», como em 1797. A avó materna parece «Cecília Duarte», mas em 1797 o mesmo casal tem «Francisca Duarte»; não sei qual está certo. Não leio o apelido do padrinho."
+  },
+  {
    "id": "p-1796-batismo-anna-filha-de-manoel-da-silva-joaquina-de-sao-jose-neta-de-jose-lourenco-anna-camacha",
    "lado": "paterno",
    "ano": 1796,
@@ -35624,7 +35660,7 @@ window.DADOS = {
     "r-irmas-bartholomeu"
    ],
    "estado": "provável",
-   "nota": "Não é da linha direta. Os avós paternos, Manoel Marreyros e Suzana Maria, da Corte Cibrão, são a tia Suzana Maria, irmã de Bartholomeu Dias (68), e o marido, Manoel Marreyro da Costa, que ali batizaram seis filhos entre 1766 e 1776. O pai, António Marreyros, deve ser o filho António, nascido na Corte Cibrão em janeiro de 1768: o assento não o diz, mas o nome, os pais e o sítio coincidem. Manoel é assim bisneto provável de João Rodrigues e Joanna Maria (136 e 137) e primo em segundo grau dos filhos de Manoel Pacheco (34). Em setembro de 1795 o mesmo casal tinha batizado uma filha, Izabel (Marmelete B5, imagem 136), que ainda não publiquei.",
+   "nota": "Não é da linha direta. Os avós paternos, Manoel Marreyros e Suzana Maria, da Corte Cibrão, são a tia Suzana Maria, irmã de Bartholomeu Dias (68), e o marido, Manoel Marreyro da Costa, que ali batizaram seis filhos entre 1766 e 1776. O pai, António Marreyros, deve ser o filho António, nascido na Corte Cibrão em janeiro de 1768: o assento não o diz, mas o nome, os pais e o sítio coincidem. Manoel é assim bisneto provável de João Rodrigues e Joanna Maria (136 e 137) e primo em segundo grau dos filhos de Manoel Pacheco (34). Em agosto de 1795 o mesmo casal tinha batizado uma filha, Izabel (Marmelete B5, imagem 136, publicado).",
    "transcricao": [
     "[margem:] M.el",
     "Manoel filho de Antonio Marreyros, e de sua legitima mulher Thereza Izabel(?) moradores na Corte Cibrão limite desta freguezia do Marmelete, netto paterno de Manoel Marreyros e de Suzana Maria do mesmo sitio, e materno",
