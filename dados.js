@@ -4773,7 +4773,8 @@ window.DADOS = {
     "[provável] Outro bisneto em 1802: António, filho de Ignácio Lourenço (filho de José Lourenço e Anna Camacha) e de Suzana Maria, irmão de Francisco (1800), nascido no Corsino a 8 de dezembro (Marmelete B6, imagem 77).",
     "[provável] Outro trineto em fevereiro de 1803: José, filho de Thomé Lourenço e Genoveva Maria, do Zebro, neto de José António e Izabel Duarte (Marmelete B6, imagem 79).",
     "[provável] Outra bisneta em 1803: Josefa, filha de Joaquim de São José, filho de Paulo Vicente e Barbara Duarte, nascida na Bottoreira a 6 de setembro; o assento chama à mãe «Marianna Maria» (Marmelete B7, imagem 10).",
-    "[provável] Outra bisneta em 1803: Christina, filha de Francisco Paulo, filho de Paulo Vicente e Barbara Duarte, e de Maria Joaquina, nascida na Bottoreira a 1 de outubro (Marmelete B7, imagem 11)."
+    "[provável] Outra bisneta em 1803: Christina, filha de Francisco Paulo, filho de Paulo Vicente e Barbara Duarte, e de Maria Joaquina, nascida na Bottoreira a 1 de outubro (Marmelete B7, imagem 11).",
+    "[provável] Uma trineta provável em 1803: Maria, filha de José Duarte e de Maria Thereza, filha de José António do Val de Leão e Izabel Duarte, do Zebro, nascida na Rua Nova a 12 de novembro (Marmelete B7, imagem 12)."
    ]
   },
   {
@@ -4886,7 +4887,8 @@ window.DADOS = {
     "[provável] Outro bisneto em 1802: António, filho de Ignácio Lourenço (filho de José Lourenço e Anna Camacha) e de Suzana Maria, irmão de Francisco (1800), nascido no Corsino a 8 de dezembro (Marmelete B6, imagem 77).",
     "[provável] Outro trineto em fevereiro de 1803: José, filho de Thomé Lourenço e Genoveva Maria, do Zebro, neto de José António e Izabel Duarte (Marmelete B6, imagem 79).",
     "[provável] Outra bisneta em 1803: Josefa, filha de Joaquim de São José, filho de Paulo Vicente e Barbara Duarte, nascida na Bottoreira a 6 de setembro; o assento chama à mãe «Marianna Maria» (Marmelete B7, imagem 10).",
-    "[provável] Outra bisneta em 1803: Christina, filha de Francisco Paulo, filho de Paulo Vicente e Barbara Duarte, e de Maria Joaquina, nascida na Bottoreira a 1 de outubro (Marmelete B7, imagem 11)."
+    "[provável] Outra bisneta em 1803: Christina, filha de Francisco Paulo, filho de Paulo Vicente e Barbara Duarte, e de Maria Joaquina, nascida na Bottoreira a 1 de outubro (Marmelete B7, imagem 11).",
+    "[provável] Uma trineta provável em 1803: Maria, filha de José Duarte e de Maria Thereza, filha de José António do Val de Leão e Izabel Duarte, do Zebro, nascida na Rua Nova a 12 de novembro (Marmelete B7, imagem 12)."
    ]
   },
   {
@@ -4985,7 +4987,8 @@ window.DADOS = {
     "[hipótese] Outro trineto possível em março de 1803: Manoel, filho de Francisco Gonçalves e Ignácia Maria, se Ignácia for filha de António Fernandes e Suzana Maria, do Carvalhoso (Marmelete B6, imagem 80).",
     "[provável] Outra bisneta em abril de 1803: Domingas, filha de Manoel Vicente e Ignácia Maria, das Marias (Marmelete B6, imagem 80).",
     "[provável] Outra bisneta em 1803: Josefa, filha de Joaquim de São José, filho de Paulo Vicente e Barbara Duarte, nascida na Bottoreira a 6 de setembro; o assento chama à mãe «Marianna Maria» (Marmelete B7, imagem 10).",
-    "[provável] Outra bisneta em 1803: Christina, filha de Francisco Paulo, filho de Paulo Vicente e Barbara Duarte, e de Maria Joaquina, nascida na Bottoreira a 1 de outubro (Marmelete B7, imagem 11)."
+    "[provável] Outra bisneta em 1803: Christina, filha de Francisco Paulo, filho de Paulo Vicente e Barbara Duarte, e de Maria Joaquina, nascida na Bottoreira a 1 de outubro (Marmelete B7, imagem 11).",
+    "[provável] Uma trineta provável em 1803: Maria, filha de José Duarte e de Maria Thereza, filha de José António do Val de Leão e Izabel Duarte, do Zebro, nascida na Rua Nova a 12 de novembro (Marmelete B7, imagem 12)."
    ]
   },
   {
@@ -5071,7 +5074,8 @@ window.DADOS = {
     "[hipótese] Outro trineto possível em março de 1803: Manoel, filho de Francisco Gonçalves e Ignácia Maria, se Ignácia for filha de António Fernandes e Suzana Maria, do Carvalhoso (Marmelete B6, imagem 80).",
     "[provável] Outra bisneta em abril de 1803: Domingas, filha de Manoel Vicente e Ignácia Maria, das Marias (Marmelete B6, imagem 80).",
     "[provável] Outra bisneta em 1803: Josefa, filha de Joaquim de São José, filho de Paulo Vicente e Barbara Duarte, nascida na Bottoreira a 6 de setembro; o assento chama à mãe «Marianna Maria» (Marmelete B7, imagem 10).",
-    "[provável] Outra bisneta em 1803: Christina, filha de Francisco Paulo, filho de Paulo Vicente e Barbara Duarte, e de Maria Joaquina, nascida na Bottoreira a 1 de outubro (Marmelete B7, imagem 11)."
+    "[provável] Outra bisneta em 1803: Christina, filha de Francisco Paulo, filho de Paulo Vicente e Barbara Duarte, e de Maria Joaquina, nascida na Bottoreira a 1 de outubro (Marmelete B7, imagem 11).",
+    "[provável] Uma trineta provável em 1803: Maria, filha de José Duarte e de Maria Thereza, filha de José António do Val de Leão e Izabel Duarte, do Zebro, nascida na Rua Nova a 12 de novembro (Marmelete B7, imagem 12)."
    ]
   },
   {
@@ -7866,7 +7870,8 @@ window.DADOS = {
       "p-1793-batismo-thereza-filha-de-thome-lourenco-genoveva-maria-neta-de-jose-antonio-izabel-duarte",
       "p-1800-batismo-manoel-filho-de-thome-lourenco-genoveva-maria-neto-de-jose-antonio-de-leao-izabel-duarte",
       "p-1803-batismo-jose-filho-de-thome-lourenco-genoveva-maria-neto-de-jose-antonio-izabel-duarte",
-      "p-1803-batismo-manoel-filho-de-francisco-goncalves-ignacia-maria-neto-de-severino-andrez-antonio-fernandes-suzana-maria"
+      "p-1803-batismo-manoel-filho-de-francisco-goncalves-ignacia-maria-neto-de-severino-andrez-antonio-fernandes-suzana-maria",
+      "p-1803-batismo-maria-filha-de-jose-duarte-maria-thereza-neta-de-vicente-duarte-francisca-do-espirito-santo-jose-antonio-izabel-duarte"
      ],
      "mesmosPais": true
     },
@@ -8128,7 +8133,8 @@ window.DADOS = {
       "p-1793-batismo-thereza-filha-de-thome-lourenco-genoveva-maria-neta-de-jose-antonio-izabel-duarte",
       "p-1800-batismo-manoel-filho-de-thome-lourenco-genoveva-maria-neto-de-jose-antonio-de-leao-izabel-duarte",
       "p-1803-batismo-jose-filho-de-thome-lourenco-genoveva-maria-neto-de-jose-antonio-izabel-duarte",
-      "p-1803-batismo-manoel-filho-de-francisco-goncalves-ignacia-maria-neto-de-severino-andrez-antonio-fernandes-suzana-maria"
+      "p-1803-batismo-manoel-filho-de-francisco-goncalves-ignacia-maria-neto-de-severino-andrez-antonio-fernandes-suzana-maria",
+      "p-1803-batismo-maria-filha-de-jose-duarte-maria-thereza-neta-de-vicente-duarte-francisca-do-espirito-santo-jose-antonio-izabel-duarte"
      ],
      "mesmosPais": true
     }
@@ -27284,7 +27290,7 @@ window.DADOS = {
     "r-antonio-irmao-de-margarida-vicente"
    ],
    "estado": "provável",
-   "nota": "Não é da linha direta. Irmã de Genoveva (1772): os mesmos pais e os mesmos quatro avós. A mãe, Izabel Duarte, deve ser a Izabel nascida em 1751, filha de Simão Duarte e Catherina Vicente, do Carvalhoso; Simão Duarte é irmão provável de José Alves (142) e Catherina Vicente irmã provável de Margarida Vicente (143). Maria é assim bisneta de Manoel Luiz e Maria Camacha (284 e 285) e de Vicente Francisco e Maria Rodrigues (286 e 287). Este assento lê-se melhor que o de 1772 e confirma o nome da avó paterna, Victoriana Josefa da Conceição. Um irmão mais novo, José, nasceu a 22 de outubro de 1785 (Marmelete B5, imagem 56).",
+   "nota": "Não é da linha direta. Irmã de Genoveva (1772): os mesmos pais e os mesmos quatro avós. A mãe, Izabel Duarte, deve ser a Izabel nascida em 1751, filha de Simão Duarte e Catherina Vicente, do Carvalhoso; Simão Duarte é irmão provável de José Alves (142) e Catherina Vicente irmã provável de Margarida Vicente (143). Maria é assim bisneta de Manoel Luiz e Maria Camacha (284 e 285) e de Vicente Francisco e Maria Rodrigues (286 e 287). Este assento lê-se melhor que o de 1772 e confirma o nome da avó paterna, Victoriana Josefa da Conceição. Um irmão mais novo, José, nasceu a 22 de outubro de 1785 (Marmelete B5, imagem 56). Em novembro de 1803 uma Maria Thereza, filha de José António do Val de Leão e Izabel Duarte, do Zebro, batizou na Rua Nova a filha Maria; pode ser esta Maria, mas o assento não o diz (Marmelete B7, imagem 12).",
    "transcricao": [
     "[margem:] Maria",
     "Maria, filha de Jozé Antonio do Valle e Leão, e de sua legitima mulher Izabel Duarte, moradores no Zebro, limite desta freguezia do Marmelete, netta pela parte paterna de Jeronimo de Gueyroga Varejão, e de Victoriana Jozefa da Conceyção do mesmo sitio, e pela materna de Simão Duarte, e de Catherina Vicente do Carvalhozo, todos desta mesma freguezia: nasceo aos trinta, e hum dias do mez de Mayo de mil sete centos, e setenta, e quatro annos, e foy baptizada por mim o Padre Domingos Coelho de Almeyda, Cura desta Igreja de Nossa Senhora da Encarnação, Parochial de seos Pays, e lhe puz os Santos Oleos aos outo dias do mez de Junho da era asima. Forão Padrinhos Xavier Duarte, e sua mulher Vicencia Maria de Mariannes: de que fiz este termo, que asigney dia ut supra.",
@@ -40103,6 +40109,44 @@ window.DADOS = {
    "duvidas": "Leio bem a criança, o pai, os quatro avós, Gueina, a Bottoreira e as datas. O nome da mãe começa por «Anna», que me parece riscado, e segue «Izabel Josefa», o nome dos outros assentos. Leio com dúvida o sítio dos padrinhos."
   },
   {
+   "id": "p-1803-batismo-maria-filha-de-jose-duarte-maria-thereza-neta-de-vicente-duarte-francisca-do-espirito-santo-jose-antonio-izabel-duarte",
+   "lado": "paterno",
+   "ano": 1803,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Maria, filha de José Duarte e Maria Thereza, da Rua Nova, neta de José António do Val de Leão e Izabel Duarte, do Zebro",
+   "data": "Nasceu a 12 de novembro de 1803; batizada a 20 de novembro de 1803",
+   "local": "Rua Nova, Marmelete (Monchique)",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B7, imagem 12, página da direita, primeiro registo",
+   "link": "https://digitarq.arquivos.pt/details?id=d582770ab5364363bce0e4548bd9f300",
+   "imagens": [
+    {
+     "f": "1803-batismo-maria-filha-de-jose-duarte-maria-thereza-marmelete-b7-img12.jpg",
+     "legenda": "Registo de batismo de Maria, filha de José Duarte e Maria Thereza, da Rua Nova (Marmelete, 20 de novembro de 1803)"
+    }
+   ],
+   "pessoas": [
+    "p284",
+    "p285",
+    "p286",
+    "p287",
+    "p142",
+    "p143"
+   ],
+   "parentes": [
+    "r-anna-camacha",
+    "r-antonio-irmao-de-margarida-vicente"
+   ],
+   "estado": "provável",
+   "nota": "Não é da linha direta. A mãe, Maria Thereza, é dada por filha de José António do Val de Leão e Izabel Duarte, do Zebro: é o casal José António do Valle e Leão e Izabel Duarte que batizou Genoveva (1772), Maria (1774), Agostinho (1777), Fabianna (1779) e José (1785). Pode ser a Maria de 1774, com um segundo nome, mas não o sei. Izabel Duarte era filha de Simão Duarte e Catherina Vicente; Maria é assim trineta provável de Manoel Luiz e Maria Camacha (284 e 285) e de Vicente Francisco e Maria Rodrigues (286 e 287). O pai, José Duarte, da Rua Nova, filho de Vicente Duarte e Francisca do Espírito Santo, era viúvo de Maria Pacheca, prima de Manoel Pacheco (34); este é um filho do segundo casamento. Os padrinhos, José Dias, solteiro, e a mãe dele, Andreza Maria, são o irmão e a mãe da primeira mulher.",
+   "transcricao": [
+    "[margem:] Maria",
+    "Maria filha de José Duarte e de sua legitima mulher Maria Thereza, moradores na Rua Nova, limite desta freguezia de Marmelete: Netta paterna de Vicente Duarte, e de Francisca do Espirito Santo do mesmo sitio; e materna de José Antonio do Val de Leão(?), e Izabel Duarte do Zebro, todos desta freguezia: nasceo aos doze dias do mez de Novembro de mil oito centos e tres annos, e foi solemnemente baptizada, e ungida por mim abaixo assignado aos vinte dias do dito mez e era asima nesta Igreja de Nossa Senhora da Encarnação, Parochial de seus Pays: sendo Padrinhos José Dias solteiro, e sua May Andreza Maria, moradores na Rua Nova, limite desta mesma freguezia de Marmelete: de que fiz este termo, que assignei dia ut supra",
+    "Coadjutor",
+    "O P.e Antonio X.er de Moura"
+   ],
+   "duvidas": "Leio bem a criança, os pais, os quatro avós, a Rua Nova, o Zebro e as datas. Leio com dúvida «Val de Leão». Não li o batismo de Maria Thereza nem o casamento dos pais."
+  },
+  {
    "id": "p-1804-casamento",
    "lado": "paterno",
    "ano": 1804,
@@ -45793,7 +45837,7 @@ window.DADOS = {
     [
      "Batismos dos parentes de 1803 a 1808",
      "Marmelete B7 (1803–1808), imagem a imagem",
-     "Em curso: lidas as imagens 3 a 11 (julho a outubro de 1803). As imagens 3 a 8 são a cópia, mandada fazer em julho de 1803, dos assentos de novembro de 1802 a junho de 1803 do livro anterior, já lidos no B6. Na imagem 10: Josefa, filha de Joaquim de São José, neta de Paulo Vicente e Barbara Duarte (documento publicado). Ainda na imagem 10: Thereza, filha de Manoel Rodrigues e Maria da Encarnação, neta de José de Freitas e Francisca Rodrigues (documento publicado). Na imagem 11: Christina, filha de Francisco Paulo e Maria Joaquina, neta de Paulo Vicente e Barbara Duarte (documento publicado). Ainda na imagem 11: Anna, filha de António Fernandes, irmão de Ignácia Maria (35), e de Izabel Josefa (documento publicado)."
+     "Em curso: lidas as imagens 3 a 12 (julho a novembro de 1803). As imagens 3 a 8 são a cópia, mandada fazer em julho de 1803, dos assentos de novembro de 1802 a junho de 1803 do livro anterior, já lidos no B6. Na imagem 10: Josefa, filha de Joaquim de São José, neta de Paulo Vicente e Barbara Duarte (documento publicado). Ainda na imagem 10: Thereza, filha de Manoel Rodrigues e Maria da Encarnação, neta de José de Freitas e Francisca Rodrigues (documento publicado). Na imagem 11: Christina, filha de Francisco Paulo e Maria Joaquina, neta de Paulo Vicente e Barbara Duarte (documento publicado). Ainda na imagem 11: Anna, filha de António Fernandes, irmão de Ignácia Maria (35), e de Izabel Josefa (documento publicado). Na imagem 12: Maria, filha de José Duarte e Maria Thereza, neta de José António do Val de Leão e Izabel Duarte (documento publicado)."
     ]
    ],
    "armadilhas": [
