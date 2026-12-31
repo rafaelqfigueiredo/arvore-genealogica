@@ -3579,7 +3579,8 @@ window.DADOS = {
     "[documentado] O batismo da filha Thereza, em 1771, diz que Francisca Duarte está «do segundo matrimonio da parte della» (Marmelete B4, imagem 99).",
     "[provável] A filha Thereza, de 1771, deve ser a Thereza Izabel que casou com António Marreiros, da Corte Cibrão, filho da tia Suzana Maria: batizaram Izabel (1795), Manoel (1797), Francisca (1799) e outra Francisca (1801), netos maternos de «José Rodrigues e Francisca Duarte» (em 1795 a avó lê-se «Cecília(?) Duarte») (Marmelete B5, imagem 136, e B6, imagens 13, 35 e 59).",
     "[provável] O filho João, de 1765, deve ser o João Rodrigues que casou com Joaquina Maria e morava no Besteirinho: batizaram José (1793) e Izabel (1800), netos paternos de «José Rodrigues e de Francisca Duarte» (Marmelete B5, imagem 117, e B6, imagem 57).",
-    "[provável] Outro neto provável em 1802: Domingos, irmão de João (1801), filho de Maria Duarte e de Joaquim José; padrinhos outra vez Manoel Rodrigues e Maria Vicência, do Pacil (Marmelete B6, imagem 75)."
+    "[provável] Outro neto provável em 1802: Domingos, irmão de João (1801), filho de Maria Duarte e de Joaquim José; padrinhos outra vez Manoel Rodrigues e Maria Vicência, do Pacil (Marmelete B6, imagem 75).",
+    "[provável] Em novembro de 1803 Maria Pacheca, mulher de Joaquim Rodrigues, da Foz do Besteiro, batizou o filho João, neto materno de «José Rodrigues e de Francisca Duarte» (Marmelete B7, imagem 13)."
    ]
   },
   {
@@ -9438,7 +9439,8 @@ window.DADOS = {
      "docs": [
       "p-1764-batismo-maria-filha-de-jose-rodrigues-dias-francisca-duarte-neta-de-francisco-rodrigues-margarida-lopes",
       "p-1801-batismo-joao-filho-de-joaquim-jose-maria-duarte-pacheca-neto-de-jose-rodrigues-francisca-duarte",
-      "p-1802-batismo-domingos-filho-de-joaquim-jose-maria-duarte-neto-de-jose-rodrigues-francisca-duarte"
+      "p-1802-batismo-domingos-filho-de-joaquim-jose-maria-duarte-neto-de-jose-rodrigues-francisca-duarte",
+      "p-1803-batismo-joao-filho-de-joaquim-rodrigues-maria-pacheca-neto-de-jose-rodrigues-francisca-duarte"
      ],
      "mesmosPais": false
     },
@@ -40190,6 +40192,41 @@ window.DADOS = {
    "duvidas": "Leio bem a criança, os pais, os quatro avós, a Rua Nova, o Zebro e as datas. Leio com dúvida «Val de Leão». Não li o batismo de Maria Thereza nem o casamento dos pais."
   },
   {
+   "id": "p-1803-batismo-joao-filho-de-joaquim-rodrigues-maria-pacheca-neto-de-jose-rodrigues-francisca-duarte",
+   "lado": "paterno",
+   "ano": 1803,
+   "tipo": "Batismo",
+   "titulo": "Batismo de João, filho de Joaquim Rodrigues e Maria Pacheca, da Foz do Besteiro, neto de José Rodrigues e Francisca Duarte",
+   "data": "Nasceu a 1 de novembro de 1803; batizado a 8 de novembro de 1803",
+   "local": "Foz do Besteiro, Marmelete (Monchique)",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B7, imagem 13, página da esquerda, segundo registo",
+   "link": "https://digitarq.arquivos.pt/details?id=d582770ab5364363bce0e4548bd9f300",
+   "imagens": [
+    {
+     "f": "1803-batismo-joao-filho-de-joaquim-rodrigues-maria-pacheca-marmelete-b7-img13.jpg",
+     "legenda": "Imagem 13 do livro B7 de batismos do Marmelete, página da esquerda, em baixo: João, filho de Joaquim Rodrigues, lavrador, de São Teotónio, e da mulher, Maria Pacheca, do Marmelete, moradores na Foz do Besteiro; neto paterno de José Gonçalves e de Thereza Maria, de São Teotónio, e materno de José Rodrigues e de Francisca Duarte, da Foz do Besteiro. Nasceu a 1 de novembro de 1803 e foi batizado a 8 pelo coadjutor, António Xavier de Moura. Padrinhos: António Carvalho e a mulher, Francisca Rosa, do lugar do Marmelete."
+    }
+   ],
+   "pessoas": [
+    "p181",
+    "p362",
+    "p363",
+    "p90"
+   ],
+   "parentes": [
+    "r-meios-irmaos-manoel-rodrigues"
+   ],
+   "estado": "provável",
+   "nota": "Não é da linha direta. Irmão provável de João (1801) e de Domingos (1802): os mesmos avós, José Gonçalves e Thereza Maria, de São Teotónio, e José Rodrigues e Francisca Duarte. Em 1801 e 1802 o pai aparece como Joaquim José e a mãe como Maria Duarte Pacheca; aqui são «Joaquim Rodrigues» e «Maria Pacheca», e moram na Foz do Besteiro, onde viviam os avós maternos em 1795 e 1797. A mãe deve ser a Maria de 1764, meia-irmã de Manoel Rodrigues (90), e João neto provável de Francisca Duarte (181).",
+   "transcricao": [
+    "[margem:] João",
+    "João filho de Joaquim Rodrigues, lavrador, e de sua legitima mulher Maria Pacheca, da freguezia de Sam Theotonio, ella desta freguezia, moradores na Foz do Besteiro, limite desta freguezia de Marmelete. Netto paterno de José Gonsalves, e de [riscado: Francisca Duarte] Thereza Maria, M[...](?) lavrador, da freguezia de S. Theotonio, Bispado de Beja; e materno de José Rodrigues, e de Francisca Duarte, da Foz do Besteiro; nasceo ao primeiro dia do mez de Novembro de mil oito centos e tres annos, e foi solemnemente baptizado, ungido dos [santos oleos] por mim abaixo assignado, aos oito dias do dito mez e era supra, nesta Igreja de Nossa Senhora da Encarnação, Parochial de seus Pays: forão Padrinhos Antonio Carvalho, e sua mulher Francisca Roza deste lugar de Marmelete; de que fiz este termo, que assignei dia ut supra",
+    "Coadjutor",
+    "O P.e Antonio X.er de Moura"
+   ],
+   "duvidas": "Leio bem a criança, o pai, a mãe, os quatro avós, a Foz do Besteiro, as datas e os padrinhos. O coadjutor escreveu primeiro, para a avó paterna, um nome que riscou (parece «Francisca Duarte», o da avó materna) e corrigiu para «Thereza Maria». Não leio a palavra a seguir a Thereza Maria («Metembem»?). A frase «ella desta freguezia» lê-se com dúvida. O assento não diz «Dias» depois de José Rodrigues; a ligação a Francisca Duarte (181) é provável pelos irmãos de 1801 e 1802, não está escrita."
+  },
+  {
    "id": "p-1804-casamento",
    "lado": "paterno",
    "ano": 1804,
@@ -45880,7 +45917,7 @@ window.DADOS = {
     [
      "Batismos dos parentes de 1803 a 1808",
      "Marmelete B7 (1803–1808), imagem a imagem",
-     "Em curso: lidas as imagens 3 a 12 (julho a novembro de 1803). As imagens 3 a 8 são a cópia, mandada fazer em julho de 1803, dos assentos de novembro de 1802 a junho de 1803 do livro anterior, já lidos no B6. Na imagem 10: Josefa, filha de Joaquim de São José, neta de Paulo Vicente e Barbara Duarte (documento publicado). Ainda na imagem 10: Thereza, filha de Manoel Rodrigues e Maria da Encarnação, neta de José de Freitas e Francisca Rodrigues (documento publicado). Na imagem 11: Christina, filha de Francisco Paulo e Maria Joaquina, neta de Paulo Vicente e Barbara Duarte (documento publicado). Ainda na imagem 11: Anna, filha de António Fernandes, irmão de Ignácia Maria (35), e de Izabel Josefa (documento publicado). Na imagem 12: Maria, filha de José Duarte e Maria Thereza, neta de José António do Val de Leão e Izabel Duarte (documento publicado)."
+     "Em curso: lidas as imagens 3 a 13 (julho a novembro de 1803). As imagens 3 a 8 são a cópia, mandada fazer em julho de 1803, dos assentos de novembro de 1802 a junho de 1803 do livro anterior, já lidos no B6. Na imagem 10: Josefa, filha de Joaquim de São José, neta de Paulo Vicente e Barbara Duarte (documento publicado). Ainda na imagem 10: Thereza, filha de Manoel Rodrigues e Maria da Encarnação, neta de José de Freitas e Francisca Rodrigues (documento publicado). Na imagem 11: Christina, filha de Francisco Paulo e Maria Joaquina, neta de Paulo Vicente e Barbara Duarte (documento publicado). Ainda na imagem 11: Anna, filha de António Fernandes, irmão de Ignácia Maria (35), e de Izabel Josefa (documento publicado). Na imagem 12: Maria, filha de José Duarte e Maria Thereza, neta de José António do Val de Leão e Izabel Duarte (documento publicado)."
     ]
    ],
    "armadilhas": [
