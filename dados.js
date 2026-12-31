@@ -1699,7 +1699,8 @@ window.DADOS = {
     "[documentado] Em junho de 1800 nasceu outro sobrinho, Joaquim, filho de Manoel Justo e de Roza Maria, neto materno de José Fernandes e Maria Rodrigues (Marmelete B6, imagem 52).",
     "[documentado] Em março de 1801 nasceu a sobrinha Thereza, filha do irmão António Fernandes e de Izabel Josefa, na Abutareira (Marmelete B6, imagem 61).",
     "[documentado] Em março de 1802 nasceu a sobrinha Anna, filha da irmã Roza Maria e de Manoel Justo, no Tojeiro (Marmelete B6, imagem 68).",
-    "[documentado] Em outubro de 1802 batizaram no Marmelete o filho Miguel, moradores no Val d'Orta. Os padrinhos foram José António e Izidora Maria, da Ribeira de Santa Maria: a irmã de Manoel Pacheco e o marido (Marmelete B6, imagem 75)."
+    "[documentado] Em outubro de 1802 batizaram no Marmelete o filho Miguel, moradores no Val d'Orta. Os padrinhos foram José António e Izidora Maria, da Ribeira de Santa Maria: a irmã de Manoel Pacheco e o marido (Marmelete B6, imagem 75).",
+    "[documentado] Em outubro de 1803 nasceu a sobrinha Anna, filha do irmão António Fernandes e de Izabel Josefa, na Bottoreira (Marmelete B7, imagem 11)."
    ]
   },
   {
@@ -2210,7 +2211,8 @@ window.DADOS = {
     "[documentado] Uma neta, Domingas, filha de Manoel Pacheco e de Ignácia Maria, nasceu no Marmelete a 23 de fevereiro de 1800 (Marmelete B6, imagem 47).",
     "[documentado] Em junho de 1800 nasceu outro neto, Joaquim, filho de Manoel Justo e de Roza Maria, que o assento dá por neto materno de José Fernandes e Maria Rodrigues (Marmelete B6, imagem 52).",
     "[documentado] Em março de 1801 nasceu a neta Thereza, filha do filho António Fernandes e de Izabel Josefa, na Abutareira (Marmelete B6, imagem 61).",
-    "[documentado] Em março de 1802 nasceu outra neta, Anna, filha da filha Roza Maria e de Manoel Justo, no Tojeiro (Marmelete B6, imagem 68)."
+    "[documentado] Em março de 1802 nasceu outra neta, Anna, filha da filha Roza Maria e de Manoel Justo, no Tojeiro (Marmelete B6, imagem 68).",
+    "[documentado] Em outubro de 1803 nasceu a neta Anna, filha do filho António Fernandes e de Izabel Josefa, na Bottoreira (Marmelete B7, imagem 11)."
    ]
   },
   {
@@ -2270,7 +2272,8 @@ window.DADOS = {
     "[documentado] Uma neta, Domingas, filha de Manoel Pacheco e de Ignácia Maria, nasceu no Marmelete a 23 de fevereiro de 1800 (Marmelete B6, imagem 47).",
     "[documentado] Em junho de 1800 nasceu outro neto, Joaquim, filho de Manoel Justo e de Roza Maria, que o assento dá por neto materno de José Fernandes e Maria Rodrigues (Marmelete B6, imagem 52).",
     "[documentado] Em março de 1801 nasceu a neta Thereza, filha do filho António Fernandes e de Izabel Josefa, na Abutareira (Marmelete B6, imagem 61).",
-    "[documentado] Em março de 1802 nasceu outra neta, Anna, filha da filha Roza Maria e de Manoel Justo, no Tojeiro (Marmelete B6, imagem 68)."
+    "[documentado] Em março de 1802 nasceu outra neta, Anna, filha da filha Roza Maria e de Manoel Justo, no Tojeiro (Marmelete B6, imagem 68).",
+    "[documentado] Em outubro de 1803 nasceu a neta Anna, filha do filho António Fernandes e de Izabel Josefa, na Bottoreira (Marmelete B7, imagem 11)."
    ]
   },
   {
@@ -7535,7 +7538,8 @@ window.DADOS = {
       "p-1772-batismo-antonio-filho-de-jose-fernandes-maria-rodrigues",
       "p-1797-batismo-manoel-filho-de-antonio-fernandes-izabel-da-costa-neto-de-jose-fernandes-maria-rodrigues",
       "p-1798-batismo-manoel-filho-de-antonio-fernandes-izabel-josefa-neto-de-jose-fernandes-maria-rodrigues",
-      "p-1801-batismo-thereza-filha-de-antonio-fernandes-izabel-josefa-neta-de-jose-fernandes-maria-rodrigues"
+      "p-1801-batismo-thereza-filha-de-antonio-fernandes-izabel-josefa-neta-de-jose-fernandes-maria-rodrigues",
+      "p-1803-batismo-anna-filha-de-antonio-fernandes-izabel-josefa-neta-de-jose-fernandes-maria-rodrigues"
      ],
      "mesmosPais": true
     },
@@ -38794,7 +38798,7 @@ window.DADOS = {
     "r-maria-1757"
    ],
    "estado": "documentado",
-   "nota": "Não é da linha direta. Irmã dos dois Manoel (1797 e 1798): os mesmos pais e os mesmos quatro avós. O assento dá Thereza por neta paterna de José Fernandes e Maria Rodrigues (70 e 71), os pais de Ignácia Maria (35): o pai, António Fernandes, é irmão de Ignácia, e Thereza é sobrinha dela e prima direita de Francisca Maria (17). Os pais moravam agora na Abutareira.",
+   "nota": "Não é da linha direta. Irmã dos dois Manoel (1797 e 1798): os mesmos pais e os mesmos quatro avós. O assento dá Thereza por neta paterna de José Fernandes e Maria Rodrigues (70 e 71), os pais de Ignácia Maria (35): o pai, António Fernandes, é irmão de Ignácia, e Thereza é sobrinha dela e prima direita de Francisca Maria (17). Os pais moravam agora na Abutareira. Uma irmã, Anna, nasceu na Bottoreira a 15 de outubro de 1803, com os mesmos quatro avós (Marmelete B7, imagem 11).",
    "transcricao": [
     "[margem:] Thereza",
     "Filha Legitima de Antonio Fernandes, e de sua mulher Izabel Josefa naturaes, e moradores na Abutareira limite desta Freguezia de Marmelete; netta pella parte paterna de José Fernandes, e Maria Rodrigues, e pella materna de Vicente Duarte, e Josefa Maria todos naturaes desta mesma Freguezia; nasceo aos sette dias do mez de Março de mil e oito sentos e hum annos, a quem eu o Padre Ricardo José Cabrita Coadjutor desta Igreja bauptizei, e lhe puz os Santos [Oleos] aos quinze dias do dito mez, e era a sima: Forão padrinhos Pedro da Costa, e sua mulher Thereza Duarte moradores na Esmoitada; de que fiz este termo, que assignei dia, mez, e era ut supra =",
@@ -40063,6 +40067,40 @@ window.DADOS = {
     "O Coadjutor Antonio X.er de Moura"
    ],
    "duvidas": "Leio bem a criança, os pais, os quatro avós, a Bottoreira e as datas. Leio com dúvida o que se diz do padrinho, «soldado de Lagos». A assinatura está no fundo da folha, meio cortada na imagem."
+  },
+  {
+   "id": "p-1803-batismo-anna-filha-de-antonio-fernandes-izabel-josefa-neta-de-jose-fernandes-maria-rodrigues",
+   "lado": "paterno",
+   "ano": 1803,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Anna, filha de António Fernandes e Izabel Josefa, da Bottoreira, neta de José Fernandes e Maria Rodrigues",
+   "data": "Nasceu a 15 de outubro de 1803; batizada a 23 de outubro de 1803",
+   "local": "Bottoreira, Marmelete (Monchique)",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B7, imagem 11, página da direita, segundo registo",
+   "link": "https://digitarq.arquivos.pt/details?id=d582770ab5364363bce0e4548bd9f300",
+   "imagens": [
+    {
+     "f": "1803-batismo-anna-filha-de-antonio-fernandes-izabel-josefa-marmelete-b7-img11.jpg",
+     "legenda": "Registo de batismo de Anna, filha de António Fernandes e Izabel Josefa, da Bottoreira (Marmelete, 23 de outubro de 1803)"
+    }
+   ],
+   "pessoas": [
+    "p35",
+    "p70",
+    "p71",
+    "p34"
+   ],
+   "parentes": [
+    "r-maria-1757"
+   ],
+   "estado": "documentado",
+   "nota": "Não é da linha direta. Irmã dos dois Manoel (1797 e 1798) e de Thereza (1801): os mesmos pais, a Bottoreira e os mesmos quatro avós, José Fernandes e Maria Rodrigues, de Gueina (70 e 71), e Vicente Duarte e Josefa Maria, da Bottoreira. O pai, António Fernandes, é irmão de Ignácia Maria (35); Anna é sobrinha dela e prima direita de Francisca Maria (17). Os padrinhos, Vicente Affonso e Anna Josefa, não são dados como parentes.",
+   "transcricao": [
+    "[margem:] Anna",
+    "Anna filha de Antonio Fernandes, e de [riscado: Anna] sua legitima mulher Izabel Josefa, moradores na Abotoreira, limite desta freguezia de Marmelete; Netta paterna de José Fernandes, e Maria Rodrigues de Gueina; e materna de Vicente Duarte, e de Josefa Maria da Abotoreira: nasceo aos quinze dias do mez de Outubro de mil oito centos e tres annos, e foi solemnemente baptizada e ungida por mim abaixo assignado aos vinte e tres dias do dito mez e era asima, nesta Igreja de Nossa Senhora da Encarnação, Parochial de seus Pays: sendo Padrinhos Vicente Affonso, e Anna Josefa sua mulher, moradores na Navada(?), limite desta freguezia de Marmelete: de que fiz este termo, que assignei dia ut supra",
+    "O Coadjutor P.e Antonio Xavier de Moura"
+   ],
+   "duvidas": "Leio bem a criança, o pai, os quatro avós, Gueina, a Bottoreira e as datas. O nome da mãe começa por «Anna», que me parece riscado, e segue «Izabel Josefa», o nome dos outros assentos. Leio com dúvida o sítio dos padrinhos."
   },
   {
    "id": "p-1804-casamento",
@@ -45755,7 +45793,7 @@ window.DADOS = {
     [
      "Batismos dos parentes de 1803 a 1808",
      "Marmelete B7 (1803–1808), imagem a imagem",
-     "Em curso: lidas as imagens 3 a 11 (julho a outubro de 1803). As imagens 3 a 8 são a cópia, mandada fazer em julho de 1803, dos assentos de novembro de 1802 a junho de 1803 do livro anterior, já lidos no B6. Na imagem 10: Josefa, filha de Joaquim de São José, neta de Paulo Vicente e Barbara Duarte (documento publicado). Ainda na imagem 10: Thereza, filha de Manoel Rodrigues e Maria da Encarnação, neta de José de Freitas e Francisca Rodrigues (documento publicado). Na imagem 11: Christina, filha de Francisco Paulo e Maria Joaquina, neta de Paulo Vicente e Barbara Duarte (documento publicado)."
+     "Em curso: lidas as imagens 3 a 11 (julho a outubro de 1803). As imagens 3 a 8 são a cópia, mandada fazer em julho de 1803, dos assentos de novembro de 1802 a junho de 1803 do livro anterior, já lidos no B6. Na imagem 10: Josefa, filha de Joaquim de São José, neta de Paulo Vicente e Barbara Duarte (documento publicado). Ainda na imagem 10: Thereza, filha de Manoel Rodrigues e Maria da Encarnação, neta de José de Freitas e Francisca Rodrigues (documento publicado). Na imagem 11: Christina, filha de Francisco Paulo e Maria Joaquina, neta de Paulo Vicente e Barbara Duarte (documento publicado). Ainda na imagem 11: Anna, filha de António Fernandes, irmão de Ignácia Maria (35), e de Izabel Josefa (documento publicado)."
     ]
    ],
    "armadilhas": [
