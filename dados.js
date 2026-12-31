@@ -5603,6 +5603,7 @@ window.DADOS = {
     "[documentado] Mãe de Anna de Jesus, que casou em Campo em 1890 com Manuel Rodrigues Gonçalves, e avó de João (1897), filho de Salvador.",
     "[documentado] Mãe de Salvador também pelo casamento dele, em Campo, a 22 de maio de 1888.",
     "[documentado] Filha de José da Costa e de Jerónima Marques, do lugar de Moure, freguesia de Campo (batismo do filho Salvador, 1861). Morava em Mozellos.",
+    "[documentado] Irmã de Anna Marques, mulher de Francisco Leandro, que tem os mesmos pais, José da Costa e Jerónima Marques (batismo de Henrique, sobrinho dela, Campo, 1863).",
     "[não sei] Quando nasceu e morreu."
    ]
   },
@@ -5677,6 +5678,7 @@ window.DADOS = {
    "lugar": "Moure, Campo (Viseu)",
    "texto": [
     "[documentado] Avô materno de Salvador Francisco Leandro (6) e pai de Maria José (13), pelo batismo de Salvador em Campo, 1861. Do lugar de Moure, freguesia de Campo. Casado com Jerónima Marques.",
+    "[documentado] Pai também de Anna Marques, natural de Moure, mulher de Francisco Leandro, e avô de Henrique (batismo em Campo, 1863).",
     "[não sei] Datas e pais. Não sei mais nada."
    ]
   },
@@ -5691,6 +5693,7 @@ window.DADOS = {
    "lugar": "Moure, Campo (Viseu)",
    "texto": [
     "[documentado] Avó materna de Salvador Francisco Leandro (6) e mãe de Maria José (13), pelo batismo de Salvador em Campo, 1861. Do lugar de Moure; mulher de José da Costa. O assento escreve «Jeronima».",
+    "[documentado] Mãe também de Anna Marques e avó de Henrique (batismo em Campo, 1863).",
     "[não sei] Datas e pais. Não sei mais nada."
    ]
   }
@@ -9802,6 +9805,53 @@ window.DADOS = {
       "a-1888-casamento-salvador-maria-rosa"
      ],
      "mesmosPais": true
+    }
+   ]
+  },
+  {
+   "id": "r-anna-marques",
+   "lado": "avopaterno",
+   "ancora": [
+    "a13",
+    "a26",
+    "a27"
+   ],
+   "nome": "Anna Marques",
+   "relacao": "irmã de Maria José",
+   "texto": "Natural do lugar de Moure, freguesia de Campo, filha de José da Costa e de Jerónima Marques, os mesmos pais de Maria José. Casou na freguesia de Campo com Francisco Leandro, lavrador, e morava em Mozellos em 1863, quando nasceu o filho Henrique.",
+   "estado": "documentado",
+   "membros": [
+    {
+     "nome": "Anna Marques",
+     "anos": "",
+     "relacao": "irmã de Maria José",
+     "docs": [
+      "a-1863-henrique-leandro"
+     ],
+     "mesmosPais": true
+    }
+   ]
+  },
+  {
+   "id": "r-henrique-leandro",
+   "lado": "avopaterno",
+   "ancora": [
+    "a6",
+    "a26",
+    "a27"
+   ],
+   "nome": "Henrique",
+   "relacao": "primo direito de Salvador",
+   "texto": "Filho de Francisco Leandro e de Anna Marques, irmã de Maria José. Nasceu em Mozellos, freguesia de Campo, a 26 de outubro de 1863 e foi batizado a 8 de novembro, com os mesmos padrinhos de Salvador. Morreu a 30 de julho de 1942, segundo a nota à margem.",
+   "estado": "documentado",
+   "membros": [
+    {
+     "nome": "Henrique",
+     "anos": "1863–1942",
+     "relacao": "primo direito de Salvador",
+     "docs": [
+      "a-1863-henrique-leandro"
+     ]
     }
    ]
   },
@@ -45726,12 +45776,59 @@ window.DADOS = {
    "nota": "É o batismo de Salvador Francisco Leandro, pai de Maria do Céu. Nasceu em Mozellos a 13 de maio de 1861 e tinha 27 anos quando casou, em maio de 1888, como diz o assento de casamento. Os pais são Silvestre Francisco, lavrador, e Maria José, os mesmos do casamento; aqui o pai ainda não tem o apelido Leandro, mas o avô paterno chama-se Manuel Francisco Leandro. O assento dá pela primeira vez os quatro avós de Salvador: Manuel Francisco Leandro e Antónia Francisca, de Mozellos, e José da Costa e Jerónima Marques, do lugar de Moure.",
    "transcricao": [
     "À margem: «Mozellos — N.º 21 — Dia 26, mez Maio, anno 1861 — Salvador, filho de Silvestre Francisco».",
-    "Aos vinte e seis dias do mez de Maio do anno de mil oito centos e sessenta e hum, pelas oito horas da manhã, na Igreja Parochial do Campo, Concelho de Vizeu, Districto Ecclesiastico do primeiro Arcyprestado do Aro, Dioceze de Vizeu, Eu o Presbytero Bernardino Roiz da Costa, Cura da mesma freguezia, baptizei solemnemente e puz os Santos Oleos a huma criança do sexo masculino a que dei o nome de Salvador, que nasceo no dia treze pelas sette horas da noite, filho legitimo, primeiro do nome, de Silvestre Francisco, de profissão lavrador, e de Maria José, recebidos na freguezia do Campo, parochianos da mesma, e moradores no lugar de Mozellos; neto paterno de Manuel Francisco Leandro e Antonia Francisca, do lugar de Mozellos, e materno de José da Costa e Jeronima Marques, do lugar de Moure. Padrinhos Antonio Francisco Caiado[?], solteiro, filho de Maria de Jesus, viuva, e Maria Joaquina de Jesus, solteira, filha de Antonio Roiz Coelho, ambos moradores no lugar de Mozellos, os quaes conheço serem os proprios. E para constar lavrei em duplicado o prezente assento de baptismo, que depois de ser lido e conferido perante os padrinhos commigo o assignarão. Era ut supra.",
-    "O Padrinho Antonio + Francisco Caiado[?].",
+    "Aos vinte e seis dias do mez de Maio do anno de mil oito centos e sessenta e hum, pelas oito horas da manhã, na Igreja Parochial do Campo, Concelho de Vizeu, Districto Ecclesiastico do primeiro Arcyprestado do Aro, Dioceze de Vizeu, Eu o Presbytero Bernardino Roiz da Costa, Cura da mesma freguezia, baptizei solemnemente e puz os Santos Oleos a huma criança do sexo masculino a que dei o nome de Salvador, que nasceo no dia treze pelas sette horas da noite, filho legitimo, primeiro do nome, de Silvestre Francisco, de profissão lavrador, e de Maria José, recebidos na freguezia do Campo, parochianos da mesma, e moradores no lugar de Mozellos; neto paterno de Manuel Francisco Leandro e Antonia Francisca, do lugar de Mozellos, e materno de José da Costa e Jeronima Marques, do lugar de Moure. Padrinhos Antonio Francisco Caado, solteiro, filho de Maria de Jesus, viuva, e Maria Joaquina de Jesus, solteira, filha de Antonio Roiz Coelho, ambos moradores no lugar de Mozellos, os quaes conheço serem os proprios. E para constar lavrei em duplicado o prezente assento de baptismo, que depois de ser lido e conferido perante os padrinhos commigo o assignarão. Era ut supra.",
+    "O Padrinho Antonio + Francisco Caado.",
     "A rogo da Madrinha, por não saber escrever, José + Alexandre Marques.",
     "O Parocho Bernardino Roiz da Costa."
    ],
-   "duvidas": "O apelido do padrinho lê-se «Caiado» ou «Coado»; não tenho a certeza. O assento não diz quando nem onde casaram os pais, nem as idades dos avós."
+   "duvidas": "O apelido do padrinho lê-se mal aqui; no batismo de Henrique, em 1863, o mesmo padrinho escreve-se claramente «Caado». O assento não diz quando nem onde casaram os pais, nem as idades dos avós."
+  },
+  {
+   "id": "a-1863-henrique-leandro",
+   "lado": "avopaterno",
+   "ano": 1863,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Henrique, filho de Francisco Leandro e Anna Marques",
+   "data": "8 de novembro de 1863 (nasceu a 26 de outubro)",
+   "local": "Campo, Viseu (lugar de Mozellos)",
+   "cota": "PT/ADVIS/PRQ/PVIS06/001/0003, 1863, n.º 29, imagens m0095 e m0096",
+   "link": "https://digitarq.arquivos.pt/details?id=903e414cfa01440e94332a51d607f1cb",
+   "imagens": [
+    {
+     "f": "1863-batismo-henrique-leandro-recorte-1.jpg",
+     "legenda": "Recorte do princípio do assento n.º 29 de 1863, com a margem, a nota do óbito e os pais (imagem m0095, página da direita)"
+    },
+    {
+     "f": "1863-batismo-henrique-leandro-recorte-2.jpg",
+     "legenda": "Recorte do fim do assento, no alto da folha seguinte, com os avós e os padrinhos (imagem m0096, página da esquerda)"
+    },
+    {
+     "f": "1863-batismo-henrique-leandro-campo-m0095.jpg",
+     "legenda": "Folhas do livro de batismos de Campo, outubro e novembro de 1863; o assento começa na página da direita (imagem m0095)"
+    },
+    {
+     "f": "1863-batismo-henrique-leandro-campo-m0096.jpg",
+     "legenda": "Folhas seguintes; o assento acaba no alto da página da esquerda (imagem m0096)"
+    }
+   ],
+   "pessoas": [
+    "a26",
+    "a27"
+   ],
+   "parentes": [
+    "r-henrique-leandro",
+    "r-anna-marques"
+   ],
+   "estado": "documentado",
+   "nota": "É o batismo de Henrique, primo direito de Salvador Francisco Leandro pelo lado da mãe. A mãe de Henrique, Anna Marques, natural de Moure, é filha de José da Costa e de Jerónima Marques, os mesmos avós maternos que Salvador tem no batismo de 1861: por isso Anna Marques é irmã de Maria José, mãe de Salvador. Os padrinhos são os mesmos do batismo de Salvador. O pai, Francisco Leandro, é filho de José Francisco Leandro e de Maria da Costa; não sei se é parente de Silvestre Francisco Leandro. A margem diz que Henrique morreu a 30 de julho de 1942.",
+   "transcricao": [
+    "À margem: «Mozellos — N.º 29 — Dia 8, mez novembro, anno 1863 — Henrique, filho de Fran.co Leandro».",
+    "Nota posterior à margem: «Faleceu em 30/7/42. Reg.º de obito n.º 26[?] do livro da Rep.as[?] vol. 1.5[?]. Viseu em 31/7/42. O conservador» (assinatura que não leio).",
+    "Aos oito dias do mez de novembro de mil e oito centos e sessenta e trez, nesta parochial Igreja do Campo, concelho de Vizeu, dioceze de Vizeu, baptizei solemnemente a hum individuo do sexo masculino a que dei o nome de Henrique, que nasceu no dia vinte e seis do mez de outubro, pela huma ora da tarde, filho legitimo de Francisco Leandro, de profissão lavrador, e de Anna Marques, parochianos desta freguezia, moradores no lugar de Mozellos, e naturaes elle do mesmo e ella do lugar de Moure, recebidos na freguezia do Campo; neto paterno de José Francisco Leandro e Maria da Costa, e materno de José da Costa e Jeronima Marques. Forão padrinhos Antonio Francisco Caado, solteiro, de profissão alfaiate, filho de Maria de Jesus, viuva, e Maria Joaquina de Jesus, solteira, filha de Antonio Roiz Coelho, naturaes e moradores no ditto lugar de Mozellos, os quaes conheço serem os proprios. E para constar lavrei este assento, que depois de ser lido e conferido perante os padrinhos commigo o assignarão. Era ut supra.",
+    "Os padrinhos não assignarão por não saberem escrever.",
+    "O Parocho Bernardino Roiz da Costa."
+   ],
+   "duvidas": "Os números da nota do óbito (n.º do registo e volume) estão gastos. O assento não dá a idade nem a terra dos avós paternos. Não sei se o José Francisco Leandro deste assento é parente de Manuel Francisco Leandro, avô de Salvador."
   },
   {
    "id": "a-1888-casamento-salvador-maria-rosa",
@@ -46752,8 +46849,8 @@ window.DADOS = {
     ],
     [
      "Batismos de Salvador Francisco Leandro (c. 1861) e de Maria Rosa (c. 1864)",
-     "Campo (Viseu): batismos 1858–1867 (PT/ADVIS/PRQ/PVIS06/001/0003), imagens 56 a 60",
-     "Salvador encontrado: nasceu em Mozellos a 13-5-1861 e foi batizado a 26-5-1861 (imagem 57, documento publicado); o assento dá os quatro avós dele, Manuel Francisco Leandro e Antónia Francisca, de Mozellos, e José da Costa e Jerónima Marques, de Moure. No mesmo livro, em julho de 1861, nasceu José Bernardino, filho de outro Silvestre Francisco (Apparicio) e de Anna de Jesus: é outro homem, porque a mulher é outra. Em junho de 1861, Custódio, de Mozellos, tem por avós maternos José Francisco Leandro e Maria da Costa, sem ligação provada. Falta: Maria Rosa, por volta de 1863–1864, no mesmo livro."
+     "Campo (Viseu): batismos 1858–1867 (PT/ADVIS/PRQ/PVIS06/001/0003), imagens 56 a 60 e 89 a 97",
+     "Salvador encontrado: nasceu em Mozellos a 13-5-1861 e foi batizado a 26-5-1861 (imagem 57, documento publicado); o assento dá os quatro avós dele, Manuel Francisco Leandro e Antónia Francisca, de Mozellos, e José da Costa e Jerónima Marques, de Moure. No mesmo livro, em julho de 1861, nasceu José Bernardino, filho de outro Silvestre Francisco (Apparicio) e de Anna de Jesus: é outro homem, porque a mulher é outra. Em junho de 1861, Custódio, de Mozellos, tem por avós maternos José Francisco Leandro e Maria da Costa, sem ligação provada. De abril a novembro de 1863 (imagens 89 a 97) não aparece Maria Rosa, filha de José Rodrigues Gonçalo; aparece Henrique, filho de Francisco Leandro e de Anna Marques, que tem os mesmos avós maternos de Salvador (documento publicado). Falta: Maria Rosa, de dezembro de 1863 a maio de 1864, no mesmo livro."
     ]
    ],
    "armadilhas": [
