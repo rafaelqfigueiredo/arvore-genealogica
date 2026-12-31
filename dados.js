@@ -3959,7 +3959,8 @@ window.DADOS = {
     "[provável] Outro bisneto em 1788: Ignacio, filho de Manoel Fernandes e Roza Maria, neto da filha Ignácia Maria e de João Fernandes, de Val de Lobo, nascido a 25 de maio (Marmelete B5, imagem 74).",
     "[provável] Outro bisneto em 1789: Ignácio, filho de Fernando José e de Francisca Maria, neto de João Fernandes e Ignácia Maria de Jesus, do Val de Lobo (Marmelete B5, imagem 81).",
     "[documentado] Outro neto em 1765: João, filho da filha Francisca Duarte e do segundo marido, José Rodrigues Dias, nascido no Pacil a 15 de dezembro (Marmelete B4, imagem 62).",
-    "[documentado] Outra neta em 1764: Maria, filha da filha Francisca Duarte e do segundo marido, José Rodrigues Dias, nascida no Pacil a 3 de maio (Marmelete B4, imagem 52)."
+    "[documentado] Outra neta em 1764: Maria, filha da filha Francisca Duarte e do segundo marido, José Rodrigues Dias, nascida no Pacil a 3 de maio (Marmelete B4, imagem 52).",
+    "[documentado] Outro neto em 1769: Agostinho, filho da filha Francisca Duarte e de José Rodrigues Dias, nascido no Pacil a 29 de abril (Marmelete B4, imagem 84)."
    ]
   },
   {
@@ -3986,7 +3987,8 @@ window.DADOS = {
     "[provável] Outro bisneto em 1788: Ignacio, filho de Manoel Fernandes e Roza Maria, neto da filha Ignácia Maria e de João Fernandes, de Val de Lobo, nascido a 25 de maio (Marmelete B5, imagem 74).",
     "[provável] Outro bisneto em 1789: Ignácio, filho de Fernando José e de Francisca Maria, neto de João Fernandes e Ignácia Maria de Jesus, do Val de Lobo (Marmelete B5, imagem 81).",
     "[documentado] Outro neto em 1765: João, filho da filha Francisca Duarte e do segundo marido, José Rodrigues Dias, nascido no Pacil a 15 de dezembro (Marmelete B4, imagem 62).",
-    "[documentado] Outra neta em 1764: Maria, filha da filha Francisca Duarte e do segundo marido, José Rodrigues Dias, nascida no Pacil a 3 de maio (Marmelete B4, imagem 52)."
+    "[documentado] Outra neta em 1764: Maria, filha da filha Francisca Duarte e do segundo marido, José Rodrigues Dias, nascida no Pacil a 3 de maio (Marmelete B4, imagem 52).",
+    "[documentado] Outro neto em 1769: Agostinho, filho da filha Francisca Duarte e de José Rodrigues Dias, nascido no Pacil a 29 de abril (Marmelete B4, imagem 84)."
    ]
   },
   {
@@ -9237,9 +9239,9 @@ window.DADOS = {
     "p90",
     "p181"
    ],
-   "nome": "João e Maria Duarte Pacheca",
+   "nome": "Maria, João e Agostinho",
    "relacao": "meios-irmãos de Manoel Rodrigues (90), pela mãe",
-   "texto": "Filhos de Francisca Duarte (181) e do segundo marido, José Rodrigues Dias, do Pacil, filho de João Rodrigues e de Victoria Dias. Ponciano da Costa, o primeiro marido, ainda vivia em janeiro de 1756 e já tinha morrido em 1780; não li o óbito dele nem o segundo casamento de Francisca. João nasceu no Pacil a 15 de dezembro de 1765 e foi batizado a 23; o assento dá-o neto materno de «Francisco Rodrigues e de Margarida Loppes do Pé do Frio», os pais de Francisca Duarte; os padrinhos foram Manoel Vicente e Catherina Adanja, do Pacil (Marmelete B4, imagem 62). Antes, os mesmos pais batizaram no Pacil Maria, nascida a 3 de maio de 1764 e batizada a 10, com os mesmos quatro avós; os padrinhos foram José Nunes e Anna Maria, do Corsino (Marmelete B4, imagem 52). Depois batizaram Agostinho, em abril de 1769 (imagem 84), e Thereza, em setembro de 1771 (imagem 99); li estes dois assentos, mas ainda não os pus no site com imagem. Em março de 1775 Francisca Duarte, «mulher de José Rodrigues Dias, do Pacil», foi madrinha de um filho da irmã, Ignácia Maria de Jesus (Marmelete B4, imagem 119). Em fevereiro de 1801 Maria Duarte Pacheca, filha de «José Rodrigues e de Francisca Duarte», casada com Joaquim José, de São Teotónio, batizou o filho João; os padrinhos foram Manoel Rodrigues e Maria Vicência, do Pacil (Marmelete B6, imagem 59). Deve ser a Maria de 1764, a única Maria deste casal que encontrei. Outros dois casais têm os mesmos avós maternos, José Rodrigues e Francisca Duarte, e podem ser também deste casamento: João Rodrigues e Joaquina Maria, do Besteirinho (filhos em 1793 e 1800), e António Marreiros e Thereza Izabel, da Corte Cibrão (filhos em 1797 e 1801; em 1797 os padrinhos foram também Manoel Rodrigues e Maria Vicência).",
+   "texto": "Filhos de Francisca Duarte (181) e do segundo marido, José Rodrigues Dias, do Pacil, filho de João Rodrigues e de Victoria Dias. Ponciano da Costa, o primeiro marido, ainda vivia em janeiro de 1756 e já tinha morrido em 1780; não li o óbito dele nem o segundo casamento de Francisca. João nasceu no Pacil a 15 de dezembro de 1765 e foi batizado a 23; o assento dá-o neto materno de «Francisco Rodrigues e de Margarida Loppes do Pé do Frio», os pais de Francisca Duarte; os padrinhos foram Manoel Vicente e Catherina Adanja, do Pacil (Marmelete B4, imagem 62). Antes, os mesmos pais batizaram no Pacil Maria, nascida a 3 de maio de 1764 e batizada a 10, com os mesmos quatro avós; os padrinhos foram José Nunes e Anna Maria, do Corsino (Marmelete B4, imagem 52). Depois batizaram Agostinho, nascido a 29 de abril de 1769 e batizado a 8 de maio; os padrinhos foram António Gomes de Sá e Izabel de Oliveira, do lugar do Marmelete (Marmelete B4, imagem 84). Em setembro de 1771 batizaram Thereza (imagem 99); li este assento, mas ainda não o pus no site com imagem. Em março de 1775 Francisca Duarte, «mulher de José Rodrigues Dias, do Pacil», foi madrinha de um filho da irmã, Ignácia Maria de Jesus (Marmelete B4, imagem 119). Em fevereiro de 1801 Maria Duarte Pacheca, filha de «José Rodrigues e de Francisca Duarte», casada com Joaquim José, de São Teotónio, batizou o filho João; os padrinhos foram Manoel Rodrigues e Maria Vicência, do Pacil (Marmelete B6, imagem 59). Deve ser a Maria de 1764, a única Maria deste casal que encontrei. Outros dois casais têm os mesmos avós maternos, José Rodrigues e Francisca Duarte, e podem ser também deste casamento: João Rodrigues e Joaquina Maria, do Besteirinho (filhos em 1793 e 1800), e António Marreiros e Thereza Izabel, da Corte Cibrão (filhos em 1797 e 1801; em 1797 os padrinhos foram também Manoel Rodrigues e Maria Vicência).",
    "estado": "documentado",
    "membros": [
     {
@@ -9258,6 +9260,15 @@ window.DADOS = {
      "relacao": "meio-irmão de Manoel Rodrigues (90), pela mãe",
      "docs": [
       "p-1765-batismo-joao-filho-de-jose-rodrigues-dias-francisca-duarte-neto-de-francisco-rodrigues-margarida-lopes"
+     ],
+     "mesmosPais": false
+    },
+    {
+     "nome": "Agostinho",
+     "anos": "1769",
+     "relacao": "meio-irmão de Manoel Rodrigues (90), pela mãe",
+     "docs": [
+      "p-1769-batismo-agostinho-filho-de-jose-rodrigues-dias-francisca-duarte-neto-de-francisco-rodrigues-margarida-lopes"
      ],
      "mesmosPais": false
     }
@@ -24311,6 +24322,40 @@ window.DADOS = {
     "[à direita:] Puz-lhe os S.tos Oleos. [rubrica]"
    ],
    "duvidas": "Lê-se bem; leio com dúvida o apelido do padrinho. Os padrinhos são filhos de um José Fernandes do lugar do Marmelete casado com Apolónia Maria; não sei se é o avô paterno de Joaquina casado outra vez."
+  },
+  {
+   "id": "p-1769-batismo-agostinho-filho-de-jose-rodrigues-dias-francisca-duarte-neto-de-francisco-rodrigues-margarida-lopes",
+   "lado": "paterno",
+   "ano": 1769,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Agostinho, filho de José Rodrigues Dias e Francisca Duarte, neto de Francisco Rodrigues e Margarida Lopes",
+   "data": "Nascido a 29 de abril de 1769; batizado a 8 de maio",
+   "local": "Marmelete (Monchique), sítio do Pacil",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B4, imagem 84, página esquerda, segundo assento",
+   "link": "https://digitarq.arquivos.pt/details?id=21d4b04cf3834d848bf996fc720c27e4",
+   "imagens": [
+    {
+     "f": "1769-batismo-agostinho-filho-de-jose-rodrigues-dias-francisca-duarte-marmelete-b4-img84.jpg",
+     "legenda": "Imagem 84 do livro B4 de batismos do Marmelete, página esquerda, ao meio: Agostinho, filho de José Rodrigues Dias e da mulher, Francisca Duarte, moradores no Pacil; neto paterno de João Rodrigues e de Victoria Dias, do mesmo sítio, e materno de Francisco Rodrigues e de Margarida Lopes, do Pé do Frio. Nasceu a 29 de abril de 1769 e foi batizado a 8 de maio pelo cura, Domingos Coelho de Almeida. Padrinhos: António Gomes de Sá e a mulher, Izabel de Oliveira, do lugar do Marmelete."
+    }
+   ],
+   "pessoas": [
+    "p181",
+    "p362",
+    "p363",
+    "p90"
+   ],
+   "parentes": [
+    "r-meios-irmaos-manoel-rodrigues"
+   ],
+   "estado": "documentado",
+   "nota": "Não é da linha direta. Irmão de Maria (1764) e de João (1765): os mesmos pais, o Pacil e os mesmos quatro avós. A mãe, Francisca Duarte, é a mãe de Manoel Rodrigues (90), no segundo casamento: Agostinho é meio-irmão de Manoel Rodrigues, pela mãe.",
+   "transcricao": [
+    "[margem:] Agostinho",
+    "Agostinho filho de José Rodrigues Dias, e de sua legitima mulher Francisca Duarte, moradores no Pasil limite desta freguezia do Marmelete, netto pela parte paterna de João Rodrigues, e de Victoria Dias do mesmo sitio, e pela materna de Francisco Rodrigues, e de Margarida Loppes do Pé do Frio todos desta mesma freguezia: nasceo aos vinte e nove dias do mez de Abril de mil sete centos e sesenta e nove annos, e foy baptizado por mim o Padre Domingos Coelho de Almeyda Cura desta Igreja de Nossa Senhora da Encarnação Paroquial de seus Pays, e lhe puz os Santos oleos aos outo dias do mez de Mayo da era asima. Forão Padrinhos Antonio Gomes de Sá, e sua mulher Izabel de Oliveyra deste Lugar: de que fiz este termo, que assigney dia ut supra",
+    "O Cura Dom.os Coelho de Almeyda"
+   ],
+   "duvidas": "Leio bem todo o assento."
   },
   {
    "id": "p-1770-batismo-francisca-filha-de-jacinto-duarte-maria-fernandes-neta-de-antonio-da-costa-izabel-fernandes",
