@@ -30994,7 +30994,7 @@ window.DADOS = {
     "r-albano"
    ],
    "estado": "provável",
-   "nota": "Não é da linha direta. Irmã de Maria (1780), Ignácio (1783), Manoel (1789) e Joanna (1797): os mesmos pais e os mesmos avós. Aqui os avós maternos são dados como dos Gralhos, a terra de António Pires e Izabel de Freitas (130 e 131), pais de António Pires; noutros assentos são do Pé do Frio. Thereza é bisneta provável de 130 e 131.",
+   "nota": "Não é da linha direta. Irmã de Maria (1780), Ignácio (1783), Manoel (1789) e Joanna (1797): os mesmos pais e os mesmos avós. Aqui os avós maternos são dados como dos Gralhos, a terra de António Pires e Izabel de Freitas (130 e 131); noutros assentos são do Pé do Frio. Thereza é bisneta provável de 130 e 131.",
    "transcricao": [
     "[margem:] Thereza",
     "Thereza filha de Ignacio da Costa e de sua legitima mulher Barbora Maria moradores no Corvo(?) limite desta freguezia do Marmelete, netta pela parte paterna de José da Costa e de Margarida de Jesus(?) do mesmo sitio, e pela materna de Antonio Pires e de Maria de São José dos Gralhos desta dita freguezia; nasceo aos doze dias do mez de Março da era de mil e sette centos e oitenta e sinco annos; foi baptizada e posta os Santos Oleos por mim o Padre Salvador Fernandes Ayres Prior desta Igreja de Nossa Senhora da Encarnação aos dezoito dias do ditto mez e era acima. Forão Padrinhos José Verissimo Teixeira e sua mulher Maria Joaquina moradores neste lugar do Marmelete, de que fiz este termo que assignei dia ut supra.",
