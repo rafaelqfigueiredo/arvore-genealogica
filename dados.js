@@ -1954,7 +1954,8 @@ window.DADOS = {
     "[provável] Em novembro de 1788 Domingas Maria, filha da irmã Maria de São José, batizou o filho José (Marmelete B5, imagem 75).",
     "[provável] Em fevereiro de 1789 Barbara Maria, filha da irmã Maria de São José, batizou o filho Manoel (Marmelete B5, imagem 77).",
     "[provável] Em maio de 1779 André da Costa e Marianna Duarte batizaram no Espigueiro mais um filho, António, sobrinho dos dois lados (Marmelete B5, imagem 9).",
-    "[provável] Em janeiro de 1797 Barbara Maria, filha da irmã Maria de São José, batizou a filha Joanna (Marmelete B6, imagem 8)."
+    "[provável] Em janeiro de 1797 Barbara Maria, filha da irmã Maria de São José, batizou a filha Joanna (Marmelete B6, imagem 8).",
+    "[provável] Em abril de 1780 Barbara Maria, filha da irmã Maria de São José, batizou a filha Maria (Marmelete B5, imagem 17)."
    ]
   },
   {
@@ -2665,7 +2666,8 @@ window.DADOS = {
     "[provável] Outra bisneta em 1796: Thereza, filha de Ignácio Pedro e Francisca da Costa, neta de André da Costa e Marianna Duarte, nascida no Pé do Frio em agosto (Marmelete B5, imagem 151).",
     "[provável] Outro bisneto em 1796: António, filho de Veríssimo da Costa (o filho de André da Costa e Marianna Duarte nascido em 1763) e de Anna dos Santos, nascido no Pé do Frio a 10 de agosto (Marmelete B5, imagem 151).",
     "[provável] Outro neto em 1779: António, filho de André da Costa e de Marianna Duarte, nascido no Espigueiro a 29 de abril (Marmelete B5, imagem 9).",
-    "[provável] Outra bisneta em 1797: Joanna, filha de Ignácio da Costa e de Barbara Maria, neta de Maria de São José, nascida a 24 de janeiro (Marmelete B6, imagem 8)."
+    "[provável] Outra bisneta em 1797: Joanna, filha de Ignácio da Costa e de Barbara Maria, neta de Maria de São José, nascida a 24 de janeiro (Marmelete B6, imagem 8).",
+    "[provável] Uma bisneta em 1780: Maria, filha de Ignácio da Costa e de Barbara Maria, neta de Maria de São José, do Pé do Frio, nascida em abril (Marmelete B5, imagem 17)."
    ]
   },
   {
@@ -2751,7 +2753,8 @@ window.DADOS = {
     "[provável] Outra bisneta em 1796: Thereza, filha de Ignácio Pedro e Francisca da Costa, neta de André da Costa e Marianna Duarte, nascida no Pé do Frio em agosto (Marmelete B5, imagem 151).",
     "[provável] Outro bisneto em 1796: António, filho de Veríssimo da Costa (o filho de André da Costa e Marianna Duarte nascido em 1763) e de Anna dos Santos, nascido no Pé do Frio a 10 de agosto (Marmelete B5, imagem 151).",
     "[provável] Outro neto em 1779: António, filho de André da Costa e de Marianna Duarte, nascido no Espigueiro a 29 de abril (Marmelete B5, imagem 9).",
-    "[provável] Outra bisneta em 1797: Joanna, filha de Ignácio da Costa e de Barbara Maria, neta de Maria de São José, nascida a 24 de janeiro (Marmelete B6, imagem 8)."
+    "[provável] Outra bisneta em 1797: Joanna, filha de Ignácio da Costa e de Barbara Maria, neta de Maria de São José, nascida a 24 de janeiro (Marmelete B6, imagem 8).",
+    "[provável] Uma bisneta em 1780: Maria, filha de Ignácio da Costa e de Barbara Maria, neta de Maria de São José, do Pé do Frio, nascida em abril (Marmelete B5, imagem 17)."
    ]
   },
   {
@@ -7763,7 +7766,8 @@ window.DADOS = {
       "p-1786-batismo-thereza-filha-de-lourenco-rodrigues-domingas-maria-neta-de-antonio-pires-maria-de-sao-jose",
       "p-1788-batismo-jose-filho-de-lourenco-rodrigues-domingas-maria-neto-de-antonio-pires-maria-de-sao-jose",
       "p-1789-batismo-manoel-filho-de-ignacio-da-costa-barbara-maria-neto-de-antonio-pires-maria-de-sao-jose",
-      "p-1797-batismo-joanna-filha-de-ignacio-da-costa-barbara-maria-neta-de-antonio-pires-maria-de-sao-jose"
+      "p-1797-batismo-joanna-filha-de-ignacio-da-costa-barbara-maria-neta-de-antonio-pires-maria-de-sao-jose",
+      "p-1780-batismo-maria-filha-de-ignacio-da-costa-barbara-maria-neta-de-antonio-pires-maria-de-sao-jose"
      ],
      "mesmosPais": true
     },
@@ -29443,6 +29447,39 @@ window.DADOS = {
    "duvidas": "Leio bem a criança, os pais, a Corte Cibrão, os avós paternos, o Pacil, o dia do nascimento e o do batismo. Leio com dúvida o apelido e o sítio da avó materna e não leio o nome da mulher do padrinho, José Rodrigues Dias, nem o sítio deles."
   },
   {
+   "id": "p-1780-batismo-maria-filha-de-ignacio-da-costa-barbara-maria-neta-de-antonio-pires-maria-de-sao-jose",
+   "lado": "paterno",
+   "ano": 1780,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Maria, filha de Ignácio da Costa e Barbara Maria, do Corvo(?), neta materna de António Pires e Maria de São José, do Pé do Frio",
+   "data": "Nascida a 29(?) de abril de 1780; batizada a 4 de maio",
+   "local": "Marmelete, Monchique",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B5, imagem 17, página direita, segundo assento",
+   "link": "https://digitarq.arquivos.pt/details?id=29bc6a2f369e49de987dba1ad5faaf81",
+   "imagens": [
+    {
+     "f": "1780-batismo-maria-filha-de-ignacio-da-costa-barbara-maria-marmelete-b5-img17.jpg",
+     "legenda": "Imagem 17 do livro B5 de batismos do Marmelete, página direita, em baixo: Maria, filha de Ignácio da Costa e de Barbara Maria, neta paterna de José da Costa e de Margarida [...], do Corvo(?), e materna de António Pires e de Maria de São José, do Pé do Frio. Nasceu em abril de 1780. Assina o cura Salvador Fernandes Ayres."
+    }
+   ],
+   "pessoas": [
+    "p130",
+    "p131",
+    "p65"
+   ],
+   "parentes": [
+    "r-albano"
+   ],
+   "estado": "provável",
+   "nota": "Não é da linha direta. É a filha mais velha que conheço de Ignácio da Costa e Barbara Maria: irmã de Ignácio (1783), Manoel (1789) e Joanna (1797), com os mesmos pais e os mesmos avós maternos, António Pires e Maria de São José, aqui já dados como do Pé do Frio. Maria é bisneta provável de António Pires e Izabel de Freitas (130 e 131). Os padrinhos, Mathias Serrão e a mulher, Bebianna, são os pais da madrinha de Thereza, filha de António Simões, em 1797.",
+   "transcricao": [
+    "[margem:] Maria",
+    "Maria filha de Ignacio [entrelinha: da Costa] e de sua legitima [mulher] Barbora Maria, netta pela parte paterna de José da Costa e de Margarida [...] todos do sitio do Corvo(?) desta freguezia do Marmelete, e pela materna de Antonio Pires e Maria de São José do Pé do Frio desta mesma freguezia; nasceo aos vinte e nove(?) dias do mez de Abril da era de mil e sete centos e oitenta annos; foi baptizada e posta os Santos Oleos por mim o Padre Salvador Fernandes Cura desta Igreja de Nossa Senhora da Encarnação Parochial de seus Pays aos quatro dias do mez de Mayo da era acima. Forão Padrinhos Mathias Serrão e sua mulher Bebianna [...] deste lugar, de que fiz este termo que assignei dia ut supra.",
+    "Cura Salv.or Fr.z Ayres"
+   ],
+   "duvidas": "Leio com clareza a criança, os pais, os avós maternos, o Pé do Frio, o mês e o ano. Leio com dúvida o dia do nascimento (29?), o apelido da avó paterna, o sítio (Corvo?) e o apelido da madrinha."
+  },
+  {
    "id": "m-1781-constanca",
    "lado": "materno",
    "ano": 1781,
@@ -32010,7 +32047,7 @@ window.DADOS = {
     "r-albano"
    ],
    "estado": "provável",
-   "nota": "Não é da linha direta. Irmão de Ignácio (1783): os mesmos pais e os mesmos avós maternos. Aqui os avós paternos lêem-se bem: José da Costa e Margarida de Jesus. A mãe, Barbara Maria, deve ser a Barbara nascida no Pé do Frio em abril de 1753, filha de António Pires e Maria de São José; Maria de São José é irmã provável de Maria da Costa (65). Manoel é assim bisneto provável de António Pires e Izabel de Freitas (130 e 131). Em janeiro de 1797 os pais batizaram outra filha, Joanna; aí os avós maternos são dados como do Pé do Frio (Marmelete B6, imagem 8).",
+   "nota": "Não é da linha direta. Irmão de Ignácio (1783): os mesmos pais e os mesmos avós maternos. Aqui os avós paternos lêem-se bem: José da Costa e Margarida de Jesus. A mãe, Barbara Maria, deve ser a Barbara nascida no Pé do Frio em abril de 1753, filha de António Pires e Maria de São José; Maria de São José é irmã provável de Maria da Costa (65). Manoel é assim bisneto provável de António Pires e Izabel de Freitas (130 e 131). Em janeiro de 1797 os pais batizaram outra filha, Joanna; aí os avós maternos são dados como do Pé do Frio (Marmelete B6, imagem 8). Em abril de 1780 os pais já tinham batizado uma filha, Maria (Marmelete B5, imagem 17).",
    "transcricao": [
     "[margem:] M.el",
     "Manoel filho de Ignacio da Costa e de sua legitima molher Barbara Maria moradores no Corvo(?) limite desta freguezia do Marmelete, netto pela parte paterna de José da Costa e de Margarida de Jesus, e pela materna de Antonio Pires e de Maria de São José, todos desta freguezia; naceo aos quatro dias do mez de Fevereiro de mil sette centos oitenta e nove annos, e foi Baptizado por mim o Padre Salvador Fernandes Ayres Prior desta Igreja Parrochial de seus Pays, e lhe puz os Santos Oleos aos doze dias do ditto mez e era asima. Forão Padrinhos Jacinto(?) de Mello e sua molher Theodora(?) Jacinta, de que fiz fazer este termo que asignei dia ut supra.",
@@ -40929,7 +40966,7 @@ window.DADOS = {
     [
      "Batismos dos filhos de Manoel Pacheco e Ignácia Maria (34, 35), dos irmãos deles e dos primos, de 1796 a 1803",
      "Marmelete B6 (1796–1803), imagem a imagem",
-     "Em curso: lidas as imagens 1 a 8 (capa e agosto de 1796 a janeiro de 1797). Na imagem 3: António, filho de Pedro da Costa e Thereza Duarte, neto de António da Costa e Izabel Fernandes (documento publicado). Maria, filha de Francisco Rodrigues e Maria da Encarnação, do Pacil, neta de João Rodrigues e Victoria Dias e de Victoriano Vicente e Maria da Encarnação; José, filho de José da Costa e Maria da Silva; Francisco, filho de António Rodrigues e Anna Pereira, neto de José Rodrigues Cavaleiro e Genoveva Duarte; António, filho de Agostinho Gomes e Gracia Maria: sem ligação provada. Na imagem 5, em setembro de 1796: Thereza, filha de Manoel Justo e Roza Maria, sobrinha de Ignácia Maria, a segunda filha com esse nome (documento publicado). Também na imagem 5: Anna, filha de Joaquim José e Roza de Oliveira, neta de Francisco Nunes, do Besteiro, e de Maria de Jesus, «natural de Bensafrim»; os padrinhos são Francisco Nunes e a filha Thereza. Pode ser neta de Francisco Nunes e Maria de Jesus, filha de João Rodrigues e Catherina de Jesus, mas a naturalidade não bate e não publico. Domingas, filha de José Duarte e Izabel Pacheca: sem ligação provada. Nas imagens 5 e 6: José, filho de Ignacio Rodrigues e Josefa Maria, do Espigueiro, neto de João Rodrigues e Maria da Encarnação (128 e 129) (documento publicado). Na imagem 6, sem ligação provada: Bebianna, filha de Ignacio Martins e Antónia Maria; Francisco, filho do segundo casamento de José António de Leão; Ignácia, filha de José António e Anna Thereza. Na imagem 7: Joanna, filha de Julião Rodrigues e Francisca Maria, neta de João Rodrigues e Catharina de Jesus (documento publicado). Na imagem 7, sem ligação provada: Izabel, filha de Balthazar Rodrigues e Francisca Maria Marreira, da Mariola; Maria, filha de Manoel Fernandes e Margarida Maria. Na imagem 8: José, filho de Francisco Duarte, da Ribeira de Santa Maria, e Maria, filha de João Varella e Perpetua Maria, sem ligação provada (madrinha desta: Joanna Maria, filha de Xavier Duarte, já viúvo); Joanna, filha de Ignácio da Costa e Barbara Maria (documento publicado). Também na imagem 8: Thereza, filha de António Simões e Claudina Maria, neta de José Rodrigues e Vicência Maria, da Rua Nova (documento publicado)."
+     "Em curso: lidas as imagens 1 a 8 (capa e agosto de 1796 a janeiro de 1797). Na imagem 3: António, filho de Pedro da Costa e Thereza Duarte, neto de António da Costa e Izabel Fernandes (documento publicado). Maria, filha de Francisco Rodrigues e Maria da Encarnação, do Pacil, neta de João Rodrigues e Victoria Dias e de Victoriano Vicente e Maria da Encarnação; José, filho de José da Costa e Maria da Silva; Francisco, filho de António Rodrigues e Anna Pereira, neto de José Rodrigues Cavaleiro e Genoveva Duarte; António, filho de Agostinho Gomes e Gracia Maria: sem ligação provada. Na imagem 5, em setembro de 1796: Thereza, filha de Manoel Justo e Roza Maria, sobrinha de Ignácia Maria, a segunda filha com esse nome (documento publicado). Também na imagem 5: Anna, filha de Joaquim José e Roza de Oliveira, neta de Francisco Nunes, do Besteiro, e de Maria de Jesus, «natural de Bensafrim»; os padrinhos são Francisco Nunes e a filha Thereza. Pode ser neta de Francisco Nunes e Maria de Jesus, filha de João Rodrigues e Catherina de Jesus, mas a naturalidade não bate e não publico. Domingas, filha de José Duarte e Izabel Pacheca: sem ligação provada. Nas imagens 5 e 6: José, filho de Ignacio Rodrigues e Josefa Maria, do Espigueiro, neto de João Rodrigues e Maria da Encarnação (128 e 129) (documento publicado). Na imagem 6, sem ligação provada: Bebianna, filha de Ignacio Martins e Antónia Maria; Francisco, filho do segundo casamento de José António de Leão; Ignácia, filha de José António e Anna Thereza. Na imagem 7: Joanna, filha de Julião Rodrigues e Francisca Maria, neta de João Rodrigues e Catharina de Jesus (documento publicado). Na imagem 7, sem ligação provada: Izabel, filha de Balthazar Rodrigues e Francisca Maria Marreira, da Mariola; Maria, filha de Manoel Fernandes e Margarida Maria. Na imagem 8: José, filho de Francisco Duarte, da Ribeira de Santa Maria, e Maria, filha de João Varella e Perpetua Maria, sem ligação provada (madrinha desta: Joanna Maria, filha de Xavier Duarte, já viúvo); Joanna, filha de Ignácio da Costa e Barbara Maria (documento publicado). Também na imagem 8: Thereza, filha de António Simões e Claudina Maria, neta de José Rodrigues e Vicência Maria, da Rua Nova (documento publicado). Ao ler a imagem 8 voltei ao livro B5 para os irmãos mais velhos de Joanna, filha de Ignácio da Costa: Maria, nascida em abril de 1780 (imagem 17, documento publicado)."
     ]
    ],
    "armadilhas": [
