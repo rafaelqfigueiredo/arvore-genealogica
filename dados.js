@@ -1615,7 +1615,8 @@ window.DADOS = {
     "[provável] Em setembro de 1790 «Manoel Rodrigues Pacheco e sua mulher Ignacia Maria», moradores em Gueina(?), foram padrinhos de Manoel, filho de José Duarte e Isabel Pacheca, do Monte Alegre (Marmelete B5, imagem 88). Isto apoia que o pai de João, em junho, seja o mesmo Manoel, casado com Ignácia.",
     "[documentado] Havia no Marmelete pelo menos outro Manoel Rodrigues Pacheco, casado com Catharina Alvares e morador no Val d'Água de Baixo, padrinho em abril de 1791 (Marmelete B5, imagem 93). Só atribuo ao 34 os assentos em que a mulher é Ignácia Maria ou em que os pais são Bartholomeu Dias e Maria Pacheca.",
     "[provável] Em setembro de 1791 a irmã Izidora Maria, casada com José António dos Santos, batizou o filho Matheus, na Ribeira de Santa Maria (Marmelete B5, imagem 99).",
-    "[documentado] Em dezembro de 1791 batizaram no Marmelete o filho Manoel, já moradores no Val d'Orta; o padrinho foi José Dias, da Rua Nova, tio de Manoel Pacheco (Marmelete B5, imagem 100)."
+    "[documentado] Em dezembro de 1791 batizaram no Marmelete o filho Manoel, já moradores no Val d'Orta; o padrinho foi José Dias, da Rua Nova, tio de Manoel Pacheco (Marmelete B5, imagem 100).",
+    "[provável] Em abril de 1792 a irmã Izidora Maria e o marido José António dos Santos, da Ribeira de Santa Maria, foram padrinhos de uma menina, Anna (Marmelete B5, imagem 104)."
    ]
   },
   {
@@ -6688,7 +6689,7 @@ window.DADOS = {
    ],
    "nome": "Joanna, José, Izabel, Izidora, Angélica, João e Mathias",
    "relacao": "irmãos de Manoel Pacheco",
-   "texto": "Filhos de Bartholomeu Dias e de Maria Pacheca, moradores no «Cotifo»(?), no Marmelete. José nasceu a 27 de novembro de 1757; padrinhos João Rodrigues Dias, casado, e a tia Angélica Maria, solteira. Izabel nasceu a 24 de abril de 1760; padrinhos os tios Manoel Rodrigues Dias e Suzana Maria. Izidora nasceu a 8 de março de 1762; padrinhos Valentim Rodrigues, de Odiáxere, e a tia Suzana Maria. Angélica nasceu a 4 de setembro de 1765; padrinhos os tios António Justo e Izidora Maria, do Val da Cerva. João nasceu a 12 de fevereiro de 1767; padrinho João Gonçalves, de Odiáxere. Manoel, o futuro Manoel Pacheco (34), nasceu a 18 de setembro de 1769. Joanna, a primeira filha que encontrei, nasceu a 7 de fevereiro de 1755, nove meses depois do casamento dos pais; os padrinhos foram Tomé Lourenço e Beatriz de Jesus, de Odiáxere(?) (Marmelete B3, imagem 238). Mathias, o primeiro irmão mais novo que encontrei, nasceu a 21 de outubro de 1776, quando a família já morava no Val de Orta; padrinhos Mathias Serrão e Bibianna Marreira, do Marmelete (Marmelete B4, imagem 135). Em setembro de 1791 Izidora Maria, casada com José António dos Santos e moradora na Ribeira de Santa Maria, batizou o filho Matheus, neto materno de «Bartholomeu Rodrigues digo Dias e de Maria Pacheca do Val d'Orta»; deve ser a Izidora de 1762 (Marmelete B5, imagem 99).",
+   "texto": "Filhos de Bartholomeu Dias e de Maria Pacheca, moradores no «Cotifo»(?), no Marmelete. José nasceu a 27 de novembro de 1757; padrinhos João Rodrigues Dias, casado, e a tia Angélica Maria, solteira. Izabel nasceu a 24 de abril de 1760; padrinhos os tios Manoel Rodrigues Dias e Suzana Maria. Izidora nasceu a 8 de março de 1762; padrinhos Valentim Rodrigues, de Odiáxere, e a tia Suzana Maria. Angélica nasceu a 4 de setembro de 1765; padrinhos os tios António Justo e Izidora Maria, do Val da Cerva. João nasceu a 12 de fevereiro de 1767; padrinho João Gonçalves, de Odiáxere. Manoel, o futuro Manoel Pacheco (34), nasceu a 18 de setembro de 1769. Joanna, a primeira filha que encontrei, nasceu a 7 de fevereiro de 1755, nove meses depois do casamento dos pais; os padrinhos foram Tomé Lourenço e Beatriz de Jesus, de Odiáxere(?) (Marmelete B3, imagem 238). Mathias, o primeiro irmão mais novo que encontrei, nasceu a 21 de outubro de 1776, quando a família já morava no Val de Orta; padrinhos Mathias Serrão e Bibianna Marreira, do Marmelete (Marmelete B4, imagem 135). Em setembro de 1791 Izidora Maria, casada com José António dos Santos e moradora na Ribeira de Santa Maria, batizou o filho Matheus, neto materno de «Bartholomeu Rodrigues digo Dias e de Maria Pacheca do Val d'Orta»; deve ser a Izidora de 1762 (Marmelete B5, imagem 99). Em abril de 1792 José António dos Santos e a mulher Izidora Maria, da Ribeira de Santa Maria, foram padrinhos de Anna, filha de Manoel Vicente (Marmelete B5, imagem 104).",
    "estado": "provável",
    "membros": [
     {
@@ -6724,7 +6725,8 @@ window.DADOS = {
      "relacao": "irmã de Manoel Pacheco",
      "docs": [
       "p-1762-izidora-dias",
-      "p-1791-batismo-matheus-filho-de-jose-antonio-dos-santos-izidora-maria-neto-de-bartholomeu-dias-maria-pacheca"
+      "p-1791-batismo-matheus-filho-de-jose-antonio-dos-santos-izidora-maria-neto-de-bartholomeu-dias-maria-pacheca",
+      "p-1792-batismo-anna-padrinhos-jose-antonio-dos-santos-izidora-maria"
      ],
      "mesmosPais": true
     },
@@ -28579,6 +28581,39 @@ window.DADOS = {
    "duvidas": "Leio com clareza os padrinhos e «filhos solteiros de Alexandre Duarte e Izabel Maria», e o dia do nascimento. A linha do batismo tem uma emenda («digo») que não consigo ler toda; leio com dúvida os avós e o sítio dos pais do menino."
   },
   {
+   "id": "p-1792-batismo-anna-padrinhos-jose-antonio-dos-santos-izidora-maria",
+   "lado": "paterno",
+   "ano": 1792,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Anna, filha de Manoel Vicente e Ignacia Maria: padrinhos José António dos Santos e a mulher Izidora Maria, da Ribeira de Santa Maria",
+   "data": "Nascida a 29 de abril de 1792; batizada e santos óleos no mesmo mês(?)",
+   "local": "Marmelete, Monchique",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B5, imagem 104, página esquerda, segundo assento",
+   "link": "https://digitarq.arquivos.pt/details?id=29bc6a2f369e49de987dba1ad5faaf81",
+   "imagens": [
+    {
+     "f": "1792-batismo-anna-padrinhos-jose-antonio-dos-santos-izidora-maria-marmelete-b5-img104.jpg",
+     "legenda": "Imagem 104 do livro B5 de batismos do Marmelete, página esquerda, em baixo: Anna, filha de Manoel Vicente e de Ignacia Maria, nascida a 29 de abril de 1792. Padrinhos: «José Antonio dos Santos e sua mulher Izidora Maria moradores na Ribeira de Santa Maria desta freguezia». Assina o prior Salvador Fernandes Ayres."
+    }
+   ],
+   "pessoas": [
+    "p34",
+    "p68",
+    "p69"
+   ],
+   "parentes": [
+    "r-jose-1757"
+   ],
+   "estado": "provável",
+   "nota": "A menina não é parente conhecida; interessa pelos padrinhos. José António dos Santos e Izidora Maria, da Ribeira de Santa Maria, são o casal que batizou o filho Matheus em setembro de 1791 (imagem 99), onde Izidora é dada por filha de Bartholomeu Dias e Maria Pacheca (68 e 69). Este assento mostra o casal ainda na Ribeira de Santa Maria em 1792. Os pais da menina, Manoel Vicente e Ignacia Maria, não são os pais de Francisca Maria (34 e 35): têm outros avós.",
+   "transcricao": [
+    "[margem:] Anna",
+    "Anna filha de Manoel Vicente e de sua legitima mulher Ignacia Maria moradores no [...](?) desta freguezia do Marmelete, neta paterna de Paulo Vicente e de Barbara Duarte do Botasirio(?), e materna de Antonio Dias(?) e de Regina de Oliveira(?) [...](?); nasceo aos vinte e nove dias do mez de Abril de mil sette centos e noventa e dous annos, e foi baptizada e puz os Santos Oleos per mim o Padre Salvador Fernandes Ayres Prior desta Igreja de Nossa Senhora da Encarnação Parochial de seus Pays aos vinte e [...](?) do ditto mez e era a sima. Foram Padrinhos José Antonio dos Santos e sua mulher Izidora Maria moradores na Ribeira de Santa Maria desta freguezia de que fiz este termo que asignei dia ut supra.",
+    "O Pr. Salv.or Fern.des Ayres"
+   ],
+   "duvidas": "Leio com clareza os padrinhos, «sua mulher Izidora Maria», a Ribeira de Santa Maria e o dia do nascimento. Leio com dúvida o sítio dos pais da menina, os nomes dos avós maternos e o dia do batismo."
+  },
+  {
    "id": "m-1795-gertrudes",
    "lado": "materno",
    "ano": 1795,
@@ -34447,7 +34482,7 @@ window.DADOS = {
     [
      "Batismos dos filhos de Manoel Pacheco e Ignácia Maria (34, 35), dos irmãos mais novos deles e dos primos, de 1778 a 1796",
      "Marmelete B5 (1778–1796), imagem a imagem",
-     "Em curso: lidas as imagens 84 a 101 (dezembro de 1789 a dezembro de 1791); as imagens 1 a 83 (1778 a 1789) ficam para depois. Na imagem 85, em março de 1790, um Manoel Pacheco é padrinho de Maria, filha de José Fernandes e Leonor Maria; não leio a palavra seguinte e não sei se é o 34. Na imagem 86, em abril de 1790, Maria, filha de Manoel Vicente e Ignácia Maria, neta de Paulo Vicente e Barbara Duarte (documento publicado). Na mesma imagem, em junho de 1790, João, filho de «Manoel Rodrigues Pacheco» e «Maria Fernandes», com os quatro avós de 34 e 35: deve ser o primeiro filho deles (documento publicado). Na imagem 88, em setembro de 1790, «Manoel Rodrigues Pacheco e sua mulher Ignacia Maria» são padrinhos de Manoel, filho de José Duarte e Isabel Pacheca (documento publicado). Na imagem 93, em abril de 1791, outro «Manoel Rodrigues Pacheco», casado com Catharina Alvares, do Val d'Água de Baixo, é padrinho: o nome não basta para identificar o 34. Na mesma imagem, José, neto de José Lourenço e Anna Camacha (documento publicado). Nas imagens 89 a 93 não encontro outro filho de 34 e 35. Na imagem 97, em julho de 1791, José, filho de António José e Maria Fernandes, de Gueina, neto materno de José Fernandes e Maria Rodrigues: sobrinho de Ignácia (documento publicado). Nas imagens 94 a 97 não encontro outro filho de 34 e 35. Na imagem 98, de julho a setembro de 1791, três batismos de primos (documentos publicados): António, bisneto de Simão Duarte e Catharina Vicente; Francisco, neto de Simão Pacheco e Guiomar da Costa; Francisca, neta de Simão Duarte e Catharina Vicente. Não encontro outro filho de 34 e 35. Na imagem 99, de setembro a novembro de 1791: Matheus, filho de Izidora Maria, irmã de Manoel Pacheco; Maria, neta de António Justo e Izidora Maria; e os padrinhos Manoel Duarte e Barbara Maria, «filhos de Alexandre Duarte e de sua molher Izabel Fernandes» (documentos publicados). Não encontro outro filho de 34 e 35. Na imagem 100, em dezembro de 1791, encontrei Manoel, filho de Manoel Pacheco e Ignácia Maria, do Val d'Orta (documento publicado): deve ser o Manoel crismado em 1803. Na imagem 101: Manoel, neto de António da Costa e Izabel Rodrigues, com padrinhos filhos de Suzana Maria; e Manoel Duarte e Barbara Maria, «filhos solteiros de Alexandre Duarte e Izabel Maria» (documentos publicados)."
+     "Em curso: lidas as imagens 84 a 104 (dezembro de 1789 a abril de 1792); as imagens 1 a 83 (1778 a 1789) ficam para depois. Na imagem 85, em março de 1790, um Manoel Pacheco é padrinho de Maria, filha de José Fernandes e Leonor Maria; não leio a palavra seguinte e não sei se é o 34. Na imagem 86, em abril de 1790, Maria, filha de Manoel Vicente e Ignácia Maria, neta de Paulo Vicente e Barbara Duarte (documento publicado). Na mesma imagem, em junho de 1790, João, filho de «Manoel Rodrigues Pacheco» e «Maria Fernandes», com os quatro avós de 34 e 35: deve ser o primeiro filho deles (documento publicado). Na imagem 88, em setembro de 1790, «Manoel Rodrigues Pacheco e sua mulher Ignacia Maria» são padrinhos de Manoel, filho de José Duarte e Isabel Pacheca (documento publicado). Na imagem 93, em abril de 1791, outro «Manoel Rodrigues Pacheco», casado com Catharina Alvares, do Val d'Água de Baixo, é padrinho: o nome não basta para identificar o 34. Na mesma imagem, José, neto de José Lourenço e Anna Camacha (documento publicado). Nas imagens 89 a 93 não encontro outro filho de 34 e 35. Na imagem 97, em julho de 1791, José, filho de António José e Maria Fernandes, de Gueina, neto materno de José Fernandes e Maria Rodrigues: sobrinho de Ignácia (documento publicado). Nas imagens 94 a 97 não encontro outro filho de 34 e 35. Na imagem 98, de julho a setembro de 1791, três batismos de primos (documentos publicados): António, bisneto de Simão Duarte e Catharina Vicente; Francisco, neto de Simão Pacheco e Guiomar da Costa; Francisca, neta de Simão Duarte e Catharina Vicente. Não encontro outro filho de 34 e 35. Na imagem 99, de setembro a novembro de 1791: Matheus, filho de Izidora Maria, irmã de Manoel Pacheco; Maria, neta de António Justo e Izidora Maria; e os padrinhos Manoel Duarte e Barbara Maria, «filhos de Alexandre Duarte e de sua molher Izabel Fernandes» (documentos publicados). Não encontro outro filho de 34 e 35. Na imagem 100, em dezembro de 1791, encontrei Manoel, filho de Manoel Pacheco e Ignácia Maria, do Val d'Orta (documento publicado): deve ser o Manoel crismado em 1803. Na imagem 101: Manoel, neto de António da Costa e Izabel Rodrigues, com padrinhos filhos de Suzana Maria; e Manoel Duarte e Barbara Maria, «filhos solteiros de Alexandre Duarte e Izabel Maria» (documentos publicados). Nas imagens 102 a 104 não há filhos de Manoel Pacheco; na imagem 104 Izidora Maria e o marido José António dos Santos são padrinhos de Anna (documento publicado)."
     ],
     [
      "Manuel Gomes de Figueiredo e Maria do Céu, pais do avô paterno",
