@@ -2461,7 +2461,8 @@ window.DADOS = {
     "[provável] Outro neto em 1776: Pedro, filho da filha Josefa e de João Duarte, nascido nos Três Figos a 10 de março (Marmelete B4, imagem 129).",
     "[provável] Outro bisneto em 1785: Manoel, filho de Ignacio Pedro e de Francisca da Costa, neto da filha Marianna Duarte e de André da Costa, nascido a 8 de novembro (Marmelete B5, imagem 57).",
     "[provável] Outro neto em 1785: José, filho do filho Francisco Borges e de Francisca Guerreira, do Montinho, nascido a 24 de dezembro (Marmelete B5, imagem 59).",
-    "[provável] Outro neto em 1787: José, filho do filho Ignacio Rodrigues e de Josefa Maria, do Espigueiro, nascido a 21 de janeiro (Marmelete B5, imagem 65)."
+    "[provável] Outro neto em 1787: José, filho do filho Ignacio Rodrigues e de Josefa Maria, do Espigueiro, nascido a 21 de janeiro (Marmelete B5, imagem 65).",
+    "[provável] Outro bisneto em 1789: José, filho de Ignacio Pedro e Francisca da Costa, neto de André da Costa e Marianna Duarte, nascido a 6 de fevereiro (Marmelete B5, imagem 78)."
    ]
   },
   {
@@ -2533,7 +2534,8 @@ window.DADOS = {
     "[provável] Outro neto em 1776: Pedro, filho da filha Josefa e de João Duarte, nascido nos Três Figos a 10 de março (Marmelete B4, imagem 129).",
     "[provável] Outro bisneto em 1785: Manoel, filho de Ignacio Pedro e de Francisca da Costa, neto da filha Marianna Duarte e de André da Costa, nascido a 8 de novembro (Marmelete B5, imagem 57).",
     "[provável] Outro neto em 1785: José, filho do filho Francisco Borges e de Francisca Guerreira, do Montinho, nascido a 24 de dezembro (Marmelete B5, imagem 59).",
-    "[provável] Outro neto em 1787: José, filho do filho Ignacio Rodrigues e de Josefa Maria, do Espigueiro, nascido a 21 de janeiro (Marmelete B5, imagem 65)."
+    "[provável] Outro neto em 1787: José, filho do filho Ignacio Rodrigues e de Josefa Maria, do Espigueiro, nascido a 21 de janeiro (Marmelete B5, imagem 65).",
+    "[provável] Outro bisneto em 1789: José, filho de Ignacio Pedro e Francisca da Costa, neto de André da Costa e Marianna Duarte, nascido a 6 de fevereiro (Marmelete B5, imagem 78)."
    ]
   },
   {
@@ -2604,7 +2606,8 @@ window.DADOS = {
     "[provável] Outra neta em 1777: Bibianna, filha de Vicente Marreyro e de Guiteria de Jesus, da Mariola, nascida a 12 de janeiro (Marmelete B4, imagem 137).",
     "[provável] Outra bisneta em 1786: Thereza, filha de Lourenço Rodrigues e de Domingas Maria, neta de Maria de São José, nascida a 30 de novembro (Marmelete B5, imagem 65).",
     "[provável] Outro bisneto em 1788: José, filho de Lourenço Rodrigues e de Domingas Maria, neto de Maria de São José, nascido a 2 de novembro (Marmelete B5, imagem 75).",
-    "[provável] Outro bisneto em 1789: Manoel, filho de Ignácio da Costa e de Barbara Maria, neto de Maria de São José, nascido a 4 de fevereiro (Marmelete B5, imagem 77)."
+    "[provável] Outro bisneto em 1789: Manoel, filho de Ignácio da Costa e de Barbara Maria, neto de Maria de São José, nascido a 4 de fevereiro (Marmelete B5, imagem 77).",
+    "[provável] Outro bisneto em 1789: José, filho de Ignacio Pedro e Francisca da Costa, neto de André da Costa e Marianna Duarte, nascido a 6 de fevereiro (Marmelete B5, imagem 78)."
    ]
   },
   {
@@ -2685,7 +2688,8 @@ window.DADOS = {
     "[provável] Outra neta em 1777: Bibianna, filha de Vicente Marreyro e de Guiteria de Jesus, da Mariola, nascida a 12 de janeiro (Marmelete B4, imagem 137).",
     "[provável] Outra bisneta em 1786: Thereza, filha de Lourenço Rodrigues e de Domingas Maria, neta de Maria de São José, nascida a 30 de novembro (Marmelete B5, imagem 65).",
     "[provável] Outro bisneto em 1788: José, filho de Lourenço Rodrigues e de Domingas Maria, neto de Maria de São José, nascido a 2 de novembro (Marmelete B5, imagem 75).",
-    "[provável] Outro bisneto em 1789: Manoel, filho de Ignácio da Costa e de Barbara Maria, neto de Maria de São José, nascido a 4 de fevereiro (Marmelete B5, imagem 77)."
+    "[provável] Outro bisneto em 1789: Manoel, filho de Ignácio da Costa e de Barbara Maria, neto de Maria de São José, nascido a 4 de fevereiro (Marmelete B5, imagem 77).",
+    "[provável] Outro bisneto em 1789: José, filho de Ignacio Pedro e Francisca da Costa, neto de André da Costa e Marianna Duarte, nascido a 6 de fevereiro (Marmelete B5, imagem 78)."
    ]
   },
   {
@@ -3410,7 +3414,8 @@ window.DADOS = {
     "[provável] Em junho de 1790 foi batizada a neta Maria, filha de Claudina Maria e António Simões; o assento chama aos avós maternos «José Rodrigues e Vicencia Maria da Rua nova» (Marmelete B5, imagem 86).",
     "[provável] Em fevereiro de 1792 nasceu o neto Francisco, filho de Claudina Maria e António Simões; o assento chama aos avós maternos «José Rodrigues Andrez e Vicencia Maria de Jesus da Rua nova» (Marmelete B5, imagem 103).",
     "[provável] Em dezembro de 1791 nasceu o neto Manoel, filho de Daniel Rodrigues e Alexandrina Maria; o assento chama aos avós paternos «José Rodrigues Andrez e Vicencia Maria da Rua nova» (Marmelete B5, imagem 102).",
-    "[documentado] Em agosto de 1781 a filha Maria Vicência e Manoel Rodrigues batizaram o filho José, neto materno de «José Rodrigues e Vicencia Maria moradores na Rua nova» (Marmelete B5, imagem 24)."
+    "[documentado] Em agosto de 1781 a filha Maria Vicência e Manoel Rodrigues batizaram o filho José, neto materno de «José Rodrigues e Vicencia Maria moradores na Rua nova» (Marmelete B5, imagem 24).",
+    "[provável] Em fevereiro de 1789 nasceu Marianna, filha de João Fernandes e neta da irmã Marianna de Jesus, no Moinho de Cima (Marmelete B5, imagem 78)."
    ]
   },
   {
@@ -3852,7 +3857,8 @@ window.DADOS = {
     "[provável] Um bisneto em dezembro de 1774: António, filho de Ignácio da Costa, neto pela mãe, Marianna de Jesus, e de Maria Duarte, do Moinho de Cima (Marmelete B4, imagem 118).",
     "[provável] Outra bisneta em novembro de 1776: Mariana, filha de Ignácio da Costa, neto pela mãe, Marianna de Jesus, e de Maria Duarte, do Moinho de Cima (Marmelete B4, imagem 136).",
     "[provável] Um bisneto em 1787: José, filho de José do Rio e de Francisca de Freitas, filha de Zacarias de São José, nascido no lugar do Marmelete a 24 de fevereiro (Marmelete B5, imagem 66).",
-    "[provável] Uma bisneta em 1788: Maria, filha de José do Rio e de Francisca de Freitas, filha de Zacarias de São José, nascida no lugar do Marmelete a 13 de abril (Marmelete B5, imagem 73)."
+    "[provável] Uma bisneta em 1788: Maria, filha de José do Rio e de Francisca de Freitas, filha de Zacarias de São José, nascida no lugar do Marmelete a 13 de abril (Marmelete B5, imagem 73).",
+    "[provável] Outra bisneta em 1789: Marianna, filha de João Fernandes e Catharina Dias, neta de Manoel Fernandes e Marianna de Jesus, nascida no Moinho de Cima em fevereiro (Marmelete B5, imagem 78)."
    ]
   },
   {
@@ -3894,7 +3900,8 @@ window.DADOS = {
     "[provável] Um bisneto em dezembro de 1774: António, filho de Ignácio da Costa, neto pela mãe, Marianna de Jesus, e de Maria Duarte, do Moinho de Cima (Marmelete B4, imagem 118).",
     "[provável] Outra bisneta em novembro de 1776: Mariana, filha de Ignácio da Costa, neto pela mãe, Marianna de Jesus, e de Maria Duarte, do Moinho de Cima (Marmelete B4, imagem 136).",
     "[provável] Um bisneto em 1787: José, filho de José do Rio e de Francisca de Freitas, filha de Zacarias de São José, nascido no lugar do Marmelete a 24 de fevereiro (Marmelete B5, imagem 66).",
-    "[provável] Uma bisneta em 1788: Maria, filha de José do Rio e de Francisca de Freitas, filha de Zacarias de São José, nascida no lugar do Marmelete a 13 de abril (Marmelete B5, imagem 73)."
+    "[provável] Uma bisneta em 1788: Maria, filha de José do Rio e de Francisca de Freitas, filha de Zacarias de São José, nascida no lugar do Marmelete a 13 de abril (Marmelete B5, imagem 73).",
+    "[provável] Outra bisneta em 1789: Marianna, filha de João Fernandes e Catharina Dias, neta de Manoel Fernandes e Marianna de Jesus, nascida no Moinho de Cima em fevereiro (Marmelete B5, imagem 78)."
    ]
   },
   {
@@ -6103,7 +6110,8 @@ window.DADOS = {
       "p-1794-batismo-maria-filha-de-jose-fernandes-thereza-de-jesus-neta-de-manoel-fernandes-marianna-de-jesus",
       "p-1780-batismo-manoel-filho-de-jose-fernandes-victoria-maria-neto-de-manoel-fernandes-marianna-de-jesus",
       "p-1785-batismo-manoel-filho-de-jose-fernandes-catharina-dias-neto-de-manoel-fernandes-marianna-de-jesus",
-      "p-1787-batismo-jose-filho-de-joao-fernandes-catharina-dias-neto-de-manoel-fernandes-marianna-de-jesus"
+      "p-1787-batismo-jose-filho-de-joao-fernandes-catharina-dias-neto-de-manoel-fernandes-marianna-de-jesus",
+      "p-1789-batismo-marianna-filha-de-joao-fernandes-catharina-dias-neta-de-manoel-fernandes-marianna-de-jesus"
      ],
      "mesmosPais": true
     },
@@ -7412,7 +7420,8 @@ window.DADOS = {
       "p-1768-batismo-ignacio-filho-de-andre-da-costa-marianna-duarte-neto-de-antonio-pires-joao-rodrigues",
       "p-1776-batismo-thereza-filha-de-andre-da-costa-marianna-duarte-neta-de-antonio-pires-joao-rodrigues",
       "p-1783-batismo-maria-filha-de-xavier-da-costa-ignacia-maria-neta-de-andre-da-costa-marianna-duarte",
-      "p-1785-batismo-manoel-filho-de-ignacio-pedro-francisca-da-costa-neto-de-andre-da-costa-marianna-duarte"
+      "p-1785-batismo-manoel-filho-de-ignacio-pedro-francisca-da-costa-neto-de-andre-da-costa-marianna-duarte",
+      "p-1789-batismo-jose-filho-de-ignacio-pedro-francisca-da-costa-neto-de-andre-da-costa-marianna-duarte"
      ],
      "mesmosPais": true
     },
@@ -8066,7 +8075,8 @@ window.DADOS = {
       "p-1768-batismo-ignacio-filho-de-andre-da-costa-marianna-duarte-neto-de-antonio-pires-joao-rodrigues",
       "p-1776-batismo-thereza-filha-de-andre-da-costa-marianna-duarte-neta-de-antonio-pires-joao-rodrigues",
       "p-1783-batismo-maria-filha-de-xavier-da-costa-ignacia-maria-neta-de-andre-da-costa-marianna-duarte",
-      "p-1785-batismo-manoel-filho-de-ignacio-pedro-francisca-da-costa-neto-de-andre-da-costa-marianna-duarte"
+      "p-1785-batismo-manoel-filho-de-ignacio-pedro-francisca-da-costa-neto-de-andre-da-costa-marianna-duarte",
+      "p-1789-batismo-jose-filho-de-ignacio-pedro-francisca-da-costa-neto-de-andre-da-costa-marianna-duarte"
      ],
      "mesmosPais": true
     },
@@ -29549,7 +29559,7 @@ window.DADOS = {
     "r-zacharias"
    ],
    "estado": "provável",
-   "nota": "Não é da linha direta. Irmão mais velho de Francisco (1793): os mesmos pais, o mesmo Moinho de Cima e os mesmos avós paternos. Este assento dá também os avós maternos, José Rodrigues e Victoria Dias. Marianna de Jesus é irmã provável de Vicência de Jesus (183), filha de Domingos Pires e Francisca de Jesus (366 e 367). Mostra que o José Fernandes casado com Catharina Dias já tinha filhos em 1785, antes do José Fernandes do Pacil casado com Thereza de Jesus (1794). Em janeiro de 1787 nasceu José, com a mesma mãe e os mesmos avós, mas o padre escreveu o pai como «João Fernandes» (Marmelete B5, imagem 65).",
+   "nota": "Não é da linha direta. Irmão mais velho de Francisco (1793): os mesmos pais, o mesmo Moinho de Cima e os mesmos avós paternos. Este assento dá também os avós maternos, José Rodrigues e Victoria Dias. Marianna de Jesus é irmã provável de Vicência de Jesus (183), filha de Domingos Pires e Francisca de Jesus (366 e 367). Mostra que o José Fernandes casado com Catharina Dias já tinha filhos em 1785, antes do José Fernandes do Pacil casado com Thereza de Jesus (1794). Em janeiro de 1787 nasceu José, com a mesma mãe e os mesmos avós, mas o padre escreveu o pai como «João Fernandes» (Marmelete B5, imagem 65). Em fevereiro de 1789 João Fernandes e Catharina Dias, do Moinho de Cima, batizaram a filha Marianna, com os mesmos avós; os padrinhos foram Elias e Genoveva, filhos de Manoel Fernandes (Marmelete B5, imagem 78).",
    "transcricao": [
     "[margem:] Manoel",
     "Manoel filho de José Fernandes e de sua legitima mulher Catharina Dias moradores no Moinho de Sima limite desta freguezia do Marmelete, netto pela parte paterna de Manoel Fernandes e de Marianna de Jesus do mesmo sitio, e pela materna de José Rodrigues e de Victoria Dias; nasceo aos quatorze dias do mez de Maio da era de mil e sette centos oitenta e cinco annos; foi baptizado e posto os Santos Oleos por mim o Padre Salvador Fernandes Ayres Prior desta Igreja de Nossa Senhora da Encarnação do Lugar do Marmelete aos vinte e dous dias do dito mez e era acima. Forão Padrinhos Antonio Gomes de Sá e sua mulher Izabel de Oliveira deste mesmo Lugar, de que fiz este termo que asignei dia ut supra.",
@@ -29825,7 +29835,7 @@ window.DADOS = {
     "r-maria-irma-de-manoel-duarte"
    ],
    "estado": "provável",
-   "nota": "Não é da linha direta. A mãe, Francisca da Costa, é filha de André da Costa e Marianna Duarte, o casal do Espigueiro que batizou filhos de 1754 a 1776; ainda não encontrei o batismo dela. Manoel é assim bisneto de António Pires e Izabel de Freitas (130 e 131) e de João Rodrigues e Maria da Encarnação (128 e 129), e primo em segundo grau dos filhos de Joaquim Duarte (32).",
+   "nota": "Não é da linha direta. A mãe, Francisca da Costa, é filha de André da Costa e Marianna Duarte, o casal do Espigueiro que batizou filhos de 1754 a 1776; ainda não encontrei o batismo dela. Manoel é assim bisneto de António Pires e Izabel de Freitas (130 e 131) e de João Rodrigues e Maria da Encarnação (128 e 129), e primo em segundo grau dos filhos de Joaquim Duarte (32). Em fevereiro de 1789 os pais batizaram outro filho, José, no Pacil; esse assento dá os avós paternos Pedro Lourenço e Felícia de Jesus (Marmelete B5, imagem 78).",
    "transcricao": [
     "[margem:] Manoel",
     "Manoel filho de Ignacio Pedro e de sua legitima mulher Francisca da Costa, netto pella parte paterna [de] Lourenço [...] e de [Felicia?] de Jesus, e pella materna de André da Costa e de Marianna Duarte, todos desta freguezia; nasceo aos oito dias de Novembro de mil e sette centos e oitenta e cinco annos, foi baptizado e posto os Santos Oleos por mim o Padre Salvador Fernandes Ayres, Prior desta Igreja de Nossa Senhora da Encarnação, Parochial de seus Pays, aos [dezaseis?] dias do dito mez e era acima. Foram Padrinhos Manoel Rodrigues e sua mulher Maria Vicencia, do Pacil, de que fiz este termo que asignei dia ut supra.",
@@ -30195,7 +30205,7 @@ window.DADOS = {
     "r-zacharias"
    ],
    "estado": "provável",
-   "nota": "Não é da linha direta. Os quatro avós são os mesmos de Manoel (1785) e Francisco (1793), filhos de José Fernandes e Catharina Dias, do Moinho de Cima: Manoel Fernandes e Marianna de Jesus, e Victoria Dias com um Rodrigues. Aqui o padre escreveu o pai e o avô materno como «João», e nos outros dois assentos como «José». Leio José como irmão de Manoel e Francisco, com o nome do pai trocado, mas não o posso provar: também podem ser dois irmãos Fernandes casados com duas irmãs Dias. Marianna de Jesus é irmã provável de Vicência de Jesus (183), filha de Domingos Pires e Francisca de Jesus (366 e 367).",
+   "nota": "Não é da linha direta. Os quatro avós são os mesmos de Manoel (1785) e Francisco (1793), filhos de José Fernandes e Catharina Dias, do Moinho de Cima: Manoel Fernandes e Marianna de Jesus, e Victoria Dias com um Rodrigues. Aqui o padre escreveu o pai e o avô materno como «João», e nos outros dois assentos como «José». Leio José como irmão de Manoel e Francisco, com o nome do pai trocado, mas não o posso provar: também podem ser dois irmãos Fernandes casados com duas irmãs Dias. Marianna de Jesus é irmã provável de Vicência de Jesus (183), filha de Domingos Pires e Francisca de Jesus (366 e 367). Em fevereiro de 1789 João Fernandes e Catharina Dias, do Moinho de Cima, batizaram a filha Marianna, com os mesmos avós; os padrinhos foram Elias e Genoveva, filhos de Manoel Fernandes (Marmelete B5, imagem 78).",
    "transcricao": [
     "[margem:] José",
     "José filho de João Fernandes e de sua legitima molher Catharina Dias, moradores no [Pacil?] de Sima, limite desta freguezia do Marmellete, netto pella parte paterna de Manoel Fernandes e de Marianna de Jesus, e pela materna de João Rodrigues e de Victoria Dias do mesmo sitio; nasceo aos vinte e hum dias do mez de Janeiro de mil e sette centos oitenta e sette annos, e foi baptizado por mim o Padre Salvador Fernandes Ayres, Prior desta Igreja de Nossa Senhora da Encarnação, Parrochial de seus Pays, e lhe puz os Santos Oleos aos vinte e nove dias do ditto mez era acima. Foram padrinhos José Rodrigues e sua molher Francisca Duarte, moradores [nas casas?] do Besteiro, de que fiz este termo que asignei dia ut supra.",
@@ -30956,6 +30966,77 @@ window.DADOS = {
     "O Pr. Salv.or Fern.des Ayres"
    ],
    "duvidas": "Leio bem a criança, os pais, os quatro avós e as datas. Leio com dúvida o sítio dos pais (Corvo?, como em 1783) e os nomes dos padrinhos."
+  },
+  {
+   "id": "p-1789-batismo-jose-filho-de-ignacio-pedro-francisca-da-costa-neto-de-andre-da-costa-marianna-duarte",
+   "lado": "paterno",
+   "ano": 1789,
+   "tipo": "Batismo",
+   "titulo": "Batismo de José, filho de Ignacio Pedro e Francisca da Costa(?), do Pacil, neto de André da Costa e Marianna Duarte",
+   "data": "6 de fevereiro de 1789 (nascimento); santos óleos a 13(?) de fevereiro de 1789",
+   "local": "Marmelete, Monchique (pais moradores no Pacil)",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B5, imagem 78, página esquerda, primeiro assento",
+   "link": "https://digitarq.arquivos.pt/details?id=29bc6a2f369e49de987dba1ad5faaf81",
+   "imagens": [
+    {
+     "f": "1789-batismo-jose-filho-de-ignacio-pedro-francisca-da-costa-marmelete-b5-img78.jpg",
+     "legenda": "Assento de batismo de José, filho de Ignacio Pedro e Francisca da Costa(?), do Pacil (Marmelete, 1789)."
+    }
+   ],
+   "pessoas": [
+    "p128",
+    "p129",
+    "p130",
+    "p131",
+    "p64",
+    "p65",
+    "p32"
+   ],
+   "parentes": [
+    "r-albano",
+    "r-maria-irma-de-manoel-duarte"
+   ],
+   "estado": "provável",
+   "nota": "Não é da linha direta. Irmão de Manoel (1785): o mesmo pai, os mesmos avós paternos, Pedro Lourenço e Felícia de Jesus, e os mesmos avós maternos, André da Costa e Marianna Duarte. A mãe, Francisca, é filha de André da Costa, irmão provável de Maria da Costa (65), e de Marianna Duarte, irmã provável de Manoel Duarte (64). José é assim bisneto de António Pires e Izabel de Freitas (130 e 131) e de João Rodrigues e Maria da Encarnação (128 e 129), e primo em segundo grau dos filhos de Joaquim Duarte (32).",
+   "transcricao": [
+    "[margem:] José",
+    "José filho de Ignacio Pedro e de sua legitima molher Francisca da Costa(?) moradores no Pacil limite desta freguezia do Marmelete, netto pella parte paterna de Pedro Lourenço e de Felícia de Jesus, e pella materna de André da Costa e de Marianna Duarte todos desta freguezia; naceo aos seis dias do mez de Fevereiro de mil e sette centos oitenta e nove annos, e foi Baptizado por mim o Padre Salvador Fernandes Ayres Prior desta Igreja de Nossa Senhora da Encarnação, Parrochial de seus Pays, e lhe puz os Santos Oleos aos treze(?) dias do ditto mez e era asima. Forão Padrinhos José Rodrigues e sua molher Severina(?) Duarte moradores na Foz(?) do Besteiro, de que fiz fazer este termo que asignei dia ut supra.",
+    "O Pr. Salv.or Fern.des Ayres"
+   ],
+   "duvidas": "O apelido da mãe está no começo da segunda linha e lê-se mal; pode ser «Costa», como em 1785, ou «Roza». Leio com dúvida o dia dos santos óleos, o nome da madrinha e o sítio dos padrinhos."
+  },
+  {
+   "id": "p-1789-batismo-marianna-filha-de-joao-fernandes-catharina-dias-neta-de-manoel-fernandes-marianna-de-jesus",
+   "lado": "paterno",
+   "ano": 1789,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Marianna, filha de João Fernandes e Catharina Dias, do Moinho de Cima, neta de Manoel Fernandes e Marianna de Jesus",
+   "data": "13(?) de fevereiro de 1789 (nascimento); santos óleos a 19 de fevereiro de 1789",
+   "local": "Marmelete, Monchique (pais moradores no Moinho de Cima)",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B5, imagem 78, página esquerda, segundo assento",
+   "link": "https://digitarq.arquivos.pt/details?id=29bc6a2f369e49de987dba1ad5faaf81",
+   "imagens": [
+    {
+     "f": "1789-batismo-marianna-filha-de-joao-fernandes-catharina-dias-marmelete-b5-img78.jpg",
+     "legenda": "Assento de batismo de Marianna, filha de João Fernandes e Catharina Dias, do Moinho de Cima (Marmelete, 1789)."
+    }
+   ],
+   "pessoas": [
+    "p183",
+    "p366",
+    "p367"
+   ],
+   "parentes": [
+    "r-zacharias"
+   ],
+   "estado": "provável",
+   "nota": "Não é da linha direta. Tem os mesmos quatro avós de José (1787) e de Manoel (1785) e Francisco (1793): Manoel Fernandes e Marianna de Jesus, do Moinho de Cima, e João Rodrigues e Victoria Dias. Aqui o pai volta a ser «João» e mora no Moinho de Cima. Os padrinhos, Elias Fernandes e a irmã Genoveva, solteiros, filhos de Manoel Fernandes, devem ser os Elias (1762) e Genoveva (1760) já no site: são tios da criança, o que confirma a família. Marianna de Jesus é irmã provável de Vicência de Jesus (183), filha de Domingos Pires e Francisca de Jesus (366 e 367); Marianna é assim bisneta provável de 366 e 367.",
+   "transcricao": [
+    "[margem:] Marianna",
+    "Marianna filha de João Fernandes e de sua legitima molher Catharina Dias moradores no Moinho de Sima limite desta freguezia do Marmelete, netta pella parte paterna de Manoel Fernandes e de Marianna de Jezus do mesmo sitio, e pella materna de João Rodrigues e de Victoria Dias do mesmo sitio; naceo aos treze(?) dias do mez de Fevereiro de mil sette centos oitenta e nove annos, e foi Baptizada por mim o Padre Salvador Fernandes Ayres Prior desta Igreja de Nossa Senhora da Encarnação, Parrochial de seus Pays, e lhe puz os Santos Oleos aos dezanove dias do ditto mez e era asima. Forão Padrinhos Elias Fernandes e sua irmã Genoveva, solteiros, filhos de Manoel Fernandes, moradores no Moinho de Sima, de que fiz este termo que asignei dia ut supra.",
+    "O Pr. Salv.or Fern.des Ayres"
+   ],
+   "duvidas": "Leio com dúvida o dia do nascimento e o nome da avó materna (Victoria Dias, como nos outros assentos). Continuo sem saber se João e José Fernandes, ambos casados com Catharina Dias, são o mesmo homem."
   },
   {
    "id": "p-1790-batismo-maria-filha-de-manoel-vicente-ignacia-maria-neta-de-paulo-vicente-barbara-duarte",
