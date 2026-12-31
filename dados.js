@@ -2954,7 +2954,8 @@ window.DADOS = {
     "[provável] Outra neta em 1760: Francisca, filha de Paulo Duarte e de Theodora Maria, nascida no Brandão a 7 de fevereiro (Marmelete B4, imagem 26).",
     "[provável] Outra neta em 1761: Ignácia, filha de Paulo Duarte e de Theodora Maria, nascida em Gueina a 13 de julho (Marmelete B4, imagem 36).",
     "[provável] Outra neta em 1763: Cypriana, filha de Paulo Duarte e de Theodora Maria, nascida em Gueina a 27 de dezembro (Marmelete B4, imagem 50).",
-    "[provável] Outra neta em 1766: Joanna, filha de Paulo Duarte e de Theodora Maria, nascida no Carvalhoso a 4 de outubro (Marmelete B4, imagem 68)."
+    "[provável] Outra neta em 1766: Joanna, filha de Paulo Duarte e de Theodora Maria, nascida no Carvalhoso a 4 de outubro (Marmelete B4, imagem 68).",
+    "[provável] Em agosto de 1770 é avô paterno de Manoel, filho de Lourenço Alves Duarte e Izabel Joaquina Bocarra, no Carvalhoso (Marmelete B4, imagem 92)."
    ]
   },
   {
@@ -3002,7 +3003,8 @@ window.DADOS = {
     "[provável] Outra neta em 1761: Ignácia, filha de Paulo Duarte e de Theodora Maria, nascida em Gueina a 13 de julho (Marmelete B4, imagem 36).",
     "[provável] Outra neta em 1763: Cypriana, filha de Paulo Duarte e de Theodora Maria, nascida em Gueina a 27 de dezembro (Marmelete B4, imagem 50).",
     "[provável] Ainda viúva em março de 1766: «Margarida Vicente, viuva de Jozé Alves», foi madrinha do sobrinho Domingos, filho do irmão António Duarte, com o filho Lourenço Alves, solteiro, do Carvalhoso (Marmelete B4, imagem 64).",
-    "[provável] Outra neta em 1766: Joanna, filha de Paulo Duarte e de Theodora Maria, nascida no Carvalhoso a 4 de outubro (Marmelete B4, imagem 68)."
+    "[provável] Outra neta em 1766: Joanna, filha de Paulo Duarte e de Theodora Maria, nascida no Carvalhoso a 4 de outubro (Marmelete B4, imagem 68).",
+    "[provável] Em agosto de 1770 é avó paterno de Manoel, filho de Lourenço Alves Duarte e Izabel Joaquina Bocarra, no Carvalhoso (Marmelete B4, imagem 92)."
    ]
   },
   {
