@@ -7738,7 +7738,8 @@ window.DADOS = {
       "p-1772-batismo-maria-filha-de-lourenco-alves-duarte-izabel-joaquina-bocarra-neta-de-jose-alves-margarida-vicente",
       "p-1776-batismo-joaquina-filha-de-lourenco-alves-izabel-joaquina-neta-de-jose-alves-margarida-vicente",
       "p-1785-batismo-izabel-filha-de-lourenco-alvares-brizida-maria-neta-de-jose-alvares-margarida-vicente",
-      "p-1779-batismo-jose-filho-de-lourenco-alvares-izabel-joaquina-neto-de-jose-alvares-margarida-vicente"
+      "p-1779-batismo-jose-filho-de-lourenco-alvares-izabel-joaquina-neto-de-jose-alvares-margarida-vicente",
+      "p-1804-batismo-jose-filho-de-vicente-joachina-roza-neto-de-lourenco-alves-izabel-joachina"
      ],
      "mesmosPais": true
     },
@@ -40522,6 +40523,41 @@ window.DADOS = {
     "Cura Joachim Palermo de Aragão"
    ],
    "duvidas": "Leio bem a criança, os pais, a Rua Nova, os quatro avós, Marianes, o dia do nascimento e os padrinhos. O dia do batismo está escrito sobre uma emenda e leio «vinte [e] sete» com dúvida; a filha de Manoel Francisco, no assento de cima, nasceu no mesmo dia 21 e foi batizada a 27."
+  },
+  {
+   "id": "p-1804-batismo-jose-filho-de-vicente-joachina-roza-neto-de-lourenco-alves-izabel-joachina",
+   "lado": "paterno",
+   "ano": 1804,
+   "tipo": "Batismo",
+   "titulo": "Batismo de José, filho de Vicente [Viano?] e Joachina Roza, neto de Lourenço Alves e Izabel Joachina, do Carvalhoso",
+   "data": "Nascido a 2[?] de setembro de 1804; batizado a 3 de outubro",
+   "local": "Marmelete, Monchique",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B7, imagem 22, página direita (folha 21), primeiro assento",
+   "link": "https://digitarq.arquivos.pt/details?id=d582770ab5364363bce0e4548bd9f300",
+   "imagens": [
+    {
+     "f": "1804-batismo-jose-filho-de-vicente-joachina-roza-marmelete-b7-img22.jpg",
+     "legenda": "Imagem 22 do livro B7 de batismos do Marmelete, página direita (folha 21), em cima: José, filho de Vicente [Viano?] e de Joachina Roza; neto paterno de André [...] e de [...] Manoela(?), do Saltador(?), freguesia de Aljezur, e materno de Lourenço Alves e de Izabel Joachina, do Carvalhoso. Nasceu em setembro de 1804 e foi batizado a 3 de outubro pelo cura Joachim Palermo de Aragão. Padrinhos: José Veríssimo Teixeira e a filha, Violante Joachina, solteira. O selo do papel tapa parte das três primeiras linhas."
+    }
+   ],
+   "pessoas": [
+    "p142",
+    "p143",
+    "p71",
+    "p35"
+   ],
+   "parentes": [
+    "r-paulo-duarte"
+   ],
+   "estado": "hipótese",
+   "nota": "Não é da linha direta. Os avós maternos, Lourenço Alves e Izabel Joachina, do Carvalhoso, são o casal que batizou Manoel (1770), Maria (1772), Joaquina (1776) e José (1779); Lourenço deve ser o filho de José Alves e Margarida Vicente (142 e 143) nascido em 1738, irmão de Maria Rodrigues (71). A mãe, Joachina Roza, deve ser a Joaquina nascida em 1776. Se for assim, José é bisneto de 142 e 143 e primo em segundo grau de Manoel Pacheco (34), filho de Ignácia Maria (35). Não li o casamento dos pais e não sei de onde é o pai.",
+   "transcricao": [
+    "[margem:] José",
+    "[canto:] 21",
+    "José filho de legitimo Matrimonio de Vicente Via[no?] e de Joachina Roza [...] Neto pela parte paterna de André [...] e de [...] Manoela do sitio [...] do Saltador(?) freguezia de Aljezur. Neto pela parte materna de Lourenço Alves e de Izabel Joachina do Carvalhozo. Nasceo aos vinte e [...] dias do mez de Setembro de mil oito centos e quatro, e foi baptizado e posto os Santos oleos por mim o P.e Joachim Palermo de Aragão Cura desta Parochial de Nossa Senhora da Encarnação de Marmelete aos tres dias do mez de Outubro de mil oito centos e quatro; forão Padrinhos José Verissimo Teixeira deste lugar, e sua filha Violante Joachina solteira, de que para constar fiz este termo dia mez e era ut supra.",
+    "Joachim Palermo de Aragão"
+   ],
+   "duvidas": "O selo impresso do papel selado tapa o meio das três primeiras linhas: não leio com segurança o apelido do pai, o sítio da mãe nem os nomes dos avós paternos. Leio bem a mãe, Joachina Roza, os avós maternos, o Carvalhoso, o mês do nascimento, o dia do batismo e os padrinhos; o dia do nascimento está borrado. A ligação de Joachina Roza à Joaquina de 1776 vem só dos nomes dos pais e do sítio; por isso é uma hipótese."
   },
   {
    "id": "p-1805-casamento",
