@@ -1934,7 +1934,8 @@ window.DADOS = {
     "[provável] Em março de 1776 André da Costa e Marianna Duarte batizaram no Espigueiro mais uma filha, Thereza, sobrinha dos dois lados (Marmelete B4, imagem 128).",
     "[provável] Uma sobrinha em 1777: Bibianna, filha da irmã Guiteria de Jesus e de Vicente Marreyro, da Mariola, nascida a 12 de janeiro (Marmelete B4, imagem 137).",
     "[provável] Em novembro de 1786 Domingas Maria, filha da irmã Maria de São José, batizou a filha Thereza (Marmelete B5, imagem 65).",
-    "[provável] Em novembro de 1788 Domingas Maria, filha da irmã Maria de São José, batizou o filho José (Marmelete B5, imagem 75)."
+    "[provável] Em novembro de 1788 Domingas Maria, filha da irmã Maria de São José, batizou o filho José (Marmelete B5, imagem 75).",
+    "[provável] Em fevereiro de 1789 Barbara Maria, filha da irmã Maria de São José, batizou o filho Manoel (Marmelete B5, imagem 77)."
    ]
   },
   {
@@ -2602,7 +2603,8 @@ window.DADOS = {
     "[provável] Outra neta em 1776: Thereza, filha de André da Costa e de Marianna Duarte, nascida no Espigueiro a 4 de março (Marmelete B4, imagem 128).",
     "[provável] Outra neta em 1777: Bibianna, filha de Vicente Marreyro e de Guiteria de Jesus, da Mariola, nascida a 12 de janeiro (Marmelete B4, imagem 137).",
     "[provável] Outra bisneta em 1786: Thereza, filha de Lourenço Rodrigues e de Domingas Maria, neta de Maria de São José, nascida a 30 de novembro (Marmelete B5, imagem 65).",
-    "[provável] Outro bisneto em 1788: José, filho de Lourenço Rodrigues e de Domingas Maria, neto de Maria de São José, nascido a 2 de novembro (Marmelete B5, imagem 75)."
+    "[provável] Outro bisneto em 1788: José, filho de Lourenço Rodrigues e de Domingas Maria, neto de Maria de São José, nascido a 2 de novembro (Marmelete B5, imagem 75).",
+    "[provável] Outro bisneto em 1789: Manoel, filho de Ignácio da Costa e de Barbara Maria, neto de Maria de São José, nascido a 4 de fevereiro (Marmelete B5, imagem 77)."
    ]
   },
   {
@@ -2682,7 +2684,8 @@ window.DADOS = {
     "[provável] Um sobrinho-neto em 1776: Xavier, depois Francisco, filho de Luiz da Costa, neto da irmã Marianna de Freitas, nascido a 3 de junho (Marmelete B4, imagem 132).",
     "[provável] Outra neta em 1777: Bibianna, filha de Vicente Marreyro e de Guiteria de Jesus, da Mariola, nascida a 12 de janeiro (Marmelete B4, imagem 137).",
     "[provável] Outra bisneta em 1786: Thereza, filha de Lourenço Rodrigues e de Domingas Maria, neta de Maria de São José, nascida a 30 de novembro (Marmelete B5, imagem 65).",
-    "[provável] Outro bisneto em 1788: José, filho de Lourenço Rodrigues e de Domingas Maria, neto de Maria de São José, nascido a 2 de novembro (Marmelete B5, imagem 75)."
+    "[provável] Outro bisneto em 1788: José, filho de Lourenço Rodrigues e de Domingas Maria, neto de Maria de São José, nascido a 2 de novembro (Marmelete B5, imagem 75).",
+    "[provável] Outro bisneto em 1789: Manoel, filho de Ignácio da Costa e de Barbara Maria, neto de Maria de São José, nascido a 4 de fevereiro (Marmelete B5, imagem 77)."
    ]
   },
   {
@@ -2933,7 +2936,8 @@ window.DADOS = {
     "[provável] Outra trineta em 1787: Maria, filha de Manoel Rodrigues Dias, neto de Simão Pacheco, nascida na Rua Nova a 30 de janeiro (Marmelete B5, imagem 66).",
     "[provável] Outro sobrinho-neto em 1788: José, filho de Guilherme Rodrigues, neto do irmão José Rodrigues e de Catharina de Jesus, do Besteiro (Marmelete B5, imagem 71).",
     "[provável] Outra bisneta em 1788: Anna, filha de Manoel Rodrigues Dias e Thereza de Jesus, neta de Simão Pacheco, nascida na Rua Nova a 4 de agosto (Marmelete B5, imagem 74).",
-    "[provável] Sobrinha-neta: Maria, nascida a 28 de setembro de 1788 no Besteiro, filha de Julião(?) Rodrigues e Francisca Maria, neta do irmão provável João Rodrigues (Marmelete B5, imagem 75)."
+    "[provável] Sobrinha-neta: Maria, nascida a 28 de setembro de 1788 no Besteiro, filha de Julião(?) Rodrigues e Francisca Maria, neta do irmão provável João Rodrigues (Marmelete B5, imagem 75).",
+    "[provável] Outro sobrinho-neto em 1788: António, filho de Ignacio Marreiros da Costa, filho da irmã Izabel e de António da Costa, nascido na Malhada Velha a 22 de dezembro (Marmelete B5, imagem 77)."
    ]
   },
   {
@@ -3669,7 +3673,8 @@ window.DADOS = {
     "[provável] Mais dois netos, Maria (1774) e Ignácio (1775), filhos do terceiro casamento do filho José da Costa com Brazia Maria (Marmelete B4, imagens 114 e 120).",
     "[provável] Outro bisneto em 1775: Ignácio, irmão de Manoel (1772), filho de Lourenço Rodrigues e de Faustina da Rosa, neto da filha Izabel Luiz, nascido no Corsino em outubro (Marmelete B4, imagem 123).",
     "[provável] Um bisneto em 1787: José, filho do neto Domingos da Costa e de Joanna Maria, nascido na Rua Nova a 25 de fevereiro (Marmelete B5, imagem 66).",
-    "[provável] Outro bisneto em 1787: José, filho de Theodora de Sena, neta de Margarida da Costa, e de Vicente Freire, nascido nos Barrancos a 6 de agosto (Marmelete B5, imagem 68)."
+    "[provável] Outro bisneto em 1787: José, filho de Theodora de Sena, neta de Margarida da Costa, e de Vicente Freire, nascido nos Barrancos a 6 de agosto (Marmelete B5, imagem 68).",
+    "[provável] Outra bisneta em 1789: Maria, filha de Theodora de Sena, neta de Margarida da Costa, e de Vicente Freire, nascida a 20 de janeiro (Marmelete B5, imagem 77)."
    ]
   },
   {
@@ -3713,7 +3718,8 @@ window.DADOS = {
     "[provável] Mais dois netos, Maria (1774) e Ignácio (1775), filhos do terceiro casamento do filho José da Costa com Brazia Maria (Marmelete B4, imagens 114 e 120).",
     "[provável] Outro bisneto em 1775: Ignácio, irmão de Manoel (1772), filho de Lourenço Rodrigues e de Faustina da Rosa, neto da filha Izabel Luiz, nascido no Corsino em outubro (Marmelete B4, imagem 123).",
     "[provável] Um bisneto em 1787: José, filho do neto Domingos da Costa e de Joanna Maria, nascido na Rua Nova a 25 de fevereiro (Marmelete B5, imagem 66).",
-    "[provável] Outro bisneto em 1787: José, filho de Theodora de Sena, neta de Margarida da Costa, e de Vicente Freire, nascido nos Barrancos a 6 de agosto (Marmelete B5, imagem 68)."
+    "[provável] Outro bisneto em 1787: José, filho de Theodora de Sena, neta de Margarida da Costa, e de Vicente Freire, nascido nos Barrancos a 6 de agosto (Marmelete B5, imagem 68).",
+    "[provável] Outra bisneta em 1789: Maria, filha de Theodora de Sena, neta de Margarida da Costa, e de Vicente Freire, nascida a 20 de janeiro (Marmelete B5, imagem 77)."
    ]
   },
   {
@@ -6713,7 +6719,8 @@ window.DADOS = {
       "p-1793-batismo-joaquim-filho-de-ignacio-marreiros-ignacia-duarte-neto-de-antonio-da-costa-izabel-fernandes",
       "p-1784-batismo-pedro-filho-de-ignacio-marreiros-ignacia-duarte-neto-de-antonio-da-costa-izabel-fernandes",
       "p-1784-batismo-manoel-filho-de-manoel-fernandes-gertrudes-maria-neto-de-jacinto-duarte-domingos-da-costa",
-      "p-1786-batismo-manoel-filho-de-ignacio-marreiros-ignacia-maria-neto-de-antonio-da-costa-izabel-fernandes"
+      "p-1786-batismo-manoel-filho-de-ignacio-marreiros-ignacia-maria-neto-de-antonio-da-costa-izabel-fernandes",
+      "p-1788-batismo-antonio-filho-de-ignacio-marreiros-da-costa-ignacia-duarte-neto-de-antonio-da-costa-izabel-fernandes"
      ],
      "mesmosPais": true
     },
@@ -7473,7 +7480,8 @@ window.DADOS = {
       "p-1783-batismo-ignacio-filho-de-ignacio-da-costa-barbara-maria-neto-de-antonio-pires-maria-de-sao-jose",
       "p-1783-batismo-luiz-filho-de-lourenco-rodrigues-domingas-maria-neto-de-antonio-pires-maria-de-sao-jose",
       "p-1786-batismo-thereza-filha-de-lourenco-rodrigues-domingas-maria-neta-de-antonio-pires-maria-de-sao-jose",
-      "p-1788-batismo-jose-filho-de-lourenco-rodrigues-domingas-maria-neto-de-antonio-pires-maria-de-sao-jose"
+      "p-1788-batismo-jose-filho-de-lourenco-rodrigues-domingas-maria-neto-de-antonio-pires-maria-de-sao-jose",
+      "p-1789-batismo-manoel-filho-de-ignacio-da-costa-barbara-maria-neto-de-antonio-pires-maria-de-sao-jose"
      ],
      "mesmosPais": true
     },
@@ -7657,7 +7665,8 @@ window.DADOS = {
       "p-1755-batismo-theodora-filha-de-valerio-marreyro-margarida-da-costa-neta-de-manoel-luiz-catherina-da-costa",
       "p-1769-batismo-manoel-filho-de-jose-da-costa-maria-marreyra-neto-de-marcos-annes-maria-da-costa",
       "p-1772-batismo-jose-filho-de-jose-da-costa-maria-marreyra-neto-de-marcos-annes-valerio-marreyro",
-      "p-1787-batismo-jose-filho-de-vicente-freire-theodora-de-sena-neto-de-valerio-marreiro-margarida-da-costa"
+      "p-1787-batismo-jose-filho-de-vicente-freire-theodora-de-sena-neto-de-valerio-marreiro-margarida-da-costa",
+      "p-1789-batismo-maria-filha-de-vicente-freire-theodora-de-sena-neta-de-valerio-marreiros-margarida-da-costa"
      ],
      "mesmosPais": true
     },
@@ -28817,7 +28826,7 @@ window.DADOS = {
     "r-albano"
    ],
    "estado": "provável",
-   "nota": "Não é da linha direta. A mãe, Barbara Maria, deve ser a Barbara nascida no Pé do Frio em abril de 1753, filha de António Pires e Maria de São José. A madrinha, Domingas Maria, mulher de Lourenço Rodrigues, deve ser a irmã dela, nascida em 1750. Maria de São José é irmã provável de Maria da Costa (65); Ignácio seria então bisneto de António Pires e Izabel de Freitas (130 e 131).",
+   "nota": "Não é da linha direta. A mãe, Barbara Maria, deve ser a Barbara nascida no Pé do Frio em abril de 1753, filha de António Pires e Maria de São José. A madrinha, Domingas Maria, mulher de Lourenço Rodrigues, deve ser a irmã dela, nascida em 1750. Maria de São José é irmã provável de Maria da Costa (65); Ignácio seria então bisneto de António Pires e Izabel de Freitas (130 e 131). Em fevereiro de 1789 os pais batizaram outro filho, Manoel, e esse assento dá os avós paternos José da Costa e Margarida de Jesus (Marmelete B5, imagem 77).",
    "transcricao": [
     "[margem:] Ignacio",
     "Ignacio filho de Ignacio da Costa e de sua legitima mulher Barbara Maria moradores no Corvo(?) limite desta freguezia do Marmelete, netto pella parte paterna de José da Costa e de Margarida de Jesus(?) do mesmo sitio, e pella materna de [Fil...?] Pires(?) [palavras que não sei ler] de Antonio Pires e de Maria de São José do Pé do Frio desta mesma freguezia: nasceo aos vinte e [?] dias do mez de Janeiro da era de mil sette centos oitenta e tres annos; foi baptizado e posto os Santos Oleos por mim o Padre Salvador Fernandes Ayres Prior desta Igreja de Nossa Senhora da Encarnação, Parochial de seus Pays, aos [?] dias do dito mez e era supra. Forão Padrinhos Lourenço Rodriguez e sua mulher Domingas Maria do Pé do Frio desta freguezia, de que fiz este termo que asignei dia ut supra.",
@@ -29267,7 +29276,7 @@ window.DADOS = {
     "r-vicente-francisco"
    ],
    "estado": "provável",
-   "nota": "Não é da linha direta. Irmão mais velho de Joaquim (1793): os mesmos pais e os mesmos avós. O pai, Ignacio, deve ser o filho de António da Costa e Izabel Fernandes batizado em 1756; Izabel deve ser irmã de Manoel Dias (138), e Pedro é assim sobrinho-neto provável de Manoel Dias. Os padrinhos são irmãos do pai: Pedro da Costa Marreiros e Thereza de Jesus, que deve ser a Thereza batizada em 1759 (hipótese: o assento não dá os pais dela). Este assento confirma o apelido Marreiros do pai, que em 1793 li com dúvida. Em outubro de 1786 os mesmos pais batizaram outro filho, Manoel, com os mesmos quatro avós; aí a mãe é «Ignacia Maria» (Marmelete B5, imagem 63).",
+   "nota": "Não é da linha direta. Irmão mais velho de Joaquim (1793): os mesmos pais e os mesmos avós. O pai, Ignacio, deve ser o filho de António da Costa e Izabel Fernandes batizado em 1756; Izabel deve ser irmã de Manoel Dias (138), e Pedro é assim sobrinho-neto provável de Manoel Dias. Os padrinhos são irmãos do pai: Pedro da Costa Marreiros e Thereza de Jesus, que deve ser a Thereza batizada em 1759 (hipótese: o assento não dá os pais dela). Este assento confirma o apelido Marreiros do pai, que em 1793 li com dúvida. Em outubro de 1786 os mesmos pais batizaram outro filho, Manoel, com os mesmos quatro avós; aí a mãe é «Ignacia Maria» (Marmelete B5, imagem 63). Em dezembro de 1788 os pais batizaram mais um filho, António (Marmelete B5, imagem 77).",
    "transcricao": [
     "[margem:] Pedro",
     "Pedro filho de Ignacio Marreiros da Costa e de sua legitima mulher Ignacia Duarte moradores na Malhada Velha limite desta freguezia; netto pella parte paterna de Antonio da Costa e Izabel Fern[ande]z da [Esmoitada?] e pella materna de [Francisco?] Duarte e Marianna do Esp[irit]o Santo do ditto sitio da Malhada Velha; nasceo aos vinte e nove dias do mez de Agosto da era de mil e sette centos oitenta e quatro annos, e foi baptizado por mim o Padre Diogo Pires Aguiar Coadjutor nesta Parochial Igreja do Marmelete, e puz os Santos Oleos aos [seis?] dias do mez de Setembro da ditta era supra. Forão Padrinhos Pedro Marr[eir]os da Costa e sua irmam Thereza de Jesus, de que para constar fiz este termo que asignei dia ut supra.",
@@ -30053,7 +30062,7 @@ window.DADOS = {
     "r-vicente-francisco"
    ],
    "estado": "provável",
-   "nota": "Não é da linha direta. Irmão de Pedro (1784) e de Joaquim (1793): os mesmos pais e os mesmos quatro avós. Aqui a mãe é «Ignacia Maria»; nos outros dois assentos é Ignácia Duarte, filha de Francisco Duarte e Marianna do Espírito Santo, como aqui. O pai, Ignacio, deve ser o filho de António da Costa e Izabel Fernandes batizado em 1756; Izabel deve ser irmã de Manoel Dias (138), e Manoel é assim sobrinho-neto provável de Manoel Dias. A avó materna é também mãe de José António dos Santos, marido de Izidora Maria, irmã de Manoel Pacheco (34).",
+   "nota": "Não é da linha direta. Irmão de Pedro (1784) e de Joaquim (1793): os mesmos pais e os mesmos quatro avós. Aqui a mãe é «Ignacia Maria»; nos outros dois assentos é Ignácia Duarte, filha de Francisco Duarte e Marianna do Espírito Santo, como aqui. O pai, Ignacio, deve ser o filho de António da Costa e Izabel Fernandes batizado em 1756; Izabel deve ser irmã de Manoel Dias (138), e Manoel é assim sobrinho-neto provável de Manoel Dias. A avó materna é também mãe de José António dos Santos, marido de Izidora Maria, irmã de Manoel Pacheco (34). Em dezembro de 1788 os pais batizaram mais um filho, António (Marmelete B5, imagem 77).",
    "transcricao": [
     "[margem:] Manoel",
     "Manoel filho de Ignacio Marreiros e de sua legitima mulher Ignacia Maria, moradores na Malhada Velha, limite desta freguezia do Marmelete, netto pela parte paterna de Antonio da Costa e de Izabel Fernandes da Esmoitada desta freguezia, e pela materna de Francisco Duarte e de Marianna do Espirito Santo; nasceo aos vinte e seis dias do mez de Outubro da era de mil e sette centos oitenta e seis annos, foi baptizado e posto os Santos Oleos por mim o Padre Salvador Fernandes Ayres, Prior desta Igreja de Nossa Senhora da Encarnação, Parochial de seus Pays, aos [dous?] dias do mez de Novembro da dita era acima. Foram Padrinhos Manoel Pereira e sua mulher Francisca Duarte, moradores na Villa de Aljezur, de que fiz este termo que assignei dia ut supra.",
@@ -30361,7 +30370,7 @@ window.DADOS = {
     "r-domingas-alves"
    ],
    "estado": "provável",
-   "nota": "Não é da linha direta. A mãe, Theodora de Sena, é filha de Valerio Marreiro e Margarida da Costa, do Pacil: deve ser a Theodora nascida em 1755. Margarida da Costa é filha de Manoel Luiz e Catherina da Costa (360 e 361) e irmã provável de Ponciano da Costa (180); José é assim bisneto provável de 360 e 361. O pai, Vicente Freire, vem de fora: os pais dele eram de Vila Nova de Portimão. Não li o casamento de Vicente Freire e Theodora.",
+   "nota": "Não é da linha direta. A mãe, Theodora de Sena, é filha de Valerio Marreiro e Margarida da Costa, do Pacil: deve ser a Theodora nascida em 1755. Margarida da Costa é filha de Manoel Luiz e Catherina da Costa (360 e 361) e irmã provável de Ponciano da Costa (180); José é assim bisneto provável de 360 e 361. O pai, Vicente Freire, vem de fora: os pais dele eram de Vila Nova de Portimão. Não li o casamento de Vicente Freire e Theodora. Em janeiro de 1789 os pais batizaram uma filha, Maria (Marmelete B5, imagem 77).",
    "transcricao": [
     "[margem:] José",
     "José filho de Vicente Freire e de sua legitima molher Theodora de Sena, moradores nos Barrancos, limite desta freguezia do Marmellete, netto pella parte paterna de Vicente Freire e de Anna Maria de Villa Nova de Portimão, e pela materna de Valerio Marreiro e de Margarida da Costa do Pacil desta freguezia do Marmellete; nasceo aos seis dias do mez de Agosto de mil e sette centos oitenta e sette annos, e foi baptizado por mim o Padre Salvador Fernandes Ayres, Prior desta Igreja de Nossa Senhora da Encarnação do Lugar do Marmellete, Parrochial de seus Pays, e lhe puz os Santos Oleos aos dezoito dias do ditto mez e era acima. Foi Padrinho José Verissimo Peixoto(?), deste Lugar, de que fiz este termo que asignei dia ut supra.",
@@ -30817,6 +30826,37 @@ window.DADOS = {
    "duvidas": "Leio com dúvida o sítio dos pais, o nome da avó materna (como em 1790) e o nome do padrinho; «Bebianna Marreira» lê-se bem. A nota na margem direita (1788 / 1813 / 0025) deve ser de um pedido de certidão de 1813; não sei para quê."
   },
   {
+   "id": "p-1788-batismo-antonio-filho-de-ignacio-marreiros-da-costa-ignacia-duarte-neto-de-antonio-da-costa-izabel-fernandes",
+   "lado": "paterno",
+   "ano": 1788,
+   "tipo": "Batismo",
+   "titulo": "Batismo de António, filho de Ignacio Marreiros da Costa e Ignácia Duarte, da Malhada Velha, neto de António da Costa e Izabel Fernandes",
+   "data": "22 de dezembro de 1788 (nascimento); santos óleos a 29 de dezembro de 1788",
+   "local": "Marmelete, Monchique (pais moradores na Malhada Velha)",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B5, imagem 77, página direita (folha 74), primeiro assento",
+   "link": "https://digitarq.arquivos.pt/details?id=29bc6a2f369e49de987dba1ad5faaf81",
+   "imagens": [
+    {
+     "f": "1788-batismo-antonio-filho-de-ignacio-marreiros-da-costa-ignacia-duarte-marmelete-b5-img77.jpg",
+     "legenda": "Assento de batismo de António, filho de Ignacio Marreiros da Costa e Ignácia Duarte, da Malhada Velha (Marmelete, 1788)."
+    }
+   ],
+   "pessoas": [
+    "p138"
+   ],
+   "parentes": [
+    "r-vicente-francisco"
+   ],
+   "estado": "provável",
+   "nota": "Não é da linha direta. Irmão de Pedro (1784), Manoel (1786) e Joaquim (1793): os mesmos pais e os mesmos quatro avós. Aqui o pai vem com os dois apelidos, «Ignacio Marreiros da Costa». O pai deve ser o Ignacio filho de António da Costa e Izabel Fernandes batizado em 1756; Izabel deve ser irmã de Manoel Dias (138), e António é assim sobrinho-neto provável de Manoel Dias. Os padrinhos, o alferes António Xavier Duarte e a irmã Anna Maria, foram também padrinhos de Anna, filha de Manoel Rodrigues Dias, em agosto de 1788.",
+   "transcricao": [
+    "[margem:] Ant.o",
+    "Antonio filho de Ignacio Marreiros da Costa e de sua legitima molher Ignacia Duarte moradores na Malhada Velha limite desta freguezia do Marmelete, netto pella parte paterna de Antonio da Costa e de Izabel Fernandes da Esmoitada, e pella materna de Francisco Duarte e de Marianna do Espirito Santo da Malhada Velha; naceo aos vinte e dois dias do mez de Dezembro de mil sette centos oitenta e oito annos, e foi Baptizado por mim o Prior desta Igreja Parrochial de seus Pays, Padre Salvador Fernandes Ayres, e lhe puz os Santos Oleos aos vinte e nove dias do ditto mez e era asima. Forão Padrinhos o Alferes Antonio Xavier Duarte e sua irmã Anna Maria do Brandão(?) desta mesma freguezia, de que fiz este termo que asignei dia ut supra.",
+    "O Pr. Salv.or Fern.des Ayres"
+   ],
+   "duvidas": "Leio bem a criança, os pais, os quatro avós, as datas e os padrinhos. Leio com dúvida o sítio dos padrinhos (Brandão?)."
+  },
+  {
    "id": "p-1789-casamento-pacheco",
    "lado": "paterno",
    "ano": 1789,
@@ -30849,6 +30889,73 @@ window.DADOS = {
     "[assinaturas:] … Jorge(?) — O Pr. Salvador Fernandes Ayres(?)"
    ],
    "duvidas": "O dia está abreviado («dezim.º» ou «decim.º») e lê-se com dúvida como «décimo», 10 de setembro. O apelido do prior lê-se mal («Ayres»?). Os nomes, as terras e os sinais das testemunhas leem-se mal por causa de uma mancha no fundo da página: só «Domingos», «Bensa…» e «desta freguezia» são certos. Os nomes dos noivos e dos quatro pais leem-se bem."
+  },
+  {
+   "id": "p-1789-batismo-maria-filha-de-vicente-freire-theodora-de-sena-neta-de-valerio-marreiros-margarida-da-costa",
+   "lado": "paterno",
+   "ano": 1789,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Maria, filha de Vicente Freire e Theodora de Sena, dos Barrancos, neta materna de Valerio Marreiros e Margarida da Costa",
+   "data": "20 de janeiro de 1789 (nascimento); santos óleos a 27 de janeiro de 1789",
+   "local": "Marmelete, Monchique (pais moradores na Fonte(?) dos Barrancos)",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B5, imagem 77, página direita (folha 74), segundo assento",
+   "link": "https://digitarq.arquivos.pt/details?id=29bc6a2f369e49de987dba1ad5faaf81",
+   "imagens": [
+    {
+     "f": "1789-batismo-maria-filha-de-vicente-freire-theodora-de-sena-marmelete-b5-img77.jpg",
+     "legenda": "Assento de batismo de Maria, filha de Vicente Freire e Theodora de Sena (Marmelete, 1789)."
+    }
+   ],
+   "pessoas": [
+    "p360",
+    "p361",
+    "p180"
+   ],
+   "parentes": [
+    "r-domingas-alves"
+   ],
+   "estado": "provável",
+   "nota": "Não é da linha direta. Irmã de José (1787): os mesmos pais e os mesmos quatro avós. A mãe, Theodora de Sena, é filha de Valerio Marreiros e Margarida da Costa; Margarida da Costa é filha de Manoel Luiz e Catherina da Costa (360 e 361) e irmã provável de Ponciano da Costa (180). Maria é assim bisneta provável de 360 e 361.",
+   "transcricao": [
+    "[em cima:] Janeiro de 1789",
+    "[margem:] Maria",
+    "Maria filha de Vicente Freire e de sua legitima molher Theodora de Sena moradores na Fonte(?) dos Barrancos limite desta freguezia do Marmelete, netta pela parte paterna de Vicente Freire e de Anna Maria da Villa Nova de Portimão, e pela materna de Valerio Marreiros e de Margarida da Costa; naceo aos vinte dias do mez de Janeiro de mil sette centos oitenta e nove annos, e foi Baptizada por mim o Padre Salvador Fernandes Ayres Prior desta Igreja de Nossa Senhora da Encarnação, Parrochial de seus Pays, e lhe puz os Santos Oleos aos vinte e sette dias do ditto mez e era asima. Forão Padrinhos José Verissimo Teixeira Cabral e sua molher Maria Joaquina deste Lugar, de que fiz fazer este termo que asignei dia ut supra.",
+    "O Pr. Salv.or Fern.des Ayres"
+   ],
+   "duvidas": "Leio bem a criança, os pais, os quatro avós, as datas e os padrinhos. Leio com dúvida a palavra antes de «Barrancos» (Fonte?)."
+  },
+  {
+   "id": "p-1789-batismo-manoel-filho-de-ignacio-da-costa-barbara-maria-neto-de-antonio-pires-maria-de-sao-jose",
+   "lado": "paterno",
+   "ano": 1789,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Manoel, filho de Ignácio da Costa e Barbara Maria, do Corvo(?), neto materno de António Pires e Maria de São José",
+   "data": "4 de fevereiro de 1789 (nascimento); santos óleos a 12 de fevereiro de 1789",
+   "local": "Marmelete, Monchique (pais moradores no Corvo(?))",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B5, imagem 77, página direita (folha 74), terceiro assento",
+   "link": "https://digitarq.arquivos.pt/details?id=29bc6a2f369e49de987dba1ad5faaf81",
+   "imagens": [
+    {
+     "f": "1789-batismo-manoel-filho-de-ignacio-da-costa-barbara-maria-marmelete-b5-img77.jpg",
+     "legenda": "Assento de batismo de Manoel, filho de Ignácio da Costa e Barbara Maria (Marmelete, 1789)."
+    }
+   ],
+   "pessoas": [
+    "p130",
+    "p131",
+    "p65"
+   ],
+   "parentes": [
+    "r-albano"
+   ],
+   "estado": "provável",
+   "nota": "Não é da linha direta. Irmão de Ignácio (1783): os mesmos pais e os mesmos avós maternos. Aqui os avós paternos lêem-se bem: José da Costa e Margarida de Jesus. A mãe, Barbara Maria, deve ser a Barbara nascida no Pé do Frio em abril de 1753, filha de António Pires e Maria de São José; Maria de São José é irmã provável de Maria da Costa (65). Manoel é assim bisneto provável de António Pires e Izabel de Freitas (130 e 131).",
+   "transcricao": [
+    "[margem:] M.el",
+    "Manoel filho de Ignacio da Costa e de sua legitima molher Barbara Maria moradores no Corvo(?) limite desta freguezia do Marmelete, netto pela parte paterna de José da Costa e de Margarida de Jesus, e pela materna de Antonio Pires e de Maria de São José, todos desta freguezia; naceo aos quatro dias do mez de Fevereiro de mil sette centos oitenta e nove annos, e foi Baptizado por mim o Padre Salvador Fernandes Ayres Prior desta Igreja Parrochial de seus Pays, e lhe puz os Santos Oleos aos doze dias do ditto mez e era asima. Forão Padrinhos Jacinto(?) de Mello e sua molher Theodora(?) Jacinta, de que fiz fazer este termo que asignei dia ut supra.",
+    "O Pr. Salv.or Fern.des Ayres"
+   ],
+   "duvidas": "Leio bem a criança, os pais, os quatro avós e as datas. Leio com dúvida o sítio dos pais (Corvo?, como em 1783) e os nomes dos padrinhos."
   },
   {
    "id": "p-1790-batismo-maria-filha-de-manoel-vicente-ignacia-maria-neta-de-paulo-vicente-barbara-duarte",
@@ -31622,7 +31729,7 @@ window.DADOS = {
     "r-vicente-francisco"
    ],
    "estado": "provável",
-   "nota": "Não é da linha direta. O pai, Ignacio, é dado por filho de António da Costa e Izabel Fernandes, da Esmoitada: deve ser o Ignacio batizado em 1756. Izabel deve ser irmã de Manoel Dias (138); Joaquim é assim sobrinho-neto provável de Manoel Dias. A mãe, Ignacia Duarte, é filha de Francisco Duarte e Marianna do Espírito Santo, os pais de José António dos Santos, marido de Izidora Maria, irmã de Manoel Pacheco (34): é cunhada de Izidora. Leio com dúvida o apelido do pai; Marreiros é o apelido do irmão dele, Pedro da Costa Marreiros. Em agosto de 1784 os pais batizaram um filho mais velho, Pedro; esse assento escreve claramente «Ignacio Marreiros da Costa» (Marmelete B5, imagem 46). Em outubro de 1786 os mesmos pais batizaram outro filho, Manoel, com os mesmos quatro avós; aí a mãe é «Ignacia Maria» (Marmelete B5, imagem 63).",
+   "nota": "Não é da linha direta. O pai, Ignacio, é dado por filho de António da Costa e Izabel Fernandes, da Esmoitada: deve ser o Ignacio batizado em 1756. Izabel deve ser irmã de Manoel Dias (138); Joaquim é assim sobrinho-neto provável de Manoel Dias. A mãe, Ignacia Duarte, é filha de Francisco Duarte e Marianna do Espírito Santo, os pais de José António dos Santos, marido de Izidora Maria, irmã de Manoel Pacheco (34): é cunhada de Izidora. Leio com dúvida o apelido do pai; Marreiros é o apelido do irmão dele, Pedro da Costa Marreiros. Em agosto de 1784 os pais batizaram um filho mais velho, Pedro; esse assento escreve claramente «Ignacio Marreiros da Costa» (Marmelete B5, imagem 46). Em outubro de 1786 os mesmos pais batizaram outro filho, Manoel, com os mesmos quatro avós; aí a mãe é «Ignacia Maria» (Marmelete B5, imagem 63). Em dezembro de 1788 os pais batizaram mais um filho, António (Marmelete B5, imagem 77).",
    "transcricao": [
     "[margem:] Joaquim",
     "Joaquim filho de Ignacio Marreiros(?) e de sua legitima mulher Ignacia Duarte moradores na Malhada Velha limite desta freguezia do Marmelete, netto paterno de Antonio da Costa e de Izabel Fernandes da Esmoitada(?), e pella materna de Francisco Duarte e de Marianna do Espirito Santo da Malhada Velha todos desta freguezia; nasceo aos vinte e dous dias do mez de Janeiro de mil sette centos noventa e tres annos, foi baptizado e puz os Santos Oleos per mim o Padre Salvador Fernandes Ayres Prior desta Igreja de Nossa Senhora da Encarnação Parochial de seus Pays aos trinta dias do ditto mez era a sima. Foram Padrinhos Joaquim Vicente e sua mulher Quiteria Maria do Monte Velho desta ditta freguezia de que fiz este termo que asignei dia ut supra.",
