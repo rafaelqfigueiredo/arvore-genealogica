@@ -1630,7 +1630,8 @@ window.DADOS = {
     "[provável] Em agosto de 1794 nasceu a sobrinha Elena, filha da irmã Izidora Maria e de José António dos Santos, na Ribeira de Santa Maria (Marmelete B5, imagem 126).",
     "[documentado] Em março de 1795 o primo Manoel Justo batizou a filha Thereza, sobrinha de Ignácia Maria (Marmelete B5, imagem 132).",
     "[documentado] Em março de 1796 batizaram no Marmelete o filho Alexandre, moradores no Val d'Orta (Marmelete B5, imagem 146).",
-    "[documentado] Natural do sítio do Cotofo, segundo o batismo do filho Alexandre em 1796 (Marmelete B5, imagem 146)."
+    "[documentado] Natural do sítio do Cotofo, segundo o batismo do filho Alexandre em 1796 (Marmelete B5, imagem 146).",
+    "[documentado] Em setembro de 1796 o primo Manoel Justo e Roza Maria batizaram outra filha com o nome Thereza, com os mesmos quatro avós; o padrinho foi António José, de Gueina (Marmelete B6, imagem 5)."
    ]
   },
   {
@@ -1670,7 +1671,8 @@ window.DADOS = {
     "[provável] Em dezembro de 1811 um cura do Marmelete escreveu, por mandado do Provisor, o batismo esquecido de Manoel, filho de André Nunes, nascido em abril de 1784; deu por padrinhos «Manoel Rodrigues Pacheco e sua mulher Ignacia Maria», de Gueina. Em 1784 eles ainda eram solteiros (Marmelete B5, imagem 43).",
     "[documentado] Em março de 1795 nasceu a sobrinha Thereza, filha de Manoel Justo e de uma irmã de Ignácia, ali chamada «Roza Maria» (Marmelete B5, imagem 132).",
     "[documentado] Um sobrinho em 1795: Francisco, filho da irmã Maria Fernandes e de António José, nascido em Gueina em setembro (Marmelete B5, imagens 138 e 139).",
-    "[documentado] Em março de 1796 batizaram no Marmelete o filho Alexandre, moradores no Val d'Orta (Marmelete B5, imagem 146)."
+    "[documentado] Em março de 1796 batizaram no Marmelete o filho Alexandre, moradores no Val d'Orta (Marmelete B5, imagem 146).",
+    "[documentado] Em setembro de 1796 nasceu outra sobrinha, também Thereza, filha de Manoel Justo e de «Roza Maria», com os mesmos quatro avós; o padrinho foi António José, de Gueina, marido da irmã Maria Fernandes (Marmelete B6, imagem 5)."
    ]
   },
   {
@@ -2027,7 +2029,8 @@ window.DADOS = {
     "[provável] Em dezembro de 1787 nasceu o neto Thomé, filho de José António dos Santos e da filha Izidora Maria, na Ribeira de Santa Maria (Marmelete B5, imagem 70).",
     "[provável] Em agosto de 1794 nasceu a neta Elena, filha de José António dos Santos e da filha Izidora Maria, na Ribeira de Santa Maria (Marmelete B5, imagem 126).",
     "[documentado] Uma sobrinha-neta em 1795: Thereza, filha de Manoel Justo, neta de António Justo e Izidora Maria, nascida a 4 de março (Marmelete B5, imagem 132).",
-    "[documentado] Natural do Val da Cerva, segundo o batismo do neto Alexandre em 1796 (Marmelete B5, imagem 146)."
+    "[documentado] Natural do Val da Cerva, segundo o batismo do neto Alexandre em 1796 (Marmelete B5, imagem 146).",
+    "[documentado] Outra sobrinha-neta em 1796: Thereza, filha de Manoel Justo, neta de António Justo e Izidora Maria, nascida a 8 de setembro (Marmelete B6, imagem 5)."
    ]
   },
   {
@@ -2085,7 +2088,8 @@ window.DADOS = {
     "[provável] Em dezembro de 1787 nasceu o neto Thomé, filho de José António dos Santos e da filha Izidora Maria, na Ribeira de Santa Maria (Marmelete B5, imagem 70).",
     "[provável] Em agosto de 1794 nasceu a neta Elena, filha de José António dos Santos e da filha Izidora Maria, na Ribeira de Santa Maria (Marmelete B5, imagem 126).",
     "[documentado] Uma sobrinha-neta em 1795: Thereza, filha de Manoel Justo, neta de António Justo e Izidora Maria, nascida a 4 de março (Marmelete B5, imagem 132).",
-    "[documentado] Natural do sítio do Cotofo, onde morou com Bartholomeu Dias, segundo o batismo do neto Alexandre em 1796 (Marmelete B5, imagem 146)."
+    "[documentado] Natural do sítio do Cotofo, onde morou com Bartholomeu Dias, segundo o batismo do neto Alexandre em 1796 (Marmelete B5, imagem 146).",
+    "[documentado] Outra sobrinha-neta em 1796: Thereza, filha de Manoel Justo, neta de António Justo e Izidora Maria, nascida a 8 de setembro (Marmelete B6, imagem 5)."
    ]
   },
   {
@@ -2135,7 +2139,8 @@ window.DADOS = {
     "[provável] Em abril de 1784 nasceu em Gueina a neta Thereza, filha de António José e da filha Maria Fernandes (Marmelete B5, imagem 44).",
     "[documentado] Em março de 1795 nasceu a neta Thereza, filha de Manoel Justo e de «Roza Maria», que o assento dá por neta materna de José Fernandes e Maria Rodrigues, de Gueina (Marmelete B5, imagem 132).",
     "[documentado] Em setembro de 1795 nasceu em Gueina o neto Francisco, filho de António José e da filha Maria Fernandes (Marmelete B5, imagens 138 e 139).",
-    "[documentado] Em março de 1796 nasceu o neto Alexandre, filho da filha Ignácia Maria e de Manoel Pacheco; o assento diz deles «moradores que forão» em Gueina, o que pode querer dizer que já tinham morrido (Marmelete B5, imagem 146)."
+    "[documentado] Em março de 1796 nasceu o neto Alexandre, filho da filha Ignácia Maria e de Manoel Pacheco; o assento diz deles «moradores que forão» em Gueina, o que pode querer dizer que já tinham morrido (Marmelete B5, imagem 146).",
+    "[documentado] Em setembro de 1796 nasceu outra neta, também Thereza, filha de Manoel Justo e de «Roza Maria», que o assento dá por neta materna de José Fernandes e Maria Rodrigues, de Gueina (Marmelete B6, imagem 5)."
    ]
   },
   {
@@ -2186,7 +2191,8 @@ window.DADOS = {
     "[documentado] Em setembro de 1795 nasceu em Gueina o neto Francisco, filho de António José e da filha Maria Fernandes (Marmelete B5, imagens 138 e 139).",
     "[documentado] Natural do Carvalhoso, segundo o batismo do neto Alexandre em 1796 (Marmelete B5, imagem 146). Bate com ser filha de José Alves e Margarida Vicente, do Carvalhoso.",
     "[documentado] Em março de 1796 nasceu o neto Alexandre, filho da filha Ignácia Maria e de Manoel Pacheco; o assento diz deles «moradores que forão» em Gueina, o que pode querer dizer que já tinham morrido (Marmelete B5, imagem 146).",
-    "[provável] Em maio de 1779 o irmão provável Lourenço Alvares e Izabel Joaquina batizaram no Carvalhoso mais um filho, José (Marmelete B5, imagem 10)."
+    "[provável] Em maio de 1779 o irmão provável Lourenço Alvares e Izabel Joaquina batizaram no Carvalhoso mais um filho, José (Marmelete B5, imagem 10).",
+    "[documentado] Em setembro de 1796 nasceu outra neta, também Thereza, filha de Manoel Justo e de «Roza Maria», que o assento dá por neta materna de José Fernandes e Maria Rodrigues, de Gueina (Marmelete B6, imagem 5)."
    ]
   },
   {
@@ -6547,7 +6553,8 @@ window.DADOS = {
       "p-1791-batismo-maria-filha-de-ignacio-lourenco-joanna-maria-neta-de-antonio-justo-izidora-maria",
       "p-1794-batismo-antonio-filho-de-manoel-justo-thereza-maria-padrinhos-manoel-pacheco-ignacia-maria",
       "p-1794-batismo-maria-filha-de-jose-luiz-joanna-maria-neta-de-antonio-justo-izidora-maria",
-      "p-1795-batismo-thereza-filha-de-manoel-justo-roza-maria-neta-de-antonio-justo-jose-fernandes"
+      "p-1795-batismo-thereza-filha-de-manoel-justo-roza-maria-neta-de-antonio-justo-jose-fernandes",
+      "p-1796-batismo-thereza-filha-de-manoel-justo-roza-maria-neta-de-antonio-justo-jose-fernandes"
      ],
      "mesmosPais": true
     },
@@ -6743,7 +6750,8 @@ window.DADOS = {
       "p-1791-batismo-maria-filha-de-ignacio-lourenco-joanna-maria-neta-de-antonio-justo-izidora-maria",
       "p-1794-batismo-antonio-filho-de-manoel-justo-thereza-maria-padrinhos-manoel-pacheco-ignacia-maria",
       "p-1794-batismo-maria-filha-de-jose-luiz-joanna-maria-neta-de-antonio-justo-izidora-maria",
-      "p-1795-batismo-thereza-filha-de-manoel-justo-roza-maria-neta-de-antonio-justo-jose-fernandes"
+      "p-1795-batismo-thereza-filha-de-manoel-justo-roza-maria-neta-de-antonio-justo-jose-fernandes",
+      "p-1796-batismo-thereza-filha-de-manoel-justo-roza-maria-neta-de-antonio-justo-jose-fernandes"
      ],
      "mesmosPais": true
     },
@@ -7093,7 +7101,8 @@ window.DADOS = {
      "relacao": "irmã provável de Ignácia Maria",
      "docs": [
       "p-1774-batismo-roza-filha-de-jose-fernandes-maria-rodrigues",
-      "p-1795-batismo-thereza-filha-de-manoel-justo-roza-maria-neta-de-antonio-justo-jose-fernandes"
+      "p-1795-batismo-thereza-filha-de-manoel-justo-roza-maria-neta-de-antonio-justo-jose-fernandes",
+      "p-1796-batismo-thereza-filha-de-manoel-justo-roza-maria-neta-de-antonio-justo-jose-fernandes"
      ],
      "mesmosPais": true
     },
@@ -7121,7 +7130,8 @@ window.DADOS = {
      "relacao": "irmã de Ignácia Maria",
      "docs": [
       "p-1794-batismo-antonio-filho-de-manoel-justo-thereza-maria-padrinhos-manoel-pacheco-ignacia-maria",
-      "p-1795-batismo-thereza-filha-de-manoel-justo-roza-maria-neta-de-antonio-justo-jose-fernandes"
+      "p-1795-batismo-thereza-filha-de-manoel-justo-roza-maria-neta-de-antonio-justo-jose-fernandes",
+      "p-1796-batismo-thereza-filha-de-manoel-justo-roza-maria-neta-de-antonio-justo-jose-fernandes"
      ],
      "mesmosPais": true
     }
@@ -33864,7 +33874,7 @@ window.DADOS = {
     "r-irmas-bartholomeu"
    ],
    "estado": "documentado",
-   "nota": "Não é da linha direta. É irmã de António (1794): o mesmo pai, Manoel Justo, e os mesmos quatro avós, que o assento nomeia; José Fernandes e Maria Rodrigues (70 e 71) são os pais da avó Ignácia Maria (35). Aqui a mãe chama-se «Roza Maria»; no batismo de António, um ano antes, chamava-se «Thereza Maria». Não sei se são a mesma mulher. A explicação mais simples é ser a Roza nascida em 1774, filha de José Fernandes e Maria Rodrigues, com dois nomes (hipótese). Não li o casamento de Manoel Justo nem nenhum óbito. Thereza é sobrinha de Ignácia Maria (35) e filha de um primo direito de Manoel Pacheco (34).",
+   "nota": "Não é da linha direta. É irmã de António (1794): o mesmo pai, Manoel Justo, e os mesmos quatro avós, que o assento nomeia; José Fernandes e Maria Rodrigues (70 e 71) são os pais da avó Ignácia Maria (35). Aqui a mãe chama-se «Roza Maria»; no batismo de António, um ano antes, chamava-se «Thereza Maria». Não sei se são a mesma mulher. A explicação mais simples é ser a Roza nascida em 1774, filha de José Fernandes e Maria Rodrigues, com dois nomes (hipótese). Não li o casamento de Manoel Justo nem nenhum óbito. Thereza é sobrinha de Ignácia Maria (35) e filha de um primo direito de Manoel Pacheco (34). Em setembro de 1796 os mesmos pais batizaram outra Thereza, com os mesmos quatro avós (Marmelete B6, imagem 5): não li o óbito desta, mas a repetição do nome sugere que morreu antes.",
    "transcricao": [
     "[margem:] Thereza",
     "[à direita:] 129",
@@ -34885,6 +34895,44 @@ window.DADOS = {
     "O P.r Salv.or Fr.z Ayres"
    ],
    "duvidas": "Leio com clareza os pais, os quatro avós e as datas. Leio com dúvida o sítio dos pais («Esmoitada»), que é o de António da Costa e Izabel Fernandes noutros assentos. Os padrinhos leem-se melhor no assento seguinte, do mesmo padre: «o Alferes Antonio Xavier Duarte e sua mulher Maria de Sintra moradores no Brandam»."
+  },
+  {
+   "id": "p-1796-batismo-thereza-filha-de-manoel-justo-roza-maria-neta-de-antonio-justo-jose-fernandes",
+   "lado": "paterno",
+   "ano": 1796,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Thereza, filha de Manoel Justo e Roza Maria, neta de António Justo e Izidora Maria e de José Fernandes e Maria Rodrigues (1796)",
+   "data": "Nascida a 8 de setembro de 1796; batizada a 15",
+   "local": "Marmelete, Monchique",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B6, imagem 5, página esquerda (folha 2 verso), primeiro assento",
+   "link": "https://digitarq.arquivos.pt/details?id=ade70ff4808941ee9fa1201554693a64",
+   "imagens": [
+    {
+     "f": "1796-batismo-thereza-filha-de-manoel-justo-roza-maria-marmelete-b6-img5.jpg",
+     "legenda": "Imagem 5 do livro B6 de batismos do Marmelete, página esquerda, em cima: Thereza, filha de Manoel Justo e de Roza Maria, do Val da Cerva, neta paterna de António Justo e Izidora Maria e materna de José Fernandes e Maria Rodrigues, de Gueina. Nasceu a 8 de setembro de 1796. Padrinho: António José, de Gueina. Assina o prior Salvador Fernandes Ayres."
+    }
+   ],
+   "pessoas": [
+    "p34",
+    "p35",
+    "p68",
+    "p69",
+    "p70",
+    "p71"
+   ],
+   "parentes": [
+    "r-maria-1757",
+    "r-antonio-justo",
+    "r-irmas-bartholomeu"
+   ],
+   "estado": "documentado",
+   "nota": "Não é da linha direta. Os pais e os quatro avós são os mesmos de Thereza, batizada em março de 1795, e a mãe volta a chamar-se «Roza Maria». Dar o mesmo nome a outra filha costuma querer dizer que a primeira Thereza já tinha morrido, mas não li o óbito dela e não sei. O padrinho, António José, de Gueina, é o marido de Maria Fernandes, irmã de Ignácia Maria (35): é tio da menina pelo casamento. Thereza é sobrinha de Ignácia Maria (35) e filha de um primo direito de Manoel Pacheco (34).",
+   "transcricao": [
+    "[margem:] Thereza",
+    "Thereza filha de Manoel Justo e de sua legitima mulher Roza Maria moradores no Val da Cerva limite desta freguezia do Marmelete, neta paterna de Antonio Justo e de Izidora Maria do mesmo sitio, e materna de José Fernandes e de Maria Rodriguez de Gueyna desta mesma freguezia; nasceo aos oito dias do mez de Septembro de mil sette centos e noventa e seis annos; foi baptizada e posta os Santos Oleos por mim o Padre Salvador Fernandes Ayres Prior desta Igreja de Nossa Senhora da Encarnação Parochial deste lugar aos quinze dias do ditto mez e era acima; foi Padrinho Antonio José de Gueyna casado com Maria Rodriguez do mesmo sitio e freguezia(?), de que fiz este termo que asignei dia ut supra.",
+    "O P.r Salv.or Fr.z Ayres"
+   ],
+   "duvidas": "Leio com clareza a criança, os pais, os quatro avós, o Val da Cerva, Gueina e as datas. No fim leio «Antonio José de Gueyna casado com Maria Rodriguez do mesmo sitio»: noutros assentos a mulher de António José, de Gueina, chama-se Maria Fernandes. Não sei se o padre trocou o apelido ou se quis dizer que Maria Rodrigues, a avó materna, foi madrinha. Leio mal a última palavra antes de «de que fiz»."
   },
   {
    "id": "p-1801-casamento",
@@ -40726,7 +40774,7 @@ window.DADOS = {
     [
      "Batismos dos filhos de Manoel Pacheco e Ignácia Maria (34, 35), dos irmãos deles e dos primos, de 1796 a 1803",
      "Marmelete B6 (1796–1803), imagem a imagem",
-     "Em curso: lidas as imagens 1 a 4 (capa e agosto e setembro de 1796). Na imagem 3: António, filho de Pedro da Costa e Thereza Duarte, neto de António da Costa e Izabel Fernandes (documento publicado). Maria, filha de Francisco Rodrigues e Maria da Encarnação, do Pacil, neta de João Rodrigues e Victoria Dias e de Victoriano Vicente e Maria da Encarnação; José, filho de José da Costa e Maria da Silva; Francisco, filho de António Rodrigues e Anna Pereira, neto de José Rodrigues Cavaleiro e Genoveva Duarte; António, filho de Agostinho Gomes e Gracia Maria: sem ligação provada."
+     "Em curso: lidas as imagens 1 a 5 (capa e agosto e setembro de 1796). Na imagem 3: António, filho de Pedro da Costa e Thereza Duarte, neto de António da Costa e Izabel Fernandes (documento publicado). Maria, filha de Francisco Rodrigues e Maria da Encarnação, do Pacil, neta de João Rodrigues e Victoria Dias e de Victoriano Vicente e Maria da Encarnação; José, filho de José da Costa e Maria da Silva; Francisco, filho de António Rodrigues e Anna Pereira, neto de José Rodrigues Cavaleiro e Genoveva Duarte; António, filho de Agostinho Gomes e Gracia Maria: sem ligação provada. Na imagem 5, em setembro de 1796: Thereza, filha de Manoel Justo e Roza Maria, sobrinha de Ignácia Maria, a segunda filha com esse nome (documento publicado)."
     ]
    ],
    "armadilhas": [
