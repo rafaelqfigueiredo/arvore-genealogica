@@ -2797,7 +2797,8 @@ window.DADOS = {
     "[provável] Em setembro de 1751 o irmão Simão Duarte e Catherina Vicente batizaram a filha Izabel (Marmelete B3, imagem 218).",
     "[provável] Em março de 1752 a irmã Anna Camacha e José Lourenço batizaram o filho José, no Carvalhoso (Marmelete B3, imagem 221).",
     "[provável] Em janeiro de 1755 a irmã Anna Camacha e José Lourenço batizaram a filha Ignez, no Carvalhoso (Marmelete B3, imagem 238).",
-    "[provável] Em fevereiro de 1755 o irmão provável Pedro Duarte, casado com Faustina Marreyra, batizou o filho José na Mariola (Marmelete B3, imagem 239)."
+    "[provável] Em fevereiro de 1755 o irmão provável Pedro Duarte, casado com Faustina Marreyra, batizou o filho José na Mariola (Marmelete B3, imagem 239).",
+    "[provável] Em dezembro de 1756 o irmão provável Pedro Duarte batizou outro filho, Manoel, na Mariola; o padrinho foi o irmão Simão Duarte (Marmelete B4, imagem 5)."
    ]
   },
   {
@@ -3630,7 +3631,8 @@ window.DADOS = {
     "[provável] Outro neto em 1754: João, filho de Simão Duarte e Catherina Vicente, do Carvalhoso, nascido a 18 de maio (Marmelete B3, imagem 234).",
     "[provável] Outro neto em 1754: António, filho da filha Barbara Duarte e de Paulo Vicente, da Bottoreira, nascido a 31 de agosto (Marmelete B3, imagem 235).",
     "[provável] Outra neta em 1755: Ignez, filha da filha Anna Camacha e de José Lourenço, do Carvalhoso, nascida a 21 de janeiro (Marmelete B3, imagem 238).",
-    "[provável] Um neto em 1755: José, filho do filho Pedro Duarte e de Faustina Marreyra, nascido na Mariola a 18 de fevereiro (Marmelete B3, imagem 239)."
+    "[provável] Um neto em 1755: José, filho do filho Pedro Duarte e de Faustina Marreyra, nascido na Mariola a 18 de fevereiro (Marmelete B3, imagem 239).",
+    "[provável] Outro neto em 1756: Manoel, filho do filho Pedro Duarte e de Faustina Marreyra, nascido na Mariola a 25 de dezembro (Marmelete B4, imagem 5)."
    ]
   },
   {
@@ -3666,7 +3668,8 @@ window.DADOS = {
     "[provável] Outro neto em 1754: João, filho de Simão Duarte e Catherina Vicente, do Carvalhoso, nascido a 18 de maio (Marmelete B3, imagem 234).",
     "[provável] Outro neto em 1754: António, filho da filha Barbara Duarte e de Paulo Vicente, da Bottoreira, nascido a 31 de agosto (Marmelete B3, imagem 235).",
     "[provável] Outra neta em 1755: Ignez, filha da filha Anna Camacha e de José Lourenço, do Carvalhoso, nascida a 21 de janeiro (Marmelete B3, imagem 238).",
-    "[provável] Um neto em 1755: José, filho do filho Pedro Duarte e de Faustina Marreyra, nascido na Mariola a 18 de fevereiro (Marmelete B3, imagem 239)."
+    "[provável] Um neto em 1755: José, filho do filho Pedro Duarte e de Faustina Marreyra, nascido na Mariola a 18 de fevereiro (Marmelete B3, imagem 239).",
+    "[provável] Outro neto em 1756: Manoel, filho do filho Pedro Duarte e de Faustina Marreyra, nascido na Mariola a 25 de dezembro (Marmelete B4, imagem 5)."
    ]
   },
   {
@@ -6113,7 +6116,7 @@ window.DADOS = {
    ],
    "nome": "Anna Camacha Duarte, Barbara Duarte, Maria, Pedro e Simão Duarte",
    "relacao": "irmãos prováveis de José Alves",
-   "texto": "Filha de Manoel Luis, já defunto, e de Maria Camacha, da Malhada(?) Velha, no Marmelete. Casou solteira a 6 de outubro de 1739 com Joze Lourenço, filho de Felipe Lourenço e de Maria Nunes. Barbara Duarte, solteira, filha de Manoel Luis e de Maria Camacha, já defuntos, moradores no Carvalhoso, casou a 1 de outubro de 1743 com Paulo Vicente(?). Maria, filha de Manoel Luis e de Maria Camacha, moradores no Carvalhoso, nasceu a 2 de fevereiro de 1729. Pedro, filho dos mesmos pais, moradores no Carvalhoso, nasceu a 22 de fevereiro de 1732. Em janeiro de 1741 Anna Camacha Duarte e José Lourenço batizaram o filho Manoel; o padrinho foi Simão Duarte, solteiro, filho de Manoel Luis e de Maria Camacha, do Carvalhoso, outro irmão. Simão Duarte casou com Catharina Vicente, filha de Vicente Francisco e Maria Rodrigues, da Bottoreira; em dezembro de 1744 batizaram o filho André, no Carvalhoso. Em dezembro de 1744 Anna Camacha e José Lourenço batizaram a filha Hilaria. Barbara Duarte casou em 1743 com Paulo Vicente, filho de Vicente Francisco e Maria Rodrigues, da Bottoreira; em novembro de 1745 batizaram o filho Sebastião. Em fevereiro de 1746 Simão Duarte e Catharina Vicente batizaram a filha Susana, no Carvalhoso. Em fevereiro de 1747 Barbara Duarte e Paulo batizaram a filha Victoria. Em novembro de 1747 Anna Camacha e José Lourenço, do Carvalhoso, batizaram a filha Maria; o assento dá-a por neta materna de «M.el Luis e Maria Camacha, do sitio do Carvalhoso». Em fevereiro de 1748 Simão Duarte e Catharina Vicente batizaram o filho João, no Carvalhoso, com os mesmos quatro avós. Em setembro de 1748 Barbara Duarte e Paulo batizaram a filha Ignácia, na Bottoreira (Marmelete B3, imagem 198). Em março de 1750 Anna Camacha e José Lourenço, do Carvalhoso, batizaram o filho Domingos, outra vez neto materno de «Manoel Luiz e de Maria Camacha, do Carvalhozo» (Marmelete B3, imagem 207). Em setembro de 1751 Barbara Duarte e Paulo Vicente batizaram o filho José, na Bottoreira (Marmelete B3, imagem 218). Em setembro de 1751 Simão Duarte e Catherina Vicente batizaram a filha Izabel, no Carvalhoso, com os mesmos quatro avós (Marmelete B3, imagem 218). Em março de 1752 Anna Camacha e José Lourenço, do Carvalhoso, batizaram o filho José, de novo neto materno de «Manoel Luiz e de Maria Camacha, do Carvalhozo» (Marmelete B3, imagem 221). Em agosto de 1754 Paulo Vicente e Barbara Duarte batizaram mais um filho, António, na Bottoreira (Marmelete B3, imagem 235). Em janeiro de 1755 Anna Camacha e José Lourenço batizaram a filha Ignez, no Carvalhoso (Marmelete B3, imagem 238). Em fevereiro de 1755 Pedro Duarte, filho de «Manoel Luiz e de Maria Camacha, do Carvalhozo», casado com Faustina Marreyra, batizou o filho José na Mariola; deve ser o Pedro de 1732 (Marmelete B3, imagem 239).",
+   "texto": "Filha de Manoel Luis, já defunto, e de Maria Camacha, da Malhada(?) Velha, no Marmelete. Casou solteira a 6 de outubro de 1739 com Joze Lourenço, filho de Felipe Lourenço e de Maria Nunes. Barbara Duarte, solteira, filha de Manoel Luis e de Maria Camacha, já defuntos, moradores no Carvalhoso, casou a 1 de outubro de 1743 com Paulo Vicente(?). Maria, filha de Manoel Luis e de Maria Camacha, moradores no Carvalhoso, nasceu a 2 de fevereiro de 1729. Pedro, filho dos mesmos pais, moradores no Carvalhoso, nasceu a 22 de fevereiro de 1732. Em janeiro de 1741 Anna Camacha Duarte e José Lourenço batizaram o filho Manoel; o padrinho foi Simão Duarte, solteiro, filho de Manoel Luis e de Maria Camacha, do Carvalhoso, outro irmão. Simão Duarte casou com Catharina Vicente, filha de Vicente Francisco e Maria Rodrigues, da Bottoreira; em dezembro de 1744 batizaram o filho André, no Carvalhoso. Em dezembro de 1744 Anna Camacha e José Lourenço batizaram a filha Hilaria. Barbara Duarte casou em 1743 com Paulo Vicente, filho de Vicente Francisco e Maria Rodrigues, da Bottoreira; em novembro de 1745 batizaram o filho Sebastião. Em fevereiro de 1746 Simão Duarte e Catharina Vicente batizaram a filha Susana, no Carvalhoso. Em fevereiro de 1747 Barbara Duarte e Paulo batizaram a filha Victoria. Em novembro de 1747 Anna Camacha e José Lourenço, do Carvalhoso, batizaram a filha Maria; o assento dá-a por neta materna de «M.el Luis e Maria Camacha, do sitio do Carvalhoso». Em fevereiro de 1748 Simão Duarte e Catharina Vicente batizaram o filho João, no Carvalhoso, com os mesmos quatro avós. Em setembro de 1748 Barbara Duarte e Paulo batizaram a filha Ignácia, na Bottoreira (Marmelete B3, imagem 198). Em março de 1750 Anna Camacha e José Lourenço, do Carvalhoso, batizaram o filho Domingos, outra vez neto materno de «Manoel Luiz e de Maria Camacha, do Carvalhozo» (Marmelete B3, imagem 207). Em setembro de 1751 Barbara Duarte e Paulo Vicente batizaram o filho José, na Bottoreira (Marmelete B3, imagem 218). Em setembro de 1751 Simão Duarte e Catherina Vicente batizaram a filha Izabel, no Carvalhoso, com os mesmos quatro avós (Marmelete B3, imagem 218). Em março de 1752 Anna Camacha e José Lourenço, do Carvalhoso, batizaram o filho José, de novo neto materno de «Manoel Luiz e de Maria Camacha, do Carvalhozo» (Marmelete B3, imagem 221). Em agosto de 1754 Paulo Vicente e Barbara Duarte batizaram mais um filho, António, na Bottoreira (Marmelete B3, imagem 235). Em janeiro de 1755 Anna Camacha e José Lourenço batizaram a filha Ignez, no Carvalhoso (Marmelete B3, imagem 238). Em fevereiro de 1755 Pedro Duarte, filho de «Manoel Luiz e de Maria Camacha, do Carvalhozo», casado com Faustina Marreyra, batizou o filho José na Mariola; deve ser o Pedro de 1732 (Marmelete B3, imagem 239). Em dezembro de 1756 Pedro Duarte e Faustina Marreyra batizaram outro filho, Manoel, com o mesmo Simão Duarte, do Carvalhoso, por padrinho (Marmelete B4, imagem 5).",
    "estado": "provável",
    "membros": [
     {
@@ -6160,7 +6163,8 @@ window.DADOS = {
      "relacao": "irmão provável de José Alves",
      "docs": [
       "p-1732-batismo-pedro-filho-de-manoel-luis-maria-camacha",
-      "p-1755-batismo-jose-filho-de-pedro-duarte-faustina-marreyra-neto-de-manoel-luiz-maria-camacha"
+      "p-1755-batismo-jose-filho-de-pedro-duarte-faustina-marreyra-neto-de-manoel-luiz-maria-camacha",
+      "p-1756-batismo-manoel-filho-de-pedro-duarte-faustina-marreyra-neto-de-manoel-luiz-maria-camacha"
      ],
      "mesmosPais": true
     },
@@ -6174,7 +6178,8 @@ window.DADOS = {
       "p-1746-batismo-susana-filha-de-simao-duarte-catharina-vicente",
       "p-1748-batismo-joao-filho-de-simao-duarte-catharina-vicente",
       "p-1751-batismo-izabel-filha-de-simao-duarte-catherina-vicente",
-      "p-1754-batismo-joao-filho-de-simao-duarte-catherina-vicente-padrinhos-leandro-francisco-maria-rodrigues"
+      "p-1754-batismo-joao-filho-de-simao-duarte-catherina-vicente-padrinhos-leandro-francisco-maria-rodrigues",
+      "p-1756-batismo-manoel-filho-de-pedro-duarte-faustina-marreyra-neto-de-manoel-luiz-maria-camacha"
      ],
      "mesmosPais": true
     }
@@ -16210,6 +16215,39 @@ window.DADOS = {
    "duvidas": "Lê-se bem. Não li o batismo de Izabel Maria, a mãe."
   },
   {
+   "id": "p-1756-batismo-manoel-filho-de-pedro-duarte-faustina-marreyra-neto-de-manoel-luiz-maria-camacha",
+   "lado": "paterno",
+   "ano": 1756,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Manoel, filho de Pedro Duarte e Faustina Marreyra, neto de Manoel Luiz e Maria Camacha, do Carvalhoso",
+   "data": "Nascido a 25 de dezembro de 1756; santos óleos a 2 de janeiro de 1757",
+   "local": "Marmelete, Monchique (pais moradores na Mariola)",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B4, imagem 5, página direita",
+   "link": "https://digitarq.arquivos.pt/details?id=21d4b04cf3834d848bf996fc720c27e4",
+   "imagens": [
+    {
+     "f": "1756-batismo-manoel-filho-de-pedro-duarte-faustina-marreyra-marmelete-b4-img005.jpg",
+     "legenda": "Imagem 5 do livro B4 de batismos do Marmelete, página direita: batismo de Manoel, filho de Pedro Duarte e de Faustina Marreyra, moradores na Mariola, nascido a 25 de dezembro de 1756, neto paterno de «Manoel Luiz e de Maria Camacha, do Carvalhozo» e materno de Domingos Luiz e Maria Marreyra, da Mariola. Padrinhos: Simão Duarte e a mulher, Catherina Vicente, do Carvalhoso."
+    }
+   ],
+   "pessoas": [
+    "p284",
+    "p285",
+    "p142"
+   ],
+   "parentes": [
+    "r-anna-camacha"
+   ],
+   "estado": "provável",
+   "nota": "Segundo filho que encontro de Pedro Duarte e Faustina Marreyra, depois de José (1755). O assento repete os avós paternos, Manoel Luiz e Maria Camacha, do Carvalhoso (284 e 285). O padrinho, Simão Duarte, do Carvalhoso, é outro filho provável deles, tio da criança.",
+   "transcricao": [
+    "[margem:] Manoel",
+    "Manoel, filho de Pedro Duarte e de sua legitima mulher Faustina Marreyra, moradores na Marioyla, limitte desta freguezia do Marmelete, netto pella parte paterna de Manoel Luiz e de Maria Camacha, do Carvalhozo, e pella materna de Domingos Luiz e de Maria Marreyra, da Marioyla: nasceo aos vinte e sinco dias do mez de Dezembro de mil sette centos e sincoenta e seis annos, e foy baptizado por mim o Padre Domingos Coelho de Almeyda, Cura desta Igreja de Nossa Senhora da Encarnação, Parochial de seos pays, e lhe puz os Santos Oleos aos dous dias do mez de Janeyro de mil sette centos e sincoenta e sette annos. Forão padrinhos Simão Duarte e sua mulher Catherina Vicente, do Carvalhozo: de que fiz este termo, que assigney dia ut supra.",
+    "O Cura Domingos Coelho de Almeyda"
+   ],
+   "duvidas": "Lê-se bem. Em 1755 os avós maternos vinham escritos de outra maneira; aqui são Domingos Luiz e Maria Marreyra."
+  },
+  {
    "id": "p-1757-maria",
    "lado": "paterno",
    "ano": 1757,
@@ -24006,7 +24044,7 @@ window.DADOS = {
     [
      "Batismos dos filhos de 64 e 65, entre eles Joaquim Duarte (32), e dos primos, depois de 1756",
      "Marmelete B4 (1756–1778), relido imagem a imagem com estes nomes; falta março e abril de 1756 entre o B3 e o B4",
-     "Em curso (imagens 1 a 4, de maio a dezembro de 1756). Na imagem 3: Ignacio, filho de António da Costa e de Izabel Fernandes, neto de António Justo e Izabel Fernandes (276 e 277), nascido na Esmoitada a 5 de setembro de 1756 (documento publicado). Na imagem 4: Domingas, filha de Alexandre Duarte e Izabel Maria, bisneta de António Justo e Izabel Fernandes, nascida no Enxameador a 9 de dezembro de 1756 (documento publicado)."
+     "Em curso (imagens 1 a 5, de maio de 1756 a janeiro de 1757). Na imagem 3: Ignacio, filho de António da Costa e de Izabel Fernandes, neto de António Justo e Izabel Fernandes (276 e 277), nascido na Esmoitada a 5 de setembro de 1756 (documento publicado). Na imagem 4: Domingas, filha de Alexandre Duarte e Izabel Maria, bisneta de António Justo e Izabel Fernandes, nascida no Enxameador a 9 de dezembro de 1756 (documento publicado). Na imagem 5: Manoel, filho de Pedro Duarte e Faustina Marreyra, neto de Manoel Luiz e Maria Camacha (284 e 285), nascido na Mariola a 25 de dezembro de 1756 (documento publicado)."
     ],
     [
      "Manuel Gomes de Figueiredo e Maria do Céu, pais do avô paterno",
