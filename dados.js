@@ -2369,7 +2369,8 @@ window.DADOS = {
     "[provável, forte] A filha Thereza, que deve ser Thereza Maria Pacheca (45), nasceu no Pacil em novembro de 1783 e foi batizada a 9 (Marmelete B5, imagem 40).",
     "[provável] O irmão Daniel e a mulher batizaram em novembro de 1789 o filho José, na Malhada Velha (Marmelete B5, imagem 82).",
     "[provável] O irmão Daniel batizou em dezembro de 1795 a filha Vicência; os padrinhos foram a irmã Claudina e o marido, António Simões (Marmelete B5, imagem 142).",
-    "[provável] Em fevereiro de 1796 os irmãos Manoel e Joanna, ainda solteiros, foram padrinhos de Manoel, filho de Domingos Gonçalves (Marmelete B5, imagem 145)."
+    "[provável] Em fevereiro de 1796 os irmãos Manoel e Joanna, ainda solteiros, foram padrinhos de Manoel, filho de Domingos Gonçalves (Marmelete B5, imagem 145).",
+    "[provável] Em janeiro de 1797 a irmã Claudina e António Simões batizaram a filha Thereza (Marmelete B6, imagem 8)."
    ]
   },
   {
@@ -3460,7 +3461,8 @@ window.DADOS = {
     "[provável] Em novembro de 1789 nasceu o neto José, filho de Daniel Rodrigues e Claudina(?) Maria, na Malhada Velha; o assento chama aos avós paternos «José Rodrigues e Vicencia Maria» (Marmelete B5, imagem 82).",
     "[provável] Em dezembro de 1795 nasceu a neta Vicência, filha de Daniel Rodrigues e Claudina Maria; o assento chama aos avós paternos «José Rodrigues Andrez» e «Vicencia Maria da Rua nova» (Marmelete B5, imagem 142).",
     "[provável] Em fevereiro de 1796 os filhos Manoel e Joanna Maria, solteiros, foram padrinhos no Marmelete; o assento nomeia os pais, «José Rodriguez e Vicencia Maria, moradores no Sitio da Rua Nova», sem os dar por defuntos (Marmelete B5, imagem 145).",
-    "[provável] Em março de 1779 foram padrinhos, no Marmelete, de Maria, filha de Domingos Gonçalves e Monica Maria, dos Gralhos; o assento chama-lhes «José Rodrigues e sua mulher Vicencia Maria moradores na Rua Nova» (Marmelete B5, imagem 8)."
+    "[provável] Em março de 1779 foram padrinhos, no Marmelete, de Maria, filha de Domingos Gonçalves e Monica Maria, dos Gralhos; o assento chama-lhes «José Rodrigues e sua mulher Vicencia Maria moradores na Rua Nova» (Marmelete B5, imagem 8).",
+    "[provável] Em janeiro de 1797 nasceu a neta Thereza, filha de Claudina Maria e António Simões; o assento chama aos avós maternos «José Rodrigues e Vicencia Maria da Rua Nova» (Marmelete B6, imagem 8)."
    ]
   },
   {
@@ -3498,7 +3500,8 @@ window.DADOS = {
     "[provável] Em novembro de 1789 nasceu o neto José, filho de Daniel Rodrigues e Claudina(?) Maria, na Malhada Velha; o assento chama aos avós paternos «José Rodrigues e Vicencia Maria» (Marmelete B5, imagem 82).",
     "[provável] Em dezembro de 1795 nasceu a neta Vicência, filha de Daniel Rodrigues e Claudina Maria; o assento chama aos avós paternos «José Rodrigues Andrez» e «Vicencia Maria da Rua nova» (Marmelete B5, imagem 142).",
     "[provável] Em fevereiro de 1796 os filhos Manoel e Joanna Maria, solteiros, foram padrinhos no Marmelete; o assento nomeia os pais, «José Rodriguez e Vicencia Maria, moradores no Sitio da Rua Nova», sem os dar por defuntos (Marmelete B5, imagem 145).",
-    "[provável] Em março de 1779 foram padrinhos, no Marmelete, de Maria, filha de Domingos Gonçalves e Monica Maria, dos Gralhos; o assento chama-lhes «José Rodrigues e sua mulher Vicencia Maria moradores na Rua Nova» (Marmelete B5, imagem 8)."
+    "[provável] Em março de 1779 foram padrinhos, no Marmelete, de Maria, filha de Domingos Gonçalves e Monica Maria, dos Gralhos; o assento chama-lhes «José Rodrigues e sua mulher Vicencia Maria moradores na Rua Nova» (Marmelete B5, imagem 8).",
+    "[provável] Em janeiro de 1797 nasceu a neta Thereza, filha de Claudina Maria e António Simões; o assento chama aos avós maternos «José Rodrigues e Vicencia Maria da Rua Nova» (Marmelete B6, imagem 8)."
    ]
   },
   {
@@ -6159,7 +6162,8 @@ window.DADOS = {
       "p-1760-claudina",
       "p-1794-batismo-custodia-filha-de-antonio-simoes-claudina-maria-neta-de-jose-andrez-vicencia-de-jesus",
       "p-1790-batismo-maria-filha-de-antonio-simoes-claudina-maria-neta-de-jose-rodrigues-vicencia-maria",
-      "p-1792-batismo-francisco-filho-de-antonio-simoes-claudina-maria-neto-de-jose-rodrigues-andrez-vicencia-maria"
+      "p-1792-batismo-francisco-filho-de-antonio-simoes-claudina-maria-neto-de-jose-rodrigues-andrez-vicencia-maria",
+      "p-1797-batismo-thereza-filha-de-antonio-simoes-claudina-maria-neta-de-jose-rodrigues-vicencia-maria"
      ]
     },
     {
@@ -33629,7 +33633,7 @@ window.DADOS = {
     "r-irmaos-vicencia"
    ],
    "estado": "provável",
-   "nota": "A mãe, Claudina Maria, deve ser Claudina, nascida em 1760, irmã de Maria Vicência (91): os avós maternos são José Andrez e Vicência de Jesus, da Rua Nova, os pais de Maria Vicência (182 e 183). Custódia é assim sobrinha de Maria Vicência e neta de 182 e 183. O livro tem outros filhos de António Simões e Claudina Maria: Maria, nascida a 8 de junho de 1790 (imagem 86, publicado), e Francisco, nascido a 27 de fevereiro de 1792 (imagem 103, publicado).",
+   "nota": "A mãe, Claudina Maria, deve ser Claudina, nascida em 1760, irmã de Maria Vicência (91): os avós maternos são José Andrez e Vicência de Jesus, da Rua Nova, os pais de Maria Vicência (182 e 183). Custódia é assim sobrinha de Maria Vicência e neta de 182 e 183. O livro tem outros filhos de António Simões e Claudina Maria: Maria, nascida a 8 de junho de 1790 (imagem 86, publicado), e Francisco, nascido a 27 de fevereiro de 1792 (imagem 103, publicado). Em janeiro de 1797 nasceu mais uma filha, Thereza (Marmelete B6, imagem 8, publicado).",
    "transcricao": [
     "[margem:] Custodia",
     "Custodia filha de Antonio Simões e de sua Legitima Mulher Claudina Maria deste lugar do Marmellete, netta paterna de Francisco Dias de Mello e de Thereza de Souza(?) e Oliveira deste mesmo lugar, e materna de [José](?) Andrez e de Vicencia de Jesus da Rua Nova desta Freguezia; nasceo aos sinco(?) dias do mez de Maio de mil e sette centos noventa e quatro annos e aos doze(?) do ditto mez e anno foi baptizada por mim o Padre Matheus Francisco Magalhães Coadjutor desta Freguezia, e puz os Santos Oleos, sendo Padrinhos Sebastião Furtado e sua Mulher Custodia Carvalha deste lugar, de que fiz este termo que asignei dia mez e anno ut supra.",
@@ -35049,6 +35053,41 @@ window.DADOS = {
     "O Coadjutor Ricardo José Cabrita"
    ],
    "duvidas": "Leio com clareza a criança, os pais, os quatro avós, o Pé do Frio e as datas. Leio com dúvida o sítio dos avós paternos (Covão?) e o nome próprio do padrinho (Eloy?)."
+  },
+  {
+   "id": "p-1797-batismo-thereza-filha-de-antonio-simoes-claudina-maria-neta-de-jose-rodrigues-vicencia-maria",
+   "lado": "paterno",
+   "ano": 1797,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Thereza, filha de António Simões e Claudina Maria, neta de José Rodrigues e Vicência Maria, da Rua Nova",
+   "data": "Nascida a 24 de janeiro de 1797; batizada a 30",
+   "local": "Marmelete, Monchique",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B6, imagem 8, página direita (folha 6), segundo assento",
+   "link": "https://digitarq.arquivos.pt/details?id=ade70ff4808941ee9fa1201554693a64",
+   "imagens": [
+    {
+     "f": "1797-batismo-thereza-filha-de-antonio-simoes-claudina-maria-marmelete-b6-img8.jpg",
+     "legenda": "Imagem 8 do livro B6 de batismos do Marmelete, página direita, em baixo: Thereza, filha de António Simões e de Claudina Maria, do lugar do Marmelete, neta paterna de Francisco Dias de Mello e de Thereza de Jesus e materna de José Rodrigues e de Vicência Maria, da Rua Nova. Nasceu a 24 de janeiro de 1797. Assina o coadjutor Ricardo José Cabrita."
+    }
+   ],
+   "pessoas": [
+    "p91",
+    "p182",
+    "p183",
+    "p366",
+    "p367"
+   ],
+   "parentes": [
+    "r-irmaos-vicencia"
+   ],
+   "estado": "provável",
+   "nota": "Não é da linha direta. Irmã de Maria (1790), Francisco (1792) e Custódia (1794): os mesmos pais e os mesmos avós maternos, José Rodrigues (Andrez) e Vicência Maria, da Rua Nova (182 e 183). Thereza é assim neta provável de 182 e 183 e sobrinha de Maria Vicência (91). A avó paterna aparece aqui como Thereza de Jesus; em 1794 lia-se «Thereza de Souza(?) e Oliveira». Nasceu no mesmo dia que Joanna, filha de Ignácio da Costa, e foi batizada no mesmo dia.",
+   "transcricao": [
+    "[margem:] Thereza",
+    "Thereza filha legitima de Antonio Simoens e de Claudina Maria moradores neste lugar, netta paterna de Francisco Dias de Mello e de Thereza de Jesus deste mesmo lugar, e materna de José Rodrigues e Vicencia Maria da Rua Nova; naceo a vinte e quatro do mez de Janeiro de mil sette centos e noventa e sette, a quem eu o Padre Ricardo José Cabrita Coadjutor desta Parochia de Nossa Senhora da Encarnação de Marmelete baptizei e puz os Santos Oleos aos trinta dias do ditto mez e era acima. Forão padrinhos José Francisco solteiro filho de Vicente Francisco e Thereza de Jesus de Padescas(?), e Maria Francisca solteira filha de Mathias Serrão e Bibiana de Jesus deste lugar, de que fiz este termo que assignei dia ut supra.",
+    "O Coadjutor Ricardo José Cabrita"
+   ],
+   "duvidas": "Leio com clareza a criança, os pais, os quatro avós, a Rua Nova e as datas. Leio com dúvida o sítio do padrinho (Padescas?)."
   },
   {
    "id": "p-1801-casamento",
@@ -40890,7 +40929,7 @@ window.DADOS = {
     [
      "Batismos dos filhos de Manoel Pacheco e Ignácia Maria (34, 35), dos irmãos deles e dos primos, de 1796 a 1803",
      "Marmelete B6 (1796–1803), imagem a imagem",
-     "Em curso: lidas as imagens 1 a 7 e o começo da 8 (capa e agosto de 1796 a janeiro de 1797). Na imagem 3: António, filho de Pedro da Costa e Thereza Duarte, neto de António da Costa e Izabel Fernandes (documento publicado). Maria, filha de Francisco Rodrigues e Maria da Encarnação, do Pacil, neta de João Rodrigues e Victoria Dias e de Victoriano Vicente e Maria da Encarnação; José, filho de José da Costa e Maria da Silva; Francisco, filho de António Rodrigues e Anna Pereira, neto de José Rodrigues Cavaleiro e Genoveva Duarte; António, filho de Agostinho Gomes e Gracia Maria: sem ligação provada. Na imagem 5, em setembro de 1796: Thereza, filha de Manoel Justo e Roza Maria, sobrinha de Ignácia Maria, a segunda filha com esse nome (documento publicado). Também na imagem 5: Anna, filha de Joaquim José e Roza de Oliveira, neta de Francisco Nunes, do Besteiro, e de Maria de Jesus, «natural de Bensafrim»; os padrinhos são Francisco Nunes e a filha Thereza. Pode ser neta de Francisco Nunes e Maria de Jesus, filha de João Rodrigues e Catherina de Jesus, mas a naturalidade não bate e não publico. Domingas, filha de José Duarte e Izabel Pacheca: sem ligação provada. Nas imagens 5 e 6: José, filho de Ignacio Rodrigues e Josefa Maria, do Espigueiro, neto de João Rodrigues e Maria da Encarnação (128 e 129) (documento publicado). Na imagem 6, sem ligação provada: Bebianna, filha de Ignacio Martins e Antónia Maria; Francisco, filho do segundo casamento de José António de Leão; Ignácia, filha de José António e Anna Thereza. Na imagem 7: Joanna, filha de Julião Rodrigues e Francisca Maria, neta de João Rodrigues e Catharina de Jesus (documento publicado). Na imagem 7, sem ligação provada: Izabel, filha de Balthazar Rodrigues e Francisca Maria Marreira, da Mariola; Maria, filha de Manoel Fernandes e Margarida Maria. Na imagem 8: José, filho de Francisco Duarte, da Ribeira de Santa Maria, e Maria, filha de João Varella e Perpetua Maria, sem ligação provada (madrinha desta: Joanna Maria, filha de Xavier Duarte, já viúvo); Joanna, filha de Ignácio da Costa e Barbara Maria (documento publicado)."
+     "Em curso: lidas as imagens 1 a 8 (capa e agosto de 1796 a janeiro de 1797). Na imagem 3: António, filho de Pedro da Costa e Thereza Duarte, neto de António da Costa e Izabel Fernandes (documento publicado). Maria, filha de Francisco Rodrigues e Maria da Encarnação, do Pacil, neta de João Rodrigues e Victoria Dias e de Victoriano Vicente e Maria da Encarnação; José, filho de José da Costa e Maria da Silva; Francisco, filho de António Rodrigues e Anna Pereira, neto de José Rodrigues Cavaleiro e Genoveva Duarte; António, filho de Agostinho Gomes e Gracia Maria: sem ligação provada. Na imagem 5, em setembro de 1796: Thereza, filha de Manoel Justo e Roza Maria, sobrinha de Ignácia Maria, a segunda filha com esse nome (documento publicado). Também na imagem 5: Anna, filha de Joaquim José e Roza de Oliveira, neta de Francisco Nunes, do Besteiro, e de Maria de Jesus, «natural de Bensafrim»; os padrinhos são Francisco Nunes e a filha Thereza. Pode ser neta de Francisco Nunes e Maria de Jesus, filha de João Rodrigues e Catherina de Jesus, mas a naturalidade não bate e não publico. Domingas, filha de José Duarte e Izabel Pacheca: sem ligação provada. Nas imagens 5 e 6: José, filho de Ignacio Rodrigues e Josefa Maria, do Espigueiro, neto de João Rodrigues e Maria da Encarnação (128 e 129) (documento publicado). Na imagem 6, sem ligação provada: Bebianna, filha de Ignacio Martins e Antónia Maria; Francisco, filho do segundo casamento de José António de Leão; Ignácia, filha de José António e Anna Thereza. Na imagem 7: Joanna, filha de Julião Rodrigues e Francisca Maria, neta de João Rodrigues e Catharina de Jesus (documento publicado). Na imagem 7, sem ligação provada: Izabel, filha de Balthazar Rodrigues e Francisca Maria Marreira, da Mariola; Maria, filha de Manoel Fernandes e Margarida Maria. Na imagem 8: José, filho de Francisco Duarte, da Ribeira de Santa Maria, e Maria, filha de João Varella e Perpetua Maria, sem ligação provada (madrinha desta: Joanna Maria, filha de Xavier Duarte, já viúvo); Joanna, filha de Ignácio da Costa e Barbara Maria (documento publicado). Também na imagem 8: Thereza, filha de António Simões e Claudina Maria, neta de José Rodrigues e Vicência Maria, da Rua Nova (documento publicado)."
     ]
    ],
    "armadilhas": [
