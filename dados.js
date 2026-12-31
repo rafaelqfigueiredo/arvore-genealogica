@@ -5560,7 +5560,7 @@ window.DADOS = {
    "lado": "avopaterno",
    "sosa": 7,
    "nome": "Maria Rosa",
-   "anos": "c. 1864",
+   "anos": "1864",
    "estado": "documentado",
    "aka": "",
    "lugar": "Mozellos, Campo (Viseu)",
@@ -5569,7 +5569,8 @@ window.DADOS = {
     "[documentado] Filha de José Rodrigues Gonçalves (escrito «Gonçalo» no casamento) e de Anna Francisca da Costa, pelo casamento e pelo batismo da filha.",
     "[provável] Irmã de Manuel Rodrigues Gonçalves, de Mozellos, filho de José Rodrigues Gonçalo e de Anna Francisca da Costa, os mesmos nomes, escritos da mesma maneira, dos pais dela no casamento. Ele casou em 1890 com Anna de Jesus, irmã de Salvador.",
     "[provável] Em 1897 a mãe de João, filho legítimo de Salvador, chama-se Maria do Carmo e é filha de José Rodrigues Gonçalves e de Anna Rodrigues da Costa. Salvador casou com Maria Rosa em 1888 e ela ainda era a mulher dele em 1900, por isso Maria do Carmo deve ser ela com outro nome. Nenhum assento o diz.",
-    "[não sei] Quando morreu. Pela idade no casamento, nasceu por volta de 1864; o batismo não está lido."
+    "[documentado] Nasceu em Mozellos, freguesia de Campo, a 2 de novembro de 1864, à uma hora da tarde, e foi batizada em Campo a 20 de novembro; filha legítima, a primeira com este nome, de José Rodrigues Gonçalo, canastreiro, e de Anna Francisca da Costa. Neta de Manuel Rodrigues Gonçalo e Maria Rodrigues Baptista e de Gaudêncio Rodrigues da Costa e Luísa da Costa. Quando casou, em maio de 1888, tinha 23 anos, não os 24 que o casamento diz (assento de batismo).",
+    "[não sei] Quando morreu."
    ]
   },
   {
@@ -5623,7 +5624,8 @@ window.DADOS = {
     "[documentado] Avô materno de Maria do Céu (3) e pai de Maria Rosa (7), pelo batismo de Maria do Céu em Campo, 1900. Casado com Anna Francisca da Costa.",
     "[documentado] Pai de Manuel Rodrigues Gonçalves, de Mozellos, que casou em 1890 com Anna de Jesus, irmã de Salvador. O assento escreve «José Rodrigues Gonçalo»; a mulher tem o mesmo nome, Anna Francisca da Costa.",
     "[documentado] Pai de Maria Rosa também pelo casamento dela com Salvador, em Campo, a 22 de maio de 1888, onde se escreve «Jozé Rodrigues Gonçalo».",
-    "[não sei] Datas e lugar. Não sei mais nada."
+    "[documentado] Canastreiro, morador em Mozellos; filho de Manuel Rodrigues Gonçalo e de Maria Rodrigues Baptista. Casou com Anna Francisca da Costa na freguesia de Campo (batismo da filha Maria Rosa, 1864).",
+    "[não sei] Datas e onde nasceu. Não sei mais nada."
    ]
   },
   {
@@ -5639,7 +5641,8 @@ window.DADOS = {
     "[documentado] Avó materna de Maria do Céu (3), mulher de José Rodrigues Gonçalves, pelo batismo de Maria do Céu em Campo, 1900.",
     "[documentado] Mãe de Manuel Rodrigues Gonçalves, de Mozellos, que casou em 1890 com Anna de Jesus, irmã de Salvador.",
     "[documentado] Mãe de Maria Rosa também pelo casamento dela com Salvador, em Campo, a 22 de maio de 1888.",
-    "[não sei] Datas e lugar. Não sei mais nada."
+    "[documentado] Filha de Gaudêncio Rodrigues da Costa e de Luísa da Costa; casou com José Rodrigues Gonçalo na freguesia de Campo e morava em Mozellos (batismo da filha Maria Rosa, 1864).",
+    "[não sei] Datas e onde nasceu. Não sei mais nada."
    ]
   },
   {
@@ -5700,6 +5703,62 @@ window.DADOS = {
     "[documentado] Mãe também de Anna Marques e avó de Henrique (batismo em Campo, 1863).",
     "[documentado] Natural do lugar de Moure (batismo do neto Bernardino, 1863); mãe também de Manuel da Costa.",
     "[não sei] Datas e pais. Não sei mais nada."
+   ]
+  },
+  {
+   "id": "a28",
+   "lado": "avopaterno",
+   "sosa": 28,
+   "nome": "Manuel Rodrigues Gonçalo",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "",
+   "texto": [
+    "[documentado] Avô paterno de Maria Rosa (7) e pai de José Rodrigues Gonçalo (14), pelo batismo de Maria Rosa em Campo, 1864, onde se escreve «Manuel Roiz Gonçallo». Casado com Maria Rodrigues Baptista.",
+    "[não sei] Datas e de onde era. O batismo da neta não o diz; o filho, José, casou em Campo e morava em Mozellos."
+   ]
+  },
+  {
+   "id": "a29",
+   "lado": "avopaterno",
+   "sosa": 29,
+   "nome": "Maria Rodrigues Baptista",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "",
+   "texto": [
+    "[documentado] Avó paterna de Maria Rosa (7) e mãe de José Rodrigues Gonçalo (14), pelo batismo de Maria Rosa em Campo, 1864, onde se escreve «Maria Roiz Baptista». Mulher de Manuel Rodrigues Gonçalo.",
+    "[não sei] Datas e de onde era. O batismo da neta não o diz; o filho, José, casou em Campo e morava em Mozellos."
+   ]
+  },
+  {
+   "id": "a30",
+   "lado": "avopaterno",
+   "sosa": 30,
+   "nome": "Gaudêncio Rodrigues da Costa",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "",
+   "texto": [
+    "[documentado] Avô materno de Maria Rosa (7) e pai de Anna Francisca da Costa (15), pelo batismo de Maria Rosa em Campo, 1864, onde se escreve «Gaudencio Roiz da Costa». Casado com Luísa da Costa.",
+    "[não sei] Datas e de onde era. O batismo da neta não o diz; a filha, Anna, casou em Campo e morava em Mozellos."
+   ]
+  },
+  {
+   "id": "a31",
+   "lado": "avopaterno",
+   "sosa": 31,
+   "nome": "Luísa da Costa",
+   "anos": "",
+   "estado": "documentado",
+   "aka": "",
+   "lugar": "",
+   "texto": [
+    "[documentado] Avó materna de Maria Rosa (7) e mãe de Anna Francisca da Costa (15), pelo batismo de Maria Rosa em Campo, 1864, onde se escreve «Luiza da Costa». Mulher de Gaudêncio Rodrigues da Costa.",
+    "[não sei] Datas e de onde era. O batismo da neta não o diz; a filha, Anna, casou em Campo e morava em Mozellos."
    ]
   }
  ],
@@ -46006,6 +46065,59 @@ window.DADOS = {
    "duvidas": "Os números da nota do óbito (n.º do registo e volume) estão gastos. O assento não dá a idade nem a terra dos avós paternos. Não sei se o José Francisco Leandro deste assento é parente de Manuel Francisco Leandro, avô de Salvador."
   },
   {
+   "id": "a-1864-maria-rosa",
+   "lado": "avopaterno",
+   "ano": 1864,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Maria Rosa, filha de José Rodrigues Gonçalo e Anna Francisca da Costa",
+   "data": "20 de novembro de 1864 (nasceu a 2 de novembro)",
+   "local": "Campo, Viseu (lugar de Mozellos)",
+   "cota": "PT/ADVIS/PRQ/PVIS06/001/0003, 1864, n.º 33, imagens m0114 e m0115",
+   "link": "https://digitarq.arquivos.pt/details?id=903e414cfa01440e94332a51d607f1cb",
+   "imagens": [
+    {
+     "f": "1864-batismo-maria-rosa-recorte-1.jpg",
+     "legenda": "Recorte do princípio do assento n.º 33 de 1864, com a margem «Mozellos — N.º 33 — Maria Roza», na página da direita (imagem m0114)"
+    },
+    {
+     "f": "1864-batismo-maria-rosa-recorte-2.jpg",
+     "legenda": "Continuação do assento, com os avós paternos e maternos e os padrinhos (imagem m0114)"
+    },
+    {
+     "f": "1864-batismo-maria-rosa-recorte-3.jpg",
+     "legenda": "Fim do assento no alto da folha seguinte, com a assinatura do padrinho, António Rodrigues dos Santos, e do pároco (imagem m0115, página da esquerda)"
+    },
+    {
+     "f": "1864-batismo-maria-rosa-campo-m0114.jpg",
+     "legenda": "Folhas do livro de batismos de Campo, novembro de 1864; o assento está na metade de baixo da página da direita (imagem m0114)"
+    },
+    {
+     "f": "1864-batismo-maria-rosa-campo-m0115.jpg",
+     "legenda": "Folhas seguintes; o assento acaba no alto da página da esquerda (imagem m0115)"
+    }
+   ],
+   "pessoas": [
+    "a7",
+    "a14",
+    "a15",
+    "a28",
+    "a29",
+    "a30",
+    "a31"
+   ],
+   "estado": "documentado",
+   "nota": "É o batismo de Maria Rosa, mãe de Maria do Céu e mulher de Salvador Francisco Leandro. Nasceu em Mozellos a 2 de novembro de 1864 e foi batizada em Campo a 20 de novembro. Os pais são José Rodrigues Gonçalo, canastreiro, e Anna Francisca da Costa, os mesmos do casamento de 1888; casaram na freguesia de Campo e moravam em Mozellos. O assento dá pela primeira vez os quatro avós de Maria Rosa: Manuel Rodrigues Gonçalo e Maria Rodrigues Baptista, pelo pai, e Gaudêncio Rodrigues da Costa e Luísa da Costa, pela mãe. Quando casou, a 22 de maio de 1888, tinha 23 anos; o assento de casamento diz 24.",
+   "transcricao": [
+    "À margem: «Mozellos — N.º 33 — Dia 20, mez novembro, anno 1864 — Maria Roza, filha de José Roiz Gonçallo».",
+    "Aos vinte dias do mez de novembro do anno de mil e oito centos e sessenta e quatro, nesta parochial Igreja do Campo, concelho de Vizeu, dioceze de Vizeu, baptizei solemnemente a um individuo do sexo feminino a que dei o nome de Maria Roza, que nasceu nesta freguezia no dia dois do ditto mez, á uma ora da tarde, filha legitima, primeira do nome, de José Roiz Gonçallo, de profissão canastreiro, e Anna Francisca da Costa, recebidos na freguezia do Campo, parochianos da mesma, e moradores no lugar de Mozellos; neta paterna de Manuel Roiz Gonçallo e Maria Roiz Baptista, e materna de Gaudencio Roiz da Costa e Luiza da Costa; padrinhos Antonio Roiz dos Santos, de profissão lavrador, cazado, e Cecilia Pereira, solteira, filha de Gertrudes Pereira, solteira, os quaes sei serem os proprios. E para constar lavrei este assento, que depois de ser lido e conferido perante os padrinhos commigo o assignarão. Era ut supra.",
+    "O Padrinho — Antonio Rodrigues dos Santos.",
+    "A Madrinha não assignou por não saber escrever.",
+    "O Parocho Bernardino Roiz da Costa."
+   ],
+   "duvidas": "Leio «Gonçallo» com dois ll; o casamento de 1888 escreve «Gonçalo» e o batismo de Maria do Céu, «Gonçalves». «Roiz» é a abreviatura de Rodrigues, como mostra a assinatura do padrinho. O assento não diz de onde eram os avós, nem as idades dos pais.",
+   "parentes": []
+  },
+  {
    "id": "a-1888-casamento-salvador-maria-rosa",
    "lado": "avopaterno",
    "ano": 1888,
@@ -47024,8 +47136,8 @@ window.DADOS = {
     ],
     [
      "Batismos de Salvador Francisco Leandro (c. 1861) e de Maria Rosa (c. 1864)",
-     "Campo (Viseu): batismos 1858–1867 (PT/ADVIS/PRQ/PVIS06/001/0003), imagens 56 a 60 e 83 a 110",
-     "Salvador encontrado: nasceu em Mozellos a 13-5-1861 e foi batizado a 26-5-1861 (imagem 57, documento publicado); o assento dá os quatro avós dele, Manuel Francisco Leandro e Antónia Francisca, de Mozellos, e José da Costa e Jerónima Marques, de Moure. No mesmo livro, em julho de 1861, nasceu José Bernardino, filho de outro Silvestre Francisco (Apparicio) e de Anna de Jesus: é outro homem, porque a mulher é outra. Em junho de 1861, Custódio, de Mozellos, tem por avós maternos José Francisco Leandro e Maria da Costa, sem ligação provada. De abril a novembro de 1863 (imagens 89 a 97) não aparece Maria Rosa, filha de José Rodrigues Gonçalo; aparece Henrique, filho de Francisco Leandro e de Anna Marques, que tem os mesmos avós maternos de Salvador (documento publicado). Em abril de 1863 aparece Maria do Patrocínio, irmã de Salvador (documento publicado). De janeiro de 1863 a agosto de 1864 (imagens 83 a 110) não aparece Maria Rosa, filha de José Rodrigues Gonçalo, embora o casamento diga que foi batizada em Campo e tinha 24 anos em maio de 1888. Em janeiro de 1863 aparece Bernardino, filho de Manuel da Costa, outro neto de José da Costa e Jerónima Marques (documento publicado). Em julho de 1864 aparece uma Roza, filha de José Gonçalves da Costa e de Joaquina de Jesus: não é Maria Rosa, porque a mãe é outra. Falta: procurar Maria Rosa antes de 1863 e depois de agosto de 1864."
+     "Campo (Viseu): batismos 1858–1867 (PT/ADVIS/PRQ/PVIS06/001/0003), imagens 56 a 60 e 83 a 115",
+     "Salvador encontrado: nasceu em Mozellos a 13-5-1861 e foi batizado a 26-5-1861 (imagem 57, documento publicado); o assento dá os quatro avós dele, Manuel Francisco Leandro e Antónia Francisca, de Mozellos, e José da Costa e Jerónima Marques, de Moure. No mesmo livro, em julho de 1861, nasceu José Bernardino, filho de outro Silvestre Francisco (Apparicio) e de Anna de Jesus: é outro homem, porque a mulher é outra. Em junho de 1861, Custódio, de Mozellos, tem por avós maternos José Francisco Leandro e Maria da Costa, sem ligação provada. De abril a novembro de 1863 (imagens 89 a 97) não aparece Maria Rosa, filha de José Rodrigues Gonçalo; aparece Henrique, filho de Francisco Leandro e de Anna Marques, que tem os mesmos avós maternos de Salvador (documento publicado). Em abril de 1863 aparece Maria do Patrocínio, irmã de Salvador (documento publicado). De janeiro de 1863 a outubro de 1864 (imagens 83 a 113) não aparece Maria Rosa. Em janeiro de 1863 aparece Bernardino, filho de Manuel da Costa, outro neto de José da Costa e Jerónima Marques (documento publicado). Em julho de 1864 aparece uma Roza, filha de José Gonçalves da Costa e de Joaquina de Jesus: não é Maria Rosa, porque a mãe é outra. Maria Rosa encontrada: nasceu em Mozellos a 2-11-1864 e foi batizada a 20-11-1864 (imagem 114, documento publicado); o assento dá os quatro avós dela, Manuel Rodrigues Gonçalo e Maria Rodrigues Baptista, e Gaudêncio Rodrigues da Costa e Luísa da Costa. Tinha 23 anos no casamento, não 24. Na imagem 115, em janeiro de 1865, aparece Maria da Conceição, de Moure, filha de Manuel da Costa e Maria Marques e irmã de Bernardino (não publicada)."
     ]
    ],
    "armadilhas": [
