@@ -8609,7 +8609,8 @@ window.DADOS = {
       "p-1802-batismo-maria-filha-de-jose-antonio-de-val-de-leao-ignacia-maria-neta-de-xavier-duarte-vicencia-maria",
       "p-1800-batismo-vicente-filho-de-jose-antonio-de-val-de-leao-ignacia-maria-neto-de-xavier-duarte-vicencia-maria",
       "p-1803-batismo-jose-filho-de-francisco-da-costa-joanna-maria-neto-de-pedro-francisco-catharina-da-costa-xavier-duarte-vicencia-maria",
-      "p-1803-batismo-francisco-filho-de-vicente-xavier-maria-de-sintra-neto-de-xavier-duarte-vicencia-maria"
+      "p-1803-batismo-francisco-filho-de-vicente-xavier-maria-de-sintra-neto-de-xavier-duarte-vicencia-maria",
+      "p-1804-batismo-francisca-filha-de-jose-antonio-de-val-de-leao-ignacia-maria-neta-de-xavier-duarte-vicencia-maria"
      ],
      "mesmosPais": true
     },
@@ -40371,6 +40372,40 @@ window.DADOS = {
     "O P.e Antonio X.er de Moura"
    ],
    "duvidas": "Leio bem a criança, os pais, a Malhada Velha, os quatro avós e o nascimento. Leio com dúvida o dia do batismo («sete»?), o sítio dos avós paternos («Giraldo»?) e a terra do padrinho («Pereira»?). A nota da margem, «Pôr os Santos Óleos», assinada «Moura», deve querer dizer que os santos óleos foram postos noutro dia."
+  },
+  {
+   "id": "p-1804-batismo-francisca-filha-de-jose-antonio-de-val-de-leao-ignacia-maria-neta-de-xavier-duarte-vicencia-maria",
+   "lado": "paterno",
+   "ano": 1804,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Francisca, filha de José António de Val de Leão e Ignácia Maria, do Zebro, neta de Xavier Duarte e Vicência Maria",
+   "data": "Nasceu a 17(?) de abril de 1804; batizada a 25 de abril de 1804",
+   "local": "Zebro, Marmelete (Monchique)",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B7, imagem 18, página da direita, segundo registo",
+   "link": "https://digitarq.arquivos.pt/details?id=d582770ab5364363bce0e4548bd9f300",
+   "imagens": [
+    {
+     "f": "1804-batismo-francisca-filha-de-jose-antonio-de-val-de-leao-ignacia-maria-marmelete-b7-img18.jpg",
+     "legenda": "Imagem 18 do livro B7 de batismos do Marmelete, página da direita, em baixo: Francisca, filha de José António de Val de Leão e da mulher, Ignácia Maria, moradores no Zebro; neta paterna de Jerónimo de Queiroga Varejão e de Marianna Josefa, do mesmo sítio, e materna de Xavier Duarte e de Vicência Maria, de Marianes. Nasceu a 17(?) de abril de 1804 e foi batizada a 25 pelo coadjutor, António Xavier de Moura. Padrinhos: o alferes José Serrão e a irmã, Francisca Maria Varella, solteiros, filhos de Mathias Serrão, do lugar do Marmelete."
+    }
+   ],
+   "pessoas": [
+    "p282",
+    "p283",
+    "p131"
+   ],
+   "parentes": [
+    "r-maria-de-freitas"
+   ],
+   "estado": "provável",
+   "nota": "Não é da linha direta. Irmã de Vicência (1789), dos dois Franciscos (1795 e 1796), de Vicência (1798), de Vicente (1800) e de Maria (1802): os mesmos pais, o Zebro e os mesmos quatro avós. A mãe, Ignácia Maria, deve ser a gémea nascida em 1767, filha de Xavier Duarte e Vicência Maria; Francisca é assim trineta provável de Domingos Alvares e Maria de Freitas (282 e 283). Os padrinhos são filhos de Mathias Serrão, que com a mulher, Bebianna Marreira, foi padrinho de Vicência (1789 e 1798) e de Francisco (1795).",
+   "transcricao": [
+    "[margem:] Fran.ca",
+    "Francisca filha de José Antonio de Vale de Leão, e de sua legitima mulher Ignacia Maria, moradores no Zebro, limite desta freguezia de Marmelete. Netta paterna de Jeronimo de Queiroga Varejão, e de Marianna Josefa do mesmo sitio; e materna de Xavier Duarte, e da Vicencia Maria de Marianes, Pays e Avós todos lavradores: nasceo aos dezasete(?) dias do mez de Abril de mil oito centos e quatro annos, e foi solemnemente baptizada, e ungida por mim abaixo assignado aos vinte e cinco dias do dito mez, e era supra, nesta Igreja de Nossa Senhora da Encarnação, Parochial de seus Pays: sendo Padrinhos o Alferes José Serrão, e sua Irmã Francisca Maria Varella, solteiros, filhos de Mathias Serrão deste lugar de Marmelete; de que p.a constar fiz este termo, que assignei no mesmo dia supra",
+    "Coadjutor",
+    "O P.e Antonio X.er de Moura"
+   ],
+   "duvidas": "Leio bem a criança, os pais, o Zebro, os quatro avós, Marianes, o batismo a 25 e os padrinhos. Leio com dúvida o dia do nascimento («dezasete»?) e o apelido do avô paterno («Queiroga Varejão»?)."
   },
   {
    "id": "p-1805-casamento",
