@@ -1897,7 +1897,8 @@ window.DADOS = {
     "[provável] Em março de 1789 o irmão provável Francisco Rodrigues Borges e Francisca Guerreira batizaram no Montinho a filha Maria (Marmelete B5, imagem 79).",
     "[provável] Em julho de 1796 Francisca Guerreira, do Montinho, mulher do irmão provável Francisco Rodrigues Borges, estava casada «de segundo matrimonio» com Manoel Duarte: Francisco deve ter morrido entre 1789 e 1796 (Marmelete B5, imagens 149 e 150).",
     "[provável] Em maio de 1779 André da Costa e Marianna Duarte batizaram no Espigueiro mais um filho, António, sobrinho dos dois lados (Marmelete B5, imagem 9).",
-    "[provável] Junho de 1779: o provável irmão, Pedro da Costa, e a mulher Maria da Encarnação, moradores na Zambujeira (São Teotónio), são padrinhos de José, filho de Francisco Dias de Mello, no Marmelete."
+    "[provável] Junho de 1779: o provável irmão, Pedro da Costa, e a mulher Maria da Encarnação, moradores na Zambujeira (São Teotónio), são padrinhos de José, filho de Francisco Dias de Mello, no Marmelete.",
+    "[provável] Em outubro de 1796 o irmão Ignacio Rodrigues e Josefa Maria, do Espigueiro, batizaram outro filho com o nome José (Marmelete B6, imagens 5 e 6)."
    ]
   },
   {
@@ -2506,7 +2507,8 @@ window.DADOS = {
     "[provável] Em julho de 1796 Francisca Guerreira, do Montinho, mulher do filho Francisco Rodrigues Borges, estava casada «de segundo matrimonio» com Manoel Duarte: Francisco deve ter morrido entre 1789 e 1796 (Marmelete B5, imagens 149 e 150).",
     "[provável] Outra bisneta em 1796: Thereza, filha de Ignácio Pedro e Francisca da Costa, neta de André da Costa e Marianna Duarte, nascida no Pé do Frio em agosto (Marmelete B5, imagem 151).",
     "[provável] Outro bisneto em 1796: António, filho de Veríssimo da Costa (o filho de André da Costa e Marianna Duarte nascido em 1763) e de Anna dos Santos, nascido no Pé do Frio a 10 de agosto (Marmelete B5, imagem 151).",
-    "[provável] Outro neto em 1779: António, filho de André da Costa e de Marianna Duarte, nascido no Espigueiro a 29 de abril (Marmelete B5, imagem 9)."
+    "[provável] Outro neto em 1779: António, filho de André da Costa e de Marianna Duarte, nascido no Espigueiro a 29 de abril (Marmelete B5, imagem 9).",
+    "[provável] Outro neto em 1796: José, filho do filho Ignacio Rodrigues e de Josefa Maria, do Espigueiro, nascido a 30 de setembro; o mesmo nome do neto de 1787 (Marmelete B6, imagens 5 e 6)."
    ]
   },
   {
@@ -2584,7 +2586,8 @@ window.DADOS = {
     "[provável] Em julho de 1796 Francisca Guerreira, do Montinho, mulher do filho Francisco Rodrigues Borges, estava casada «de segundo matrimonio» com Manoel Duarte: Francisco deve ter morrido entre 1789 e 1796 (Marmelete B5, imagens 149 e 150).",
     "[provável] Outra bisneta em 1796: Thereza, filha de Ignácio Pedro e Francisca da Costa, neta de André da Costa e Marianna Duarte, nascida no Pé do Frio em agosto (Marmelete B5, imagem 151).",
     "[provável] Outro bisneto em 1796: António, filho de Veríssimo da Costa (o filho de André da Costa e Marianna Duarte nascido em 1763) e de Anna dos Santos, nascido no Pé do Frio a 10 de agosto (Marmelete B5, imagem 151).",
-    "[provável] Outro neto em 1779: António, filho de André da Costa e de Marianna Duarte, nascido no Espigueiro a 29 de abril (Marmelete B5, imagem 9)."
+    "[provável] Outro neto em 1779: António, filho de André da Costa e de Marianna Duarte, nascido no Espigueiro a 29 de abril (Marmelete B5, imagem 9).",
+    "[provável] Outro neto em 1796: José, filho do filho Ignacio Rodrigues e de Josefa Maria, do Espigueiro, nascido a 30 de setembro; o mesmo nome do neto de 1787 (Marmelete B6, imagens 5 e 6)."
    ]
   },
   {
@@ -8376,7 +8379,8 @@ window.DADOS = {
      "docs": [
       "p-1740-batismo-ignacio-filho-de-joao-rodrigues-maria-da-encarnacao",
       "p-1773-batismo-manoel-filho-de-manoel-duarte-rio-feliciana-duarte-padrinhos-irmaos-dela",
-      "p-1787-batismo-jose-filho-de-ignacio-rodrigues-josefa-maria-neto-de-joao-rodrigues-maria-da-encarnacao"
+      "p-1787-batismo-jose-filho-de-ignacio-rodrigues-josefa-maria-neto-de-joao-rodrigues-maria-da-encarnacao",
+      "p-1796-batismo-jose-filho-de-ignacio-rodrigues-josefa-maria-neto-de-joao-rodrigues-maria-da-encarnacao"
      ],
      "mesmosPais": true
     },
@@ -31207,7 +31211,7 @@ window.DADOS = {
     "r-maria-irma-de-manoel-duarte"
    ],
    "estado": "provável",
-   "nota": "Não é da linha direta, mas é primo direito provável de Joaquim Duarte (32). O pai, Ignacio Rodrigues, deve ser o filho de João Rodrigues e Maria da Encarnação (128 e 129) nascido no Espigueiro em 1740, que em 1773 ainda era solteiro e foi padrinho com a irmã Roza Maria da Encarnação. Aqui já é casado, mora no Espigueiro e o assento dá-o filho de João Rodrigues e Maria da Encarnação, «do Espigueiro». É assim irmão provável de Manoel Duarte (64). A mãe, Josefa Maria, é filha de José da Costa e Margarida de Jesus, do Covão: o casal que em 1760 teve João Rodrigues e Maria da Encarnação como padrinhos do filho António. Não li o casamento de Ignacio e Josefa.",
+   "nota": "Não é da linha direta, mas é primo direito provável de Joaquim Duarte (32). O pai, Ignacio Rodrigues, deve ser o filho de João Rodrigues e Maria da Encarnação (128 e 129) nascido no Espigueiro em 1740, que em 1773 ainda era solteiro e foi padrinho com a irmã Roza Maria da Encarnação. Aqui já é casado, mora no Espigueiro e o assento dá-o filho de João Rodrigues e Maria da Encarnação, «do Espigueiro». É assim irmão provável de Manoel Duarte (64). A mãe, Josefa Maria, é filha de José da Costa e Margarida de Jesus, do Covão: o casal que em 1760 teve João Rodrigues e Maria da Encarnação como padrinhos do filho António. Não li o casamento de Ignacio e Josefa. Em outubro de 1796 os mesmos pais batizaram outro José, com os mesmos avós (Marmelete B6, imagens 5 e 6): não li o óbito deste, mas a repetição do nome sugere que morreu antes.",
    "transcricao": [
     "[margem:] José",
     "José filho de Ignacio Rodrigues e de sua legitima molher Jozefa Maria, moradores no Espigueiro, limite desta freguezia do Marmellete, netto pela parte paterna de João Rodrigues e de Maria da Encarnação do Espigueiro, e pela materna de José da Costa e de Margarida de Jesus do Covão; nasceo aos vinte e hum dias do mez de Janeiro de mil e sette centos oitenta e sette annos, e foi baptizado por mim o Padre Salvador Fernandes Ayres, Prior desta Igreja de Nossa Senhora da Encarnação, Parrochial de seus Pays, e lhe puz os Santos Oleos aos vinte e nove dias do ditto mez era acima. Foram Padrinhos Francisco Dias de Mello e sua molher Thereza de Jesus, deste Lugar, de que fiz este termo que asignei dia ut supra.",
@@ -34933,6 +34937,44 @@ window.DADOS = {
     "O P.r Salv.or Fr.z Ayres"
    ],
    "duvidas": "Leio com clareza a criança, os pais, os quatro avós, o Val da Cerva, Gueina e as datas. No fim leio «Antonio José de Gueyna casado com Maria Rodriguez do mesmo sitio»: noutros assentos a mulher de António José, de Gueina, chama-se Maria Fernandes. Não sei se o padre trocou o apelido ou se quis dizer que Maria Rodrigues, a avó materna, foi madrinha. Leio mal a última palavra antes de «de que fiz»."
+  },
+  {
+   "id": "p-1796-batismo-jose-filho-de-ignacio-rodrigues-josefa-maria-neto-de-joao-rodrigues-maria-da-encarnacao",
+   "lado": "paterno",
+   "ano": 1796,
+   "tipo": "Batismo",
+   "titulo": "Batismo de José, filho de Ignacio Rodrigues e Josefa Maria, do Espigueiro, neto de João Rodrigues e Maria da Encarnação (1796)",
+   "data": "Nascido a 30 de setembro de 1796; batizado a 8 de outubro",
+   "local": "Marmelete, Monchique",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B6, imagem 5, página direita (folha 3), em baixo, e imagem 6, página esquerda (folha 3 verso), em cima",
+   "link": "https://digitarq.arquivos.pt/details?id=ade70ff4808941ee9fa1201554693a64",
+   "imagens": [
+    {
+     "f": "1796-batismo-jose-filho-de-ignacio-rodrigues-josefa-maria-marmelete-b6-img5.jpg",
+     "legenda": "Imagem 5 do livro B6 de batismos do Marmelete, página direita, em baixo: José, filho de Ignacio Rodrigues e de Josefa Maria, moradores no Espigueiro, neto paterno de João Rodrigues e de Maria da Encarnação, do mesmo sítio, e materno de José da Costa e de Margarida de Jesus, do Covão."
+    },
+    {
+     "f": "1796-batismo-jose-filho-de-ignacio-rodrigues-josefa-maria-marmelete-b6-img6.jpg",
+     "legenda": "Imagem 6, página esquerda, em cima: o fim do assento. Nasceu a 30 de setembro de 1796 e foi batizado a 8 de outubro pelo prior Salvador Fernandes Ayres; padrinhos o alferes António Xavier Duarte e a mulher, Maria de Sintra, do Brandão."
+    }
+   ],
+   "pessoas": [
+    "p128",
+    "p129",
+    "p64",
+    "p32"
+   ],
+   "parentes": [
+    "r-maria-irma-de-manoel-duarte"
+   ],
+   "estado": "provável",
+   "nota": "Não é da linha direta. Os pais e os quatro avós são os mesmos de José, batizado em janeiro de 1787: Ignacio Rodrigues, filho de João Rodrigues e Maria da Encarnação (128 e 129), e Josefa Maria, filha de José da Costa e Margarida de Jesus, do Covão. Outro filho com o mesmo nome costuma querer dizer que o primeiro José já tinha morrido, mas não li o óbito dele e não sei. É primo direito provável de Joaquim Duarte (32).",
+   "transcricao": [
+    "[margem:] José",
+    "José filho de Ignacio Rodrigues e de sua legitima mulher Josefa Maria moradores no Espigueiro limite desta freguezia do Marmelete, netto paterno de João Rodrigues e de Maria da Encarnação do mesmo sitio, e materno de José da Costa e de Margarida de Jesus(?) do Covão desta freguezia; nasceo aos trinta dias do mez de Septembro de mil sette centos e noventa e seis annos; foi baptizado e posto os Santos Oleos por mim o Padre Salvador Fernandes Ayres Prior desta Igreja de Nossa Senhora da Encarnação Parochial de seus Pays aos oito dias do mez de Outubro da mesma era supra. Foram Padrinhos o Alferes Antonio Xavier Duarte e sua mulher Maria de Sintra do Brandão desta ditta freguezia, e para constar fiz este termo que asignei dia ut supra.",
+    "O Pr. Salv.or Fr.z Ayres"
+   ],
+   "duvidas": "Leio com clareza a criança, os pais, os avós paternos, o Espigueiro, o Covão e as datas. Leio com dúvida o nome da avó materna, «Margarida de Jesus», como no batismo de 1787; a última linha da imagem 5 está gasta."
   },
   {
    "id": "p-1801-casamento",
@@ -40774,7 +40816,7 @@ window.DADOS = {
     [
      "Batismos dos filhos de Manoel Pacheco e Ignácia Maria (34, 35), dos irmãos deles e dos primos, de 1796 a 1803",
      "Marmelete B6 (1796–1803), imagem a imagem",
-     "Em curso: lidas as imagens 1 a 5 (capa e agosto e setembro de 1796). Na imagem 3: António, filho de Pedro da Costa e Thereza Duarte, neto de António da Costa e Izabel Fernandes (documento publicado). Maria, filha de Francisco Rodrigues e Maria da Encarnação, do Pacil, neta de João Rodrigues e Victoria Dias e de Victoriano Vicente e Maria da Encarnação; José, filho de José da Costa e Maria da Silva; Francisco, filho de António Rodrigues e Anna Pereira, neto de José Rodrigues Cavaleiro e Genoveva Duarte; António, filho de Agostinho Gomes e Gracia Maria: sem ligação provada. Na imagem 5, em setembro de 1796: Thereza, filha de Manoel Justo e Roza Maria, sobrinha de Ignácia Maria, a segunda filha com esse nome (documento publicado)."
+     "Em curso: lidas as imagens 1 a 6 (capa e agosto a outubro de 1796). Na imagem 3: António, filho de Pedro da Costa e Thereza Duarte, neto de António da Costa e Izabel Fernandes (documento publicado). Maria, filha de Francisco Rodrigues e Maria da Encarnação, do Pacil, neta de João Rodrigues e Victoria Dias e de Victoriano Vicente e Maria da Encarnação; José, filho de José da Costa e Maria da Silva; Francisco, filho de António Rodrigues e Anna Pereira, neto de José Rodrigues Cavaleiro e Genoveva Duarte; António, filho de Agostinho Gomes e Gracia Maria: sem ligação provada. Na imagem 5, em setembro de 1796: Thereza, filha de Manoel Justo e Roza Maria, sobrinha de Ignácia Maria, a segunda filha com esse nome (documento publicado). Também na imagem 5: Anna, filha de Joaquim José e Roza de Oliveira, neta de Francisco Nunes, do Besteiro, e de Maria de Jesus, «natural de Bensafrim»; os padrinhos são Francisco Nunes e a filha Thereza. Pode ser neta de Francisco Nunes e Maria de Jesus, filha de João Rodrigues e Catherina de Jesus, mas a naturalidade não bate e não publico. Domingas, filha de José Duarte e Izabel Pacheca: sem ligação provada. Nas imagens 5 e 6: José, filho de Ignacio Rodrigues e Josefa Maria, do Espigueiro, neto de João Rodrigues e Maria da Encarnação (128 e 129) (documento publicado)."
     ]
    ],
    "armadilhas": [
