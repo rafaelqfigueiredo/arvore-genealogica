@@ -4220,7 +4220,8 @@ window.DADOS = {
     "[provável] Um bisneto em 1776: Xavier, depois Francisco, filho de Luiz da Costa e de Joanna Maria, de Marianes, neto de José da Costa e Marianna de Freitas, nascido a 3 de junho (Marmelete B4, imagem 132).",
     "[provável] Outra bisneta em 1777: Guiteria, filha de Manoel da Costa e de Margarida Duarte, dos Gralhos, neta de José da Costa e Marianna de Freitas, nascida a 31 de janeiro (Marmelete B4, imagem 138).",
     "[provável] Outra bisneta em 1793: Custódia, filha de Manoel da Costa, casado em segundas núpcias, e neta de José da Costa e Marianna de Freitas, dos Gralhos, nascida a 13 de janeiro (Marmelete B5, imagem 109).",
-    "[provável] Outro bisneto em 1787: Gabriel, filho de Manoel da Costa, neto de Marianna de Freitas, nascido nos Gralhos a 14 de junho (Marmelete B5, imagem 67)."
+    "[provável] Outro bisneto em 1787: Gabriel, filho de Manoel da Costa, neto de Marianna de Freitas, nascido nos Gralhos a 14 de junho (Marmelete B5, imagem 67).",
+    "[provável] Outro bisneto em 1789: António, filho de Manoel da Costa, neto de Marianna de Freitas, nascido nos Gralhos a 18 de abril (Marmelete B5, imagem 80)."
    ]
   },
   {
@@ -4254,7 +4255,8 @@ window.DADOS = {
     "[provável] Um bisneto em 1776: Xavier, depois Francisco, filho de Luiz da Costa e de Joanna Maria, de Marianes, neto de José da Costa e Marianna de Freitas, nascido a 3 de junho (Marmelete B4, imagem 132).",
     "[provável] Outra bisneta em 1777: Guiteria, filha de Manoel da Costa e de Margarida Duarte, dos Gralhos, neta de José da Costa e Marianna de Freitas, nascida a 31 de janeiro (Marmelete B4, imagem 138).",
     "[provável] Outra bisneta em 1793: Custódia, filha de Manoel da Costa, casado em segundas núpcias, e neta de José da Costa e Marianna de Freitas, dos Gralhos, nascida a 13 de janeiro (Marmelete B5, imagem 109).",
-    "[provável] Outro bisneto em 1787: Gabriel, filho de Manoel da Costa, neto de Marianna de Freitas, nascido nos Gralhos a 14 de junho (Marmelete B5, imagem 67)."
+    "[provável] Outro bisneto em 1787: Gabriel, filho de Manoel da Costa, neto de Marianna de Freitas, nascido nos Gralhos a 14 de junho (Marmelete B5, imagem 67).",
+    "[provável] Outro bisneto em 1789: António, filho de Manoel da Costa, neto de Marianna de Freitas, nascido nos Gralhos a 18 de abril (Marmelete B5, imagem 80)."
    ]
   },
   {
@@ -7790,7 +7792,8 @@ window.DADOS = {
       "p-1783-batismo-anna-filha-de-manoel-da-costa-maria-jacinta-neta-de-jose-da-costa-marianna-de-freitas",
       "p-1784-batismo-jose-filho-de-luiz-da-costa-joanna-maria-neto-de-jose-da-costa-marianna-de-freitas",
       "p-1785-batismo-thereza-filha-de-manoel-da-costa-maria-jacinta-neta-de-jose-da-costa-marianna-de-freitas",
-      "p-1787-batismo-gabriel-filho-de-manoel-da-costa-maria-jacinta-neto-de-jose-da-costa-marianna-de-freitas"
+      "p-1787-batismo-gabriel-filho-de-manoel-da-costa-maria-jacinta-neto-de-jose-da-costa-marianna-de-freitas",
+      "p-1789-batismo-antonio-filho-de-manoel-da-costa-maria-jacinta-neto-de-jose-da-costa-marianna-de-freitas"
      ],
      "mesmosPais": true
     },
@@ -30355,7 +30358,7 @@ window.DADOS = {
     "r-maria-de-freitas"
    ],
    "estado": "provável",
-   "nota": "Não é da linha direta. Irmão de José (1782), Anna (1783), Thereza (1785) e Custódia (1793): os mesmos pais e os mesmos quatro avós. O assento diz que Maria Jacinta é o segundo casamento de Manoel da Costa. Manoel da Costa é filho de José da Costa e Marianna de Freitas; Marianna de Freitas é irmã provável de Izabel de Freitas (131) e de Catherina Fella (141). Gabriel é assim bisneto provável de Domingos Alvares e Maria de Freitas (282 e 283).",
+   "nota": "Não é da linha direta. Irmão de José (1782), Anna (1783), Thereza (1785) e Custódia (1793): os mesmos pais e os mesmos quatro avós. O assento diz que Maria Jacinta é o segundo casamento de Manoel da Costa. Manoel da Costa é filho de José da Costa e Marianna de Freitas; Marianna de Freitas é irmã provável de Izabel de Freitas (131) e de Catherina Fella (141). Gabriel é assim bisneto provável de Domingos Alvares e Maria de Freitas (282 e 283). Em 1789 nasceu outro irmão, António (Marmelete B5, imagem 80).",
    "transcricao": [
     "[margem:] Gabriel",
     "Gabriel filho de Manoel da Costa e de sua legitima molher Maria Jacinta, do segundo matrimonio, moradores nos Gralhos, limite desta freguezia do Marmellete, netto pela parte paterna de José da Costa e de Marianna de Freitas do mesmo sitio, e pela materna de Felipe Rodrigues e de Anna de Oliveira do Montinho; nasceo aos catorze de Junho de mil e sette centos oitenta e sette annos, e foi baptizado por mim o Padre Salvador Fernandes Ayres, Prior desta Igreja de Nossa Senhora da Encarnação do Marmellete, Parrochial de seus Pays, e lhe puz os Santos Oleos aos vinte e sinco dias do ditto mez era acima. Foram Padrinhos João Duarte e sua molher Maria de São João, do Tojeiro, de que mandei fazer este termo que asignei dia ut supra.",
@@ -31113,6 +31116,43 @@ window.DADOS = {
     "O Pr. Salv.or Fern.des Ayres"
    ],
    "duvidas": "Leio bem a criança, o pai, os avós paternos, a freguesia de Bensafrim e as datas. Leio mal o apelido da mãe, o nome da avó materna, o sítio dos pais e a madrinha; uma mancha de tinta tapa parte da quinta e sexta linhas."
+  },
+  {
+   "id": "p-1789-batismo-antonio-filho-de-manoel-da-costa-maria-jacinta-neto-de-jose-da-costa-marianna-de-freitas",
+   "lado": "paterno",
+   "ano": 1789,
+   "tipo": "Batismo",
+   "titulo": "Batismo de António, filho de Manoel da Costa e Maria Jacinta, dos Gralhos, neto de José da Costa e Marianna de Freitas",
+   "data": "Nascido a 18 de abril de 1789; batizado a 22(?) de abril",
+   "local": "Marmelete, Monchique (pais moradores nos Gralhos)",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B5, imagem 80, página esquerda, primeiro assento",
+   "link": "https://digitarq.arquivos.pt/details?id=29bc6a2f369e49de987dba1ad5faaf81",
+   "imagens": [
+    {
+     "f": "1789-batismo-antonio-filho-de-manoel-da-costa-maria-jacinta-marmelete-b5-img80.jpg",
+     "legenda": "Imagem 80 do livro B5 de batismos do Marmelete, página esquerda, em cima: António, filho de Manoel da Costa e Maria Jacinta, moradores nos Gralhos; neto paterno de José da Costa e Marianna de Freitas, do mesmo sítio, e materno de Felipe Rodrigues e Anna de Oliveira. Nasceu a 18 de abril de 1789."
+    }
+   ],
+   "pessoas": [
+    "p282",
+    "p283",
+    "p262",
+    "p263",
+    "p131",
+    "p141"
+   ],
+   "parentes": [
+    "r-maria-de-freitas"
+   ],
+   "estado": "provável",
+   "nota": "Não é da linha direta. Irmão de José (1782), Anna (1783), Thereza (1785), Gabriel (1787) e Custódia (1793): os mesmos pais, os Gralhos e os mesmos quatro avós. Manoel da Costa é filho de José da Costa e Marianna de Freitas; Marianna de Freitas é irmã provável de Izabel de Freitas (131) e de Catherina Fella (141). António é assim bisneto provável de Domingos Alvares e Maria de Freitas (282 e 283).",
+   "transcricao": [
+    "[margem:] Antonio",
+    "Antonio filho de Manoel da Costa e de sua legitima molher Maria Jacinta, moradores nos Gralhos, limite desta freguezia do Marmellete, netto pella parte paterna de José da Costa e de Marianna de Freitas, do mesmo sitio, e pella materna de Felipe Rodrigues e de Anna de Oliveira; nasceo aos dezoito dias do mez de Abril de mil sette centos oitenta e nove annos, e foi baptizado por mim o Padre Salvador Fernandes Ayres, Prior desta Igreja de Nossa Senhora da Encarnação, Parrochial de seus Pays, aos vinte e dous(?) dias do ditto mez e era acima. Foram Padrinhos Antonio Simões(?), solteiro, e sua Mãy(?) Thereza [...], moradores neste lugar, de que fiz este termo que assignei dia ut supra.",
+    "[margem:] Puz-lhe os Santos Oleos. Ayres",
+    "O Pr. Salv.or Fern.des Ayres"
+   ],
+   "duvidas": "Leio bem a criança, os pais, os quatro avós e o dia do nascimento. Leio com dúvida o dia do batismo e os padrinhos."
   },
   {
    "id": "p-1790-batismo-maria-filha-de-manoel-vicente-ignacia-maria-neta-de-paulo-vicente-barbara-duarte",
