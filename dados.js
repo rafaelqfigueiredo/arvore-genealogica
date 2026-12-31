@@ -5606,6 +5606,7 @@ window.DADOS = {
     "[documentado] Filha de José da Costa e de Jerónima Marques, do lugar de Moure, freguesia de Campo (batismo do filho Salvador, 1861). Morava em Mozellos.",
     "[documentado] Irmã de Anna Marques, mulher de Francisco Leandro, que tem os mesmos pais, José da Costa e Jerónima Marques (batismo de Henrique, sobrinho dela, Campo, 1863).",
     "[documentado] Mãe também de Maria do Patrocínio, nascida em 1863 (batismo em Campo); o assento diz que Maria José era natural de Moure.",
+    "[documentado] Irmã também de Manuel da Costa, lavrador de Moure, filho dos mesmos pais (batismo de Bernardino, sobrinho dela, Campo, 1863).",
     "[não sei] Quando nasceu e morreu."
    ]
   },
@@ -5681,6 +5682,7 @@ window.DADOS = {
    "texto": [
     "[documentado] Avô materno de Salvador Francisco Leandro (6) e pai de Maria José (13), pelo batismo de Salvador em Campo, 1861. Do lugar de Moure, freguesia de Campo. Casado com Jerónima Marques.",
     "[documentado] Pai também de Anna Marques, natural de Moure, mulher de Francisco Leandro, e avô de Henrique (batismo em Campo, 1863).",
+    "[documentado] Natural do lugar do Campo, segundo o batismo do neto Bernardino (1863); pai também de Manuel da Costa, lavrador de Moure.",
     "[não sei] Datas e pais. Não sei mais nada."
    ]
   },
@@ -5696,6 +5698,7 @@ window.DADOS = {
    "texto": [
     "[documentado] Avó materna de Salvador Francisco Leandro (6) e mãe de Maria José (13), pelo batismo de Salvador em Campo, 1861. Do lugar de Moure; mulher de José da Costa. O assento escreve «Jeronima».",
     "[documentado] Mãe também de Anna Marques e avó de Henrique (batismo em Campo, 1863).",
+    "[documentado] Natural do lugar de Moure (batismo do neto Bernardino, 1863); mãe também de Manuel da Costa.",
     "[não sei] Datas e pais. Não sei mais nada."
    ]
   }
@@ -9835,6 +9838,30 @@ window.DADOS = {
    ]
   },
   {
+   "id": "r-manuel-da-costa",
+   "lado": "avopaterno",
+   "ancora": [
+    "a13",
+    "a26",
+    "a27"
+   ],
+   "nome": "Manuel da Costa",
+   "relacao": "irmão de Maria José",
+   "texto": "Lavrador, natural e morador no lugar de Moure, freguesia de Campo, filho de José da Costa e de Jerónima Marques, os mesmos pais de Maria José. Casado com Maria Marques, filha de Manuel de Mesquita e de Joaquina Marques. Pai de Bernardino, nascido em dezembro de 1862.",
+   "estado": "documentado",
+   "membros": [
+    {
+     "nome": "Manuel da Costa",
+     "anos": "",
+     "relacao": "irmão de Maria José",
+     "docs": [
+      "a-1863-bernardino-da-costa"
+     ],
+     "mesmosPais": true
+    }
+   ]
+  },
+  {
    "id": "r-henrique-leandro",
    "lado": "avopaterno",
    "ancora": [
@@ -9853,6 +9880,29 @@ window.DADOS = {
      "relacao": "primo direito de Salvador",
      "docs": [
       "a-1863-henrique-leandro"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r-bernardino-da-costa",
+   "lado": "avopaterno",
+   "ancora": [
+    "a6",
+    "a26",
+    "a27"
+   ],
+   "nome": "Bernardino da Costa",
+   "relacao": "primo direito de Salvador",
+   "texto": "Filho de Manuel da Costa, irmão de Maria José, e de Maria Marques. Nasceu em Moure, freguesia de Campo, a 29 de dezembro de 1862 e foi batizado a 6 de janeiro de 1863. As notas à margem do batismo dizem que casou com Maria do Carmo, natural de Calde, e que morreu em Campo a 12 de setembro de 1931.",
+   "estado": "documentado",
+   "membros": [
+    {
+     "nome": "Bernardino da Costa",
+     "anos": "1862–1931",
+     "relacao": "primo direito de Salvador",
+     "docs": [
+      "a-1863-bernardino-da-costa"
      ]
     }
    ]
@@ -45810,6 +45860,59 @@ window.DADOS = {
    "duvidas": "O apelido do padrinho lê-se mal aqui; no batismo de Henrique, em 1863, o mesmo padrinho escreve-se claramente «Caado». O assento não diz quando nem onde casaram os pais, nem as idades dos avós."
   },
   {
+   "id": "a-1863-bernardino-da-costa",
+   "lado": "avopaterno",
+   "ano": 1863,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Bernardino, filho de Manuel da Costa e Maria Marques",
+   "data": "6 de janeiro de 1863 (nasceu a 29 de dezembro de 1862)",
+   "local": "Campo, Viseu (lugar de Moure)",
+   "cota": "PT/ADVIS/PRQ/PVIS06/001/0003, 1863, n.º 1, imagens m0083 e m0084",
+   "link": "https://digitarq.arquivos.pt/details?id=903e414cfa01440e94332a51d607f1cb",
+   "imagens": [
+    {
+     "f": "1863-batismo-bernardino-da-costa-recorte-1.jpg",
+     "legenda": "Recorte do princípio do assento n.º 1 de 1863, no fundo da página da direita (imagem m0083)"
+    },
+    {
+     "f": "1863-batismo-bernardino-da-costa-recorte-2.jpg",
+     "legenda": "Continuação no alto da folha seguinte, com a margem, as notas do casamento e do óbito, os pais e os avós (imagem m0084, página da esquerda)"
+    },
+    {
+     "f": "1863-batismo-bernardino-da-costa-recorte-3.jpg",
+     "legenda": "Fim do assento, com os padrinhos e a assinatura do padrinho (imagem m0084)"
+    },
+    {
+     "f": "1863-batismo-bernardino-da-costa-campo-m0083.jpg",
+     "legenda": "Folhas do livro de batismos de Campo, dezembro de 1862 e janeiro de 1863; o assento começa no fundo da página da direita (imagem m0083)"
+    },
+    {
+     "f": "1863-batismo-bernardino-da-costa-campo-m0084.jpg",
+     "legenda": "Folhas seguintes; o assento continua na página da esquerda (imagem m0084)"
+    }
+   ],
+   "pessoas": [
+    "a26",
+    "a27"
+   ],
+   "parentes": [
+    "r-manuel-da-costa",
+    "r-bernardino-da-costa"
+   ],
+   "estado": "documentado",
+   "nota": "É o batismo de Bernardino, primo direito de Salvador Francisco Leandro pelo lado da mãe. O pai, Manuel da Costa, lavrador de Moure, é filho de José da Costa, natural do lugar do Campo, e de Jerónima Marques, natural de Moure: os mesmos avós maternos de Salvador. Por isso Manuel da Costa é irmão de Maria José, mãe de Salvador, e de Anna Marques, mãe de Henrique. As notas à margem dizem que Bernardino, com o nome de Bernardino da Costa, casou com Maria do Carmo, natural de Calde, e que morreu em Campo a 12 de setembro de 1931.",
+   "transcricao": [
+    "À margem: «1863 — Moure — N.º 1 — Dia 6, mez Janeiro, anno 1863 — Bernardino, filho de Manuel da Costa».",
+    "Nota posterior à margem: «1. Com o nome de Bernardino da Costa havia casado com Maria do Carmo, de vinte e quatro anos, natural da freguesia de Calde, deste concelho, filha de Joaquim de Almeida e de Rosália Pires, nesta Conservatória no dia 2 de julho de 192[5?]. Assento número 148 daquela data. Em vinte e oito de junho de mil novecentos e sessenta e cinco.» (assinatura).",
+    "Nota posterior à margem: «2. Faleceu na freguesia do Campo, deste concelho, pelas duas horas do dia 12 de setembro de 1931. Assento 314 daquela data. Em vinte e oito de junho de mil novecentos e sessenta e cinco.» (assinatura).",
+    "Aos seis dias do mez de Janeiro do anno de mil oito centos e sessenta e trez, nesta Igreja Parochial do Campo, Concelho de Vizeu, Dioceze de Vizeu, pelas dez oras da manhã, baptizei solemnemente um individuo do sexo masculino a que dei o nome de Bernardino, que nasceu no dia vinte e nove de Dezembro do anno de mil e oito centos e sessenta e dois, pelas oito oras da manhã, filho legitimo, primeiro do nome, de Manuel da Costa, de profissão lavrador, e sua mulher Maria Marques, naturaes e moradores no lugar de Moure; neto paterno de José da Costa, natural do lugar do Campo, e Jeronima Marques, natural do lugar de Moure, e materno de Manoel de Mesquita, natural do lugar de Rio de Mel, freguezia de Pindello, e Joaquina Marques, natural do ditto lugar de Moure. Forão padrinhos Bernardino, solteiro, de profissão barbeiro, filho de Manoel de Mesquita, viuvo, e Maria Roza, solteira, filha de Faustina Maria de Jesus, viuva, naturaes e moradores no lugar de Moure, freguezia do Campo, os quaes conheço serem os proprios. E para constar lavrei este assento, que depois de ser lido e conferido perante os padrinhos commigo o assignarão. Era ut supra.",
+    "O Padrinho — Bernardino de Mesquita.",
+    "A Madrinha não assignou por não saber escrever.",
+    "O Parocho Bernardino Roiz da Costa."
+   ],
+   "duvidas": "O último algarismo do ano do casamento, na nota à margem, está tapado por um traço do assento: parece 1925, mas não tenho a certeza. Leio «Manoel de Mesquita» pela assinatura do padrinho, filho dele. O assento não dá a idade dos pais."
+  },
+  {
    "id": "a-1863-maria-do-patrocinio",
    "lado": "avopaterno",
    "ano": 1863,
@@ -46921,8 +47024,8 @@ window.DADOS = {
     ],
     [
      "Batismos de Salvador Francisco Leandro (c. 1861) e de Maria Rosa (c. 1864)",
-     "Campo (Viseu): batismos 1858–1867 (PT/ADVIS/PRQ/PVIS06/001/0003), imagens 56 a 60 e 86 a 106",
-     "Salvador encontrado: nasceu em Mozellos a 13-5-1861 e foi batizado a 26-5-1861 (imagem 57, documento publicado); o assento dá os quatro avós dele, Manuel Francisco Leandro e Antónia Francisca, de Mozellos, e José da Costa e Jerónima Marques, de Moure. No mesmo livro, em julho de 1861, nasceu José Bernardino, filho de outro Silvestre Francisco (Apparicio) e de Anna de Jesus: é outro homem, porque a mulher é outra. Em junho de 1861, Custódio, de Mozellos, tem por avós maternos José Francisco Leandro e Maria da Costa, sem ligação provada. De abril a novembro de 1863 (imagens 89 a 97) não aparece Maria Rosa, filha de José Rodrigues Gonçalo; aparece Henrique, filho de Francisco Leandro e de Anna Marques, que tem os mesmos avós maternos de Salvador (documento publicado). Em abril de 1863 aparece Maria do Patrocínio, irmã de Salvador (documento publicado). De março de 1863 a junho de 1864 (imagens 86 a 106) não aparece Maria Rosa, filha de José Rodrigues Gonçalo, embora o casamento diga que foi batizada em Campo e tinha 24 anos em maio de 1888. Falta: procurar Maria Rosa antes de março de 1863 e depois de junho de 1864, no mesmo livro."
+     "Campo (Viseu): batismos 1858–1867 (PT/ADVIS/PRQ/PVIS06/001/0003), imagens 56 a 60 e 83 a 110",
+     "Salvador encontrado: nasceu em Mozellos a 13-5-1861 e foi batizado a 26-5-1861 (imagem 57, documento publicado); o assento dá os quatro avós dele, Manuel Francisco Leandro e Antónia Francisca, de Mozellos, e José da Costa e Jerónima Marques, de Moure. No mesmo livro, em julho de 1861, nasceu José Bernardino, filho de outro Silvestre Francisco (Apparicio) e de Anna de Jesus: é outro homem, porque a mulher é outra. Em junho de 1861, Custódio, de Mozellos, tem por avós maternos José Francisco Leandro e Maria da Costa, sem ligação provada. De abril a novembro de 1863 (imagens 89 a 97) não aparece Maria Rosa, filha de José Rodrigues Gonçalo; aparece Henrique, filho de Francisco Leandro e de Anna Marques, que tem os mesmos avós maternos de Salvador (documento publicado). Em abril de 1863 aparece Maria do Patrocínio, irmã de Salvador (documento publicado). De janeiro de 1863 a agosto de 1864 (imagens 83 a 110) não aparece Maria Rosa, filha de José Rodrigues Gonçalo, embora o casamento diga que foi batizada em Campo e tinha 24 anos em maio de 1888. Em janeiro de 1863 aparece Bernardino, filho de Manuel da Costa, outro neto de José da Costa e Jerónima Marques (documento publicado). Em julho de 1864 aparece uma Roza, filha de José Gonçalves da Costa e de Joaquina de Jesus: não é Maria Rosa, porque a mãe é outra. Falta: procurar Maria Rosa antes de 1863 e depois de agosto de 1864."
     ]
    ],
    "armadilhas": [
