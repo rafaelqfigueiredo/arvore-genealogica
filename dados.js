@@ -2926,7 +2926,8 @@ window.DADOS = {
     "[provável] Em setembro de 1753 ele e Francisca Duarte batizaram o filho Manoel, no Pacil: deve ser Manoel Rodrigues (90). Os padrinhos foram a irmã provável Suzana Maria e o marido (Marmelete B3, imagem 230).",
     "[provável] Em agosto de 1754 Guimar da Costa, mais uma irmã provável, e Christovão Duarte batizaram o filho Manoel, em Val d'Horta (Marmelete B3, imagem 235).",
     "[provável] Em junho de 1755 a irmã provável Suzanna Maria batizou um filho com o nome dele, Ponciano (Marmelete B3, imagem 241).",
-    "[documentado] Em janeiro de 1756, moradores no Pacil, batizaram a filha Domingas, nascida a 21; o assento repete os quatro avós dos batismos de 1751 e 1753 (Marmelete B3, imagem 245)."
+    "[documentado] Em janeiro de 1756, moradores no Pacil, batizaram a filha Domingas, nascida a 21; o assento repete os quatro avós dos batismos de 1751 e 1753 (Marmelete B3, imagem 245).",
+    "[provável] Em agosto de 1757 o irmão José da Costa, do Pacil, batizou a filha Maria (Marmelete B4, imagem 10)."
    ]
   },
   {
@@ -3227,7 +3228,8 @@ window.DADOS = {
     "[provável] Outro neto em 1754: Manoel, filho da filha Guimar da Costa e de Christovão Duarte, de Val d'Horta, nascido a 4 de agosto; o assento repete «do Pacil» (Marmelete B3, imagem 235).",
     "[provável] Outro neto em 1755: Ponciano, filho da filha Suzanna Maria e de Manoel Rodrigues Dias, nascido no Sogueiro a 9 de junho (Marmelete B3, imagem 241).",
     "[provável] Outra neta em 1755: Theodora, filha da filha Margarida da Costa e de Valerio Marreyro, nascida no Arroio a 29 de setembro (Marmelete B3, imagem 242).",
-    "[documentado] Outra neta em 1756: Domingas, filha do filho Ponciano da Costa e de Francisca Duarte, nascida no Pacil a 21 de janeiro (Marmelete B3, imagem 245)."
+    "[documentado] Outra neta em 1756: Domingas, filha do filho Ponciano da Costa e de Francisca Duarte, nascida no Pacil a 21 de janeiro (Marmelete B3, imagem 245).",
+    "[provável] Um filho que eu não conhecia: José da Costa, do Pacil, casado com Joanna Duarte, que batizou a filha Maria a 7 de agosto de 1757 (Marmelete B4, imagem 10)."
    ]
   },
   {
@@ -3254,7 +3256,8 @@ window.DADOS = {
     "[provável] Outro neto em 1754: Manoel, filho da filha Guimar da Costa e de Christovão Duarte, de Val d'Horta, nascido a 4 de agosto; o assento repete «do Pacil» (Marmelete B3, imagem 235).",
     "[provável] Outro neto em 1755: Ponciano, filho da filha Suzanna Maria e de Manoel Rodrigues Dias, nascido no Sogueiro a 9 de junho (Marmelete B3, imagem 241).",
     "[provável] Outra neta em 1755: Theodora, filha da filha Margarida da Costa e de Valerio Marreyro, nascida no Arroio a 29 de setembro (Marmelete B3, imagem 242).",
-    "[documentado] Outra neta em 1756: Domingas, filha do filho Ponciano da Costa e de Francisca Duarte, nascida no Pacil a 21 de janeiro (Marmelete B3, imagem 245)."
+    "[documentado] Outra neta em 1756: Domingas, filha do filho Ponciano da Costa e de Francisca Duarte, nascida no Pacil a 21 de janeiro (Marmelete B3, imagem 245).",
+    "[provável] Um filho que eu não conhecia: José da Costa, do Pacil, casado com Joanna Duarte, que batizou a filha Maria a 7 de agosto de 1757 (Marmelete B4, imagem 10)."
    ]
   },
   {
@@ -6415,9 +6418,9 @@ window.DADOS = {
     "p360",
     "p361"
    ],
-   "nome": "Domingas Alves, Suzana Maria, Margarida da Costa, Izabel Luis e Guimar da Costa",
-   "relacao": "irmãs prováveis de Ponciano da Costa",
-   "texto": "Filha de Manoel Luis, já defunto, e de Catharina da Costa, do Pacil(?), no Marmelete. Casou solteira em fevereiro de 1746 com Manoel Vicente, viúvo de Maria Rodrigues, também do Pacil(?). Suzana Maria, mulher de Manoel Rodrigues Dias, filho de Manoel Dias e Maria Rodrigues (138 e 139), batizou a filha Maria em agosto de 1749; o assento dá a criança por neta materna de «M.el Luiz e de Catherina da Costa, moradores no Pacil». Não li o batismo nem o casamento de Suzana (Marmelete B3, imagem 204). Margarida da Costa, mulher de Valerio Marreiro, da Foz do Besteiro, batizou a filha Maria em setembro de 1750; o assento dá a criança por neta materna de «Manoel Luiz e Catherina da Costa, do Pacil de Baixo» (Marmelete B3, imagem 213). Izabel Luis, mulher de Lourenço Rodrigues Jorge, batizou o filho Manoel em novembro de 1751; o assento dá a criança por neta materna de «Manoel Luis e de Catherina da Costa, do Pacil», e a madrinha foi Suzana Maria (Marmelete B3, imagem 219). Em março de 1745 Lourenço Rodrigues e Izabel Luis já tinham batizado um filho, Lourenço, com os mesmos quatro avós, mas esse assento não diz o sítio dos avós (Marmelete B3, imagem 174). Em novembro de 1746 batizaram outro filho, Ignacio, com os mesmos avós e também sem o sítio deles (Marmelete B3, imagem 185). Em dezembro de 1751 Suzana Maria e Manoel Rodrigues Dias batizaram outra filha, Domingas, de novo neta de «Manoel Luiz e de Catherina da Costa, do Pacil» (Marmelete B3, imagem 220). Em dezembro de 1752 Suzana Maria e Manoel Rodrigues Dias batizaram a filha Ignacia, que o assento dá outra vez por neta materna de «Manoel Luiz e de Catherina da Costa, do Pacil» (Marmelete B3, imagem 226). Em setembro de 1753 Suzana Maria e o marido foram padrinhos de Manoel, filho de Ponciano da Costa, que deve ser Manoel Rodrigues (90) (Marmelete B3, imagem 230). Guimar da Costa, mulher de Christovão Duarte, de Val d'Horta, batizou o filho Manoel em agosto de 1754; o assento dá a criança por neto materno de «Manoel Luiz e de Catherina da Costa, do Pacil» (Marmelete B3, imagem 235). Em junho de 1755 Suzanna Maria e Manoel Rodrigues Dias batizaram no Sogueiro o filho Ponciano, neto materno de «Manoel Luiz e de Catherina da Costa, do Pacil» (Marmelete B3, imagem 241). Em setembro de 1755 Margarida da Costa e Valerio Marreyro, agora no Arroio, batizaram a filha Theodora, de novo neta materna de «Manoel Luiz e de Catherina da Costa, do Pacil» (Marmelete B3, imagem 242).",
+   "nome": "Domingas Alves, Suzana Maria, Margarida da Costa, Izabel Luis, Guimar da Costa e José da Costa",
+   "relacao": "irmãos prováveis de Ponciano da Costa",
+   "texto": "Filha de Manoel Luis, já defunto, e de Catharina da Costa, do Pacil(?), no Marmelete. Casou solteira em fevereiro de 1746 com Manoel Vicente, viúvo de Maria Rodrigues, também do Pacil(?). Suzana Maria, mulher de Manoel Rodrigues Dias, filho de Manoel Dias e Maria Rodrigues (138 e 139), batizou a filha Maria em agosto de 1749; o assento dá a criança por neta materna de «M.el Luiz e de Catherina da Costa, moradores no Pacil». Não li o batismo nem o casamento de Suzana (Marmelete B3, imagem 204). Margarida da Costa, mulher de Valerio Marreiro, da Foz do Besteiro, batizou a filha Maria em setembro de 1750; o assento dá a criança por neta materna de «Manoel Luiz e Catherina da Costa, do Pacil de Baixo» (Marmelete B3, imagem 213). Izabel Luis, mulher de Lourenço Rodrigues Jorge, batizou o filho Manoel em novembro de 1751; o assento dá a criança por neta materna de «Manoel Luis e de Catherina da Costa, do Pacil», e a madrinha foi Suzana Maria (Marmelete B3, imagem 219). Em março de 1745 Lourenço Rodrigues e Izabel Luis já tinham batizado um filho, Lourenço, com os mesmos quatro avós, mas esse assento não diz o sítio dos avós (Marmelete B3, imagem 174). Em novembro de 1746 batizaram outro filho, Ignacio, com os mesmos avós e também sem o sítio deles (Marmelete B3, imagem 185). Em dezembro de 1751 Suzana Maria e Manoel Rodrigues Dias batizaram outra filha, Domingas, de novo neta de «Manoel Luiz e de Catherina da Costa, do Pacil» (Marmelete B3, imagem 220). Em dezembro de 1752 Suzana Maria e Manoel Rodrigues Dias batizaram a filha Ignacia, que o assento dá outra vez por neta materna de «Manoel Luiz e de Catherina da Costa, do Pacil» (Marmelete B3, imagem 226). Em setembro de 1753 Suzana Maria e o marido foram padrinhos de Manoel, filho de Ponciano da Costa, que deve ser Manoel Rodrigues (90) (Marmelete B3, imagem 230). Guimar da Costa, mulher de Christovão Duarte, de Val d'Horta, batizou o filho Manoel em agosto de 1754; o assento dá a criança por neto materno de «Manoel Luiz e de Catherina da Costa, do Pacil» (Marmelete B3, imagem 235). Em junho de 1755 Suzanna Maria e Manoel Rodrigues Dias batizaram no Sogueiro o filho Ponciano, neto materno de «Manoel Luiz e de Catherina da Costa, do Pacil» (Marmelete B3, imagem 241). Em setembro de 1755 Margarida da Costa e Valerio Marreyro, agora no Arroio, batizaram a filha Theodora, de novo neta materna de «Manoel Luiz e de Catherina da Costa, do Pacil» (Marmelete B3, imagem 242). Em agosto de 1757 José da Costa e Joanna Duarte, do Pacil, batizaram a filha Maria, que o assento dá por neta paterna de Manoel Luiz e Catherina da Costa; os padrinhos foram a irmã Izabel Luiz e o marido, Lourenço Rodrigues Jorge (Marmelete B4, imagem 10).",
    "estado": "provável",
    "membros": [
     {
@@ -6459,7 +6462,8 @@ window.DADOS = {
      "docs": [
       "p-1745-batismo-lourenco-filho-de-lourenco-rodrigues-izabel-luis-neto-de-manoel-luis-catharina-da-costa",
       "p-1746-batismo-ignacio-filho-de-lourenco-rodrigues-izabel-luis-neto-de-manoel-luis-catharina-da-costa",
-      "p-1751-batismo-manoel-filho-de-lourenco-rodrigues-jorge-izabel-luis-neto-de-manoel-luis-catherina-da-costa"
+      "p-1751-batismo-manoel-filho-de-lourenco-rodrigues-jorge-izabel-luis-neto-de-manoel-luis-catherina-da-costa",
+      "p-1757-batismo-maria-filha-de-jose-da-costa-joanna-duarte-neta-de-manoel-luiz-catherina-da-costa"
      ],
      "mesmosPais": true
     },
@@ -6469,6 +6473,15 @@ window.DADOS = {
      "relacao": "irmã provável de Ponciano da Costa (mulher de Christovão Duarte)",
      "docs": [
       "p-1754-batismo-manoel-filho-de-christovao-duarte-guimar-da-costa-neto-de-manoel-luiz-catherina-da-costa"
+     ],
+     "mesmosPais": true
+    },
+    {
+     "nome": "José da Costa",
+     "anos": "pai em 1757",
+     "relacao": "irmão provável de Ponciano da Costa (marido de Joanna Duarte)",
+     "docs": [
+      "p-1757-batismo-maria-filha-de-jose-da-costa-joanna-duarte-neta-de-manoel-luiz-catherina-da-costa"
      ],
      "mesmosPais": true
     }
@@ -16631,6 +16644,39 @@ window.DADOS = {
    "duvidas": "Não sei ler com certeza o sítio dos padrinhos («Fogeyro»?)."
   },
   {
+   "id": "p-1757-batismo-maria-filha-de-jose-da-costa-joanna-duarte-neta-de-manoel-luiz-catherina-da-costa",
+   "lado": "paterno",
+   "ano": 1757,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Maria, filha de José da Costa e Joanna Duarte, neta de Manoel Luiz e Catherina da Costa, do Pacil",
+   "data": "Nascida a 7 de agosto de 1757; santos óleos a 15",
+   "local": "Marmelete, Monchique (pais moradores no Pacil)",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B4, imagem 10, página esquerda",
+   "link": "https://digitarq.arquivos.pt/details?id=21d4b04cf3834d848bf996fc720c27e4",
+   "imagens": [
+    {
+     "f": "1757-batismo-maria-filha-de-jose-da-costa-joanna-duarte-marmelete-b4-img010.jpg",
+     "legenda": "Imagem 10 do livro B4 de batismos do Marmelete, página esquerda: batismo de Maria, filha de José da Costa e de Joanna Duarte, moradores no Pacil, nascida a 7 de agosto de 1757, neta paterna de «Manoel Luiz e de Catherina da Costa, do mesmo sitio» e materna de Francisco Duarte e Izabel Paes, da Corte Cibrão. Padrinhos: Lourenço Rodrigues Jorge e a mulher, Izabel Luiz."
+    }
+   ],
+   "pessoas": [
+    "p360",
+    "p361",
+    "p180"
+   ],
+   "parentes": [
+    "r-domingas-alves"
+   ],
+   "estado": "provável",
+   "nota": "Não é da linha direta. O pai, José da Costa, do Pacil, é filho de Manoel Luiz e Catherina da Costa (360 e 361), como Ponciano da Costa (180); é um irmão provável de Ponciano que eu ainda não conhecia. A madrinha, Izabel Luiz, é outra irmã provável, casada com Lourenço Rodrigues Jorge.",
+   "transcricao": [
+    "[margem:] Maria",
+    "Maria, filha de José da Costa e de sua legitima mulher Joanna Duarte, moradores no Pacil, limitte desta freguezia do Marmelete, netta pella parte paterna de Manoel Luiz e de Catherina da Costa, do mesmo sitio, e pella materna de Francisco Duarte e de Izabel Paes, da Corte Cibrão: nasceo aos sette dias do mez de Agosto de mil sette centos e sincoenta e sette annos, e foy baptizada por mim o Padre Domingos Coelho de Almeyda, Cura desta Igreja de Nossa Senhora da Encarnação, Parochial de seos pays, e lhe puz os Santos Oleos aos quinze dias do dito mez e era asima. Forão padrinhos Lourenço Rodrigues Jorge e sua mulher Izabel Luiz, moradores no Forcino(?), limitte desta mesma freguezia: de que fiz este termo, que assigney dia ut supra.",
+    "O Cura Domingos Coelho de Almeyda"
+   ],
+   "duvidas": "Não sei ler com certeza o sítio dos padrinhos («Forcino»?). Não li o batismo nem o casamento de José da Costa."
+  },
+  {
    "id": "p-1758-manoel-paulo-duarte",
    "lado": "paterno",
    "ano": 1758,
@@ -24285,7 +24331,7 @@ window.DADOS = {
     [
      "Batismos dos filhos de 64 e 65, entre eles Joaquim Duarte (32), e dos primos, depois de 1756",
      "Marmelete B4 (1756–1778), relido imagem a imagem com estes nomes; falta março e abril de 1756 entre o B3 e o B4",
-     "Em curso (imagens 1 a 9, de maio de 1756 a julho de 1757). Na imagem 3: Ignacio, filho de António da Costa e de Izabel Fernandes, neto de António Justo e Izabel Fernandes (276 e 277), nascido na Esmoitada a 5 de setembro de 1756 (documento publicado). Na imagem 4: Domingas, filha de Alexandre Duarte e Izabel Maria, bisneta de António Justo e Izabel Fernandes, nascida no Enxameador a 9 de dezembro de 1756 (documento publicado). Na imagem 5: Manoel, filho de Pedro Duarte e Faustina Marreyra, neto de Manoel Luiz e Maria Camacha (284 e 285), nascido na Mariola a 25 de dezembro de 1756 (documento publicado). Na imagem 6: Vicente, neto de Vicente Francisco e Ignez Duarte; Izabel, filha de Albano da Costa, prima direita de Joaquim Duarte; e Francisco, filho de Anna Camacha, neto de Manoel Luiz e Maria Camacha (documentos publicados). Na imagem 8: André, filho de Manoel de Freitas e Feliciana Duarte, duplamente primo direito de Joaquim Duarte, e Ignacio, bisneto de António Justo e Izabel Fernandes (documentos publicados). Na imagem 9: Marianna, filha de Simão Duarte e Catherina Vicente, neta de Manoel Luiz e Maria Camacha e de Vicente Francisco e Maria Rodrigues (documento publicado)."
+     "Em curso (imagens 1 a 10, de maio de 1756 a setembro de 1757). Na imagem 3: Ignacio, filho de António da Costa e de Izabel Fernandes, neto de António Justo e Izabel Fernandes (276 e 277), nascido na Esmoitada a 5 de setembro de 1756 (documento publicado). Na imagem 4: Domingas, filha de Alexandre Duarte e Izabel Maria, bisneta de António Justo e Izabel Fernandes, nascida no Enxameador a 9 de dezembro de 1756 (documento publicado). Na imagem 5: Manoel, filho de Pedro Duarte e Faustina Marreyra, neto de Manoel Luiz e Maria Camacha (284 e 285), nascido na Mariola a 25 de dezembro de 1756 (documento publicado). Na imagem 6: Vicente, neto de Vicente Francisco e Ignez Duarte; Izabel, filha de Albano da Costa, prima direita de Joaquim Duarte; e Francisco, filho de Anna Camacha, neto de Manoel Luiz e Maria Camacha (documentos publicados). Na imagem 8: André, filho de Manoel de Freitas e Feliciana Duarte, duplamente primo direito de Joaquim Duarte, e Ignacio, bisneto de António Justo e Izabel Fernandes (documentos publicados). Na imagem 9: Marianna, filha de Simão Duarte e Catherina Vicente, neta de Manoel Luiz e Maria Camacha e de Vicente Francisco e Maria Rodrigues (documento publicado). Na imagem 10: Maria, filha de José da Costa, irmão provável de Ponciano da Costa (documento publicado)."
     ],
     [
      "Manuel Gomes de Figueiredo e Maria do Céu, pais do avô paterno",
