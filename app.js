@@ -155,14 +155,10 @@
   var LADOS = ['materno', 'paterno', 'avopaterno'].filter(function (l) { return porLado[l][1]; });
 
   // ---------------- Filtro por família ----------------
-  // Cada ramo começa numa pessoa até à 4.ª geração do seu lado (n.º de 2 a 15) que tenha pelo menos um dos pais
-  // na árvore; mais fundo a lista ficaria longa demais para um menu.
-  var MAX_SOSA_RAMO = 15;
-  function antepassados(mapa, n) { return mapa[n] ? 1 + antepassados(mapa, 2 * n) + antepassados(mapa, 2 * n + 1) : 0; }
+  // Uma opção por pai e mãe da pessoa de cada lado (n.º 2 e 3): mostra essa pessoa e os seus antepassados.
   function naFamilia(p) {
     var f = estado.familia;
     if (!f) return true;
-    if (porLado[f]) return p.lado === f;
     var r = pessoas[f];
     if (p.lado !== r.lado) return false;
     var s = p.sosa;
@@ -173,27 +169,16 @@
   function blocosDaFamilia() {
     var f = estado.familia;
     if (!f) return LADOS.map(function (l) { return { lado: l, raiz: 1 }; });
-    if (porLado[f]) return [{ lado: f, raiz: 1 }];
     return [{ lado: pessoas[f].lado, raiz: pessoas[f].sosa }];
   }
   var selFamilia = $('#filtro-familia');
   (function () {
-    var h = '<option value="">Todas as famílias · ' + D.pessoas.length + ' pessoas</option>';
-    // Um grupo por geração de cada lado, para o nome do grupo dizer onde a pessoa está sem recuos no texto.
+    var h = '<option value="">Todas as famílias</option>';
     LADOS.forEach(function (lado) {
-      var mapa = porLado[lado];
-      h += '<optgroup label="Lado ' + NOME_LADO[lado] + '">';
-      h += '<option value="' + lado + '">Todo o lado ' + NOME_LADO[lado] + ' · ' + antepassados(mapa, 1) + ' pessoas</option>';
-      h += '</optgroup>';
-      for (var g = 1; Math.pow(2, g) <= MAX_SOSA_RAMO; g++) {
-        var linhas = '';
-        for (var n = Math.pow(2, g); n < Math.pow(2, g + 1); n++) {
-          if (mapa[n] && (mapa[2 * n] || mapa[2 * n + 1])) {
-            linhas += '<option value="' + mapa[n].id + '">' + esc(mapa[n].nome) + ' · ' + antepassados(mapa, n) + ' pessoas</option>';
-          }
-        }
-        if (linhas) h += '<optgroup label="Lado ' + NOME_LADO[lado] + ' · ' + TITULOS[g] + '">' + linhas + '</optgroup>';
-      }
+      [2, 3].forEach(function (n) {
+        var p = porLado[lado][n];
+        if (p) h += '<option value="' + p.id + '">Antepassados ' + esc(p.nome) + '</option>';
+      });
     });
     selFamilia.innerHTML = h;
   })();
@@ -299,7 +284,7 @@
       var pr = porLado[b.lado][b.raiz], raiz = posicoes[pr.id];
       var t = criar('text', horiz ? { x: MARGEM, y: b.topo - 14, 'class': 'lado-titulo ' + b.lado }
         : { x: raiz.x + LARG / 2, y: chao + 30, 'class': 'lado-titulo ' + b.lado, 'text-anchor': 'middle' }, camada);
-      t.textContent = b.raiz === 1 ? 'Lado ' + NOME_LADO[b.lado] : 'Ramo de ' + pr.nome + ' · lado ' + NOME_LADO[b.lado];
+      t.textContent = b.raiz === 1 ? 'Lado ' + NOME_LADO[b.lado] : 'Antepassados de ' + pr.nome + ' · lado ' + NOME_LADO[b.lado];
     });
     blocosDesenhados = blocos;
     var linhaDireta = {};

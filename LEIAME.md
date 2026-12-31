@@ -21,9 +21,9 @@ a imagem como evidência, uma legenda e a transcrição em texto. Funciona sem s
   de baixo para cima, com os lados lado a lado, e a escolha fica guardada no navegador. Também se abre por endereço:
   `#/arvore/horizontal` ou `#/arvore/vertical`. Roda do rato para percorrer, Ctrl + roda ou dois dedos para o zoom,
   arrastar para mover, clicar numa pessoa para a ficha.
-  O menu **Família** mostra só uma parte da árvore: um lado inteiro, ou o ramo de uma pessoa até à 4.ª geração do seu
-  lado (ela, os seus antepassados e os irmãos e parentes de cada um). O menu agrupa essas pessoas por lado e geração e
-  diz quantas pessoas tem cada ramo. Abrir a ficha de alguém fora da família escolhida volta a mostrar a árvore inteira.
+  O menu **Família** mostra só uma linhagem: «Antepassados» do pai ou da mãe da pessoa de cada lado (n.º 2 e 3), com
+  essa pessoa, os seus antepassados e os irmãos e parentes de cada um. Abrir a ficha de alguém fora da linhagem escolhida
+  volta a mostrar a árvore inteira.
   Cada irmão ou outro parente tem a sua caixa tracejada na mesma geração, encostada à pessoa e ligada por um traço
   interrompido; um irmão com os mesmos pais (`mesmosPais`) liga-se, por linha contínua, aos pais dessa pessoa, e um
   casal entre parentes fica ligado por uma linha contínua ao lado das duas caixas. Clicar numa
