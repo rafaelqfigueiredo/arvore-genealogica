@@ -1555,7 +1555,8 @@ window.DADOS = {
     "[documentado] Casou solteiro em Odiáxere a 19 de maio de 1801 com Francisca Maria. O assento dá os pais, Manoel Duarte e Maria da Costa, «naturaes de Marmelete», e os avós, João Rodrigues e Maria da Encarnação, António Pires e Isabel de Freitas, todos do Marmelete.",
     "[documentado] Morreu em Odiáxere a 6 de fevereiro de 1804, «casado com Francisca Maria, do Monte Ruivo», com todos os sacramentos. Não fez testamento e foi sepultado na igreja de Odiáxere.",
     "[documentado] Um irmão mais velho, Manoel, nasceu nos Gralhos, no Marmelete, a 11 de outubro de 1755 (Marmelete B3, imagem 243).",
-    "[documentado] Outro irmão, Domingos, nasceu nos Gralhos a 6 de novembro de 1757 (Marmelete B4, imagem 12). Não sei se Joaquim nasceu antes ou depois dele."
+    "[documentado] Outro irmão, Domingos, nasceu nos Gralhos a 6 de novembro de 1757 (Marmelete B4, imagem 12). Não sei se Joaquim nasceu antes ou depois dele.",
+    "[documentado] Outro irmão, José, nasceu nos Gralhos a 29 de dezembro de 1759 (Marmelete B4, imagem 24). Não sei se Joaquim nasceu antes ou depois dele."
    ]
   },
   {
@@ -1833,7 +1834,8 @@ window.DADOS = {
     "[provável] Em 1755 nasceram mais dois sobrinhos: Ignacio, filho do irmão Pedro da Costa, a 13 de novembro, e Maria, filha da irmã Marianna Duarte e de André da Costa, a 3 de dezembro (Marmelete B3, imagem 244).",
     "[provável] Em fevereiro de 1756 a irmã Maria da Encarnação e João da Costa, moradores no Covão, batizaram o filho Vicente (Marmelete B3, imagem 245).",
     "[provável] Em março de 1757 a irmã Feliciana Duarte e o marido, Manoel de Freitas, irmão de Maria da Costa, batizaram o filho André (Marmelete B4, imagem 8).",
-    "[documentado] Em novembro de 1757, nos Gralhos, batizaram outro filho, Domingos, nascido a 6; o assento dá os mesmos quatro avós (Marmelete B4, imagem 12)."
+    "[documentado] Em novembro de 1757, nos Gralhos, batizaram outro filho, Domingos, nascido a 6; o assento dá os mesmos quatro avós (Marmelete B4, imagem 12).",
+    "[documentado] Em dezembro de 1759, nos Gralhos, batizaram outro filho, José, nascido a 29; o assento dá os mesmos quatro avós (Marmelete B4, imagem 24)."
    ]
   },
   {
@@ -1872,7 +1874,8 @@ window.DADOS = {
     "[provável] Em janeiro de 1757 o irmão Albano da Costa batizou a filha Izabel (Marmelete B4, imagem 6).",
     "[provável] Em março de 1757 o irmão Manoel de Freitas e a mulher, Feliciana Duarte, irmã de Manoel Duarte, batizaram o filho André (Marmelete B4, imagem 8).",
     "[documentado] Em novembro de 1757, nos Gralhos, batizaram outro filho, Domingos, nascido a 6; o assento dá os mesmos quatro avós (Marmelete B4, imagem 12).",
-    "[provável] Em janeiro de 1758 o irmão José da Costa de Freitas e a mulher, Francisca Rodrigues, batizaram a filha Maria nos Gralhos (Marmelete B4, imagem 14)."
+    "[provável] Em janeiro de 1758 o irmão José da Costa de Freitas e a mulher, Francisca Rodrigues, batizaram a filha Maria nos Gralhos (Marmelete B4, imagem 14).",
+    "[documentado] Em dezembro de 1759 nasceu o filho José, nos Gralhos; padrinhos José da Costa e Marianna de Freitas (Marmelete B4, imagem 24)."
    ]
   },
   {
@@ -2309,7 +2312,8 @@ window.DADOS = {
     "[provável] Outro neto em 1756: Vicente, filho da filha Maria da Encarnação e de João da Costa, nascido no Covão a 18 de fevereiro (Marmelete B3, imagem 245).",
     "[provável] Uma filha que eu não conhecia: Feliciana Duarte, casada com Manoel de Freitas, que batizou o filho André nos Gralhos em março de 1757 (Marmelete B4, imagem 8).",
     "[provável] Outra neta em setembro de 1757: uma filha da filha Marianna Duarte e de André da Costa, talvez Innocencia, nascida no Espigueiro (Marmelete B4, imagem 11).",
-    "[documentado] Outro neto em novembro de 1757: Domingos, filho de Manoel Duarte e Maria da Costa, nascido nos Gralhos a 6 (Marmelete B4, imagem 12)."
+    "[documentado] Outro neto em novembro de 1757: Domingos, filho de Manoel Duarte e Maria da Costa, nascido nos Gralhos a 6 (Marmelete B4, imagem 12).",
+    "[documentado] Outro neto em 1759: José, filho de Manoel Duarte e Maria da Costa, nascido nos Gralhos a 29 de dezembro (Marmelete B4, imagem 24)."
    ]
   },
   {
@@ -2357,7 +2361,8 @@ window.DADOS = {
     "[provável] Outro neto em 1756: Vicente, filho da filha Maria da Encarnação e de João da Costa, nascido no Covão a 18 de fevereiro (Marmelete B3, imagem 245).",
     "[provável] Uma filha que eu não conhecia: Feliciana Duarte, casada com Manoel de Freitas, que batizou o filho André nos Gralhos em março de 1757 (Marmelete B4, imagem 8).",
     "[provável] Outra neta em setembro de 1757: uma filha da filha Marianna Duarte e de André da Costa, talvez Innocencia, nascida no Espigueiro (Marmelete B4, imagem 11).",
-    "[documentado] Outro neto em novembro de 1757: Domingos, filho de Manoel Duarte e Maria da Costa, nascido nos Gralhos a 6 (Marmelete B4, imagem 12)."
+    "[documentado] Outro neto em novembro de 1757: Domingos, filho de Manoel Duarte e Maria da Costa, nascido nos Gralhos a 6 (Marmelete B4, imagem 12).",
+    "[documentado] Outro neto em 1759: José, filho de Manoel Duarte e Maria da Costa, nascido nos Gralhos a 29 de dezembro (Marmelete B4, imagem 24)."
    ]
   },
   {
@@ -2396,7 +2401,8 @@ window.DADOS = {
     "[provável] Outro neto em 1757: André, filho do filho Manoel de Freitas e de Feliciana Duarte, filha de João Rodrigues e Maria da Encarnação, nascido nos Gralhos a 23 de março (Marmelete B4, imagem 8).",
     "[provável] Mais duas netas nascidas a 25 de setembro de 1757: Izabel, filha da filha Guiteria de Jesus e de Vicente Marreyro, nos Gralhos, e uma filha do filho André da Costa e de Marianna Duarte, talvez Innocencia, no Espigueiro (Marmelete B4, imagem 11).",
     "[documentado] Outro neto em novembro de 1757: Domingos, filho de Manoel Duarte e Maria da Costa, nascido nos Gralhos a 6 (Marmelete B4, imagem 12).",
-    "[provável] Outra neta em 1758: Maria, filha do filho José da Costa de Freitas e de Francisca Rodrigues, nascida nos Gralhos a 26 de janeiro (Marmelete B4, imagem 14)."
+    "[provável] Outra neta em 1758: Maria, filha do filho José da Costa de Freitas e de Francisca Rodrigues, nascida nos Gralhos a 26 de janeiro (Marmelete B4, imagem 14).",
+    "[documentado] Outro neto em 1759: José, filho de Manoel Duarte e Maria da Costa, nascido nos Gralhos a 29 de dezembro (Marmelete B4, imagem 24)."
    ]
   },
   {
@@ -2444,7 +2450,8 @@ window.DADOS = {
     "[provável] Outro neto em 1757: André, filho do filho Manoel de Freitas e de Feliciana Duarte, filha de João Rodrigues e Maria da Encarnação, nascido nos Gralhos a 23 de março (Marmelete B4, imagem 8).",
     "[provável] Mais duas netas nascidas a 25 de setembro de 1757: Izabel, filha da filha Guiteria de Jesus e de Vicente Marreyro, nos Gralhos, e uma filha do filho André da Costa e de Marianna Duarte, talvez Innocencia, no Espigueiro (Marmelete B4, imagem 11).",
     "[documentado] Outro neto em novembro de 1757: Domingos, filho de Manoel Duarte e Maria da Costa, nascido nos Gralhos a 6 (Marmelete B4, imagem 12).",
-    "[provável] Outra neta em 1758: Maria, filha do filho José da Costa de Freitas e de Francisca Rodrigues, nascida nos Gralhos a 26 de janeiro (Marmelete B4, imagem 14)."
+    "[provável] Outra neta em 1758: Maria, filha do filho José da Costa de Freitas e de Francisca Rodrigues, nascida nos Gralhos a 26 de janeiro (Marmelete B4, imagem 14).",
+    "[documentado] Outro neto em 1759: José, filho de Manoel Duarte e Maria da Costa, nascido nos Gralhos a 29 de dezembro (Marmelete B4, imagem 24)."
    ]
   },
   {
@@ -6578,7 +6585,8 @@ window.DADOS = {
       "p-1745-batismo-luiz-filho-de-jose-da-costa-marianna-de-freitas",
       "p-1746-batismo-jose-filho-de-domingos-da-costa-maria-duarte-neto-de-manoel-duarte-maria-alvares",
       "p-1751-batismo-maria-filha-de-jose-da-costa-marianna-de-freitas",
-      "p-1759-batismo-jose-filho-de-xavier-duarte-vicencia-maria-neto-de-jose-da-costa-marianna-de-freitas"
+      "p-1759-batismo-jose-filho-de-xavier-duarte-vicencia-maria-neto-de-jose-da-costa-marianna-de-freitas",
+      "p-1759-batismo-jose-filho-de-manoel-duarte-maria-da-costa"
      ],
      "mesmosPais": true
     },
@@ -7319,9 +7327,9 @@ window.DADOS = {
     "p64",
     "p65"
    ],
-   "nome": "Manoel e Domingos",
+   "nome": "Manoel, Domingos e José",
    "relacao": "irmãos de Joaquim Duarte (32)",
-   "texto": "Filhos de Manoel Duarte e de Maria da Costa (64 e 65), moradores nos Gralhos, no Marmelete. Manoel nasceu a 11 de outubro de 1755; o assento dá os mesmos quatro avós do casamento de Joaquim Duarte em 1801. Os padrinhos foram José da Costa e a mulher, Anna Pereira(?), do Pé do Frio (Marmelete B3, imagem 243). Não sei se Manoel chegou a adulto. Domingos nasceu nos Gralhos a 6 de novembro de 1757; o assento volta a dar os mesmos quatro avós (Marmelete B4, imagem 12). Não sei se Domingos chegou a adulto.",
+   "texto": "Filhos de Manoel Duarte e de Maria da Costa (64 e 65), moradores nos Gralhos, no Marmelete. Manoel nasceu a 11 de outubro de 1755; o assento dá os mesmos quatro avós do casamento de Joaquim Duarte em 1801. Os padrinhos foram José da Costa e a mulher, Anna Pereira(?), do Pé do Frio (Marmelete B3, imagem 243). Não sei se Manoel chegou a adulto. Domingos nasceu nos Gralhos a 6 de novembro de 1757; o assento volta a dar os mesmos quatro avós (Marmelete B4, imagem 12). Não sei se Domingos chegou a adulto. José nasceu nos Gralhos a 29 de dezembro de 1759; o assento volta a dar os mesmos quatro avós, e os padrinhos foram José da Costa e a mulher, Marianna de Freitas, irmã provável da avó Izabel de Freitas (Marmelete B4, imagem 24). Não sei se José chegou a adulto.",
    "estado": "documentado",
    "membros": [
     {
@@ -7339,6 +7347,15 @@ window.DADOS = {
      "relacao": "irmão de Joaquim Duarte",
      "docs": [
       "p-1757-batismo-domingos-filho-de-manoel-duarte-maria-da-costa"
+     ],
+     "mesmosPais": true
+    },
+    {
+     "nome": "José",
+     "anos": "1759",
+     "relacao": "irmão de Joaquim Duarte",
+     "docs": [
+      "p-1759-batismo-jose-filho-de-manoel-duarte-maria-da-costa"
      ],
      "mesmosPais": true
     }
@@ -17492,6 +17509,44 @@ window.DADOS = {
    "duvidas": "O escrivão omitiu «filha». O lugar dos avós paternos lê-se «Padicas»; noutros assentos é Padescas. «Deste mesmo lugar» pode querer dizer a Giesteira ou o Marmelete: noutros assentos Domingos Pires e Francisca de Jesus são do lugar do Marmelete."
   },
   {
+   "id": "p-1759-batismo-jose-filho-de-manoel-duarte-maria-da-costa",
+   "lado": "paterno",
+   "ano": 1759,
+   "tipo": "Batismo",
+   "titulo": "Batismo de José, filho de Manoel Duarte e Maria da Costa, irmão de Joaquim Duarte, dos Gralhos",
+   "data": "Nascido a 29 de dezembro de 1759; santos óleos a 3 de janeiro de 1760",
+   "local": "Marmelete, Monchique (pais moradores nos Gralhos)",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B4, imagem 24, página direita (folha 27), último assento",
+   "link": "https://digitarq.arquivos.pt/details?id=21d4b04cf3834d848bf996fc720c27e4",
+   "imagens": [
+    {
+     "f": "1759-batismo-jose-filho-de-manoel-duarte-maria-da-costa-marmelete-b4-img024.jpg",
+     "legenda": "Imagem 24 do livro B4 de batismos do Marmelete, página direita, em baixo: batismo de José, filho de Manoel Duarte e de Maria da Costa, moradores nos Gralhos, nascido a 29 de dezembro de 1759, neto paterno de «João Rodrigues Duarte e de Maria da Encarnação, do Espigueiro» e materno de «Antonio Pires e de Izabel de Freytas, dos Grallos». Padrinhos: José da Costa e a mulher, Marianna de Freitas, dos Gralhos."
+    }
+   ],
+   "pessoas": [
+    "p32",
+    "p64",
+    "p65",
+    "p128",
+    "p129",
+    "p130",
+    "p131"
+   ],
+   "parentes": [
+    "r-irmaos-joaquim-duarte",
+    "r-maria-de-freitas"
+   ],
+   "estado": "documentado",
+   "nota": "Irmão de Joaquim Duarte (32): os pais e os quatro avós são os mesmos do casamento de Joaquim em 1801. É o terceiro filho de Manoel Duarte e Maria da Costa que encontro, depois de Manoel (1755) e Domingos (1757). A madrinha, Marianna de Freitas, é irmã provável da avó materna, Izabel de Freitas (131). O batismo de Joaquim ainda não apareceu.",
+   "transcricao": [
+    "[margem:] José",
+    "José, filho de Manoel Duarte e de sua legitima mulher Maria da Costa, moradores nos Grallos, limite desta freguezia do Marmelete, netto pela parte paterna de João Rodrigues Duarte e de Maria da Encarnação, do Espigueyro, e pela materna de Antonio Pires e de Izabel de Freytas, dos Grallos: nasceo aos vinte e nove dias do mez de Dezembro de mil sette centos e sincoenta e nove annos, e foy baptizado por mim o Padre Domingos Coelho de Almeyda, Cura desta Igreja de Nossa Senhora da Encarnação, Parochial de seos pays, e lhe puz os Santos Oleos aos tres dias do mez de Janeyro de mil sette centos e sessenta annos. Forão padrinhos José da Costa e sua mulher Marianna de Freytas, moradores nos Grallos: de que fiz este termo, que assigney dia ut supra.",
+    "O Cura Domingos Coelho de Almeyda"
+   ],
+   "duvidas": "Lê-se bem. O escrivão escreveu «neto» por cima de outra palavra, no início da terceira linha."
+  },
+  {
    "id": "p-1760-claudina",
    "lado": "paterno",
    "ano": 1760,
@@ -24936,7 +24991,7 @@ window.DADOS = {
     [
      "Batismos dos filhos de 64 e 65, entre eles Joaquim Duarte (32), e dos primos, depois de 1756",
      "Marmelete B4 (1756–1778), relido imagem a imagem com estes nomes; falta março e abril de 1756 entre o B3 e o B4",
-     "Em curso (imagens 1 a 24, de maio de 1756 a dezembro de 1759; a imagem 21 salta de fevereiro, na página esquerda, para setembro, na direita). Na imagem 3: Ignacio, filho de António da Costa e de Izabel Fernandes, neto de António Justo e Izabel Fernandes (276 e 277), nascido na Esmoitada a 5 de setembro de 1756 (documento publicado). Na imagem 4: Domingas, filha de Alexandre Duarte e Izabel Maria, bisneta de António Justo e Izabel Fernandes, nascida no Enxameador a 9 de dezembro de 1756 (documento publicado). Na imagem 5: Manoel, filho de Pedro Duarte e Faustina Marreyra, neto de Manoel Luiz e Maria Camacha (284 e 285), nascido na Mariola a 25 de dezembro de 1756 (documento publicado). Na imagem 6: Vicente, neto de Vicente Francisco e Ignez Duarte; Izabel, filha de Albano da Costa, prima direita de Joaquim Duarte; e Francisco, filho de Anna Camacha, neto de Manoel Luiz e Maria Camacha (documentos publicados). Na imagem 8: André, filho de Manoel de Freitas e Feliciana Duarte, duplamente primo direito de Joaquim Duarte, e Ignacio, bisneto de António Justo e Izabel Fernandes (documentos publicados). Na imagem 9: Marianna, filha de Simão Duarte e Catherina Vicente, neta de Manoel Luiz e Maria Camacha e de Vicente Francisco e Maria Rodrigues (documento publicado). Na imagem 10: Maria, filha de José da Costa, irmão provável de Ponciano da Costa (documento publicado). Na imagem 11: Izabel, filha de Guiteria de Jesus e Vicente Marreyro, e uma filha de André da Costa e Marianna Duarte, talvez Innocencia, ambas primas direitas de Joaquim Duarte (documentos publicados). Na imagem 12: Domingos, filho de Manoel Duarte e Maria da Costa, irmão de Joaquim Duarte, nascido a 6 de novembro de 1757, e o fim do batismo de Maria, filha de Paulo Vicente e Barbara Duarte (documentos publicados). Na imagem 13: Manoel, filho de Jacinto Duarte e Maria Fernandes, bisneto de António Justo e Izabel Fernandes (documento publicado). Na imagem 14: Maria, filha de José da Costa de Freitas, prima direita de Joaquim Duarte (documento publicado). Na imagem 16: Suzana, neta de Domingos Alvares e Gracia Dias, e Gertrudes, neta de António da Costa e Izabel Fernandes (documentos publicados). Na imagem 19: Barbara, neta de António da Costa e Izabel Fernandes (documento publicado). Na imagem 20: Julião, neto de António Justo e Izabel Fernandes (documento publicado). Na imagem 21: José, neto de José da Costa e Mariana de Freitas, e Ignácia, filha de Domingos Alves e Maria de São João (documentos publicados). Na imagem 22: Catherina, bisneta, e Thereza, neta de António Justo e Izabel Fernandes (documentos publicados). Na imagem 24: Joanna, bisneta de António Justo e Izabel Fernandes, e Francisca, neta de Domingos Pires e Francisca de Jesus (documentos publicados)."
+     "Em curso (imagens 1 a 24, de maio de 1756 a dezembro de 1759; a imagem 21 salta de fevereiro, na página esquerda, para setembro, na direita). Na imagem 3: Ignacio, filho de António da Costa e de Izabel Fernandes, neto de António Justo e Izabel Fernandes (276 e 277), nascido na Esmoitada a 5 de setembro de 1756 (documento publicado). Na imagem 4: Domingas, filha de Alexandre Duarte e Izabel Maria, bisneta de António Justo e Izabel Fernandes, nascida no Enxameador a 9 de dezembro de 1756 (documento publicado). Na imagem 5: Manoel, filho de Pedro Duarte e Faustina Marreyra, neto de Manoel Luiz e Maria Camacha (284 e 285), nascido na Mariola a 25 de dezembro de 1756 (documento publicado). Na imagem 6: Vicente, neto de Vicente Francisco e Ignez Duarte; Izabel, filha de Albano da Costa, prima direita de Joaquim Duarte; e Francisco, filho de Anna Camacha, neto de Manoel Luiz e Maria Camacha (documentos publicados). Na imagem 8: André, filho de Manoel de Freitas e Feliciana Duarte, duplamente primo direito de Joaquim Duarte, e Ignacio, bisneto de António Justo e Izabel Fernandes (documentos publicados). Na imagem 9: Marianna, filha de Simão Duarte e Catherina Vicente, neta de Manoel Luiz e Maria Camacha e de Vicente Francisco e Maria Rodrigues (documento publicado). Na imagem 10: Maria, filha de José da Costa, irmão provável de Ponciano da Costa (documento publicado). Na imagem 11: Izabel, filha de Guiteria de Jesus e Vicente Marreyro, e uma filha de André da Costa e Marianna Duarte, talvez Innocencia, ambas primas direitas de Joaquim Duarte (documentos publicados). Na imagem 12: Domingos, filho de Manoel Duarte e Maria da Costa, irmão de Joaquim Duarte, nascido a 6 de novembro de 1757, e o fim do batismo de Maria, filha de Paulo Vicente e Barbara Duarte (documentos publicados). Na imagem 13: Manoel, filho de Jacinto Duarte e Maria Fernandes, bisneto de António Justo e Izabel Fernandes (documento publicado). Na imagem 14: Maria, filha de José da Costa de Freitas, prima direita de Joaquim Duarte (documento publicado). Na imagem 16: Suzana, neta de Domingos Alvares e Gracia Dias, e Gertrudes, neta de António da Costa e Izabel Fernandes (documentos publicados). Na imagem 19: Barbara, neta de António da Costa e Izabel Fernandes (documento publicado). Na imagem 20: Julião, neto de António Justo e Izabel Fernandes (documento publicado). Na imagem 21: José, neto de José da Costa e Mariana de Freitas, e Ignácia, filha de Domingos Alves e Maria de São João (documentos publicados). Na imagem 22: Catherina, bisneta, e Thereza, neta de António Justo e Izabel Fernandes (documentos publicados). Na imagem 24: Joanna, bisneta de António Justo e Izabel Fernandes, e Francisca, neta de Domingos Pires e Francisca de Jesus (documentos publicados). Também na imagem 24: José, filho de 64 e 65 e irmão de Joaquim Duarte, nascido nos Gralhos a 29 de dezembro de 1759 (documento publicado)."
     ],
     [
      "Manuel Gomes de Figueiredo e Maria do Céu, pais do avô paterno",
