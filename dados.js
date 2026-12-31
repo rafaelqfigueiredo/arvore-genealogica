@@ -4143,7 +4143,8 @@ window.DADOS = {
     "[provável] Outra bisneta em 1798: Marianna, irmã de Manoel, filha de Genoveva Maria (a filha de Manoel Fernandes e Marianna de Jesus nascida em 1760) e de António Joaquim, nascida na Malhada Velha a 11 de novembro (Marmelete B6, imagem 31).",
     "[provável] Um bisneto provável em 1800: Mathias, filho de José Fernandes e Thereza de Jesus, do Pacil, neto paterno de «Manoel Fernandes, e de Marianna de Jezus» (Marmelete B6, imagem 46).",
     "[provável] Outro trineto em 1801: José, irmão de Catharina (1796) e Joaquim (1798), filho de Genoveva Maria e de Manoel Vicente, nascido na Malhada Velha a 8 de janeiro (Marmelete B6, imagem 58).",
-    "[provável] Outra trineta provável em janeiro de 1803: Maria, filha de José da Costa (filho de Ignácio da Costa e Maria Duarte) e de Anna Maria, filha de Timotheo Rodrigues e Joanna Maria, nascida na Malhada Velha a 18 de janeiro (Marmelete B6, imagem 78)."
+    "[provável] Outra trineta provável em janeiro de 1803: Maria, filha de José da Costa (filho de Ignácio da Costa e Maria Duarte) e de Anna Maria, filha de Timotheo Rodrigues e Joanna Maria, nascida na Malhada Velha a 18 de janeiro (Marmelete B6, imagem 78).",
+    "[provável] Em abril de 1804 Manoel Vicente e Genoveva Maria, da Malhada Velha, batizaram a filha Maria, neta materna de «Ignacio da Costa e de Maria Duarte» (Marmelete B7, imagem 18)."
    ]
   },
   {
@@ -4200,7 +4201,8 @@ window.DADOS = {
     "[provável] Outra bisneta em 1798: Marianna, irmã de Manoel, filha de Genoveva Maria (a filha de Manoel Fernandes e Marianna de Jesus nascida em 1760) e de António Joaquim, nascida na Malhada Velha a 11 de novembro (Marmelete B6, imagem 31).",
     "[provável] Um bisneto provável em 1800: Mathias, filho de José Fernandes e Thereza de Jesus, do Pacil, neto paterno de «Manoel Fernandes, e de Marianna de Jezus» (Marmelete B6, imagem 46).",
     "[provável] Outro trineto em 1801: José, irmão de Catharina (1796) e Joaquim (1798), filho de Genoveva Maria e de Manoel Vicente, nascido na Malhada Velha a 8 de janeiro (Marmelete B6, imagem 58).",
-    "[provável] Outra trineta provável em janeiro de 1803: Maria, filha de José da Costa (filho de Ignácio da Costa e Maria Duarte) e de Anna Maria, filha de Timotheo Rodrigues e Joanna Maria, nascida na Malhada Velha a 18 de janeiro (Marmelete B6, imagem 78)."
+    "[provável] Outra trineta provável em janeiro de 1803: Maria, filha de José da Costa (filho de Ignácio da Costa e Maria Duarte) e de Anna Maria, filha de Timotheo Rodrigues e Joanna Maria, nascida na Malhada Velha a 18 de janeiro (Marmelete B6, imagem 78).",
+    "[provável] Em abril de 1804 Manoel Vicente e Genoveva Maria, da Malhada Velha, batizaram a filha Maria, neta materna de «Ignacio da Costa e de Maria Duarte» (Marmelete B7, imagem 18)."
    ]
   },
   {
@@ -6654,7 +6656,8 @@ window.DADOS = {
       "p-1796-batismo-catharina-filha-de-manoel-vicente-genoveva-maria-neta-de-ignacio-da-costa-maria-duarte",
       "p-1798-batismo-joaquim-filho-de-manoel-vicente-genoveva-maria-neto-de-ignacio-da-costa-maria-duarte",
       "p-1801-batismo-jose-filho-de-manoel-vicente-genoveva-maria-neto-de-ignacio-da-costa-maria-duarte",
-      "p-1803-batismo-maria-filha-de-jose-da-costa-anna-maria-neta-de-ignacio-da-costa-maria-duarte-timotheo-rodrigues-joanna-maria"
+      "p-1803-batismo-maria-filha-de-jose-da-costa-anna-maria-neta-de-ignacio-da-costa-maria-duarte-timotheo-rodrigues-joanna-maria",
+      "p-1804-batismo-maria-filha-de-manoel-vicente-genoveva-maria-neta-de-ignacio-da-costa-maria-duarte"
      ],
      "mesmosPais": true
     },
@@ -7302,7 +7305,8 @@ window.DADOS = {
       "p-1778-batismo-manoel-filho-de-joao-rodrigues-maria-duarte-neto-de-joao-rodrigues-victoria-dias-vicente-francisco-ignez-duarte",
       "p-1798-batismo-joaquim-filho-de-manoel-vicente-genoveva-maria-neto-de-ignacio-da-costa-maria-duarte",
       "p-1801-batismo-jose-filho-de-manoel-vicente-genoveva-maria-neto-de-ignacio-da-costa-maria-duarte",
-      "p-1803-batismo-maria-filha-de-jose-da-costa-anna-maria-neta-de-ignacio-da-costa-maria-duarte-timotheo-rodrigues-joanna-maria"
+      "p-1803-batismo-maria-filha-de-jose-da-costa-anna-maria-neta-de-ignacio-da-costa-maria-duarte-timotheo-rodrigues-joanna-maria",
+      "p-1804-batismo-maria-filha-de-manoel-vicente-genoveva-maria-neta-de-ignacio-da-costa-maria-duarte"
      ],
      "mesmosPais": true
     },
@@ -40331,6 +40335,44 @@ window.DADOS = {
    "duvidas": "Leio bem «Gemios», a mãe, os Três Figos, os quatro avós, as datas e o padrinho. Leio com dúvida o apelido do pai, escrito abreviado («Fern.s»?), e o sítio dos avós maternos («Monte da Jorda»?). Não leio a palavra a seguir ao nome da madrinha; pode ser «da Costa»: em 1800 e 1804 um Ignácio Duarte e Maria da Costa moravam nos Três Figos."
   },
   {
+   "id": "p-1804-batismo-maria-filha-de-manoel-vicente-genoveva-maria-neta-de-ignacio-da-costa-maria-duarte",
+   "lado": "paterno",
+   "ano": 1804,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Maria, filha de Manoel Vicente e Genoveva Maria, da Malhada Velha, neta de Ignácio da Costa e Maria Duarte",
+   "data": "Nasceu a 30 de março de 1804; batizada a 7(?) de abril de 1804",
+   "local": "Malhada Velha, Marmelete (Monchique)",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B7, imagem 18, página da esquerda, primeiro registo",
+   "link": "https://digitarq.arquivos.pt/details?id=d582770ab5364363bce0e4548bd9f300",
+   "imagens": [
+    {
+     "f": "1804-batismo-maria-filha-de-manoel-vicente-genoveva-maria-marmelete-b7-img18.jpg",
+     "legenda": "Imagem 18 do livro B7 de batismos do Marmelete, página da esquerda, em cima: Maria, filha de Manoel Vicente e da mulher, Genoveva Maria, moradores na Malhada Velha; neta paterna de Domingos Vicente e de Marcelina de Jesus, do Giraldo(?), e materna de Ignácio da Costa e de Maria Duarte, da Malhada Velha. Nasceu a 30 de março de 1804 e foi batizada a 7(?) de abril pelo coadjutor, António Xavier de Moura. Padrinho: José Rodrigues, da Pereira(?), freguesia de Monchique."
+    }
+   ],
+   "pessoas": [
+    "p366",
+    "p367",
+    "p183",
+    "p276",
+    "p277"
+   ],
+   "parentes": [
+    "r-zacharias",
+    "r-vicente-francisco"
+   ],
+   "estado": "provável",
+   "nota": "Não é da linha direta. Irmã de Catharina (1796), Joaquim (1798) e José (1801): os mesmos pais, a Malhada Velha e os mesmos avós. Este assento dá por fim o nome da avó materna, Maria Duarte, que em 1801 ficou por escrever: confirma que Genoveva é a filha de Ignácio da Costa e Maria Duarte nascida em 1772. Ignácio da Costa é neto de Domingos Pires e Francisca de Jesus (366 e 367) e Maria Duarte é neta provável de António Justo e Izabel Fernandes (276 e 277): Maria é assim trineta provável dos dois casais.",
+   "transcricao": [
+    "[margem:] Maria",
+    "[margem, mais abaixo:] Pôr os S.tos Oleos. Moura",
+    "Maria filha de Manoel Vicente, e de sua legitima mulher Genoveva Maria, moradores na Malhada Velha, limite desta freguezia de Marmelete. Netta paterna de Domingos Vicente, e de Marcelina de Jesus, do Giraldo(?), limite desta mesma freguezia; e materna de Ignacio da Costa, e de Maria Duarte, da Malhada Velha, Pays e Avós todos lavradores: nasceo aos trinta dias do mez de Março de mil oito centos e quatro annos, e foi solemnemente baptizada por mim abaixo assignado aos sete(?) dias do mez de Abril da mesma era supra, nesta Igreja de Nossa Senhora da Encarnação, Parochial de seus Pays: Sendo Padrinho José Rodrigues da Pereira(?), freguezia de Monchique; de que para constar fiz este termo, que assignei no mesmo dia supra",
+    "Coadjutor",
+    "O P.e Antonio X.er de Moura"
+   ],
+   "duvidas": "Leio bem a criança, os pais, a Malhada Velha, os quatro avós e o nascimento. Leio com dúvida o dia do batismo («sete»?), o sítio dos avós paternos («Giraldo»?) e a terra do padrinho («Pereira»?). A nota da margem, «Pôr os Santos Óleos», assinada «Moura», deve querer dizer que os santos óleos foram postos noutro dia."
+  },
+  {
    "id": "p-1805-casamento",
    "lado": "paterno",
    "ano": 1805,
@@ -45952,7 +45994,7 @@ window.DADOS = {
     [
      "Batismos dos parentes de 1803 a 1808",
      "Marmelete B7 (1803–1808), imagem a imagem",
-     "Em curso: lidas as imagens 3 a 17 (julho de 1803 a abril de 1804). As imagens 3 a 8 são a cópia, mandada fazer em julho de 1803, dos assentos de novembro de 1802 a junho de 1803 do livro anterior, já lidos no B6. Na imagem 10: Josefa, filha de Joaquim de São José, neta de Paulo Vicente e Barbara Duarte (documento publicado). Ainda na imagem 10: Thereza, filha de Manoel Rodrigues e Maria da Encarnação, neta de José de Freitas e Francisca Rodrigues (documento publicado). Na imagem 11: Christina, filha de Francisco Paulo e Maria Joaquina, neta de Paulo Vicente e Barbara Duarte (documento publicado). Ainda na imagem 11: Anna, filha de António Fernandes, irmão de Ignácia Maria (35), e de Izabel Josefa (documento publicado). Na imagem 12: Maria, filha de José Duarte e Maria Thereza, neta de José António do Val de Leão e Izabel Duarte (documento publicado)."
+     "Em curso: lidas as imagens 3 a 18 (julho de 1803 a abril de 1804). As imagens 3 a 8 são a cópia, mandada fazer em julho de 1803, dos assentos de novembro de 1802 a junho de 1803 do livro anterior, já lidos no B6. Na imagem 10: Josefa, filha de Joaquim de São José, neta de Paulo Vicente e Barbara Duarte (documento publicado). Ainda na imagem 10: Thereza, filha de Manoel Rodrigues e Maria da Encarnação, neta de José de Freitas e Francisca Rodrigues (documento publicado). Na imagem 11: Christina, filha de Francisco Paulo e Maria Joaquina, neta de Paulo Vicente e Barbara Duarte (documento publicado). Ainda na imagem 11: Anna, filha de António Fernandes, irmão de Ignácia Maria (35), e de Izabel Josefa (documento publicado). Na imagem 12: Maria, filha de José Duarte e Maria Thereza, neta de José António do Val de Leão e Izabel Duarte (documento publicado)."
     ]
    ],
    "armadilhas": [
