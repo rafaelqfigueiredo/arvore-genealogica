@@ -6572,7 +6572,8 @@ window.DADOS = {
      "docs": [
       "p-1797-batismo-roza-thereza-filha-de-luiz-jose-valentina-maria-neta-de-jose-rodrigues-andrez-vicencia-maria",
       "p-1799-batismo-anna-filha-de-luiz-jose-jacinta-antonia-neta-de-jose-rodrigues-vicencia-maria",
-      "p-1802-batismo-francisco-filho-de-luiz-jose-neto-de-jose-rodrigues-vicencia-maria-domingos-francisco-antonia-maria"
+      "p-1802-batismo-francisco-filho-de-luiz-jose-neto-de-jose-rodrigues-vicencia-maria-domingos-francisco-antonia-maria",
+      "p-1804-batismo-violante-filha-de-luiz-jose-neta-de-jose-rodrigues-andrez-vicencia-maria-domingos-francisco-antonia-maria"
      ]
     }
    ]
@@ -40408,6 +40409,41 @@ window.DADOS = {
    "duvidas": "Leio bem a criança, os pais, o Zebro, os quatro avós, Marianes, o batismo a 25 e os padrinhos. Leio com dúvida o dia do nascimento («dezasete»?) e o apelido do avô paterno («Queiroga Varejão»?)."
   },
   {
+   "id": "p-1804-batismo-violante-filha-de-luiz-jose-neta-de-jose-rodrigues-andrez-vicencia-maria-domingos-francisco-antonia-maria",
+   "lado": "paterno",
+   "ano": 1804,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Violante, filha de Luiz José e de Jacinta Antónia, da Rua Nova, neta de José Rodrigues Andrez e Vicência Maria",
+   "data": "Nascida a 8 de maio de 1804; batizada a 15",
+   "local": "Marmelete, Monchique (Rua Nova)",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B7, imagem 19, página direita, segundo assento",
+   "link": "https://digitarq.arquivos.pt/details?id=d582770ab5364363bce0e4548bd9f300",
+   "imagens": [
+    {
+     "f": "1804-batismo-violante-filha-de-luiz-jose-marmelete-b7-img19.jpg",
+     "legenda": "Imagem 19 do livro B7 de batismos do Marmelete, página direita, em baixo: Violante, filha de Luiz José e de Jacinta Antónia, moradores na Rua Nova; neta paterna de José Rodrigues Andrez e de Vicência Maria, e materna de Domingos Francisco e de Antónia Maria, do Moinho de Cima. Nasceu a 8 de maio de 1804 e foi batizada a 15 pelo coadjutor António Xavier de Moura. Padrinhos: José Rodrigues e a irmã, Thereza Maria, filhos de Manoel Rodrigues e de Vicência Maria, do Pacil."
+    }
+   ],
+   "pessoas": [
+    "p182",
+    "p183",
+    "p91",
+    "p45"
+   ],
+   "parentes": [
+    "r-irmaos-vicencia"
+   ],
+   "estado": "provável",
+   "nota": "Não é da linha direta. Irmã de Roza Thereza (1797), Anna (1799) e Francisco (1802): o pai é outra vez Luiz José, da Rua Nova, a mãe Jacinta Antónia, e os quatro avós são os mesmos. Aqui o avô paterno tem o nome completo, José Rodrigues Andrez. Os padrinhos, José Rodrigues e Thereza Maria, são filhos de Manoel Rodrigues e de Vicência Maria, os nomes de 90 e 91; se Luiz José for irmão de Maria Vicência (91), são primos direitos de Violante, e Thereza Maria deve ser Thereza Maria Pacheca (45).",
+   "transcricao": [
+    "[margem:] Violante",
+    "Violante filha de Luiz José, e de sua legitima mulher Jacinta Antonia, moradores na Rua Nova limite desta freguezia de Marmelete; netta paterna de José Rodrigues Andrez, e de Vicencia Maria do dito sitio, e materna de Domingos Francisco, e de Antonia Maria do Moinho de Sima desta mesma freguezia, Pays estes todos lavradores; nasceo aos oito dias do mez de Mayo de mil e oito centos e quatro annos; foi solemnemente baptizada e ungida por mim abaixo assignado Coadjutor nesta Igreja de [Marmelete?] aos quinze dias do dito mez e era supra Parochial de Nossa Senhora da Encarnação; sendo Padrinhos José Rodrigues, e sua irmã Thereza Maria, solteiros(?), filhos de Manoel Rodrigues, e Vicencia Maria do Pacil limite desta freguezia de Marmelete. De que para constar fiz este termo, que assignei no mesmo dia supra.",
+    "Coadjutor",
+    "O P.e Antonio X.er de Moura"
+   ],
+   "duvidas": "Leio bem a criança, os pais, os quatro avós, as datas e os padrinhos. A ligação do avô paterno, José Rodrigues Andrez, a José Rodrigues (182) é provável pelos nomes, pela Rua Nova e pelos irmãos, mas não está provada. Não leio com segurança a palavra antes de «filhos» (leio «solteiros») nem o sítio da avó paterna («do dito sítio»). A palavra «Pacil» é a forma que leio para o sítio dos padrinhos."
+  },
+  {
    "id": "p-1805-casamento",
    "lado": "paterno",
    "ano": 1805,
@@ -46029,7 +46065,7 @@ window.DADOS = {
     [
      "Batismos dos parentes de 1803 a 1808",
      "Marmelete B7 (1803–1808), imagem a imagem",
-     "Em curso: lidas as imagens 3 a 18 (julho de 1803 a abril de 1804). As imagens 3 a 8 são a cópia, mandada fazer em julho de 1803, dos assentos de novembro de 1802 a junho de 1803 do livro anterior, já lidos no B6. Na imagem 10: Josefa, filha de Joaquim de São José, neta de Paulo Vicente e Barbara Duarte (documento publicado). Ainda na imagem 10: Thereza, filha de Manoel Rodrigues e Maria da Encarnação, neta de José de Freitas e Francisca Rodrigues (documento publicado). Na imagem 11: Christina, filha de Francisco Paulo e Maria Joaquina, neta de Paulo Vicente e Barbara Duarte (documento publicado). Ainda na imagem 11: Anna, filha de António Fernandes, irmão de Ignácia Maria (35), e de Izabel Josefa (documento publicado). Na imagem 12: Maria, filha de José Duarte e Maria Thereza, neta de José António do Val de Leão e Izabel Duarte (documento publicado)."
+     "Em curso: lidas as imagens 3 a 19 (julho de 1803 a maio de 1804). As imagens 3 a 8 são a cópia, mandada fazer em julho de 1803, dos assentos de novembro de 1802 a junho de 1803 do livro anterior, já lidos no B6. Na imagem 10: Josefa, filha de Joaquim de São José, neta de Paulo Vicente e Barbara Duarte (documento publicado). Ainda na imagem 10: Thereza, filha de Manoel Rodrigues e Maria da Encarnação, neta de José de Freitas e Francisca Rodrigues (documento publicado). Na imagem 11: Christina, filha de Francisco Paulo e Maria Joaquina, neta de Paulo Vicente e Barbara Duarte (documento publicado). Ainda na imagem 11: Anna, filha de António Fernandes, irmão de Ignácia Maria (35), e de Izabel Josefa (documento publicado). Na imagem 12: Maria, filha de José Duarte e Maria Thereza, neta de José António do Val de Leão e Izabel Duarte (documento publicado)."
     ]
    ],
    "armadilhas": [
