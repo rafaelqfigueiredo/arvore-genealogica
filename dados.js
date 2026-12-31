@@ -3435,7 +3435,8 @@ window.DADOS = {
     "[documentado] Em agosto de 1781 a filha Maria Vicência e Manoel Rodrigues batizaram o filho José, neto materno de «José Rodrigues e Vicencia Maria moradores na Rua nova» (Marmelete B5, imagem 24).",
     "[provável] Em novembro de 1789 nasceu o neto José, filho de Daniel Rodrigues e Claudina(?) Maria, na Malhada Velha; o assento chama aos avós paternos «José Rodrigues e Vicencia Maria» (Marmelete B5, imagem 82).",
     "[provável] Em dezembro de 1795 nasceu a neta Vicência, filha de Daniel Rodrigues e Claudina Maria; o assento chama aos avós paternos «José Rodrigues Andrez» e «Vicencia Maria da Rua nova» (Marmelete B5, imagem 142).",
-    "[provável] Em fevereiro de 1796 os filhos Manoel e Joanna Maria, solteiros, foram padrinhos no Marmelete; o assento nomeia os pais, «José Rodriguez e Vicencia Maria, moradores no Sitio da Rua Nova», sem os dar por defuntos (Marmelete B5, imagem 145)."
+    "[provável] Em fevereiro de 1796 os filhos Manoel e Joanna Maria, solteiros, foram padrinhos no Marmelete; o assento nomeia os pais, «José Rodriguez e Vicencia Maria, moradores no Sitio da Rua Nova», sem os dar por defuntos (Marmelete B5, imagem 145).",
+    "[provável] Em março de 1779 foram padrinhos, no Marmelete, de Maria, filha de Domingos Gonçalves e Monica Maria, dos Gralhos; o assento chama-lhes «José Rodrigues e sua mulher Vicencia Maria moradores na Rua Nova» (Marmelete B5, imagem 8)."
    ]
   },
   {
@@ -3472,7 +3473,8 @@ window.DADOS = {
     "[provável] Em junho de 1789 nasceu João, neto da irmã provável Marianna de Jesus e de Manoel Fernandes, filho de José Fernandes e Victoria Maria, do Pacil (Marmelete B5, imagem 81).",
     "[provável] Em novembro de 1789 nasceu o neto José, filho de Daniel Rodrigues e Claudina(?) Maria, na Malhada Velha; o assento chama aos avós paternos «José Rodrigues e Vicencia Maria» (Marmelete B5, imagem 82).",
     "[provável] Em dezembro de 1795 nasceu a neta Vicência, filha de Daniel Rodrigues e Claudina Maria; o assento chama aos avós paternos «José Rodrigues Andrez» e «Vicencia Maria da Rua nova» (Marmelete B5, imagem 142).",
-    "[provável] Em fevereiro de 1796 os filhos Manoel e Joanna Maria, solteiros, foram padrinhos no Marmelete; o assento nomeia os pais, «José Rodriguez e Vicencia Maria, moradores no Sitio da Rua Nova», sem os dar por defuntos (Marmelete B5, imagem 145)."
+    "[provável] Em fevereiro de 1796 os filhos Manoel e Joanna Maria, solteiros, foram padrinhos no Marmelete; o assento nomeia os pais, «José Rodriguez e Vicencia Maria, moradores no Sitio da Rua Nova», sem os dar por defuntos (Marmelete B5, imagem 145).",
+    "[provável] Em março de 1779 foram padrinhos, no Marmelete, de Maria, filha de Domingos Gonçalves e Monica Maria, dos Gralhos; o assento chama-lhes «José Rodrigues e sua mulher Vicencia Maria moradores na Rua Nova» (Marmelete B5, imagem 8)."
    ]
   },
   {
@@ -28752,6 +28754,35 @@ window.DADOS = {
    "duvidas": "Lê-se bem, menos o nome da madrinha e o sítio dos padrinhos. O mês do nascimento lê-se «Dezembro»; o batismo foi a 4 de janeiro de 1779."
   },
   {
+   "id": "p-1779-batismo-maria-filha-de-domingos-goncalves-monica-maria-padrinhos-jose-rodrigues-vicencia-maria",
+   "lado": "paterno",
+   "ano": 1779,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Maria, filha de Domingos Gonçalves e Monica Maria, dos Gralhos: padrinhos José Rodrigues e a mulher, Vicência Maria, da Rua Nova",
+   "data": "Nascida a 6 de março de 1779; batizada a 12",
+   "local": "Marmelete, Monchique",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B5, imagem 8, página esquerda, segundo assento",
+   "link": "https://digitarq.arquivos.pt/details?id=29bc6a2f369e49de987dba1ad5faaf81",
+   "imagens": [
+    {
+     "f": "1779-batismo-maria-filha-de-domingos-goncalves-monica-maria-padrinhos-jose-rodrigues-vicencia-maria-marmelete-b5-img8.jpg",
+     "legenda": "Imagem 8 do livro B5 de batismos do Marmelete, página esquerda, segundo assento: Maria, filha de Domingos Gonçalves e Monica Maria, do sítio dos Gralhos. Padrinhos: «José Rodrigues e sua mulher Vicencia Maria moradores na Rua Nova desta freguezia»."
+    }
+   ],
+   "pessoas": [
+    "p182",
+    "p183"
+   ],
+   "parentes": [],
+   "estado": "provável",
+   "nota": "Não é da linha direta, e a criança não é parente. O assento importa pelos padrinhos: José Rodrigues e a mulher, Vicência Maria, moradores na Rua Nova, que devem ser José Rodrigues Andrez e Vicência de Jesus (182 e 183). O nome dos dois e o sítio da Rua Nova são os mesmos dos assentos dos filhos deles. Mostra que em março de 1779 ambos estavam vivos. A família da criança voltou a escolher a família deles: em 1796 Manoel e Joanna Maria, filhos de José Rodrigues e Vicência Maria, foram padrinhos de um neto de Domingos Gonçalves e Monica Maria, filho de outro Domingos Gonçalves, dos Gralhos.",
+   "transcricao": [
+    "Maria filha de Domingos Gonçalves e de sua legitima mulher Monica Maria moradores no sitio dos Gralhos limitte desta freguezia do Lugar do Marmelete, netta paterna de Domingos Gonçalves e Sebastiana [Nunes?] naturais da villa nova de Monchique, e materna de Ignacio Rodrigues e Marianna de Santo José, [também?] do sitio dos Gralhos: nasceo aos seis dias do mez de Março da era de mil sete centos e setenta e nove annos, e foi baptizada por mim o Padre Diogo Pires Aguiar Coadjutor nesta Parochial Igreja, e lhe puz os Santos Oleos aos doze dias do ditto mez e era supra. Forão Padrinhos José Rodrigues e sua mulher Vicencia Maria moradores na Rua Nova desta freguezia de que fiz este termo que asignei dia ut supra.",
+    "O Coadj.or Diogo Pires Aguiar"
+   ],
+   "duvidas": "Leio bem a criança, os pais, as datas e os padrinhos. Leio com dúvida o apelido da avó paterna, Sebastiana, e a palavra antes de «sitio dos Gralhos» nos avós maternos. O assento não diz que os padrinhos são José Rodrigues Andrez e Vicência de Jesus: concluo-o pelo nome e pelo sítio."
+  },
+  {
    "id": "p-1780-casamento",
    "lado": "paterno",
    "ano": 1780,
@@ -33973,7 +34004,7 @@ window.DADOS = {
     "r-irmaos-vicencia"
    ],
    "estado": "provável",
-   "nota": "Não é da linha direta, e a criança não é parente. O assento importa pelos padrinhos: Manoel Rodrigues e a irmã Joanna Maria, solteiros, filhos de José Rodrigues e Vicência Maria, da Rua Nova (182 e 183). Devem ser Manoel, nascido em 1768, e Joanna, nascida em 1774, irmãos de Maria Vicência (91). Mostra que em fevereiro de 1796 ambos estavam vivos e por casar, e que José Rodrigues e Vicência Maria são nomeados sem «defuntos». O começo do assento está no fim da página direita da imagem 144; não pus essa parte, que só tem os pais e os avós paternos da criança.",
+   "nota": "Não é da linha direta, e a criança não é parente. O assento importa pelos padrinhos: Manoel Rodrigues e a irmã Joanna Maria, solteiros, filhos de José Rodrigues e Vicência Maria, da Rua Nova (182 e 183). Devem ser Manoel, nascido em 1768, e Joanna, nascida em 1774, irmãos de Maria Vicência (91). Mostra que em fevereiro de 1796 ambos estavam vivos e por casar, e que José Rodrigues e Vicência Maria são nomeados sem «defuntos». O começo do assento está no fim da página direita da imagem 144; não pus essa parte, que só tem os pais e os avós paternos da criança. Em março de 1779 José Rodrigues e Vicência Maria, da Rua Nova, já tinham sido padrinhos de Maria, filha de Domingos Gonçalves e Monica Maria, dos Gralhos, que deve ser irmã do pai desta criança (Marmelete B5, imagem 8).",
    "transcricao": [
     "[imagem 144, resumo:] Manoel filho legitimo de Domingos Gonçalves, e de sua mulher Sebastiana de Jesus, esta natural do Sitio do Besteiro, e aquelle natural do Sitio dos Gralhos, onde são moradores, desta Freguezia do Marmelete; neto paterno de outro Domingos Gonçalves, natural da Villa e Freguezia de Monchique, e de Monica Maria, natural do ditto",
     "[imagem 145:] Sitio dos Gralhos, onde forão moradores; e Materno de Joaquim de São José, natural do Sitio do Besteiro, e de Catharina de Jesus, natural do Sitio da Ameixieira, e moradores que forão no mesmo Sitio do Besteiro, ambos desta ditta Freguezia: Nasceo aos dezaseis dias do mez de Fevereiro do anno de mil sette centos noventa e seis, e no dia vinte e tres do mesmo mez foi solemnemente baptizado e ungido por mim abaixo assignado nesta Igreja de Nossa Senhora da Incarnação, Paroquial de seus Paiz; sendo Padrinhos Manoel Rodriguez, e sua Irmã Joanna Maria, ambos Solteiros, e filhos de maior idade de José Rodriguez e Vicencia Maria, moradores no Sitio da Rua Nova desta mesma Freguezia; de que fiz este assento que assignei no dia supra.",
