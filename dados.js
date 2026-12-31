@@ -2100,7 +2100,8 @@ window.DADOS = {
     "[documentado] Uma sobrinha-neta em 1795: Thereza, filha de Manoel Justo, neta de António Justo e Izidora Maria, nascida a 4 de março (Marmelete B5, imagem 132).",
     "[documentado] Natural do sítio do Cotofo, onde morou com Bartholomeu Dias, segundo o batismo do neto Alexandre em 1796 (Marmelete B5, imagem 146).",
     "[documentado] Outra sobrinha-neta em 1796: Thereza, filha de Manoel Justo, neta de António Justo e Izidora Maria, nascida a 8 de setembro (Marmelete B6, imagem 5).",
-    "[provável] Em fevereiro de 1797 nasceu o neto Alexandre, filho de José António dos Santos e da filha Izidora Maria, na Ribeira de Santa Maria (Marmelete B6, imagem 10)."
+    "[provável] Em fevereiro de 1797 nasceu o neto Alexandre, filho de José António dos Santos e da filha Izidora Maria, na Ribeira de Santa Maria (Marmelete B6, imagem 10).",
+    "[documentado] Em fevereiro de 1797 a sobrinha Maria Pacheca, filha do irmão José Dias, e o marido, José Duarte, batizaram o filho Manoel, na Rua Nova (Marmelete B6, imagem 11)."
    ]
   },
   {
@@ -3028,7 +3029,8 @@ window.DADOS = {
     "[provável] Outra sobrinha-neta em 1795: Jacinta, filha de Julião Rodrigues e Francisca Marreira, neta do irmão provável João Rodrigues, nascida no Besteiro em janeiro (Marmelete B5, imagem 131).",
     "[provável] Outro bisneto em 1796: António, filho de Manoel Rodrigues Dias e Thereza de Jesus, neto de Simão Pacheco, nascido na Rua Nova a 25 de julho (Marmelete B5, imagem 150).",
     "[provável] Outro neto em 1778: um menino cujo nome se perdeu num rasgão da folha, filho do filho José Rodrigues Dias e de Andreza Maria, da Rua Nova (Marmelete B5, imagem 3).",
-    "[provável] Outra sobrinha-neta em 1796: Joanna, filha de Julião Rodrigues e Francisca Maria, neta do irmão provável João Rodrigues, nascida no Besteiro a 3 de dezembro (Marmelete B6, imagem 7)."
+    "[provável] Outra sobrinha-neta em 1796: Joanna, filha de Julião Rodrigues e Francisca Maria, neta do irmão provável João Rodrigues, nascida no Besteiro a 3 de dezembro (Marmelete B6, imagem 7).",
+    "[documentado] Um bisneto em 1797: Manoel, filho de Maria Pacheca, filha do filho José Dias e de Andreza Maria, e de José Duarte, nascido na Rua Nova a 15 de fevereiro (Marmelete B6, imagem 11)."
    ]
   },
   {
@@ -3115,7 +3117,8 @@ window.DADOS = {
     "[provável] Outra bisneta em 1788: Anna, filha de Manoel Rodrigues Dias e Thereza de Jesus, neta de Simão Pacheco, nascida na Rua Nova a 4 de agosto (Marmelete B5, imagem 74).",
     "[provável] Outra bisneta em 1789: Thereza, filha de Manoel Rodrigues Dias e Thereza de Jesus, neta de Simão Pacheco, nascida na Rua Nova em novembro (Marmelete B5, imagem 83).",
     "[provável] Outro bisneto em 1796: António, filho de Manoel Rodrigues Dias e Thereza de Jesus, neto de Simão Pacheco, nascido na Rua Nova a 25 de julho (Marmelete B5, imagem 150).",
-    "[provável] Outro neto em 1778: um menino cujo nome se perdeu num rasgão da folha, filho do filho José Rodrigues Dias e de Andreza Maria, da Rua Nova (Marmelete B5, imagem 3)."
+    "[provável] Outro neto em 1778: um menino cujo nome se perdeu num rasgão da folha, filho do filho José Rodrigues Dias e de Andreza Maria, da Rua Nova (Marmelete B5, imagem 3).",
+    "[documentado] Um bisneto em 1797: Manoel, filho de Maria Pacheca, filha do filho José Dias e de Andreza Maria, e de José Duarte, nascido na Rua Nova a 15 de fevereiro (Marmelete B6, imagem 11)."
    ]
   },
   {
@@ -6829,7 +6832,8 @@ window.DADOS = {
       "p-1782-batismo-anna-filha-de-jose-rodrigues-dias-andreza-maria-neta-de-manoel-dias-maria-rodrigues",
       "p-1783-batismo-bebianna-filha-de-jose-dias-andreza-maria-neta-de-manoel-dias-maria-rodrigues",
       "p-1785-batismo-violante-filha-de-jose-dias-andreza-maria-neta-de-manoel-dias-maria-rodrigues",
-      "p-1778-batismo-filho-de-jose-rodrigues-dias-andreza-maria-neto-de-maria-rodrigues"
+      "p-1778-batismo-filho-de-jose-rodrigues-dias-andreza-maria-neto-de-maria-rodrigues",
+      "p-1797-batismo-manoel-filho-de-jose-duarte-maria-pacheca-neto-de-jose-dias-andreza-maria"
      ],
      "mesmosPais": true
     },
@@ -23507,7 +23511,7 @@ window.DADOS = {
     "r-antonio-justo"
    ],
    "estado": "documentado",
-   "nota": "Mais um irmão de Maria Pacheca: José Dias, casado com Andreza Maria e morador nos Três Figos, é filho de Manoel Dias e de Maria Rodrigues, da Rua Nova. Os padrinhos são os mesmos do primo Manoel Pacheco, batizado duas semanas antes: Gregorio Rodrigues e Maria Pacheca, do Val de Carros, em Bensafrim.",
+   "nota": "Mais um irmão de Maria Pacheca: José Dias, casado com Andreza Maria e morador nos Três Figos, é filho de Manoel Dias e de Maria Rodrigues, da Rua Nova. Os padrinhos são os mesmos do primo Manoel Pacheco, batizado duas semanas antes: Gregorio Rodrigues e Maria Pacheca, do Val de Carros, em Bensafrim. Em fevereiro de 1797 uma Maria Pacheca, filha de José Dias e Andreza Maria, casada com José Duarte, batizou o filho Manoel na Rua Nova (Marmelete B6, imagem 11, publicado).",
    "transcricao": [
     "[margem:] Maria",
     "Maria filha de José Dias e de sua legitima mulher Andreza Maria, moradores nos Tres Figos, limite desta freguezia do Marmelete, netta pela parte paterna de Manoel Dias e de Maria Rodrigues da Rua nova, e pela materna de Domingos Martins e de Guimar da Costa de Bensafrim: nasceo aos tres dias do mez de Outubro de mil sete centos e sessenta e nove annos, e foy baptizada por mim o Padre Domingos Coelho de Almeyda, Cura desta Igreja de Nossa Senhora da Encarnação Parochial de Seus Pays, e lhe puz os Santos Oleos aos dez dias do dito mez e era. Forão Padrinhos Gregorio Rodrigues e sua mulher Maria Pacheca, moradores em Val de Carros, freguezia de Bensafrim: de que fiz este termo, que assigney dia ut supra.",
@@ -27567,7 +27571,7 @@ window.DADOS = {
     "r-antonio-justo"
    ],
    "estado": "documentado",
-   "nota": "Não é da linha direta, mas é prima direita de Manoel Pacheco (34). O pai, aqui José Rodrigues Dias, é o José Dias casado com Andreza Maria que batizou Maria (1769), Manoel (1771) e José (1774), com os mesmos avós paternos e maternos; o casal mudou-se dos Três Figos para a Rua Nova. Não é o José Rodrigues Dias casado com Francisca Duarte, do Pacil, que é neto de outros avós. Os padrinhos são os tios da menina, Bartholomeu Dias e Maria Pacheca (68 e 69), os pais de Manoel Pacheco: estavam ambos vivos em abril de 1776.",
+   "nota": "Não é da linha direta, mas é prima direita de Manoel Pacheco (34). O pai, aqui José Rodrigues Dias, é o José Dias casado com Andreza Maria que batizou Maria (1769), Manoel (1771) e José (1774), com os mesmos avós paternos e maternos; o casal mudou-se dos Três Figos para a Rua Nova. Não é o José Rodrigues Dias casado com Francisca Duarte, do Pacil, que é neto de outros avós. Os padrinhos são os tios da menina, Bartholomeu Dias e Maria Pacheca (68 e 69), os pais de Manoel Pacheco: estavam ambos vivos em abril de 1776. Em fevereiro de 1797 uma Maria Pacheca, filha de José Dias e Andreza Maria, casada com José Duarte, batizou o filho Manoel na Rua Nova (Marmelete B6, imagem 11, publicado).",
    "transcricao": [
     "[margem:] Maria. Lhe pus os Santos Oleos aos vinte e cinco do dito mez ut supra. O C. Aguiar",
     "Maria filha de José Rodriguez Dias e de sua legitima mulher Andreza Maria moradores na Rua nova limite desta freguezia de Nossa Senhora da Encarnação do Lugar do Marmelete, netta pella parte paterna de Manoel Diz e Maria Rodriguez desta freguezia, e pella materna de Domingos Martins e Guimar da Costa da freguezia de Bensafrim: nasceo aos oito dias do mez de Abril da era de mil e sette centos e setenta e seis annos; foi baptizada por mim o Padre Salvador Fernandes Ayres Cura nesta dita Igreja aos dezaseis(?) dias do dito mez e era asima. Forão Padrinhos Bertholomeu Diz e sua mulher Maria Pacheca moradores em Val de Orta(?) desta mesma freguezia, e para constar fiz este termo que asignei dia ut supra.",
@@ -29378,7 +29382,7 @@ window.DADOS = {
     "r-antonio-justo"
    ],
    "estado": "documentado",
-   "nota": "Não é da linha direta. Neto de Manoel Dias e Maria Rodrigues (138 e 139), filho do filho José Dias; é irmão de Maria (1769), Manoel (1771), José (1774) e Maria (1776) e primo direito de Manoel Pacheco (34). Os pais, que em 1769–1774 moravam nos Três Figos, moram agora na Rua Nova. Tomou o nome do padrinho, o pároco. Uma irmã mais nova, Anna, nasceu em janeiro de 1782 (Marmelete B5, imagem 28). Uma irmã mais nova, Bebianna, nasceu a 24 de julho de 1783 (Marmelete B5, imagem 37). Uma irmã mais nova, Violante, nasceu a 10 de agosto de 1785 (Marmelete B5, imagem 55). Um irmão mais velho, de nome perdido, nasceu em 1778 (Marmelete B5, imagem 3).",
+   "nota": "Não é da linha direta. Neto de Manoel Dias e Maria Rodrigues (138 e 139), filho do filho José Dias; é irmão de Maria (1769), Manoel (1771), José (1774) e Maria (1776) e primo direito de Manoel Pacheco (34). Os pais, que em 1769–1774 moravam nos Três Figos, moram agora na Rua Nova. Tomou o nome do padrinho, o pároco. Uma irmã mais nova, Anna, nasceu em janeiro de 1782 (Marmelete B5, imagem 28). Uma irmã mais nova, Bebianna, nasceu a 24 de julho de 1783 (Marmelete B5, imagem 37). Uma irmã mais nova, Violante, nasceu a 10 de agosto de 1785 (Marmelete B5, imagem 55). Um irmão mais velho, de nome perdido, nasceu em 1778 (Marmelete B5, imagem 3). Em fevereiro de 1797 uma Maria Pacheca, filha de José Dias e Andreza Maria, casada com José Duarte, batizou o filho Manoel na Rua Nova (Marmelete B6, imagem 11, publicado).",
    "transcricao": [
     "[margem:] Salvador",
     "Salvador filho de José Dias, e de sua legitima mulher Andreza Maria moradores na Rua Nova desta freguezia, netto paterno de Manoel Dias, e de Maria Rodrigues da Rua Nova da mesma freguezia, e materno de Domingos Martins, e Guimar da Costa do Val d'Orta da mesma freguezia, naceo nove(?) dias do mez de Abril de mil sete centos e oitenta annos, foi baptizado e posto os Santos Oleos por mim o Padre Manoel Gomes de Oliveira, com licença do Reverendo Salvador Fernandes Ayres Parocho da ditta freguezia Parochial de seus Pais, aos treze do mesmo mez, e era asima. Foi Padrinho o Reverendo Salvador Fernandes Ayres Parocho desta mesma freguezia, de que fiz este termo que asigno dia mez e era ut supra.",
@@ -35472,6 +35476,39 @@ window.DADOS = {
    "duvidas": "Leio com clareza todo o assento. Nasceu e foi batizado nos mesmos dias que Thereza, filha de Manoel Vicente, assento da página ao lado. Na margem direita está escrito «Marmelete» abreviado."
   },
   {
+   "id": "p-1797-batismo-manoel-filho-de-jose-duarte-maria-pacheca-neto-de-jose-dias-andreza-maria",
+   "lado": "paterno",
+   "ano": 1797,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Manoel, filho de José Duarte e Maria Pacheca, da Rua Nova, neto de José Dias e Andreza Maria",
+   "data": "Nascido a 15 de fevereiro de 1797; batizado a 22",
+   "local": "Marmelete, Monchique (Rua Nova)",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B6, imagem 11, página esquerda, primeiro assento",
+   "link": "https://digitarq.arquivos.pt/details?id=ade70ff4808941ee9fa1201554693a64",
+   "imagens": [
+    {
+     "f": "1797-batismo-manoel-filho-de-jose-duarte-maria-pacheca-marmelete-b6-img11.jpg",
+     "legenda": "Imagem 11 do livro B6 de batismos do Marmelete, página esquerda, em cima: Manoel, filho de José Duarte e de Maria Pacheca, moradores na Rua Nova, neto paterno de Vicente Duarte e de Francisca do Espírito Santo e materno de José Dias e de Andreza Maria, todos do mesmo sítio. Nasceu a 15 de fevereiro de 1797. Padrinhos: Manoel Dias, solteiro, e a mãe dele, Andreza Maria. Assina o coadjutor Ricardo José Cabrita."
+    }
+   ],
+   "pessoas": [
+    "p138",
+    "p139",
+    "p69"
+   ],
+   "parentes": [
+    "r-antonio-justo"
+   ],
+   "estado": "documentado",
+   "nota": "Não é da linha direta. A mãe, Maria Pacheca, é dada por filha de José Dias e Andreza Maria, da Rua Nova: José Dias é filho de Manoel Dias e Maria Rodrigues (138 e 139) e irmão de Maria Pacheca (69). Manoel é assim bisneto de 138 e 139, e a mãe é prima direita de Manoel Pacheco (34). José Dias e Andreza Maria tiveram duas filhas chamadas Maria, em 1769 e em 1776; não sei qual das duas é esta. Os padrinhos são o tio, Manoel Dias, solteiro, o Manoel nascido em 1771, e a avó, Andreza Maria.",
+   "transcricao": [
+    "[margem:] Manoel",
+    "Manoel filho legitimo de José Duarte, e de Maria Pacheca moradores na Rua Nova limite desta freguezia de Marmelete, netto paterno de Vicente Duarte, e de Francisca do Espirito Santo, e materno de José Dias, e de Andreza Maria todos do mesmo sitio: nasceo aos quinze dias do mez de Fevereiro de mil sette centos noventa e sette annos, e foi bauptizado, e postos os Santos Oleos por mim o Padre Ricardo José Cabrita Coadjutor desta Igreja Parochial de seos paes aos vinte e dous dias do ditto mez e era acima: forão padrinhos Manoel Dias solteiro, e sua Mai Andreza Maria; de que fiz este termo, que assignei dia ut supra =",
+    "O Coadjutor Ricardo J.e Cabrita"
+   ],
+   "duvidas": "Leio com clareza todo o assento. Na margem esquerda alguém escreveu mais tarde «1797», «1822» e «25», talvez uma conta de idade feita em 1822. Não li o casamento de José Duarte e Maria Pacheca."
+  },
+  {
    "id": "p-1801-casamento",
    "lado": "paterno",
    "ano": 1801,
@@ -41311,7 +41348,7 @@ window.DADOS = {
     [
      "Batismos dos filhos de Manoel Pacheco e Ignácia Maria (34, 35), dos irmãos deles e dos primos, de 1796 a 1803",
      "Marmelete B6 (1796–1803), imagem a imagem",
-     "Em curso: lidas as imagens 1 a 10 (capa e agosto de 1796 a fevereiro de 1797). Na imagem 3: António, filho de Pedro da Costa e Thereza Duarte, neto de António da Costa e Izabel Fernandes (documento publicado). Maria, filha de Francisco Rodrigues e Maria da Encarnação, do Pacil, neta de João Rodrigues e Victoria Dias e de Victoriano Vicente e Maria da Encarnação; José, filho de José da Costa e Maria da Silva; Francisco, filho de António Rodrigues e Anna Pereira, neto de José Rodrigues Cavaleiro e Genoveva Duarte; António, filho de Agostinho Gomes e Gracia Maria: sem ligação provada. Na imagem 5, em setembro de 1796: Thereza, filha de Manoel Justo e Roza Maria, sobrinha de Ignácia Maria, a segunda filha com esse nome (documento publicado). Também na imagem 5: Anna, filha de Joaquim José e Roza de Oliveira, neta de Francisco Nunes, do Besteiro, e de Maria de Jesus, «natural de Bensafrim»; os padrinhos são Francisco Nunes e a filha Thereza. Pode ser neta de Francisco Nunes e Maria de Jesus, filha de João Rodrigues e Catherina de Jesus, mas a naturalidade não bate e não publico. Domingas, filha de José Duarte e Izabel Pacheca: sem ligação provada. Nas imagens 5 e 6: José, filho de Ignacio Rodrigues e Josefa Maria, do Espigueiro, neto de João Rodrigues e Maria da Encarnação (128 e 129) (documento publicado). Na imagem 6, sem ligação provada: Bebianna, filha de Ignacio Martins e Antónia Maria; Francisco, filho do segundo casamento de José António de Leão; Ignácia, filha de José António e Anna Thereza. Na imagem 7: Joanna, filha de Julião Rodrigues e Francisca Maria, neta de João Rodrigues e Catharina de Jesus (documento publicado). Na imagem 7, sem ligação provada: Izabel, filha de Balthazar Rodrigues e Francisca Maria Marreira, da Mariola; Maria, filha de Manoel Fernandes e Margarida Maria. Na imagem 8: José, filho de Francisco Duarte, da Ribeira de Santa Maria, e Maria, filha de João Varella e Perpetua Maria, sem ligação provada (madrinha desta: Joanna Maria, filha de Xavier Duarte, já viúvo); Joanna, filha de Ignácio da Costa e Barbara Maria (documento publicado). Também na imagem 8: Thereza, filha de António Simões e Claudina Maria, neta de José Rodrigues e Vicência Maria, da Rua Nova (documento publicado). Ao ler a imagem 8 voltei ao livro B5 para os irmãos mais velhos de Joanna, filha de Ignácio da Costa: Maria, nascida em abril de 1780 (imagem 17, documento publicado). Thereza, nascida em março de 1785 (B5, imagem 52, documento publicado). José, nascido em novembro de 1786 (B5, imagem 64, documento publicado). Leonor, nascida em novembro de 1791 (B5, imagem 100, documento publicado). Outra Thereza, nascida em dezembro de 1793 (B5, imagem 118, documento publicado). Com estes, conheço oito filhos de Ignácio da Costa e Barbara Maria, de 1780 a 1797. Também do B5: António, filho de Domingos Duarte e Joanna Maria, nascido em janeiro de 1793 (imagem 110, documento publicado). E Thereza, filha de Thomé Lourenço e Genoveva Maria, nascida em outubro de 1793 (imagem 115, documento publicado). Na imagem 9: Francisco, filho de Manoel Fernandes e Delfina Maria, dos Três Figos, neto de Francisco Fernandes e Izabel Luiz (documento publicado, hipótese); e Maria, filha de Ignácio Duarte e Paula Maria, neta de António Duarte Marreiros e Jacinta Tavares, que só confirma a leitura do nome da avó. Na imagem 10: Thereza, filha de Manoel Vicente e Ignácia Maria, neta de Paulo Vicente e Barbara Duarte (documento publicado). Também na imagem 10: Alexandre, filho de José António dos Santos e Izidora Maria, irmã de Manoel Pacheco, neto de Bartholomeu Dias e Maria Pacheca (documento publicado)."
+     "Em curso: lidas as imagens 1 a 10 (capa e agosto de 1796 a fevereiro de 1797). Na imagem 3: António, filho de Pedro da Costa e Thereza Duarte, neto de António da Costa e Izabel Fernandes (documento publicado). Maria, filha de Francisco Rodrigues e Maria da Encarnação, do Pacil, neta de João Rodrigues e Victoria Dias e de Victoriano Vicente e Maria da Encarnação; José, filho de José da Costa e Maria da Silva; Francisco, filho de António Rodrigues e Anna Pereira, neto de José Rodrigues Cavaleiro e Genoveva Duarte; António, filho de Agostinho Gomes e Gracia Maria: sem ligação provada. Na imagem 5, em setembro de 1796: Thereza, filha de Manoel Justo e Roza Maria, sobrinha de Ignácia Maria, a segunda filha com esse nome (documento publicado). Também na imagem 5: Anna, filha de Joaquim José e Roza de Oliveira, neta de Francisco Nunes, do Besteiro, e de Maria de Jesus, «natural de Bensafrim»; os padrinhos são Francisco Nunes e a filha Thereza. Pode ser neta de Francisco Nunes e Maria de Jesus, filha de João Rodrigues e Catherina de Jesus, mas a naturalidade não bate e não publico. Domingas, filha de José Duarte e Izabel Pacheca: sem ligação provada. Nas imagens 5 e 6: José, filho de Ignacio Rodrigues e Josefa Maria, do Espigueiro, neto de João Rodrigues e Maria da Encarnação (128 e 129) (documento publicado). Na imagem 6, sem ligação provada: Bebianna, filha de Ignacio Martins e Antónia Maria; Francisco, filho do segundo casamento de José António de Leão; Ignácia, filha de José António e Anna Thereza. Na imagem 7: Joanna, filha de Julião Rodrigues e Francisca Maria, neta de João Rodrigues e Catharina de Jesus (documento publicado). Na imagem 7, sem ligação provada: Izabel, filha de Balthazar Rodrigues e Francisca Maria Marreira, da Mariola; Maria, filha de Manoel Fernandes e Margarida Maria. Na imagem 8: José, filho de Francisco Duarte, da Ribeira de Santa Maria, e Maria, filha de João Varella e Perpetua Maria, sem ligação provada (madrinha desta: Joanna Maria, filha de Xavier Duarte, já viúvo); Joanna, filha de Ignácio da Costa e Barbara Maria (documento publicado). Também na imagem 8: Thereza, filha de António Simões e Claudina Maria, neta de José Rodrigues e Vicência Maria, da Rua Nova (documento publicado). Ao ler a imagem 8 voltei ao livro B5 para os irmãos mais velhos de Joanna, filha de Ignácio da Costa: Maria, nascida em abril de 1780 (imagem 17, documento publicado). Thereza, nascida em março de 1785 (B5, imagem 52, documento publicado). José, nascido em novembro de 1786 (B5, imagem 64, documento publicado). Leonor, nascida em novembro de 1791 (B5, imagem 100, documento publicado). Outra Thereza, nascida em dezembro de 1793 (B5, imagem 118, documento publicado). Com estes, conheço oito filhos de Ignácio da Costa e Barbara Maria, de 1780 a 1797. Também do B5: António, filho de Domingos Duarte e Joanna Maria, nascido em janeiro de 1793 (imagem 110, documento publicado). E Thereza, filha de Thomé Lourenço e Genoveva Maria, nascida em outubro de 1793 (imagem 115, documento publicado). Na imagem 9: Francisco, filho de Manoel Fernandes e Delfina Maria, dos Três Figos, neto de Francisco Fernandes e Izabel Luiz (documento publicado, hipótese); e Maria, filha de Ignácio Duarte e Paula Maria, neta de António Duarte Marreiros e Jacinta Tavares, que só confirma a leitura do nome da avó. Na imagem 10: Thereza, filha de Manoel Vicente e Ignácia Maria, neta de Paulo Vicente e Barbara Duarte (documento publicado). Também na imagem 10: Alexandre, filho de José António dos Santos e Izidora Maria, irmã de Manoel Pacheco, neto de Bartholomeu Dias e Maria Pacheca (documento publicado). Na imagem 11: Manoel, filho de José Duarte e Maria Pacheca, neto de José Dias e Andreza Maria, da Rua Nova (documento publicado)."
     ]
    ],
    "armadilhas": [
