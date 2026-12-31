@@ -3004,7 +3004,8 @@ window.DADOS = {
     "[provável] Outro sobrinho-neto em 1789: Manoel, filho de Julião Rodrigues e Francisca Maria, neto do irmão provável João Rodrigues, nascido no Besteiro a 23 de novembro (Marmelete B5, imagem 83).",
     "[provável] Outra sobrinha-neta em 1795: Jacinta, filha de Julião Rodrigues e Francisca Marreira, neta do irmão provável João Rodrigues, nascida no Besteiro em janeiro (Marmelete B5, imagem 131).",
     "[provável] Outro bisneto em 1796: António, filho de Manoel Rodrigues Dias e Thereza de Jesus, neto de Simão Pacheco, nascido na Rua Nova a 25 de julho (Marmelete B5, imagem 150).",
-    "[provável] Outro neto em 1778: um menino cujo nome se perdeu num rasgão da folha, filho do filho José Rodrigues Dias e de Andreza Maria, da Rua Nova (Marmelete B5, imagem 3)."
+    "[provável] Outro neto em 1778: um menino cujo nome se perdeu num rasgão da folha, filho do filho José Rodrigues Dias e de Andreza Maria, da Rua Nova (Marmelete B5, imagem 3).",
+    "[provável] Outra sobrinha-neta em 1796: Joanna, filha de Julião Rodrigues e Francisca Maria, neta do irmão provável João Rodrigues, nascida no Besteiro a 3 de dezembro (Marmelete B6, imagem 7)."
    ]
   },
   {
@@ -4108,7 +4109,8 @@ window.DADOS = {
     "[provável] Outra bisneta em 1778: Maria, filha de Francisco Nunes e de Maria de Jesus, neta de João Rodrigues e Catherina de Jesus, nascida no Besteiro a 6 de novembro (Marmelete B5, imagem 5).",
     "[provável] Outro bisneto em novembro de 1778: Manoel, filho de João Rodrigues e de Maria Duarte, filha de Vicente Francisco, «casados de segundo matrimonio» (Marmelete B5, imagem 5). Maria Duarte deve ser a viúva de Ignácio da Costa.",
     "[provável] Em dezembro de 1778 a filha provável Izabel Fernandes e o marido, António da Costa, ainda moravam na Esmoitada: foram padrinhos de Anna, filha de António Marreiros (Marmelete B5, imagem 6).",
-    "[hipótese] Outro bisneto possível em 1779: Francisco, filho de José Rodrigues Justo e de Anna Maria, neto de João Rodrigues e Catharina de Jesus, nascido em março na Malhada Velha (Marmelete B5, imagem 8)."
+    "[hipótese] Outro bisneto possível em 1779: Francisco, filho de José Rodrigues Justo e de Anna Maria, neto de João Rodrigues e Catharina de Jesus, nascido em março na Malhada Velha (Marmelete B5, imagem 8).",
+    "[provável] Outra bisneta em 1796: Joanna, filha de Julião Rodrigues e Francisca Maria, neta de João Rodrigues e Catharina de Jesus, nascida no Besteiro a 3 de dezembro (Marmelete B6, imagem 7)."
    ]
   },
   {
@@ -4210,7 +4212,8 @@ window.DADOS = {
     "[provável] Outra bisneta em 1778: Maria, filha de Francisco Nunes e de Maria de Jesus, neta de João Rodrigues e Catherina de Jesus, nascida no Besteiro a 6 de novembro (Marmelete B5, imagem 5).",
     "[provável] Outro bisneto em novembro de 1778: Manoel, filho de João Rodrigues e de Maria Duarte, filha de Vicente Francisco, «casados de segundo matrimonio» (Marmelete B5, imagem 5). Maria Duarte deve ser a viúva de Ignácio da Costa.",
     "[provável] Em dezembro de 1778 a filha provável Izabel Fernandes e o marido, António da Costa, ainda moravam na Esmoitada: foram padrinhos de Anna, filha de António Marreiros (Marmelete B5, imagem 6).",
-    "[hipótese] Outro bisneto possível em 1779: Francisco, filho de José Rodrigues Justo e de Anna Maria, neto de João Rodrigues e Catharina de Jesus, nascido em março na Malhada Velha (Marmelete B5, imagem 8)."
+    "[hipótese] Outro bisneto possível em 1779: Francisco, filho de José Rodrigues Justo e de Anna Maria, neto de João Rodrigues e Catharina de Jesus, nascido em março na Malhada Velha (Marmelete B5, imagem 8).",
+    "[provável] Outra bisneta em 1796: Joanna, filha de Julião Rodrigues e Francisca Maria, neta de João Rodrigues e Catharina de Jesus, nascida no Besteiro a 3 de dezembro (Marmelete B6, imagem 7)."
    ]
   },
   {
@@ -6999,7 +7002,8 @@ window.DADOS = {
       "p-1789-batismo-manoel-filho-de-juliao-rodrigues-francisca-maria-neto-de-joao-rodrigues-catharina-de-jesus",
       "p-1795-batismo-jacinta-filha-de-juliao-rodrigues-francisca-marreira-neta-de-joao-rodrigues-catharina-de-jesus",
       "p-1778-batismo-maria-filha-de-francisco-nunes-maria-de-jesus-neta-de-joao-rodrigues-catherina-de-jesus",
-      "p-1779-batismo-francisco-filho-de-jose-rodrigues-justo-anna-maria-neto-de-joao-rodrigues-catharina-de-jesus"
+      "p-1779-batismo-francisco-filho-de-jose-rodrigues-justo-anna-maria-neto-de-joao-rodrigues-catharina-de-jesus",
+      "p-1796-batismo-joanna-filha-de-juliao-rodrigues-francisca-maria-neta-de-joao-rodrigues-catharina-de-jesus"
      ],
      "mesmosPais": true
     },
@@ -33801,7 +33805,7 @@ window.DADOS = {
     "r-vicente-francisco"
    ],
    "estado": "provável",
-   "nota": "Não é da linha direta. Irmã de Maria (1788) e de Manoel (1789): o mesmo pai, o Besteiro e os mesmos quatro avós. Aqui a mãe chama-se Francisca Marreira, com o apelido do pai dela, José Marreiros; nos outros dois assentos chama-se Francisca Maria. Os padrinhos, Jacinto Marreiros e a irmã Marianna, devem ser irmãos da mãe, mas o assento não o diz. Jacinta é bisneta provável de António Justo e Izabel Fernandes (276 e 277) e sobrinha-neta provável de Manoel Dias (138).",
+   "nota": "Não é da linha direta. Irmã de Maria (1788) e de Manoel (1789): o mesmo pai, o Besteiro e os mesmos quatro avós. Aqui a mãe chama-se Francisca Marreira, com o apelido do pai dela, José Marreiros; nos outros dois assentos chama-se Francisca Maria. Os padrinhos, Jacinto Marreiros e a irmã Marianna, devem ser irmãos da mãe, mas o assento não o diz. Jacinta é bisneta provável de António Justo e Izabel Fernandes (276 e 277) e sobrinha-neta provável de Manoel Dias (138). Em dezembro de 1796 os pais batizaram outra filha, Joanna; aí os padrinhos são dados por «filhos de José Marreiros», irmãos da mãe (Marmelete B6, imagem 7).",
    "transcricao": [
     "[margem:] Jacinta",
     "Jacinta filha de Julião Roiz e de sua legitima molher Francisca Marreira, moradores no Besteiro desta Freguezia; netta paterna de João Roiz e de Catherina de Jezus do Besteiro, e materna de José Marreiros e de Severina Maria da Mariola, todos desta Freguezia; nasceo aos dez(?) dias do mez de Janeiro de mil e sette centos e noventa e cinco, e aos dezanove(?) do ditto mez e anno foi baptizada por mim o Coadjutor Matheus Francisco de Magalhães, e puz os Santos Oleos, sendo Padrinhos Jacintho Marreiros e sua irmam Marianna Marreira, todos desta Freguezia, de que fiz este termo dia, mez e anno ut supra.",
@@ -34975,6 +34979,39 @@ window.DADOS = {
     "O Pr. Salv.or Fr.z Ayres"
    ],
    "duvidas": "Leio com clareza a criança, os pais, os avós paternos, o Espigueiro, o Covão e as datas. Leio com dúvida o nome da avó materna, «Margarida de Jesus», como no batismo de 1787; a última linha da imagem 5 está gasta."
+  },
+  {
+   "id": "p-1796-batismo-joanna-filha-de-juliao-rodrigues-francisca-maria-neta-de-joao-rodrigues-catharina-de-jesus",
+   "lado": "paterno",
+   "ano": 1796,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Joanna, filha de Julião Rodrigues e Francisca Maria, do Besteiro, neta de João Rodrigues e Catharina de Jesus",
+   "data": "Nascida a 3 de dezembro de 1796; batizada a 8",
+   "local": "Marmelete, Monchique",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B6, imagem 7, página esquerda (folha 4 verso), primeiro assento",
+   "link": "https://digitarq.arquivos.pt/details?id=ade70ff4808941ee9fa1201554693a64",
+   "imagens": [
+    {
+     "f": "1796-batismo-joanna-filha-de-juliao-rodrigues-francisca-maria-marmelete-b6-img7.jpg",
+     "legenda": "Imagem 7 do livro B6 de batismos do Marmelete, página esquerda, em cima: Joanna, filha de Julião Rodrigues e de Francisca Maria, moradores no Besteiro, neta paterna de João Rodrigues e de Catharina de Jesus, do mesmo sítio, e materna de José Marreiros e de Severina Maria, da Mariola. Nasceu a 3 de dezembro de 1796. Padrinhos: dois irmãos solteiros, filhos de José Marreiros. Assina o prior Salvador Fernandes Ayres."
+    }
+   ],
+   "pessoas": [
+    "p276",
+    "p277",
+    "p138"
+   ],
+   "parentes": [
+    "r-vicente-francisco"
+   ],
+   "estado": "provável",
+   "nota": "Não é da linha direta. Irmã de Maria (1788), Manoel (1789) e Jacinta (1795): o mesmo pai, o Besteiro e os mesmos quatro avós. Os padrinhos são dois irmãos solteiros, «filhos de José Marreiros»: irmãos da mãe, como já se supunha dos padrinhos de Jacinta. Joanna é bisneta provável de António Justo e Izabel Fernandes (276 e 277) e sobrinha-neta provável de Manoel Dias (138).",
+   "transcricao": [
+    "[margem:] Joanna",
+    "Joanna filha de Julião Rodrigues e de sua legitima mulher Francisca Maria moradores no Besteiro limite desta freguezia do Marmelete, neta paterna de João Rodrigues e de Catharina de Jesus do mesmo sitio, e materna de José Marreiros e de Severina Maria da Mariola todos desta freguezia; nasceo aos tres dias do mez de Dezembro de mil sette centos e noventa e seis annos; foi baptizada e posta os Santos Oleos por mim o Padre Salvador Fernandes Ayres Prior desta Igreja de Nossa Senhora da Encarnação Parochial de seus Pays aos oito dias do ditto mez e era acima. Foram Padrinhos Jacinto(?) Marreiros e sua irmam Thereza(?) Maria solteiros filhos de José Marreiros e de [...] Severina(?) [...], de que fiz este termo que asignei dia ut supra.",
+    "O P.r Salv.or Fr.z Ayres"
+   ],
+   "duvidas": "Leio com clareza a criança, os pais, os quatro avós, o Besteiro, a Mariola e as datas. Leio mal os nomes próprios dos padrinhos e o fim da linha da mãe deles; leio bem que são solteiros e «filhos de José Marreiros»."
   },
   {
    "id": "p-1801-casamento",
@@ -40816,7 +40853,7 @@ window.DADOS = {
     [
      "Batismos dos filhos de Manoel Pacheco e Ignácia Maria (34, 35), dos irmãos deles e dos primos, de 1796 a 1803",
      "Marmelete B6 (1796–1803), imagem a imagem",
-     "Em curso: lidas as imagens 1 a 6 (capa e agosto a outubro de 1796). Na imagem 3: António, filho de Pedro da Costa e Thereza Duarte, neto de António da Costa e Izabel Fernandes (documento publicado). Maria, filha de Francisco Rodrigues e Maria da Encarnação, do Pacil, neta de João Rodrigues e Victoria Dias e de Victoriano Vicente e Maria da Encarnação; José, filho de José da Costa e Maria da Silva; Francisco, filho de António Rodrigues e Anna Pereira, neto de José Rodrigues Cavaleiro e Genoveva Duarte; António, filho de Agostinho Gomes e Gracia Maria: sem ligação provada. Na imagem 5, em setembro de 1796: Thereza, filha de Manoel Justo e Roza Maria, sobrinha de Ignácia Maria, a segunda filha com esse nome (documento publicado). Também na imagem 5: Anna, filha de Joaquim José e Roza de Oliveira, neta de Francisco Nunes, do Besteiro, e de Maria de Jesus, «natural de Bensafrim»; os padrinhos são Francisco Nunes e a filha Thereza. Pode ser neta de Francisco Nunes e Maria de Jesus, filha de João Rodrigues e Catherina de Jesus, mas a naturalidade não bate e não publico. Domingas, filha de José Duarte e Izabel Pacheca: sem ligação provada. Nas imagens 5 e 6: José, filho de Ignacio Rodrigues e Josefa Maria, do Espigueiro, neto de João Rodrigues e Maria da Encarnação (128 e 129) (documento publicado)."
+     "Em curso: lidas as imagens 1 a 7 (capa e agosto a dezembro de 1796). Na imagem 3: António, filho de Pedro da Costa e Thereza Duarte, neto de António da Costa e Izabel Fernandes (documento publicado). Maria, filha de Francisco Rodrigues e Maria da Encarnação, do Pacil, neta de João Rodrigues e Victoria Dias e de Victoriano Vicente e Maria da Encarnação; José, filho de José da Costa e Maria da Silva; Francisco, filho de António Rodrigues e Anna Pereira, neto de José Rodrigues Cavaleiro e Genoveva Duarte; António, filho de Agostinho Gomes e Gracia Maria: sem ligação provada. Na imagem 5, em setembro de 1796: Thereza, filha de Manoel Justo e Roza Maria, sobrinha de Ignácia Maria, a segunda filha com esse nome (documento publicado). Também na imagem 5: Anna, filha de Joaquim José e Roza de Oliveira, neta de Francisco Nunes, do Besteiro, e de Maria de Jesus, «natural de Bensafrim»; os padrinhos são Francisco Nunes e a filha Thereza. Pode ser neta de Francisco Nunes e Maria de Jesus, filha de João Rodrigues e Catherina de Jesus, mas a naturalidade não bate e não publico. Domingas, filha de José Duarte e Izabel Pacheca: sem ligação provada. Nas imagens 5 e 6: José, filho de Ignacio Rodrigues e Josefa Maria, do Espigueiro, neto de João Rodrigues e Maria da Encarnação (128 e 129) (documento publicado). Na imagem 6, sem ligação provada: Bebianna, filha de Ignacio Martins e Antónia Maria; Francisco, filho do segundo casamento de José António de Leão; Ignácia, filha de José António e Anna Thereza. Na imagem 7: Joanna, filha de Julião Rodrigues e Francisca Maria, neta de João Rodrigues e Catharina de Jesus (documento publicado)."
     ]
    ],
    "armadilhas": [
