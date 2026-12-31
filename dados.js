@@ -3362,7 +3362,8 @@ window.DADOS = {
     "[documentado] Em janeiro de 1756, moradores no Pacil, batizaram a filha Domingas, nascida a 21; o assento repete os quatro avós dos batismos de 1751 e 1753 (Marmelete B3, imagem 245).",
     "[provável] Uma irmã, Ignácia Maria de Jesus, casada com João Fernandes, de Vale de Lobo, batizou o filho Francisco em março de 1775 (Marmelete B4, imagem 119).",
     "[provável] Sobrinhos, filhos da irmã Ignácia Maria de Jesus e de João Fernandes, de Vale de Lobo: Manoel (1758), Francisca (1760), Francisco (1761), José (1762), José (1764), Antónia (1767), Joaquina (1769) e José (1771) (Marmelete B4, imagens 15, 26, 37, 44, 53, 70, 83 e 96).",
-    "[documentado] Em agosto de 1781 o filho Manoel Rodrigues e Maria Vicência batizaram o filho José, neto paterno de Ponciano da Costa e Francisca Duarte (Marmelete B5, imagem 24)."
+    "[documentado] Em agosto de 1781 o filho Manoel Rodrigues e Maria Vicência batizaram o filho José, neto paterno de Ponciano da Costa e Francisca Duarte (Marmelete B5, imagem 24).",
+    "[provável] Em julho de 1789 nasceu Ignácio, neto da irmã provável Ignácia Maria de Jesus e de João Fernandes, filho de Fernando José e Francisca Maria (Marmelete B5, imagem 81)."
    ]
   },
   {
@@ -3419,7 +3420,8 @@ window.DADOS = {
     "[provável] Em fevereiro de 1792 nasceu o neto Francisco, filho de Claudina Maria e António Simões; o assento chama aos avós maternos «José Rodrigues Andrez e Vicencia Maria de Jesus da Rua nova» (Marmelete B5, imagem 103).",
     "[provável] Em dezembro de 1791 nasceu o neto Manoel, filho de Daniel Rodrigues e Alexandrina Maria; o assento chama aos avós paternos «José Rodrigues Andrez e Vicencia Maria da Rua nova» (Marmelete B5, imagem 102).",
     "[documentado] Em agosto de 1781 a filha Maria Vicência e Manoel Rodrigues batizaram o filho José, neto materno de «José Rodrigues e Vicencia Maria moradores na Rua nova» (Marmelete B5, imagem 24).",
-    "[provável] Em fevereiro de 1789 nasceu Marianna, filha de João Fernandes e neta da irmã Marianna de Jesus, no Moinho de Cima (Marmelete B5, imagem 78)."
+    "[provável] Em fevereiro de 1789 nasceu Marianna, filha de João Fernandes e neta da irmã Marianna de Jesus, no Moinho de Cima (Marmelete B5, imagem 78).",
+    "[provável] Em junho de 1789 nasceu João, neto da irmã provável Marianna de Jesus e de Manoel Fernandes, filho de José Fernandes e Victoria Maria, do Pacil (Marmelete B5, imagem 81)."
    ]
   },
   {
@@ -3751,7 +3753,8 @@ window.DADOS = {
     "[provável] Mais netos, filhos da filha Ignácia Maria de Jesus e de João Fernandes, de Vale de Lobo: Manoel (1758), Francisca (1760), Francisco (1761), José (1762), José (1764), Antónia (1767), Joaquina (1769) e José (1771) (Marmelete B4, imagens 15, 26, 37, 44, 53, 70, 83 e 96).",
     "[provável] Uma bisneta em 1786: Thereza, filha de Manoel Fernandes, neta da filha Ignácia Maria e de João Fernandes, de Val de Lobo, nascida a 7 de fevereiro (Marmelete B5, imagem 60).",
     "[provável] Mais dois bisnetos: Manoel (abril de 1784) e Maria (setembro de 1786), filhos de André Nunes e de Francisca Maria, neta da filha Ignácia Maria e de João Fernandes, de Val de Lobo (Marmelete B5, imagens 43 e 63).",
-    "[provável] Outro bisneto em 1788: Ignacio, filho de Manoel Fernandes e Roza Maria, neto da filha Ignácia Maria e de João Fernandes, de Val de Lobo, nascido a 25 de maio (Marmelete B5, imagem 74)."
+    "[provável] Outro bisneto em 1788: Ignacio, filho de Manoel Fernandes e Roza Maria, neto da filha Ignácia Maria e de João Fernandes, de Val de Lobo, nascido a 25 de maio (Marmelete B5, imagem 74).",
+    "[provável] Outro bisneto em 1789: Ignácio, filho de Fernando José e de Francisca Maria, neto de João Fernandes e Ignácia Maria de Jesus, do Val de Lobo (Marmelete B5, imagem 81)."
    ]
   },
   {
@@ -3775,7 +3778,8 @@ window.DADOS = {
     "[provável] Mais netos, filhos da filha Ignácia Maria de Jesus e de João Fernandes, de Vale de Lobo: Manoel (1758), Francisca (1760), Francisco (1761), José (1762), José (1764), Antónia (1767), Joaquina (1769) e José (1771) (Marmelete B4, imagens 15, 26, 37, 44, 53, 70, 83 e 96).",
     "[provável] Uma bisneta em 1786: Thereza, filha de Manoel Fernandes, neta da filha Ignácia Maria e de João Fernandes, de Val de Lobo, nascida a 7 de fevereiro (Marmelete B5, imagem 60).",
     "[provável] Mais dois bisnetos: Manoel (abril de 1784) e Maria (setembro de 1786), filhos de André Nunes e de Francisca Maria, neta da filha Ignácia Maria e de João Fernandes, de Val de Lobo (Marmelete B5, imagens 43 e 63).",
-    "[provável] Outro bisneto em 1788: Ignacio, filho de Manoel Fernandes e Roza Maria, neto da filha Ignácia Maria e de João Fernandes, de Val de Lobo, nascido a 25 de maio (Marmelete B5, imagem 74)."
+    "[provável] Outro bisneto em 1788: Ignacio, filho de Manoel Fernandes e Roza Maria, neto da filha Ignácia Maria e de João Fernandes, de Val de Lobo, nascido a 25 de maio (Marmelete B5, imagem 74).",
+    "[provável] Outro bisneto em 1789: Ignácio, filho de Fernando José e de Francisca Maria, neto de João Fernandes e Ignácia Maria de Jesus, do Val de Lobo (Marmelete B5, imagem 81)."
    ]
   },
   {
@@ -3864,7 +3868,8 @@ window.DADOS = {
     "[provável] Outra bisneta em novembro de 1776: Mariana, filha de Ignácio da Costa, neto pela mãe, Marianna de Jesus, e de Maria Duarte, do Moinho de Cima (Marmelete B4, imagem 136).",
     "[provável] Um bisneto em 1787: José, filho de José do Rio e de Francisca de Freitas, filha de Zacarias de São José, nascido no lugar do Marmelete a 24 de fevereiro (Marmelete B5, imagem 66).",
     "[provável] Uma bisneta em 1788: Maria, filha de José do Rio e de Francisca de Freitas, filha de Zacarias de São José, nascida no lugar do Marmelete a 13 de abril (Marmelete B5, imagem 73).",
-    "[provável] Outra bisneta em 1789: Marianna, filha de João Fernandes e Catharina Dias, neta de Manoel Fernandes e Marianna de Jesus, nascida no Moinho de Cima em fevereiro (Marmelete B5, imagem 78)."
+    "[provável] Outra bisneta em 1789: Marianna, filha de João Fernandes e Catharina Dias, neta de Manoel Fernandes e Marianna de Jesus, nascida no Moinho de Cima em fevereiro (Marmelete B5, imagem 78).",
+    "[provável] Outro bisneto em 1789: João, filho de José Fernandes e Victoria Maria, do Pacil, neto da filha Marianna de Jesus e de Manoel Fernandes, nascido a 24 de junho (Marmelete B5, imagem 81)."
    ]
   },
   {
@@ -3907,7 +3912,8 @@ window.DADOS = {
     "[provável] Outra bisneta em novembro de 1776: Mariana, filha de Ignácio da Costa, neto pela mãe, Marianna de Jesus, e de Maria Duarte, do Moinho de Cima (Marmelete B4, imagem 136).",
     "[provável] Um bisneto em 1787: José, filho de José do Rio e de Francisca de Freitas, filha de Zacarias de São José, nascido no lugar do Marmelete a 24 de fevereiro (Marmelete B5, imagem 66).",
     "[provável] Uma bisneta em 1788: Maria, filha de José do Rio e de Francisca de Freitas, filha de Zacarias de São José, nascida no lugar do Marmelete a 13 de abril (Marmelete B5, imagem 73).",
-    "[provável] Outra bisneta em 1789: Marianna, filha de João Fernandes e Catharina Dias, neta de Manoel Fernandes e Marianna de Jesus, nascida no Moinho de Cima em fevereiro (Marmelete B5, imagem 78)."
+    "[provável] Outra bisneta em 1789: Marianna, filha de João Fernandes e Catharina Dias, neta de Manoel Fernandes e Marianna de Jesus, nascida no Moinho de Cima em fevereiro (Marmelete B5, imagem 78).",
+    "[provável] Outro bisneto em 1789: João, filho de José Fernandes e Victoria Maria, do Pacil, neto da filha Marianna de Jesus e de Manoel Fernandes, nascido a 24 de junho (Marmelete B5, imagem 81)."
    ]
   },
   {
@@ -6121,7 +6127,8 @@ window.DADOS = {
       "p-1780-batismo-manoel-filho-de-jose-fernandes-victoria-maria-neto-de-manoel-fernandes-marianna-de-jesus",
       "p-1785-batismo-manoel-filho-de-jose-fernandes-catharina-dias-neto-de-manoel-fernandes-marianna-de-jesus",
       "p-1787-batismo-jose-filho-de-joao-fernandes-catharina-dias-neto-de-manoel-fernandes-marianna-de-jesus",
-      "p-1789-batismo-marianna-filha-de-joao-fernandes-catharina-dias-neta-de-manoel-fernandes-marianna-de-jesus"
+      "p-1789-batismo-marianna-filha-de-joao-fernandes-catharina-dias-neta-de-manoel-fernandes-marianna-de-jesus",
+      "p-1789-batismo-joao-filho-de-jose-fernandes-victoria-maria-neto-de-manoel-fernandes-marianna-de-jesus"
      ],
      "mesmosPais": true
     },
@@ -8658,7 +8665,7 @@ window.DADOS = {
    ],
    "nome": "Ignácia Maria de Jesus",
    "relacao": "irmã provável de Francisca Duarte (181)",
-   "texto": "Ignácia Maria de Jesus, filha de Francisco Rodrigues e Margarida Lopes, do Pé do Frio, cujo batismo não li, era casada com João Fernandes e morava em Vale de Lobo. Em março de 1775 batizaram o filho Francisco, neto materno de «Francisco Rodriguez, e de Margarida Lopes do Pé do Frio»; os padrinhos foram António Duarte, das Marias, e Francisca Duarte, mulher de José Rodrigues Dias, do Pacil (Marmelete B4, imagem 119). Antes de Francisco, os mesmos pais batizaram em Vale de Lobo Manoel (1758), Francisca (1760), Francisco (1761), José (1762), José (1764), Antónia (1767), Joaquina (1769) e José (1771), todos netos maternos de Francisco Rodrigues e Margarida Lopes, do Pé do Frio (Marmelete B4, imagens 15, 26, 37, 44, 53, 70, 83 e 96). Em fevereiro de 1786 Manoel Fernandes, de Val de Lobo, filho de Ignácia Maria de Jesus e João Fernandes, batizou a filha Thereza (Marmelete B5, imagem 60). A filha Francisca Maria casou com André Nunes, do Pego do Sinho(?): batizaram Manoel em abril de 1784 (assento escrito só em 1811, com Manoel Rodrigues Pacheco e Ignácia Maria por padrinhos; Marmelete B5, imagem 43) e Maria em setembro de 1786 (Marmelete B5, imagem 63). Em maio de 1788 Manoel Fernandes e Roza Maria, filha de João Dias e Maria da Esperança, batizaram em Val de Lobo o filho Ignacio (Marmelete B5, imagem 74).",
+   "texto": "Ignácia Maria de Jesus, filha de Francisco Rodrigues e Margarida Lopes, do Pé do Frio, cujo batismo não li, era casada com João Fernandes e morava em Vale de Lobo. Em março de 1775 batizaram o filho Francisco, neto materno de «Francisco Rodriguez, e de Margarida Lopes do Pé do Frio»; os padrinhos foram António Duarte, das Marias, e Francisca Duarte, mulher de José Rodrigues Dias, do Pacil (Marmelete B4, imagem 119). Antes de Francisco, os mesmos pais batizaram em Vale de Lobo Manoel (1758), Francisca (1760), Francisco (1761), José (1762), José (1764), Antónia (1767), Joaquina (1769) e José (1771), todos netos maternos de Francisco Rodrigues e Margarida Lopes, do Pé do Frio (Marmelete B4, imagens 15, 26, 37, 44, 53, 70, 83 e 96). Em fevereiro de 1786 Manoel Fernandes, de Val de Lobo, filho de Ignácia Maria de Jesus e João Fernandes, batizou a filha Thereza (Marmelete B5, imagem 60). A filha Francisca Maria casou com André Nunes, do Pego do Sinho(?): batizaram Manoel em abril de 1784 (assento escrito só em 1811, com Manoel Rodrigues Pacheco e Ignácia Maria por padrinhos; Marmelete B5, imagem 43) e Maria em setembro de 1786 (Marmelete B5, imagem 63). Em maio de 1788 Manoel Fernandes e Roza Maria, filha de João Dias e Maria da Esperança, batizaram em Val de Lobo o filho Ignacio (Marmelete B5, imagem 74). Em julho de 1789 Francisca Maria, filha provável, e o marido, Fernando José, batizaram o filho Ignácio, neto de João Fernandes e Ignácia Maria, do Val de Lobo; os padrinhos foram Manoel Fernandes e Roza Maria (Marmelete B5, imagem 81).",
    "estado": "provável",
    "membros": [
     {
@@ -8678,7 +8685,8 @@ window.DADOS = {
       "p-1786-batismo-thereza-filha-de-manoel-fernandes-neta-de-joao-fernandes-ignacia-maria",
       "p-1786-batismo-maria-filha-de-andre-nunes-francisca-maria-neta-de-joao-fernandes-ignacia-maria",
       "p-1784-batismo-manoel-filho-de-andre-nunes-francisca-maria-padrinhos-manoel-rodrigues-pacheco-ignacia-maria-assento-de-1811",
-      "p-1788-batismo-ignacio-filho-de-manoel-fernandes-roza-maria-neto-de-joao-fernandes-ignacia-maria"
+      "p-1788-batismo-ignacio-filho-de-manoel-fernandes-roza-maria-neto-de-joao-fernandes-ignacia-maria",
+      "p-1789-batismo-ignacio-filho-de-fernando-jose-francisca-maria-neto-de-joao-fernandes-ignacia-maria"
      ],
      "mesmosPais": true
     }
@@ -15068,7 +15076,7 @@ window.DADOS = {
     "r-antonio-irmao-de-margarida-vicente"
    ],
    "estado": "provável",
-   "nota": "Victoria é filha de um Manoel Vicente que não estava ainda na árvore. O assento dá-a por neta paterna de Vicente Francisco e Maria Rodrigues, da Bottoreira, os pais de Margarida Vicente (143); Manoel Vicente deve ser, portanto, mais um irmão dela. O cura deixou em branco o lugar dos avós maternos. O nome da mãe e o sítio onde moravam leem-se mal. Os padrinhos foram Sebastião do Rio e a mulher, Izabel dos Santos.",
+   "nota": "Victoria é filha de um Manoel Vicente que não estava ainda na árvore. O assento dá-a por neta paterna de Vicente Francisco e Maria Rodrigues, da Bottoreira, os pais de Margarida Vicente (143); Manoel Vicente deve ser, portanto, mais um irmão dela. O cura deixou em branco o lugar dos avós maternos. O nome da mãe e o sítio onde moravam leem-se mal. Os padrinhos foram Sebastião do Rio e a mulher, Izabel dos Santos. Em 1789 uma Victoria Maria, mulher de José Fernandes, do Pacil, é dada por filha de Manoel Vicente e «Margarida» Adanja; pode ser esta Victoria (hipótese; Marmelete B5, imagem 81).",
    "transcricao": [
     "Victoria, filha de M.el Vicente e de sua molher Ca[therina](?) Adanja, de Pa[c]il(?), nasceu aos tres dias do mes de Julho da era de mil sete centos e quarenta e nove annos, e baptizei e lhe pus os S.tos Oleos aos des dias do d.o mes e era supra. Forão padrinhos Sebastião do Rio e sua molher Izabel dos Santos. He neta pella p.te paterna de Vicente Fran.co e de Maria Roiz, do sitio da Bottoreyra, e pella materna he neta de [em branco]"
    ],
@@ -19737,7 +19745,7 @@ window.DADOS = {
     "r-ignacia-maria-de-jesus"
    ],
    "estado": "provável",
-   "nota": "Não é da linha direta. Irmã de Francisco (1775): os mesmos pais e os mesmos avós maternos, Francisco Rodrigues e Margarida Lopes, do Pé do Frio (362 e 363). A mãe é irmã provável de Francisca Duarte (181), e Francisca é prima direita provável de Manoel Rodrigues (90). Tinha posto este assento de lado na primeira leitura; acrescentei-o quando o batismo de 1775 me mostrou quem eram os avós maternos. Deve ser a Francisca Maria que casou com André Nunes e batizou Manoel (1784) e Maria (1786), ambos netos maternos de João Fernandes e Ignácia Maria, de Val de Lobo (Marmelete B5, imagens 43 e 63).",
+   "nota": "Não é da linha direta. Irmã de Francisco (1775): os mesmos pais e os mesmos avós maternos, Francisco Rodrigues e Margarida Lopes, do Pé do Frio (362 e 363). A mãe é irmã provável de Francisca Duarte (181), e Francisca é prima direita provável de Manoel Rodrigues (90). Tinha posto este assento de lado na primeira leitura; acrescentei-o quando o batismo de 1775 me mostrou quem eram os avós maternos. Deve ser a Francisca Maria que casou com André Nunes e batizou Manoel (1784) e Maria (1786), ambos netos maternos de João Fernandes e Ignácia Maria, de Val de Lobo (Marmelete B5, imagens 43 e 63). Em 1789 uma Francisca Maria, filha de João Fernandes e Ignácia Maria, do Val de Lobo, casada com Fernando José, batizou o filho Ignácio; deve ser esta Francisca (Marmelete B5, imagem 81).",
    "transcricao": [
     "[margem:] Francisca",
     "Francisca filha de João Fernandes, e de Ignacia Maria de Jezus do limite de Val de Lobo desta freguezia, netta pella parte paterna de Jozé Fernandes, e de Anastacia(?) da Luz da mesma freguezia, e pella materna de Francisco Rodriguez, e de Margarida Lopes tambem desta freguezia: nasceo em [...] dias do mez de Fevereyro de mil e sette centos, e sesenta annos, e foi baptizada por mim Coadjutor abaixo asignado, e lhe pus os Santos Oleos [...] dias do dito mez e era supra. Forão Padrinhos Jozé Nunes Marreyro, e sua mulher Izabel [...] desta freguezia do Marmelete, de que fiz este termo, que asigney dia mez e era ut supra.",
@@ -28364,7 +28372,7 @@ window.DADOS = {
     "r-zacharias"
    ],
    "estado": "provável",
-   "nota": "Não é da linha direta. Irmão de Maria (1777): os mesmos pais, do Pacil. Este assento diz o que faltava no de 1777: os avós paternos, Manoel Fernandes e Marianna de Jesus, moravam no Moinho de Cima. Marianna de Jesus é irmã provável de Vicência de Jesus (183); Manoel é assim sobrinho-neto provável de 183.",
+   "nota": "Não é da linha direta. Irmão de Maria (1777): os mesmos pais, do Pacil. Este assento diz o que faltava no de 1777: os avós paternos, Manoel Fernandes e Marianna de Jesus, moravam no Moinho de Cima. Marianna de Jesus é irmã provável de Vicência de Jesus (183); Manoel é assim sobrinho-neto provável de 183. Em 1789 o casal batizou o filho João; esse assento dá os avós maternos, Manoel Vicente e Margarida(?) Adanja, do Pacil (Marmelete B5, imagem 81).",
    "transcricao": [
     "[margem:] Manoel",
     "Manoel filho de José Fernandes, e de sua legitima mulher Victoria Maria moradores no Pacil limite desta freguezia do Marmelete, netto pela parte paterna de Manoel Fernandes e de Marianna de Jesus moradores no Moinho de Sima desta mesma freguezia, e pela materna de Manoel Vicente e de Catharina A[lvares?] do Pacil: naceo aos nove(?) dias do mez de Março da era de mil sete centos e oitenta annos, foi baptizado e posto os Santos Oleos por mim o Padre Salvador Fernandes Ayres Cura desta Igreja de Nossa Senhora da Encarnação do Marmelete, Parochial de seus Pays, aos dezasete(?) dias do mesmo mez e era asima. Forão Padrinhos Mathias Serrão(?) e sua mulher Bebianna Marreira, de que fiz este termo que asignei dia ut supra.",
@@ -31190,6 +31198,73 @@ window.DADOS = {
     "O Pr. Salv.or Fern.des Ayres"
    ],
    "duvidas": "Leio bem a criança, a mãe, os quatro avós, o dia do nascimento e os padrinhos. Leio mal o apelido do pai, o sítio dos pais e o dia do batismo."
+  },
+  {
+   "id": "p-1789-batismo-joao-filho-de-jose-fernandes-victoria-maria-neto-de-manoel-fernandes-marianna-de-jesus",
+   "lado": "paterno",
+   "ano": 1789,
+   "tipo": "Batismo",
+   "titulo": "Batismo de João, filho de José Fernandes e Victoria Maria, do Pacil, neto de Manoel Fernandes e Marianna de Jesus",
+   "data": "Nascido a 24 de junho de 1789; santos óleos a 26(?)",
+   "local": "Marmelete, Monchique (pais moradores no Pacil)",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B5, imagem 81, página esquerda, segundo assento",
+   "link": "https://digitarq.arquivos.pt/details?id=29bc6a2f369e49de987dba1ad5faaf81",
+   "imagens": [
+    {
+     "f": "1789-batismo-joao-filho-de-jose-fernandes-victoria-maria-marmelete-b5-img81.jpg",
+     "legenda": "Imagem 81 do livro B5 de batismos do Marmelete, página esquerda, ao meio: João, filho de José Fernandes e Victoria Maria, moradores no Pacil; neto paterno de Manoel Fernandes e Marianna de Jesus, do Moinho de Cima, e materno de Manoel Vicente e Margarida(?) Adanja, do Pacil. Nasceu a 24 de junho de 1789."
+    }
+   ],
+   "pessoas": [
+    "p183",
+    "p366",
+    "p367"
+   ],
+   "parentes": [
+    "r-zacharias"
+   ],
+   "estado": "provável",
+   "nota": "Não é da linha direta. Irmão de Maria (1777) e de Manoel (1780): os mesmos pais, o Pacil e os mesmos avós paternos, Manoel Fernandes e Marianna de Jesus, do Moinho de Cima. Marianna de Jesus é irmã provável de Vicência de Jesus (183), filha de Domingos Pires e Francisca de Jesus (366 e 367); João é assim bisneto provável de 366 e 367. Este assento é o primeiro a dar os avós maternos: Manoel Vicente e «Margarida» Adanja, do Pacil. Um Manoel Vicente, filho de Vicente Francisco e Maria Rodrigues (286 e 287), batizou no Pacil filhos com Catherina Adanja de 1747 a 1754, entre eles uma Victoria em 1749; a mãe pode ser essa Victoria (hipótese: o nome da avó não coincide).",
+   "transcricao": [
+    "[margem:] João",
+    "João filho de José Fernandes e de sua legitima molher Victoria Maria, moradores no Pacil, limite desta freguezia do Marmellete, netto pella parte paterna de Manoel Fernandes e de Marianna de Jesus, do Moinho de Sima, e pella materna de Manoel Vicente e de Margarida(?) Adanja, do Pacil; nasceo aos vinte e quatro dias do mez de Junho de mil sette centos oitenta e nove annos, e foi baptizado por mim o Padre Salvador Fernandes Ayres, Prior desta Igreja de Nossa Senhora da Encarnação, Parrochial de seus Pays, e lhe puz os Santos Oleos aos vinte e seis(?) dias do ditto mez e era acima. Foi Padrinho José Veríssimo Teixeira, [...], morador neste mesmo Lugar, de que fiz fazer este termo que assignei dia ut supra.",
+    "O Pr. Salv.or Fern.des Ayres"
+   ],
+   "duvidas": "Leio bem a criança, os pais, os avós paternos, o Pacil e o dia do nascimento. Leio com dúvida o nome próprio da avó materna, o dia dos santos óleos e a palavra depois do nome do padrinho."
+  },
+  {
+   "id": "p-1789-batismo-ignacio-filho-de-fernando-jose-francisca-maria-neto-de-joao-fernandes-ignacia-maria",
+   "lado": "paterno",
+   "ano": 1789,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Ignácio, filho de Fernando José e Francisca Maria, neto de João Fernandes e Ignácia Maria, do Val de Lobo",
+   "data": "Nascido a 12(?) de julho de 1789; santos óleos a 19(?)",
+   "local": "Marmelete, Monchique",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B5, imagem 81, página esquerda, terceiro assento",
+   "link": "https://digitarq.arquivos.pt/details?id=29bc6a2f369e49de987dba1ad5faaf81",
+   "imagens": [
+    {
+     "f": "1789-batismo-ignacio-filho-de-fernando-jose-francisca-maria-marmelete-b5-img81.jpg",
+     "legenda": "Imagem 81 do livro B5 de batismos do Marmelete, página esquerda, em baixo: Ignácio, filho de Fernando José e Francisca Maria; neto paterno de António Luiz(?) e Izabel Maria, da freguesia de Monchique, e materno de João Fernandes e Ignácia Maria, do Val de Lobo. Nasceu em julho de 1789."
+    }
+   ],
+   "pessoas": [
+    "p362",
+    "p363",
+    "p181",
+    "p90"
+   ],
+   "parentes": [
+    "r-ignacia-maria-de-jesus"
+   ],
+   "estado": "provável",
+   "nota": "Não é da linha direta. Os avós maternos, João Fernandes e Ignácia Maria, do Val de Lobo, são o casal que batizou filhos de 1758 a 1775; a mãe, Francisca Maria, deve ser a Francisca nascida em 1760. Ignácia Maria de Jesus é irmã provável de Francisca Duarte (181), filha de Francisco Rodrigues e Margarida Lopes (362 e 363); Ignácio é assim bisneto provável de 362 e 363. Os padrinhos, Manoel Fernandes e Roza Maria, são o tio provável, nascido em 1758, e a mulher.",
+   "transcricao": [
+    "[margem:] Ignacio",
+    "Ignacio filho de Fernando José e de sua legitima molher Francisca Maria, moradores no [Rego do Linho?], limite desta freguezia do Marmelete, netto pella parte paterna de Antonio Luiz(?) e de Izabel Maria, de [...], freguezia de Monchique, e pella materna de João Fernandes e de Ignacia Maria, do Val de Lobo; nasceo aos doze(?) dias do mez de Julho de mil e sette centos oitenta e nove annos, e foi baptizado por mim o Padre Salvador Fernandes Ayres, Prior desta Igreja de Nossa Senhora da Encarnação, Parrochial de seus Pays, e lhe puz os Santos Oleos aos dezanove dias do ditto mez e era. Foram Padrinhos Manoel Fernandes e sua molher Roza Maria, de que fiz este termo que assignei dia ut supra.",
+    "O Pr. Salv.or Fern.des Ayres"
+   ],
+   "duvidas": "Leio bem a criança, os pais, os avós maternos, o Val de Lobo e os padrinhos. Leio mal o sítio dos pais, o nome do avô paterno, o sítio dos avós paternos e os dias."
   },
   {
    "id": "p-1790-batismo-maria-filha-de-manoel-vicente-ignacia-maria-neta-de-paulo-vicente-barbara-duarte",
