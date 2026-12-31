@@ -36533,7 +36533,7 @@ window.DADOS = {
     "r-albano"
    ],
    "estado": "provável",
-   "nota": "Não é da linha direta. Os avós paternos, José de Freitas e Francisca Rodrigues, dos Gralhos, devem ser José da Costa de Freitas e Francisca Rodrigues, que batizaram filhos nos Gralhos de 1758 a 1775. O pai, José da Costa, deve ser um filho deles cujo batismo não li. Maria é assim bisneta provável de António Pires e Izabel de Freitas (130 e 131) e sobrinha-neta provável de Maria da Costa (65), e prima direita provável de Joaquim (1800) e de Maria (1802), filhos de Manoel de Freitas. A mãe, Roza Maria, era de uma família de São Teotónio. Li este assento em 1797 sem ver a ligação; voltei a ele depois de achar os primos. O irmão Manoel (1800) dá ao avô o nome inteiro, José da Costa de Freitas.",
+   "nota": "Não é da linha direta. Os avós paternos, José de Freitas e Francisca Rodrigues, dos Gralhos, devem ser José da Costa de Freitas e Francisca Rodrigues, que batizaram filhos nos Gralhos de 1758 a 1775. O pai, José da Costa, deve ser um filho deles cujo batismo não li. Maria é assim bisneta provável de António Pires e Izabel de Freitas (130 e 131) e sobrinha-neta provável de Maria da Costa (65), e prima direita provável de Joaquim (1800) e de Maria (1802), filhos de Manoel de Freitas. A mãe, Roza Maria, era de uma família de São Teotónio. Na primeira leitura deste livro não vi a ligação; voltei a este assento depois de achar os primos. O irmão Manoel (1800) dá ao avô o nome inteiro, José da Costa de Freitas.",
    "transcricao": [
     "[margem:] Maria",
     "[outra mão, na margem da página:] 1797 / 1823 / 26",
