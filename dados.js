@@ -4133,7 +4133,8 @@ window.DADOS = {
     "[provável] Em dezembro de 1778 a filha provável Izabel Fernandes e o marido, António da Costa, ainda moravam na Esmoitada: foram padrinhos de Anna, filha de António Marreiros (Marmelete B5, imagem 6).",
     "[hipótese] Outro bisneto possível em 1779: Francisco, filho de José Rodrigues Justo e de Anna Maria, neto de João Rodrigues e Catharina de Jesus, nascido em março na Malhada Velha (Marmelete B5, imagem 8).",
     "[provável] Outra bisneta em 1796: Joanna, filha de Julião Rodrigues e Francisca Maria, neta de João Rodrigues e Catharina de Jesus, nascida no Besteiro a 3 de dezembro (Marmelete B6, imagem 7).",
-    "[provável] Outro bisneto em 1793: António, filho do neto Domingos Duarte, filho de Silvestre Dias, nascido na Corte Cibrão a 26 de janeiro (Marmelete B5, imagem 110)."
+    "[provável] Outro bisneto em 1793: António, filho do neto Domingos Duarte, filho de Silvestre Dias, nascido na Corte Cibrão a 26 de janeiro (Marmelete B5, imagem 110).",
+    "[hipótese] Em janeiro de 1797 nasceu nos Três Figos Francisco, filho de Manoel Fernandes e Delfina Maria e neto de Francisco Fernandes e Izabel Luiz; se a ligação de Manoel Fernandes Justo a este casal for certa, é trineto (Marmelete B6, imagem 9)."
    ]
   },
   {
@@ -4238,7 +4239,8 @@ window.DADOS = {
     "[provável] Em dezembro de 1778 a filha provável Izabel Fernandes e o marido, António da Costa, ainda moravam na Esmoitada: foram padrinhos de Anna, filha de António Marreiros (Marmelete B5, imagem 6).",
     "[hipótese] Outro bisneto possível em 1779: Francisco, filho de José Rodrigues Justo e de Anna Maria, neto de João Rodrigues e Catharina de Jesus, nascido em março na Malhada Velha (Marmelete B5, imagem 8).",
     "[provável] Outra bisneta em 1796: Joanna, filha de Julião Rodrigues e Francisca Maria, neta de João Rodrigues e Catharina de Jesus, nascida no Besteiro a 3 de dezembro (Marmelete B6, imagem 7).",
-    "[provável] Outro bisneto em 1793: António, filho do neto Domingos Duarte, filho de Silvestre Dias, nascido na Corte Cibrão a 26 de janeiro (Marmelete B5, imagem 110)."
+    "[provável] Outro bisneto em 1793: António, filho do neto Domingos Duarte, filho de Silvestre Dias, nascido na Corte Cibrão a 26 de janeiro (Marmelete B5, imagem 110).",
+    "[hipótese] Em janeiro de 1797 nasceu nos Três Figos Francisco, filho de Manoel Fernandes e Delfina Maria e neto de Francisco Fernandes e Izabel Luiz; se a ligação de Manoel Fernandes Justo a este casal for certa, é trineto (Marmelete B6, imagem 9)."
    ]
   },
   {
@@ -6984,7 +6986,8 @@ window.DADOS = {
       "p-1778-batismo-anna-filha-de-antonio-marreiros-marianna-de-brito-padrinhos-antonio-da-costa-izabel-fernandes",
       "p-1779-batismo-maria-filha-de-antonio-pereira-francisca-bernarda-padrinhos-antonio-da-costa-izabel-fernandes",
       "p-1779-batismo-antonio-filho-de-andre-da-costa-marianna-duarte-neto-de-antonio-pires-izabel-de-freitas",
-      "p-1796-batismo-antonio-filho-de-pedro-da-costa-thereza-duarte-neto-de-antonio-da-costa-izabel-fernandes"
+      "p-1796-batismo-antonio-filho-de-pedro-da-costa-thereza-duarte-neto-de-antonio-da-costa-izabel-fernandes",
+      "p-1797-batismo-francisco-filho-de-manoel-fernandes-delfina-maria-neto-de-francisco-fernandes-izabel-luiz"
      ],
      "mesmosPais": true
     },
@@ -24050,7 +24053,7 @@ window.DADOS = {
     "Vicente, filho de Antonio Duarte, e de sua legitima mulher Martha Maria, do segundo matrimonio da parte della, moradores na Malhada velha, limite desta freguezia do Marmelete, netto pela parte paterna de Antonio Duarte Marreyro, e de Jacinta Tavares(?) das Marias(?), e pela materna de Amaro da Costa, e de Maria da Costa da Rocha amarella, todos desta mesma freguezia: nasceo aos quinze dias do mez de Abril de mil sete centos e setenta annos, e foy baptizado por mim o Padre Domingos Coelho de Almeyda, Cura desta Igreja de Nossa Senhora da Encarnação, Parochial de seos Pays, aos vinte e dous dias do dito mez e era asima. Forão padrinhos Jacinto Duarte e sua mulher Maria Fernandes, moradores na Rocha amarella, limite desta mesma freguezia do Marmelete: de que fiz este termo, que asigney dia ut supra.",
     "O Cura Dom.os Coelho de Almeyda"
    ],
-   "duvidas": "Leio com dúvida o nome e o sítio da avó paterna («Jacinta Tavares das Marias»). A morte de Domingos da Costa é uma dedução deste assento, não um registo lido. Não sei se este António Duarte é o «Antonio Duarte, viuvo, da Ribeyra de Santa Maria» que foi padrinho de Maria, filha de Domingos da Costa e Martha Maria, em 1760. O cura esqueceu-se das palavras «e lhe puz os Santos Oleos»: o dia 22 fica no texto sem dizer o que se fez nesse dia. Na margem direita há uma nota curta que não consigo ler."
+   "duvidas": "Leio com dúvida o nome e o sítio da avó paterna («Jacinta Tavares das Marias»). A morte de Domingos da Costa é uma dedução deste assento, não um registo lido. Não sei se este António Duarte é o «Antonio Duarte, viuvo, da Ribeyra de Santa Maria» que foi padrinho de Maria, filha de Domingos da Costa e Martha Maria, em 1760. O cura esqueceu-se das palavras «e lhe puz os Santos Oleos»: o dia 22 fica no texto sem dizer o que se fez nesse dia. Na margem direita há uma nota curta que não consigo ler. Em janeiro de 1797 o batismo de Maria, filha de Ignácio Duarte e Paula Maria, moradores «nos Marias(?)», dá por avós paternos «Antonio Duarte Marreiros, e de Jacinta Tavares»: lê-se aí bem o apelido Tavares (Marmelete B6, imagem 9, página esquerda, primeiro assento)."
   },
   {
    "id": "p-1770-batismo-manoel-filho-de-lourenco-alves-duarte-izabel-joaquina-bocarra-neto-de-jose-alves-margarida-vicente",
@@ -24286,7 +24289,7 @@ window.DADOS = {
     "r-vicente-francisco"
    ],
    "estado": "hipótese",
-   "nota": "Não é da linha direta. Irmão de Gregório (1769): os mesmos pais e os mesmos quatro avós. A ligação a António Justo e Izabel Fernandes (276 e 277) continua a ser a mesma hipótese de Gregório. Os padrinhos, António da Costa e Izabel Fernandes, da Esmoitada, são os avós de Maria Marreyra (1770), filha de Suzana Maria. Em abril de 1771 José Dias, irmão de Maria Pacheca (69), batizou um filho com os mesmos avós maternos, Domingos Martins e Guimar da Costa: as duas mães parecem ser irmãs.",
+   "nota": "Não é da linha direta. Irmão de Gregório (1769): os mesmos pais e os mesmos quatro avós. A ligação a António Justo e Izabel Fernandes (276 e 277) continua a ser a mesma hipótese de Gregório. Os padrinhos, António da Costa e Izabel Fernandes, da Esmoitada, são os avós de Maria Marreyra (1770), filha de Suzana Maria. Em abril de 1771 José Dias, irmão de Maria Pacheca (69), batizou um filho com os mesmos avós maternos, Domingos Martins e Guimar da Costa: as duas mães parecem ser irmãs. Em janeiro de 1797 um Manoel Fernandes, filho de Francisco Fernandes e Izabel Luiz, dos Três Figos, casado com Delfina Maria, batizou o filho Francisco: deve ser ele (Marmelete B6, imagem 9, publicado).",
    "transcricao": [
     "[margem:] Manoel",
     "Manoel, filho de Francisco Fernandes Justo, e de sua legitima mulher Izabel Luiz, moradores nos Tres Figos, limite desta freguezia do Marmelete, netto pela parte paterna de Manoel Fernandes Justo, e de Barbara Lourenço do Monte Alegre desta freguezia, e pela materna de Domingos Martins, e de Guimar da Costa do lugar de Bensafrim: nasceo aos nove dias do mez de Março de mil sete centos e setenta e hum annos, e foy baptizado por mim o Padre Domingos Coelho de Almeyda, Cura desta Igreja de Nossa Senhora da Encarnação, Parochial de seos Pays, e lhe puz os Santos Oleos aos dezaseis dias do dito mez e era asima. Forão padrinhos Antonio da Costa, e sua mulher Izabel Fernandes moradores na Esmoytada: de que fiz este termo, que asigney dia ut supra.",
@@ -26041,7 +26044,7 @@ window.DADOS = {
     "Marianna, filha de Antonio(?) Duarte, e de sua legitima mulher Martha Maria do segundo matrimonio da parte della, moradores na Bottoreyra, limite desta freguezia do Marmelete, netta pela parte paterna de Antonio Duarte, e de Jacinta Tavares(?) das Marias(?), e pela materna de Amaro da Costa, e de Maria da Costa da Rocha amarella, todos desta mesma freguezia: nasceo aos onze dias do mez de Janeyro de mil sete centos e setenta e tres annos, e foy baptizada por mim o Padre Domingos Coelho de Almeyda, Cura desta Igreja de Nossa Senhora da Encarnação, Parochial de seos Pays, e lhe puz os Santos Oleos aos dezouto dias do dito mez e era asima. Forão Padrinhos Leandro Duarte, e sua mulher Marianna Duarte, moradores na Bottoreyra, limite desta mesma freguezia: de que fiz este termo, que asigney dia ut supra.",
     "O Cura Dom.os Coelho de Almeyda"
    ],
-   "duvidas": "O nome do pai parece ter uma letra a mais («Antoninho»?); leio António, como em 1770. Como em 1770, leio com dúvida o apelido e o sítio da avó paterna («Jacinta Tavares das Marias»). Aqui o avô paterno é só «Antonio Duarte», sem «Marreyro»."
+   "duvidas": "O nome do pai parece ter uma letra a mais («Antoninho»?); leio António, como em 1770. Como em 1770, leio com dúvida o apelido e o sítio da avó paterna («Jacinta Tavares das Marias»). Aqui o avô paterno é só «Antonio Duarte», sem «Marreyro». Em janeiro de 1797 o batismo de Maria, filha de Ignácio Duarte e Paula Maria, moradores «nos Marias(?)», dá por avós paternos «Antonio Duarte Marreiros, e de Jacinta Tavares»: lê-se aí bem o apelido Tavares (Marmelete B6, imagem 9, página esquerda, primeiro assento)."
   },
   {
    "id": "p-1773-batismo-ludovina-filha-de-paulo-duarte-theodora-maria",
@@ -35356,6 +35359,39 @@ window.DADOS = {
    "duvidas": "Leio com clareza a criança, os pais, os quatro avós, a Rua Nova e as datas. Leio com dúvida o sítio do padrinho (Padescas?)."
   },
   {
+   "id": "p-1797-batismo-francisco-filho-de-manoel-fernandes-delfina-maria-neto-de-francisco-fernandes-izabel-luiz",
+   "lado": "paterno",
+   "ano": 1797,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Francisco, filho de Manoel Fernandes e Delfina Maria, dos Três Figos, neto de Francisco Fernandes e Izabel Luiz",
+   "data": "Nascido a 28 de janeiro de 1797; batizado a 5 de fevereiro",
+   "local": "Marmelete, Monchique (Três Figos)",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B6, imagem 9, página esquerda, segundo assento",
+   "link": "https://digitarq.arquivos.pt/details?id=ade70ff4808941ee9fa1201554693a64",
+   "imagens": [
+    {
+     "f": "1797-batismo-francisco-filho-de-manoel-fernandes-delfina-maria-marmelete-b6-img9.jpg",
+     "legenda": "Imagem 9 do livro B6 de batismos do Marmelete, página esquerda, em baixo: Francisco, filho de Manoel Fernandes e de Delfina Maria, moradores nos Três Figos, neto paterno de Francisco Fernandes e de Izabel Luiz, do mesmo sítio, e materno de Simão Lourenço e de Eugénia Maria, da Bordeira. Nasceu a 28 de janeiro de 1797. Padrinhos: Balthazar da Costa e a mulher, Guimar da Costa, da freguesia de Aljezur. Assina o coadjutor Ricardo José Cabrita."
+    }
+   ],
+   "pessoas": [
+    "p276",
+    "p277",
+    "p138"
+   ],
+   "parentes": [
+    "r-vicente-francisco"
+   ],
+   "estado": "hipótese",
+   "nota": "Não é da linha direta. O pai, Manoel Fernandes, dos Três Figos, é dado por filho de Francisco Fernandes e Izabel Luiz, do mesmo sítio: deve ser o Manoel nascido em março de 1771, filho de Francisco Fernandes Justo e Izabel Luiz, irmão de Gregório (1769), Guimar (1773), José (1775) e João (1778). A ligação desta família a António Justo e Izabel Fernandes (276 e 277) continua a ser a hipótese de Gregório: se for certa, Francisco é trineto deles. A madrinha, Guimar da Costa, tem o nome da bisavó materna de Manoel, Guimar da Costa, mulher de Domingos Martins; não sei se é parente.",
+   "transcricao": [
+    "[margem:] Francisco",
+    "Francisco filho legitimo de Manoel Fernandes, e Delfina Maria moradores nos Tres Figos limite desta freguezia de Marmelete, netto paterno de Francisco Fernandes, e Izabel Luiz do mesmo sitio, e materno de Simão Lourenço, e de Eugenia Maria da Bordeira: nasceo aos vinte e outo dias do mez de Janeiro de mil sette centos noventa e sette, e foi bauptizado, e postos os Santos Oleos por mim o Padre Ricardo José Cabrita Coadjutor desta Igreja de Nossa Senhora da Incarnação Parochial de seos paes aos cinco dias do mez de Fevereiro da era acima: forão padrinhos Balthezar da Costa, e sua mulher Guimar da Costa moradores nos Moirão(?) freguezia de Aljezur; de que fiz este termo, que assignei dia ut supra =",
+    "O Coadjutor Ricardo J.e Cabrita"
+   ],
+   "duvidas": "Leio com clareza a criança, os pais, os quatro avós, os Três Figos e as datas. Leio com dúvida o sítio dos padrinhos, em Aljezur («Moirão»?). Na margem direita alguém escreveu mais tarde «1797» e, por baixo, «1822» e «26», talvez uma conta de idade. Não li o casamento de Manoel Fernandes e Delfina Maria."
+  },
+  {
    "id": "p-1801-casamento",
    "lado": "paterno",
    "ano": 1801,
@@ -41195,7 +41231,7 @@ window.DADOS = {
     [
      "Batismos dos filhos de Manoel Pacheco e Ignácia Maria (34, 35), dos irmãos deles e dos primos, de 1796 a 1803",
      "Marmelete B6 (1796–1803), imagem a imagem",
-     "Em curso: lidas as imagens 1 a 8 (capa e agosto de 1796 a janeiro de 1797). Na imagem 3: António, filho de Pedro da Costa e Thereza Duarte, neto de António da Costa e Izabel Fernandes (documento publicado). Maria, filha de Francisco Rodrigues e Maria da Encarnação, do Pacil, neta de João Rodrigues e Victoria Dias e de Victoriano Vicente e Maria da Encarnação; José, filho de José da Costa e Maria da Silva; Francisco, filho de António Rodrigues e Anna Pereira, neto de José Rodrigues Cavaleiro e Genoveva Duarte; António, filho de Agostinho Gomes e Gracia Maria: sem ligação provada. Na imagem 5, em setembro de 1796: Thereza, filha de Manoel Justo e Roza Maria, sobrinha de Ignácia Maria, a segunda filha com esse nome (documento publicado). Também na imagem 5: Anna, filha de Joaquim José e Roza de Oliveira, neta de Francisco Nunes, do Besteiro, e de Maria de Jesus, «natural de Bensafrim»; os padrinhos são Francisco Nunes e a filha Thereza. Pode ser neta de Francisco Nunes e Maria de Jesus, filha de João Rodrigues e Catherina de Jesus, mas a naturalidade não bate e não publico. Domingas, filha de José Duarte e Izabel Pacheca: sem ligação provada. Nas imagens 5 e 6: José, filho de Ignacio Rodrigues e Josefa Maria, do Espigueiro, neto de João Rodrigues e Maria da Encarnação (128 e 129) (documento publicado). Na imagem 6, sem ligação provada: Bebianna, filha de Ignacio Martins e Antónia Maria; Francisco, filho do segundo casamento de José António de Leão; Ignácia, filha de José António e Anna Thereza. Na imagem 7: Joanna, filha de Julião Rodrigues e Francisca Maria, neta de João Rodrigues e Catharina de Jesus (documento publicado). Na imagem 7, sem ligação provada: Izabel, filha de Balthazar Rodrigues e Francisca Maria Marreira, da Mariola; Maria, filha de Manoel Fernandes e Margarida Maria. Na imagem 8: José, filho de Francisco Duarte, da Ribeira de Santa Maria, e Maria, filha de João Varella e Perpetua Maria, sem ligação provada (madrinha desta: Joanna Maria, filha de Xavier Duarte, já viúvo); Joanna, filha de Ignácio da Costa e Barbara Maria (documento publicado). Também na imagem 8: Thereza, filha de António Simões e Claudina Maria, neta de José Rodrigues e Vicência Maria, da Rua Nova (documento publicado). Ao ler a imagem 8 voltei ao livro B5 para os irmãos mais velhos de Joanna, filha de Ignácio da Costa: Maria, nascida em abril de 1780 (imagem 17, documento publicado). Thereza, nascida em março de 1785 (B5, imagem 52, documento publicado). José, nascido em novembro de 1786 (B5, imagem 64, documento publicado). Leonor, nascida em novembro de 1791 (B5, imagem 100, documento publicado). Outra Thereza, nascida em dezembro de 1793 (B5, imagem 118, documento publicado). Com estes, conheço oito filhos de Ignácio da Costa e Barbara Maria, de 1780 a 1797. Também do B5: António, filho de Domingos Duarte e Joanna Maria, nascido em janeiro de 1793 (imagem 110, documento publicado). E Thereza, filha de Thomé Lourenço e Genoveva Maria, nascida em outubro de 1793 (imagem 115, documento publicado)."
+     "Em curso: lidas as imagens 1 a 9 (capa e agosto de 1796 a fevereiro de 1797). Na imagem 3: António, filho de Pedro da Costa e Thereza Duarte, neto de António da Costa e Izabel Fernandes (documento publicado). Maria, filha de Francisco Rodrigues e Maria da Encarnação, do Pacil, neta de João Rodrigues e Victoria Dias e de Victoriano Vicente e Maria da Encarnação; José, filho de José da Costa e Maria da Silva; Francisco, filho de António Rodrigues e Anna Pereira, neto de José Rodrigues Cavaleiro e Genoveva Duarte; António, filho de Agostinho Gomes e Gracia Maria: sem ligação provada. Na imagem 5, em setembro de 1796: Thereza, filha de Manoel Justo e Roza Maria, sobrinha de Ignácia Maria, a segunda filha com esse nome (documento publicado). Também na imagem 5: Anna, filha de Joaquim José e Roza de Oliveira, neta de Francisco Nunes, do Besteiro, e de Maria de Jesus, «natural de Bensafrim»; os padrinhos são Francisco Nunes e a filha Thereza. Pode ser neta de Francisco Nunes e Maria de Jesus, filha de João Rodrigues e Catherina de Jesus, mas a naturalidade não bate e não publico. Domingas, filha de José Duarte e Izabel Pacheca: sem ligação provada. Nas imagens 5 e 6: José, filho de Ignacio Rodrigues e Josefa Maria, do Espigueiro, neto de João Rodrigues e Maria da Encarnação (128 e 129) (documento publicado). Na imagem 6, sem ligação provada: Bebianna, filha de Ignacio Martins e Antónia Maria; Francisco, filho do segundo casamento de José António de Leão; Ignácia, filha de José António e Anna Thereza. Na imagem 7: Joanna, filha de Julião Rodrigues e Francisca Maria, neta de João Rodrigues e Catharina de Jesus (documento publicado). Na imagem 7, sem ligação provada: Izabel, filha de Balthazar Rodrigues e Francisca Maria Marreira, da Mariola; Maria, filha de Manoel Fernandes e Margarida Maria. Na imagem 8: José, filho de Francisco Duarte, da Ribeira de Santa Maria, e Maria, filha de João Varella e Perpetua Maria, sem ligação provada (madrinha desta: Joanna Maria, filha de Xavier Duarte, já viúvo); Joanna, filha de Ignácio da Costa e Barbara Maria (documento publicado). Também na imagem 8: Thereza, filha de António Simões e Claudina Maria, neta de José Rodrigues e Vicência Maria, da Rua Nova (documento publicado). Ao ler a imagem 8 voltei ao livro B5 para os irmãos mais velhos de Joanna, filha de Ignácio da Costa: Maria, nascida em abril de 1780 (imagem 17, documento publicado). Thereza, nascida em março de 1785 (B5, imagem 52, documento publicado). José, nascido em novembro de 1786 (B5, imagem 64, documento publicado). Leonor, nascida em novembro de 1791 (B5, imagem 100, documento publicado). Outra Thereza, nascida em dezembro de 1793 (B5, imagem 118, documento publicado). Com estes, conheço oito filhos de Ignácio da Costa e Barbara Maria, de 1780 a 1797. Também do B5: António, filho de Domingos Duarte e Joanna Maria, nascido em janeiro de 1793 (imagem 110, documento publicado). E Thereza, filha de Thomé Lourenço e Genoveva Maria, nascida em outubro de 1793 (imagem 115, documento publicado). Na imagem 9: Francisco, filho de Manoel Fernandes e Delfina Maria, dos Três Figos, neto de Francisco Fernandes e Izabel Luiz (documento publicado, hipótese); e Maria, filha de Ignácio Duarte e Paula Maria, neta de António Duarte Marreiros e Jacinta Tavares, que só confirma a leitura do nome da avó."
     ]
    ],
    "armadilhas": [
