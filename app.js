@@ -62,7 +62,9 @@
 
   // ---------------- Navegação por endereço (#/…) ----------------
   var ORIENTACOES = ['horizontal', 'vertical'];
-  var estado = { sel: null, orient: 'horizontal' };
+  // familia: '' mostra a árvore inteira; o nome de um lado mostra só esse lado; o id de uma pessoa mostra o ramo dela
+  // (a pessoa e os seus antepassados, com os irmãos e parentes de cada um).
+  var estado = { sel: null, orient: 'horizontal', familia: '' };
   try { if (ORIENTACOES.indexOf(localStorage.getItem('arvore-orientacao')) >= 0) estado.orient = localStorage.getItem('arvore-orientacao'); } catch (e) {}
   function ir(h) { if (location.hash !== h) location.hash = h; else rota(); }
   window.addEventListener('hashchange', rota);
@@ -87,6 +89,7 @@
     } else if (r === 'pessoa' && pessoas[partes[1]]) {
       var p = pessoas[partes[1]];
       var mudou = !arvoreDesenhada;
+      if (!naFamilia(p)) { escolherFamilia(''); mudou = true; }
       estado.sel = p.id;
       estado.selParente = parentes[partes[2]] && gruposNaArvore[p.id] && gruposNaArvore[p.id].indexOf(parentes[partes[2]]) >= 0 ? partes[2] : null;
       // A caixa clicada é um membro do grupo; sem número na rota fica escolhido o primeiro.
@@ -121,7 +124,7 @@
   var GEOMETRIA = { horizontal: { larg: 212, alt: 52, linha: 62 }, vertical: { larg: 156, alt: 62, linha: 168 } };
   var LARG, ALT, LINHA, FILA = 120, COL = 252, MARGEM = 40, TOPO = 40, ESPACO = 120, ESPACO_H = 90;
   var svg = $('#arvore');
-  var camada, vista = { x: 0, y: 0, k: 1 }, limites = null, posicoes = {}, posParentes = {}, arvoreDesenhada = false;
+  var camada, vista = { x: 0, y: 0, k: 1 }, limites = null, posicoes = {}, posParentes = {}, blocosDesenhados = [], arvoreDesenhada = false;
   var TITULOS = ['avós', 'bisavós', 'trisavós', 'tetravós', 'pentavós', 'hexavós', 'heptavós', 'octavós', 'eneavós', 'decavós', 'undecavós', 'duodecavós'];
 
   function criar(tag, attrs, pai) {
@@ -151,11 +154,69 @@
 
   var LADOS = ['materno', 'paterno', 'avopaterno'].filter(function (l) { return porLado[l][1]; });
 
+  // ---------------- Filtro por família ----------------
+  // Cada ramo começa numa pessoa até à 4.ª geração do seu lado (n.º de 2 a 15) que tenha pelo menos um dos pais
+  // na árvore; mais fundo a lista ficaria longa demais para um menu.
+  var MAX_SOSA_RAMO = 15;
+  function antepassados(mapa, n) { return mapa[n] ? 1 + antepassados(mapa, 2 * n) + antepassados(mapa, 2 * n + 1) : 0; }
+  function naFamilia(p) {
+    var f = estado.familia;
+    if (!f) return true;
+    if (porLado[f]) return p.lado === f;
+    var r = pessoas[f];
+    if (p.lado !== r.lado) return false;
+    var s = p.sosa;
+    while (s > r.sosa) s = Math.floor(s / 2);
+    return s === r.sosa;
+  }
+  // Blocos a desenhar: cada um é um lado e o n.º da pessoa onde começa.
+  function blocosDaFamilia() {
+    var f = estado.familia;
+    if (!f) return LADOS.map(function (l) { return { lado: l, raiz: 1 }; });
+    if (porLado[f]) return [{ lado: f, raiz: 1 }];
+    return [{ lado: pessoas[f].lado, raiz: pessoas[f].sosa }];
+  }
+  var selFamilia = $('#filtro-familia');
+  (function () {
+    var h = '<option value="">Todas as famílias · ' + D.pessoas.length + ' pessoas</option>';
+    // Um grupo por geração de cada lado, para o nome do grupo dizer onde a pessoa está sem recuos no texto.
+    LADOS.forEach(function (lado) {
+      var mapa = porLado[lado];
+      h += '<optgroup label="Lado ' + NOME_LADO[lado] + '">';
+      h += '<option value="' + lado + '">Todo o lado ' + NOME_LADO[lado] + ' · ' + antepassados(mapa, 1) + ' pessoas</option>';
+      h += '</optgroup>';
+      for (var g = 1; Math.pow(2, g) <= MAX_SOSA_RAMO; g++) {
+        var linhas = '';
+        for (var n = Math.pow(2, g); n < Math.pow(2, g + 1); n++) {
+          if (mapa[n] && (mapa[2 * n] || mapa[2 * n + 1])) {
+            linhas += '<option value="' + mapa[n].id + '">' + esc(mapa[n].nome) + ' · ' + antepassados(mapa, n) + ' pessoas</option>';
+          }
+        }
+        if (linhas) h += '<optgroup label="Lado ' + NOME_LADO[lado] + ' · ' + TITULOS[g] + '">' + linhas + '</optgroup>';
+      }
+    });
+    selFamilia.innerHTML = h;
+  })();
+  function escolherFamilia(f) {
+    estado.familia = f;
+    selFamilia.value = f;
+    selFamilia.parentNode.classList.toggle('ativo', !!f);
+  }
+  selFamilia.addEventListener('change', function () {
+    escolherFamilia(selFamilia.value);
+    if (estado.sel && !naFamilia(pessoas[estado.sel])) { ir('#/arvore/' + estado.orient); return; }
+    desenharArvore(true);
+    if (estado.sel) centrarEm(estado.selMembro || estado.sel);
+  });
+
   function desenharArvore(reajustar) {
     var horiz = estado.orient === 'horizontal', geo = GEOMETRIA[estado.orient];
     LARG = geo.larg; ALT = geo.alt; LINHA = geo.linha;
     posicoes = {}; posParentes = {};
-    var maxG = 0, blocos = [], base = TOPO;
+    var vis = blocosDaFamilia();
+    // A primeira coluna (ou a fila de baixo) é a geração da pessoa onde o ramo começa.
+    var minG = Math.min.apply(null, vis.map(function (b) { return geracao(b.raiz); }));
+    var maxG = 0, blocos = [];
     // Disposição compacta (Reingold–Tilford): cada geração tem a sua coluna, por isso um ramo curto pode
     // ficar à altura de um ramo comprido do vizinho. Junta-se o ramo do pai e o da mãe com o mínimo de
     // afastamento que, em cada coluna comum, deixa uma linha entre eles; a pessoa fica a meio dos pais.
@@ -197,15 +258,15 @@
     // o lado materno fica em cima e o paterno por baixo.
     if (horiz) {
       var topoBloco = TOPO + 34;
-      LADOS.forEach(function (lado) {
-        var mapa = porLado[lado], tudo = ramo(1, mapa);
+      vis.forEach(function (v) {
+        var lado = v.lado, mapa = porLado[lado], tudo = ramo(v.raiz, mapa);
         var cima = Math.min.apply(null, tudo.nos.map(function (x) { return x[1]; }));
         var baixo = Math.max.apply(null, tudo.nos.map(function (x) { return x[1]; }));
         tudo.nos.forEach(function (x) {
-          var a = { x: MARGEM + geracao(x[0]) * COL, y: topoBloco + x[1] - cima, g: geracao(x[0]), n: x[0] };
+          var a = { x: MARGEM + (geracao(x[0]) - minG) * COL, y: topoBloco + x[1] - cima, g: geracao(x[0]), n: x[0] };
           if (x[2]) { a.ancora = mapa[x[0]].id; a.rid = x[2].split(':')[0]; a.i = +x[2].split(':')[1]; posParentes[x[2]] = a; } else posicoes[mapa[x[0]].id] = a;
         });
-        blocos.push({ lado: lado, topo: topoBloco });
+        blocos.push({ lado: lado, raiz: v.raiz, topo: topoBloco });
         topoBloco += baixo - cima + ALT + ESPACO_H;
       });
     }
@@ -213,33 +274,34 @@
     // lados partilham a mesma tela, o materno à esquerda e o paterno à direita, e cada um fica
     // centrado sobre a sua avó.
     var desloc = MARGEM;
-    if (!horiz) LADOS.forEach(function (lado) {
-      var mapa = porLado[lado], tudo = ramo(1, mapa);
+    if (!horiz) vis.forEach(function (v) {
+      var lado = v.lado, mapa = porLado[lado], tudo = ramo(v.raiz, mapa);
       var esq = Math.min.apply(null, tudo.nos.map(function (x) { return x[1]; }));
       var dir = Math.max.apply(null, tudo.nos.map(function (x) { return x[1]; }));
       tudo.nos.forEach(function (x) {
         var a = { x: desloc + x[1] - esq, g: geracao(x[0]), n: x[0] };
         if (x[2]) { a.ancora = mapa[x[0]].id; a.rid = x[2].split(':')[0]; a.i = +x[2].split(':')[1]; posParentes[x[2]] = a; } else posicoes[mapa[x[0]].id] = a;
       });
-      blocos.push({ lado: lado, x: desloc - esq, ini: desloc });
+      blocos.push({ lado: lado, raiz: v.raiz, x: desloc - esq, ini: desloc });
       desloc += dir - esq + LARG + ESPACO;
     });
     if (!horiz) [posicoes, posParentes].forEach(function (m) {
       Object.keys(m).forEach(function (id) { m[id].y = TOPO + (maxG - m[id].g) * FILA; });
     });
-    var chao = TOPO + maxG * FILA + ALT;
+    var chao = TOPO + (maxG - minG) * FILA + ALT;
     svg.innerHTML = '';
     camada = criar('g', {}, svg);
-    for (var g = 0; g <= maxG; g++) {
-      var t = criar('text', horiz ? { x: MARGEM + g * COL, y: 18, 'class': 'col-titulo' } : { x: MARGEM, y: TOPO + (maxG - g) * FILA - 12, 'class': 'col-titulo' }, camada);
+    for (var g = minG; g <= maxG; g++) {
+      var t = criar('text', horiz ? { x: MARGEM + (g - minG) * COL, y: 18, 'class': 'col-titulo' } : { x: MARGEM, y: TOPO + (maxG - g) * FILA - 12, 'class': 'col-titulo' }, camada);
       t.textContent = 'Geração ' + (g + 1) + ' · ' + (TITULOS[g] || '');
     }
     blocos.forEach(function (b) {
-      var raiz = posicoes[porLado[b.lado][1].id];
+      var pr = porLado[b.lado][b.raiz], raiz = posicoes[pr.id];
       var t = criar('text', horiz ? { x: MARGEM, y: b.topo - 14, 'class': 'lado-titulo ' + b.lado }
         : { x: raiz.x + LARG / 2, y: chao + 30, 'class': 'lado-titulo ' + b.lado, 'text-anchor': 'middle' }, camada);
-      t.textContent = 'Lado ' + NOME_LADO[b.lado];
+      t.textContent = b.raiz === 1 ? 'Lado ' + NOME_LADO[b.lado] : 'Ramo de ' + pr.nome + ' · lado ' + NOME_LADO[b.lado];
     });
+    blocosDesenhados = blocos;
     var linhaDireta = {};
     if (estado.sel && pessoas[estado.sel]) {
       var mapaSel = porLado[pessoas[estado.sel].lado];
@@ -248,9 +310,10 @@
     var ramos = criar('g', {}, camada);
     Object.keys(posicoes).forEach(function (id) {
       var p = pessoas[id], a = posicoes[id];
-      if (p.sosa === 1) return;
       var mapa = porLado[p.lado];
-      var filho = posicoes[mapa[Math.floor(p.sosa / 2)].id];
+      // A pessoa onde o bloco começa não tem filho desenhado.
+      var filho = p.sosa > 1 && posicoes[mapa[Math.floor(p.sosa / 2)].id];
+      if (!filho) return;
       var d;
       if (horiz) {
         var hx1 = filho.x + LARG, hy1 = filho.y + ALT / 2, hx2 = a.x, hy2 = a.y + ALT / 2, xm = hx1 + (hx2 - hx1) / 2;
@@ -366,32 +429,35 @@
     });
   });
 
-  // Ao abrir, a árvore inteira ficaria ilegível. Na horizontal mostram-se as quatro primeiras gerações do lado
-  // materno se couberem legíveis, senão o início desse lado. Na vertical mostra-se o fundo da árvore, com as
-  // duas avós. A roda do rato percorre o resto e «Ver tudo» mostra a árvore inteira.
+  // Ao abrir, a árvore inteira ficaria ilegível. Na horizontal mostram-se as quatro primeiras gerações do primeiro
+  // bloco (o lado materno, ou a família escolhida) se couberem legíveis, senão o início desse bloco. Na vertical
+  // mostra-se o fundo da árvore, com as pessoas onde os blocos começam. A roda do rato percorre o resto e
+  // «Ver tudo» mostra a árvore inteira.
   function inicial() {
     var r = svg.getBoundingClientRect();
     if (!r.width || !limites) return;
     if (estado.orient === 'horizontal') {
       var y0 = Infinity, y1 = -Infinity, x1 = 0;
-      var materno = [];
-      Object.keys(posicoes).forEach(function (id) { if (pessoas[id].lado === 'materno') materno.push(posicoes[id]); });
-      Object.keys(posParentes).forEach(function (id) { if (parentes[posParentes[id].rid].lado === 'materno') materno.push(posParentes[id]); });
-      materno.forEach(function (a) {
+      var b0 = blocosDesenhados[0], g0 = geracao(b0.raiz), primeiro = [];
+      Object.keys(posicoes).forEach(function (id) { if (pessoas[id].lado === b0.lado) primeiro.push(posicoes[id]); });
+      Object.keys(posParentes).forEach(function (id) { if (parentes[posParentes[id].rid].lado === b0.lado) primeiro.push(posParentes[id]); });
+      primeiro.forEach(function (a) {
         // Deeper generations can sit above the first four, so the side title is placed from all of them.
         y0 = Math.min(y0, a.y);
-        if (a.g <= 3) { y1 = Math.max(y1, a.y + ALT); x1 = Math.max(x1, a.x + LARG); }
+        if (a.g <= g0 + 3) { y1 = Math.max(y1, a.y + ALT); x1 = Math.max(x1, a.x + LARG); }
       });
       y0 -= 34;
       var kh = Math.min((r.width - 24) / x1, (r.height - 24) / (y1 - y0), 1);
       vista.k = Math.max(kh, 0.65);
       vista.x = 12;
       if (kh >= 0.65) vista.y = 12 - y0 * vista.k;
-      else vista.y = Math.min(12 - y0 * vista.k, r.height / 2 - (posicoes[porLado.materno[1].id].y + ALT / 2) * vista.k);
+      else vista.y = Math.min(12 - y0 * vista.k, r.height / 2 - (posicoes[porLado[b0.lado][b0.raiz].id].y + ALT / 2) * vista.k);
       aplicar();
       return;
     }
-    var m = posicoes[porLado.materno[1].id], p = posicoes[porLado.paterno[1].id];
+    // Com os três lados, a vista começa nas duas avós; o bloco do avô paterno fica à direita, ao alcance da roda.
+    var bu = blocosDesenhados[Math.min(1, blocosDesenhados.length - 1)];
+    var m = posicoes[porLado[blocosDesenhados[0].lado][blocosDesenhados[0].raiz].id], p = posicoes[porLado[bu.lado][bu.raiz].id];
     var k = Math.min(1, Math.max(0.3, (r.width - 2 * MARGEM) / (p.x + LARG - m.x)));
     vista.k = k;
     vista.x = r.width / 2 - ((m.x + p.x + LARG) / 2) * k;

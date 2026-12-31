@@ -45,6 +45,9 @@ main { flex: 1; min-height: 0; display: flex; flex-direction: column; }
 .segmento > * + * { border-left: 1px solid var(--linha-2) !important; }
 .segmento [aria-pressed="true"], .segmento [aria-current="true"] { background: var(--acento); color: #fff; }
 .procura input { font: inherit; padding: 6px 10px; border: 1px solid var(--linha-2); border-radius: 8px; background: var(--papel); min-width: 230px; color: var(--tinta); }
+.filtro-familia { display: inline-flex; align-items: center; gap: 8px; color: var(--tinta-2); }
+.filtro-familia select { font: inherit; padding: 6px 8px; border: 1px solid var(--linha-2); border-radius: 8px; background: var(--papel); color: var(--tinta); max-width: 340px; }
+.filtro-familia.ativo select { border-color: var(--acento); box-shadow: 0 0 0 1px var(--acento); }
 .zoom { display: inline-flex; gap: 4px; margin-left: auto; }
 .zoom button, .botao { font: inherit; border: 1px solid var(--linha-2); background: var(--papel); color: var(--tinta); border-radius: 8px; padding: 5px 11px; cursor: pointer; }
 .zoom button:hover, .botao:hover { border-color: var(--acento); }
@@ -179,6 +182,8 @@ main { flex: 1; min-height: 0; display: flex; flex-direction: column; }
   .barra { padding: 10px 12px 4px; }
   .procura input { min-width: 0; width: 100%; }
   .procura { flex: 1 1 100%; }
+  .filtro-familia { flex: 1 1 100%; min-width: 0; }
+  .filtro-familia select { flex: 1; min-width: 0; max-width: none; font-size: 16px; }
   .zoom { margin-left: 0; }
   .palco { margin: 0 6px 6px; }
   /* Com menos de 16px o Safari do iPhone amplia a página ao tocar no campo e não volta atrás. */
