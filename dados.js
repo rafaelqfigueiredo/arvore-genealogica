@@ -40550,7 +40550,7 @@ window.DADOS = {
     "r-paulo-duarte"
    ],
    "estado": "hipótese",
-   "nota": "Não é da linha direta. Os avós maternos, Lourenço Alves e Izabel Joachina, do Carvalhoso, são o casal que batizou Manoel (1770), Maria (1772), Joaquina (1776) e José (1779); Lourenço deve ser o filho de José Alves e Margarida Vicente (142 e 143) nascido em 1738, irmão de Maria Rodrigues (71). A mãe, Joachina Roza, deve ser a Joaquina nascida em 1776. Se for assim, José é bisneto de 142 e 143 e primo em segundo grau de Manoel Pacheco (34), filho de Ignácia Maria (35). Não li o casamento dos pais e não sei de onde é o pai.",
+   "nota": "Não é da linha direta. Os avós maternos, Lourenço Alves e Izabel Joachina, do Carvalhoso, são o casal que batizou Manoel (1770), Maria (1772), Joaquina (1776) e José (1779); Lourenço deve ser o filho de José Alves e Margarida Vicente (142 e 143) nascido em 1738, irmão de Maria Rodrigues (71). A mãe, Joachina Roza, deve ser a Joaquina nascida em 1776. Se for assim, José é bisneto de 142 e 143; a mãe é prima direita de Ignácia Maria (35), e José é primo em segundo grau dos filhos de Manoel Pacheco e Ignácia Maria (34 e 35). Não li o casamento dos pais e não sei de onde é o pai.",
    "transcricao": [
     "[margem:] José",
     "[canto:] 21",
