@@ -2747,7 +2747,8 @@ window.DADOS = {
     "[provável] Outra neta em 1747: Catharina, filha da filha Izabel e de Francisco Vicente, de Gueina, nascida a 11 de setembro; é o primeiro batismo destes netos que nomeia os avós maternos (Marmelete B3, imagem 191).",
     "[provável] Outro neto em 1749: Domingos, filho da filha Izabel e de Francisco Duarte, nascido a 31 de março (Marmelete B3, imagem 202).",
     "[provável] Outro neto em 1752: António, filho da filha Izabel Fernandes e de Francisco Vicente, nascido a 16 de abril; o assento escreve «Domingos Fernandes e Catherina Fella, de Gueyna» (Marmelete B3, imagem 222).",
-    "[provável] Outra neta em 1755: Ignacia, filha da filha Izabel Fernandes e de Francisco Vicente, nascida no Val da Horta a 21 de dezembro; o assento escreve «Domingos Fernandes e de Catherina Fella, de Gueyna» (Marmelete B3, imagem 244)."
+    "[provável] Outra neta em 1755: Ignacia, filha da filha Izabel Fernandes e de Francisco Vicente, nascida no Val da Horta a 21 de dezembro; o assento escreve «Domingos Fernandes e de Catherina Fella, de Gueyna» (Marmelete B3, imagem 244).",
+    "[provável] Outra neta em 1760: Francisca, filha de Paulo Duarte e de Theodora Maria, nascida no Brandão a 7 de fevereiro (Marmelete B4, imagem 26)."
    ]
   },
   {
@@ -2784,7 +2785,8 @@ window.DADOS = {
     "[provável] Outra neta em 1747: Catharina, filha da filha Izabel e de Francisco Vicente, de Gueina, nascida a 11 de setembro; é o primeiro batismo destes netos que nomeia os avós maternos (Marmelete B3, imagem 191).",
     "[provável] Outro neto em 1749: Domingos, filho da filha Izabel e de Francisco Duarte, nascido a 31 de março (Marmelete B3, imagem 202).",
     "[provável] Outro neto em 1752: António, filho da filha Izabel Fernandes e de Francisco Vicente, nascido a 16 de abril; o assento escreve «Domingos Fernandes e Catherina Fella, de Gueyna» (Marmelete B3, imagem 222).",
-    "[provável] Outra neta em 1755: Ignacia, filha da filha Izabel Fernandes e de Francisco Vicente, nascida no Val da Horta a 21 de dezembro; o assento escreve «Domingos Fernandes e de Catherina Fella, de Gueyna» (Marmelete B3, imagem 244)."
+    "[provável] Outra neta em 1755: Ignacia, filha da filha Izabel Fernandes e de Francisco Vicente, nascida no Val da Horta a 21 de dezembro; o assento escreve «Domingos Fernandes e de Catherina Fella, de Gueyna» (Marmelete B3, imagem 244).",
+    "[provável] Outra neta em 1760: Francisca, filha de Paulo Duarte e de Theodora Maria, nascida no Brandão a 7 de fevereiro (Marmelete B4, imagem 26)."
    ]
   },
   {
@@ -2828,7 +2830,8 @@ window.DADOS = {
     "[provável] Em março de 1752 a irmã Anna Camacha e José Lourenço batizaram o filho José, no Carvalhoso (Marmelete B3, imagem 221).",
     "[provável] Em janeiro de 1755 a irmã Anna Camacha e José Lourenço batizaram a filha Ignez, no Carvalhoso (Marmelete B3, imagem 238).",
     "[provável] Em fevereiro de 1755 o irmão provável Pedro Duarte, casado com Faustina Marreyra, batizou o filho José na Mariola (Marmelete B3, imagem 239).",
-    "[provável] Em dezembro de 1756 o irmão provável Pedro Duarte batizou outro filho, Manoel, na Mariola; o padrinho foi o irmão Simão Duarte (Marmelete B4, imagem 5)."
+    "[provável] Em dezembro de 1756 o irmão provável Pedro Duarte batizou outro filho, Manoel, na Mariola; o padrinho foi o irmão Simão Duarte (Marmelete B4, imagem 5).",
+    "[provável] Outra neta em 1760: Francisca, filha de Paulo Duarte e de Theodora Maria, nascida no Brandão a 7 de fevereiro (Marmelete B4, imagem 26)."
    ]
   },
   {
@@ -2871,7 +2874,8 @@ window.DADOS = {
     "[provável] Um irmão, Manoel Rodrigues, casado com Leonor Maria, batizou a filha Joanna no Enxameador em julho de 1751 (Marmelete B3, imagem 217).",
     "[provável] Em setembro de 1751 a irmã Catherina Vicente e Simão Duarte batizaram a filha Izabel (Marmelete B3, imagem 218).",
     "[provável] Em dezembro de 1752 o irmão Manoel Rodrigues e Leonor Maria batizaram o filho José (Marmelete B3, imagem 225).",
-    "[provável] Em maio de 1754 os irmãos Leandro Francisco e Maria Rodrigues, solteiros, foram padrinhos do sobrinho João, filho de Catherina Vicente (Marmelete B3, imagem 234)."
+    "[provável] Em maio de 1754 os irmãos Leandro Francisco e Maria Rodrigues, solteiros, foram padrinhos do sobrinho João, filho de Catherina Vicente (Marmelete B3, imagem 234).",
+    "[provável] Outra neta em 1760: Francisca, filha de Paulo Duarte e de Theodora Maria, nascida no Brandão a 7 de fevereiro (Marmelete B4, imagem 26)."
    ]
   },
   {
@@ -6015,7 +6019,7 @@ window.DADOS = {
    ],
    "nome": "Paulo Duarte, Lourenço Rodrigues, Catharina(?), António, Francisca(?) e Izabel",
    "relacao": "irmãos prováveis de Maria Rodrigues",
-   "texto": "Filho de José Alves e de Margarida Vicente, do Carvalhoso. Casado com Theodora(?) Maria, irmã de José Fernandes; moravam no Brandão, no Marmelete, onde o filho Manoel nasceu a 9 de janeiro de 1758. Lourenço Rodrigues, solteiro, do Carvalhoso, foi padrinho com a mãe, «Margarida Vicente, viúva de José Alves», em janeiro de 1761. Um Paulo, filho de José Alves e Margarida Vicente, moradores no Brandão, nasceu em janeiro de 1736 e teve por padrinhos António Duarte e Marianna Faria, do mesmo sítio: deve ser Paulo Duarte. Um Lourenço, filho de José Alves e Margarida Vicente, do Brandão, nasceu a 21 de março de 1738 e teve por padrinho Lourenço Rodrigues Jorge: deve ser Lourenço Rodrigues. A irmã Maria, que deve ser Maria Rodrigues (71), nasceu no Brandão a 18 de julho de 1740. Em julho de 1743 nasceu no Brandão mais uma filha, cujo nome vem abreviado na margem, «Cn.ª» (Catharina?). Em fevereiro de 1746 nasceu mais um irmão, António, já no Carvalhoso; o assento dá-o neto de Manoel Luis e Maria Camacha e de Vicente Francisco e Maria Rodrigues. Em outubro de 1747 nasceu no Brandão mais uma filha, de nome abreviado «Fran.da» (Francisca?); o assento volta a nomear os quatro avós. Em agosto de 1750 nasceu no Carvalhoso mais uma irmã, Izabel; o assento escreve com clareza os pais e os quatro avós (Marmelete B3, imagem 212).",
+   "texto": "Filho de José Alves e de Margarida Vicente, do Carvalhoso. Casado com Theodora(?) Maria, irmã de José Fernandes; moravam no Brandão, no Marmelete, onde o filho Manoel nasceu a 9 de janeiro de 1758. Lourenço Rodrigues, solteiro, do Carvalhoso, foi padrinho com a mãe, «Margarida Vicente, viúva de José Alves», em janeiro de 1761. Um Paulo, filho de José Alves e Margarida Vicente, moradores no Brandão, nasceu em janeiro de 1736 e teve por padrinhos António Duarte e Marianna Faria, do mesmo sítio: deve ser Paulo Duarte. Um Lourenço, filho de José Alves e Margarida Vicente, do Brandão, nasceu a 21 de março de 1738 e teve por padrinho Lourenço Rodrigues Jorge: deve ser Lourenço Rodrigues. A irmã Maria, que deve ser Maria Rodrigues (71), nasceu no Brandão a 18 de julho de 1740. Em julho de 1743 nasceu no Brandão mais uma filha, cujo nome vem abreviado na margem, «Cn.ª» (Catharina?). Em fevereiro de 1746 nasceu mais um irmão, António, já no Carvalhoso; o assento dá-o neto de Manoel Luis e Maria Camacha e de Vicente Francisco e Maria Rodrigues. Em outubro de 1747 nasceu no Brandão mais uma filha, de nome abreviado «Fran.da» (Francisca?); o assento volta a nomear os quatro avós. Em agosto de 1750 nasceu no Carvalhoso mais uma irmã, Izabel; o assento escreve com clareza os pais e os quatro avós (Marmelete B3, imagem 212). Em fevereiro de 1760 Paulo Duarte e Theodora Maria, do Brandão, batizaram a filha Francisca, outra vez neta de José Alves e Margarida Vicente e de Domingos Fernandes e Catherina Fella (Marmelete B4, imagem 26).",
    "estado": "provável",
    "membros": [
     {
@@ -6024,7 +6028,8 @@ window.DADOS = {
      "relacao": "irmão provável de Maria Rodrigues",
      "docs": [
       "p-1736-batismo-paulo-filho-de-jose-alves-margarida-vicente",
-      "p-1758-manoel-paulo-duarte"
+      "p-1758-manoel-paulo-duarte",
+      "p-1760-batismo-francisca-filha-de-paulo-duarte-theodora-maria"
      ],
      "mesmosPais": true
     },
@@ -6407,7 +6412,7 @@ window.DADOS = {
    ],
    "nome": "António, Marianna, Theodora, Manoel, Joachim e Izabel Fernandes de Freitas",
    "relacao": "irmãos prováveis de José Fernandes",
-   "texto": "Filha de Domingos Fernandes e de Catherina Fella, de «Gueyna». Casada com Paulo Duarte, irmão de Maria Rodrigues; moravam no Brandão, no Marmelete, onde o filho Manoel nasceu a 9 de janeiro de 1758. O nome lê-se com dúvida. Izabel Fernandes de Freitas, solteira, filha de Domingos Fernandes, já defunto, e de Catherina Fella, moradora em Gueina, casou no Marmelete a 25(?) de agosto de 1739 com Francisco Vicente Duarte, da Rua Nova. Em julho de 1741 o casal, já morador em Gueina, batizou a filha Maria, com padrinhos Manoel Vicente e Margarida Fella, do mesmo sítio. Deve ser o Francisco Vicente Duarte, da Mexilhoeira Grande, padrinho do sobrinho Ignacio em 1759. António, filho de Domingos Fernandes e de Catherina Fella, moradores nos Grelhos, nasceu a 8 de janeiro de 1723 e foi batizado no Marmelete. Marianna, filha dos mesmos pais, moradores nos Grelhos, nasceu a 9 de outubro de 1728; a madrinha foi a tia Mariana de Freitas, solteira. Theodora, filha de Domingos Fernandes e de Catherina Fella, já moradores na Gueina, nasceu a 17 de março de 1731; deve ser a mesma Theodora, mulher de Paulo Duarte. Os gémeos Manoel e Joachim, filhos dos mesmos pais, moradores em Gueina, nasceram a 8 de fevereiro de 1734; os padrinhos foram Manoel Dias e Maria Rodrigues, da Rua Nova. Em dezembro de 1743 o casal, morador em «Guina», batizou o filho José; os padrinhos foram José da Costa e Marianna de Freitas, dos Grelhos. Em setembro de 1747 Izabel e Francisco Vicente, de Gueina, batizaram a filha Catharina; o assento dá-a por neta materna de «D.os Fr.z(?) e Catharina Fella, do sitio de Gueina», e os padrinhos foram Manoel Dias e Maria Rodrigues, da Rua Nova. Em março de 1749 Izabel e Francisco Duarte, agora no Val da Horta(?), batizaram o filho Domingos, neto de «D.os Fr.z e Cat.na Fella» (Marmelete B3, imagem 202). Em abril de 1752 Izabel e Francisco Vicente, ainda no Val da Horta(?), batizaram o filho António; o assento dá os avós paternos, Paulo Duarte e Margarida Vicente, da Rua Nova, e os maternos, «Domingos Fernandes e Catherina Fella, de Gueyna» (Marmelete B3, imagem 222).",
+   "texto": "Filha de Domingos Fernandes e de Catherina Fella, de «Gueyna». Casada com Paulo Duarte, irmão de Maria Rodrigues; moravam no Brandão, no Marmelete, onde o filho Manoel nasceu a 9 de janeiro de 1758. O nome lê-se com dúvida. Izabel Fernandes de Freitas, solteira, filha de Domingos Fernandes, já defunto, e de Catherina Fella, moradora em Gueina, casou no Marmelete a 25(?) de agosto de 1739 com Francisco Vicente Duarte, da Rua Nova. Em julho de 1741 o casal, já morador em Gueina, batizou a filha Maria, com padrinhos Manoel Vicente e Margarida Fella, do mesmo sítio. Deve ser o Francisco Vicente Duarte, da Mexilhoeira Grande, padrinho do sobrinho Ignacio em 1759. António, filho de Domingos Fernandes e de Catherina Fella, moradores nos Grelhos, nasceu a 8 de janeiro de 1723 e foi batizado no Marmelete. Marianna, filha dos mesmos pais, moradores nos Grelhos, nasceu a 9 de outubro de 1728; a madrinha foi a tia Mariana de Freitas, solteira. Theodora, filha de Domingos Fernandes e de Catherina Fella, já moradores na Gueina, nasceu a 17 de março de 1731; deve ser a mesma Theodora, mulher de Paulo Duarte. Os gémeos Manoel e Joachim, filhos dos mesmos pais, moradores em Gueina, nasceram a 8 de fevereiro de 1734; os padrinhos foram Manoel Dias e Maria Rodrigues, da Rua Nova. Em dezembro de 1743 o casal, morador em «Guina», batizou o filho José; os padrinhos foram José da Costa e Marianna de Freitas, dos Grelhos. Em setembro de 1747 Izabel e Francisco Vicente, de Gueina, batizaram a filha Catharina; o assento dá-a por neta materna de «D.os Fr.z(?) e Catharina Fella, do sitio de Gueina», e os padrinhos foram Manoel Dias e Maria Rodrigues, da Rua Nova. Em março de 1749 Izabel e Francisco Duarte, agora no Val da Horta(?), batizaram o filho Domingos, neto de «D.os Fr.z e Cat.na Fella» (Marmelete B3, imagem 202). Em abril de 1752 Izabel e Francisco Vicente, ainda no Val da Horta(?), batizaram o filho António; o assento dá os avós paternos, Paulo Duarte e Margarida Vicente, da Rua Nova, e os maternos, «Domingos Fernandes e Catherina Fella, de Gueyna» (Marmelete B3, imagem 222). Em fevereiro de 1760 Theodora Maria e Paulo Duarte, do Brandão, batizaram a filha Francisca, neta materna de «Domingos Fernandes e de Catherina Fella, de Gueyna» (Marmelete B4, imagem 26).",
    "estado": "provável",
    "membros": [
     {
@@ -6434,7 +6439,8 @@ window.DADOS = {
      "relacao": "irmã provável de José Fernandes",
      "docs": [
       "p-1731-batismo-theodora-filha-de-domingos-fernandes-catherina-fella",
-      "p-1758-manoel-paulo-duarte"
+      "p-1758-manoel-paulo-duarte",
+      "p-1760-batismo-francisca-filha-de-paulo-duarte-theodora-maria"
      ],
      "mesmosPais": true
     },
@@ -17758,6 +17764,43 @@ window.DADOS = {
    "duvidas": "Lê-se bem."
   },
   {
+   "id": "p-1760-batismo-francisca-filha-de-paulo-duarte-theodora-maria",
+   "lado": "paterno",
+   "ano": 1760,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Francisca, filha de Paulo Duarte e Theodora Maria, neta de José Alves e Margarida Vicente e de Domingos Fernandes e Catherina Fella, do Brandão",
+   "data": "Nascida a 7 de fevereiro de 1760; santos óleos a 13",
+   "local": "Marmelete, Monchique (pais moradores no Brandão)",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B4, imagem 26, página esquerda, primeiro assento",
+   "link": "https://digitarq.arquivos.pt/details?id=21d4b04cf3834d848bf996fc720c27e4",
+   "imagens": [
+    {
+     "f": "1760-batismo-francisca-filha-de-paulo-duarte-theodora-maria-marmelete-b4-img026.jpg",
+     "legenda": "Imagem 26 do livro B4 de batismos do Marmelete, página esquerda, em cima: batismo de Francisca, filha de Paulo Duarte e de Theodora Maria, moradores no Brandão, nascida a 7 de fevereiro de 1760, neta paterna de «José Alves e de Margarida Vicente, do Carvalhozo» e materna de «Domingos Fernandes e de Catherina Fella, de Gueyna». Padrinhos: Alexandre José e a mulher, Izabel Duarte, da Quinta de Santo António, freguesia de Monchique."
+    }
+   ],
+   "pessoas": [
+    "p140",
+    "p141",
+    "p142",
+    "p143",
+    "p70",
+    "p71"
+   ],
+   "parentes": [
+    "r-paulo-duarte",
+    "r-theodora"
+   ],
+   "estado": "provável",
+   "nota": "Irmã de Manoel, batizado em 1758: os mesmos pais e os mesmos quatro avós. O pai, Paulo Duarte, é irmão provável de Maria Rodrigues (71); a mãe, Theodora Maria, é irmã provável de José Fernandes (70). Francisca é assim prima direita, pelos dois lados, dos filhos de José Fernandes e Maria Rodrigues.",
+   "transcricao": [
+    "[margem:] Francisca",
+    "Francisca, filha de Paulo Duarte e de sua legitima mulher Theodora Maria, moradores no Brandão, limite desta freguezia do Marmelete, netta pela parte paterna de José Alves e de Margarida Vicente, do Carvalhozo, e pela materna de Domingos Fernandes e de Catherina Fella, de Gueyna: nasceo aos sette dias do mez de Fevereyro de mil sette centos e sessenta annos, e foy baptizada por mim o Padre Domingos Coelho de Almeyda, Cura desta Igreja de Nossa Senhora da Encarnação, Parochial de seos pays, e lhe puz os Santos Oleos aos treze dias do dito mez e era asima. Forão padrinhos Alexandre José e sua mulher Izabel Duarte, moradores na Quinta de Santo Antonio, freguezia de Monchique: de que fiz este termo, que assigney dia ut supra.",
+    "O Cura Domingos Coelho de Almeyda"
+   ],
+   "duvidas": "Lê-se bem; o nome da mãe lê-se «Thedora» ou «Theodora»."
+  },
+  {
    "id": "p-1761-joaquina-marreiro",
    "lado": "paterno",
    "ano": 1761,
@@ -25063,7 +25106,7 @@ window.DADOS = {
     [
      "Batismos dos filhos de 64 e 65, entre eles Joaquim Duarte (32), e dos primos, depois de 1756",
      "Marmelete B4 (1756–1778), relido imagem a imagem com estes nomes; falta março e abril de 1756 entre o B3 e o B4",
-     "Em curso (imagens 1 a 25, de maio de 1756 a janeiro de 1760; a imagem 21 salta de fevereiro, na página esquerda, para setembro, na direita). Na imagem 3: Ignacio, filho de António da Costa e de Izabel Fernandes, neto de António Justo e Izabel Fernandes (276 e 277), nascido na Esmoitada a 5 de setembro de 1756 (documento publicado). Na imagem 4: Domingas, filha de Alexandre Duarte e Izabel Maria, bisneta de António Justo e Izabel Fernandes, nascida no Enxameador a 9 de dezembro de 1756 (documento publicado). Na imagem 5: Manoel, filho de Pedro Duarte e Faustina Marreyra, neto de Manoel Luiz e Maria Camacha (284 e 285), nascido na Mariola a 25 de dezembro de 1756 (documento publicado). Na imagem 6: Vicente, neto de Vicente Francisco e Ignez Duarte; Izabel, filha de Albano da Costa, prima direita de Joaquim Duarte; e Francisco, filho de Anna Camacha, neto de Manoel Luiz e Maria Camacha (documentos publicados). Na imagem 8: André, filho de Manoel de Freitas e Feliciana Duarte, duplamente primo direito de Joaquim Duarte, e Ignacio, bisneto de António Justo e Izabel Fernandes (documentos publicados). Na imagem 9: Marianna, filha de Simão Duarte e Catherina Vicente, neta de Manoel Luiz e Maria Camacha e de Vicente Francisco e Maria Rodrigues (documento publicado). Na imagem 10: Maria, filha de José da Costa, irmão provável de Ponciano da Costa (documento publicado). Na imagem 11: Izabel, filha de Guiteria de Jesus e Vicente Marreyro, e uma filha de André da Costa e Marianna Duarte, talvez Innocencia, ambas primas direitas de Joaquim Duarte (documentos publicados). Na imagem 12: Domingos, filho de Manoel Duarte e Maria da Costa, irmão de Joaquim Duarte, nascido a 6 de novembro de 1757, e o fim do batismo de Maria, filha de Paulo Vicente e Barbara Duarte (documentos publicados). Na imagem 13: Manoel, filho de Jacinto Duarte e Maria Fernandes, bisneto de António Justo e Izabel Fernandes (documento publicado). Na imagem 14: Maria, filha de José da Costa de Freitas, prima direita de Joaquim Duarte (documento publicado). Na imagem 16: Suzana, neta de Domingos Alvares e Gracia Dias, e Gertrudes, neta de António da Costa e Izabel Fernandes (documentos publicados). Na imagem 19: Barbara, neta de António da Costa e Izabel Fernandes (documento publicado). Na imagem 20: Julião, neto de António Justo e Izabel Fernandes (documento publicado). Na imagem 21: José, neto de José da Costa e Mariana de Freitas, e Ignácia, filha de Domingos Alves e Maria de São João (documentos publicados). Na imagem 22: Catherina, bisneta, e Thereza, neta de António Justo e Izabel Fernandes (documentos publicados). Na imagem 24: Joanna, bisneta de António Justo e Izabel Fernandes, e Francisca, neta de Domingos Pires e Francisca de Jesus (documentos publicados). Também na imagem 24: José, filho de 64 e 65 e irmão de Joaquim Duarte, nascido nos Gralhos a 29 de dezembro de 1759 (documento publicado). Na imagem 25: António, neto de Domingos da Costa e Maria Duarte, dos Gralhos (documento publicado, hipótese). Também na imagem 25: António, filho de Pedro Duarte e Faustina Marreira, neto de Manoel Luiz e Maria Camacha (284 e 285), nascido na Mariola a 22 de janeiro de 1760 (documento publicado)."
+     "Em curso (imagens 1 a 26, de maio de 1756 a fevereiro de 1760; a imagem 21 salta de fevereiro, na página esquerda, para setembro, na direita). Na imagem 3: Ignacio, filho de António da Costa e de Izabel Fernandes, neto de António Justo e Izabel Fernandes (276 e 277), nascido na Esmoitada a 5 de setembro de 1756 (documento publicado). Na imagem 4: Domingas, filha de Alexandre Duarte e Izabel Maria, bisneta de António Justo e Izabel Fernandes, nascida no Enxameador a 9 de dezembro de 1756 (documento publicado). Na imagem 5: Manoel, filho de Pedro Duarte e Faustina Marreyra, neto de Manoel Luiz e Maria Camacha (284 e 285), nascido na Mariola a 25 de dezembro de 1756 (documento publicado). Na imagem 6: Vicente, neto de Vicente Francisco e Ignez Duarte; Izabel, filha de Albano da Costa, prima direita de Joaquim Duarte; e Francisco, filho de Anna Camacha, neto de Manoel Luiz e Maria Camacha (documentos publicados). Na imagem 8: André, filho de Manoel de Freitas e Feliciana Duarte, duplamente primo direito de Joaquim Duarte, e Ignacio, bisneto de António Justo e Izabel Fernandes (documentos publicados). Na imagem 9: Marianna, filha de Simão Duarte e Catherina Vicente, neta de Manoel Luiz e Maria Camacha e de Vicente Francisco e Maria Rodrigues (documento publicado). Na imagem 10: Maria, filha de José da Costa, irmão provável de Ponciano da Costa (documento publicado). Na imagem 11: Izabel, filha de Guiteria de Jesus e Vicente Marreyro, e uma filha de André da Costa e Marianna Duarte, talvez Innocencia, ambas primas direitas de Joaquim Duarte (documentos publicados). Na imagem 12: Domingos, filho de Manoel Duarte e Maria da Costa, irmão de Joaquim Duarte, nascido a 6 de novembro de 1757, e o fim do batismo de Maria, filha de Paulo Vicente e Barbara Duarte (documentos publicados). Na imagem 13: Manoel, filho de Jacinto Duarte e Maria Fernandes, bisneto de António Justo e Izabel Fernandes (documento publicado). Na imagem 14: Maria, filha de José da Costa de Freitas, prima direita de Joaquim Duarte (documento publicado). Na imagem 16: Suzana, neta de Domingos Alvares e Gracia Dias, e Gertrudes, neta de António da Costa e Izabel Fernandes (documentos publicados). Na imagem 19: Barbara, neta de António da Costa e Izabel Fernandes (documento publicado). Na imagem 20: Julião, neto de António Justo e Izabel Fernandes (documento publicado). Na imagem 21: José, neto de José da Costa e Mariana de Freitas, e Ignácia, filha de Domingos Alves e Maria de São João (documentos publicados). Na imagem 22: Catherina, bisneta, e Thereza, neta de António Justo e Izabel Fernandes (documentos publicados). Na imagem 24: Joanna, bisneta de António Justo e Izabel Fernandes, e Francisca, neta de Domingos Pires e Francisca de Jesus (documentos publicados). Também na imagem 24: José, filho de 64 e 65 e irmão de Joaquim Duarte, nascido nos Gralhos a 29 de dezembro de 1759 (documento publicado). Na imagem 25: António, neto de Domingos da Costa e Maria Duarte, dos Gralhos (documento publicado, hipótese). Também na imagem 25: António, filho de Pedro Duarte e Faustina Marreira, neto de Manoel Luiz e Maria Camacha (284 e 285), nascido na Mariola a 22 de janeiro de 1760 (documento publicado). Na imagem 26: Francisca, filha de Paulo Duarte e Theodora Maria, neta de 140 e 141 e de 142 e 143, nascida no Brandão a 7 de fevereiro de 1760 (documento publicado)."
     ],
     [
      "Manuel Gomes de Figueiredo e Maria do Céu, pais do avô paterno",
