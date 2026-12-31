@@ -1649,7 +1649,8 @@ window.DADOS = {
     "[provável] Em março de 1800 nasceu a sobrinha Helena, filha da irmã Izidora Maria e de José António dos Santos, na Ribeira de Santa Maria (Marmelete B6, imagem 48).",
     "[documentado] Em junho de 1800 o primo Manoel Justo e Roza Maria batizaram outro filho, Joaquim, neto de António Justo e de José Fernandes e Maria Rodrigues (Marmelete B6, imagem 52).",
     "[documentado] Em março de 1802 o primo Manoel Justo e Roza Maria batizaram outra filha, Anna, neta de António Justo e Izidora Maria e de José Fernandes e Maria Rodrigues (Marmelete B6, imagem 68).",
-    "[documentado] Em outubro de 1802 batizaram no Marmelete o filho Miguel, moradores no Val d'Orta. Os padrinhos foram José António e Izidora Maria, da Ribeira de Santa Maria: a irmã de Manoel Pacheco e o marido (Marmelete B6, imagem 75)."
+    "[documentado] Em outubro de 1802 batizaram no Marmelete o filho Miguel, moradores no Val d'Orta. Os padrinhos foram José António e Izidora Maria, da Ribeira de Santa Maria: a irmã de Manoel Pacheco e o marido (Marmelete B6, imagem 75).",
+    "[documentado] Em outubro de 1805 o primo Manoel Justo e Roza Maria batizaram outro filho, Francisco, no Val da Cerva, neto de António Justo e Izidora Maria e de José Fernandes e Maria Rodrigues (Marmelete B7, imagem 28)."
    ]
   },
   {
@@ -1700,7 +1701,8 @@ window.DADOS = {
     "[documentado] Em março de 1801 nasceu a sobrinha Thereza, filha do irmão António Fernandes e de Izabel Josefa, na Abutareira (Marmelete B6, imagem 61).",
     "[documentado] Em março de 1802 nasceu a sobrinha Anna, filha da irmã Roza Maria e de Manoel Justo, no Tojeiro (Marmelete B6, imagem 68).",
     "[documentado] Em outubro de 1802 batizaram no Marmelete o filho Miguel, moradores no Val d'Orta. Os padrinhos foram José António e Izidora Maria, da Ribeira de Santa Maria: a irmã de Manoel Pacheco e o marido (Marmelete B6, imagem 75).",
-    "[documentado] Em outubro de 1803 nasceu a sobrinha Anna, filha do irmão António Fernandes e de Izabel Josefa, na Bottoreira (Marmelete B7, imagem 11)."
+    "[documentado] Em outubro de 1803 nasceu a sobrinha Anna, filha do irmão António Fernandes e de Izabel Josefa, na Bottoreira (Marmelete B7, imagem 11).",
+    "[documentado] Em outubro de 1805 nasceu o sobrinho Francisco, filho da irmã Roza Maria e de Manoel Justo, no Val da Cerva (Marmelete B7, imagem 28)."
    ]
   },
   {
@@ -2212,7 +2214,8 @@ window.DADOS = {
     "[documentado] Em junho de 1800 nasceu outro neto, Joaquim, filho de Manoel Justo e de Roza Maria, que o assento dá por neto materno de José Fernandes e Maria Rodrigues (Marmelete B6, imagem 52).",
     "[documentado] Em março de 1801 nasceu a neta Thereza, filha do filho António Fernandes e de Izabel Josefa, na Abutareira (Marmelete B6, imagem 61).",
     "[documentado] Em março de 1802 nasceu outra neta, Anna, filha da filha Roza Maria e de Manoel Justo, no Tojeiro (Marmelete B6, imagem 68).",
-    "[documentado] Em outubro de 1803 nasceu a neta Anna, filha do filho António Fernandes e de Izabel Josefa, na Bottoreira (Marmelete B7, imagem 11)."
+    "[documentado] Em outubro de 1803 nasceu a neta Anna, filha do filho António Fernandes e de Izabel Josefa, na Bottoreira (Marmelete B7, imagem 11).",
+    "[documentado] Em outubro de 1805 nasceu outro neto, Francisco, filho da filha Roza Maria e de Manoel Justo, no Val da Cerva (Marmelete B7, imagem 28)."
    ]
   },
   {
@@ -2273,7 +2276,8 @@ window.DADOS = {
     "[documentado] Em junho de 1800 nasceu outro neto, Joaquim, filho de Manoel Justo e de Roza Maria, que o assento dá por neto materno de José Fernandes e Maria Rodrigues (Marmelete B6, imagem 52).",
     "[documentado] Em março de 1801 nasceu a neta Thereza, filha do filho António Fernandes e de Izabel Josefa, na Abutareira (Marmelete B6, imagem 61).",
     "[documentado] Em março de 1802 nasceu outra neta, Anna, filha da filha Roza Maria e de Manoel Justo, no Tojeiro (Marmelete B6, imagem 68).",
-    "[documentado] Em outubro de 1803 nasceu a neta Anna, filha do filho António Fernandes e de Izabel Josefa, na Bottoreira (Marmelete B7, imagem 11)."
+    "[documentado] Em outubro de 1803 nasceu a neta Anna, filha do filho António Fernandes e de Izabel Josefa, na Bottoreira (Marmelete B7, imagem 11).",
+    "[documentado] Em outubro de 1805 nasceu outro neto, Francisco, filho da filha Roza Maria e de Manoel Justo, no Val da Cerva (Marmelete B7, imagem 28)."
    ]
   },
   {
@@ -7212,7 +7216,8 @@ window.DADOS = {
       "p-1796-batismo-thereza-filha-de-manoel-justo-roza-maria-neta-de-antonio-justo-jose-fernandes",
       "p-1797-batismo-custodia-filha-de-manoel-justo-roza-maria-neta-de-antonio-justo-jose-fernandes",
       "p-1800-batismo-joaquim-filho-de-manoel-justo-roza-maria-neto-de-antonio-justo-jose-fernandes",
-      "p-1802-batismo-anna-filha-de-manoel-justo-roza-maria-neta-de-antonio-justo-jose-fernandes"
+      "p-1802-batismo-anna-filha-de-manoel-justo-roza-maria-neta-de-antonio-justo-jose-fernandes",
+      "p-1805-batismo-francisco-filho-de-manoel-justo-roza-maria-neto-de-antonio-justo-jose-fernandes"
      ],
      "mesmosPais": true
     },
@@ -7416,7 +7421,8 @@ window.DADOS = {
       "p-1796-batismo-thereza-filha-de-manoel-justo-roza-maria-neta-de-antonio-justo-jose-fernandes",
       "p-1797-batismo-custodia-filha-de-manoel-justo-roza-maria-neta-de-antonio-justo-jose-fernandes",
       "p-1800-batismo-joaquim-filho-de-manoel-justo-roza-maria-neto-de-antonio-justo-jose-fernandes",
-      "p-1802-batismo-anna-filha-de-manoel-justo-roza-maria-neta-de-antonio-justo-jose-fernandes"
+      "p-1802-batismo-anna-filha-de-manoel-justo-roza-maria-neta-de-antonio-justo-jose-fernandes",
+      "p-1805-batismo-francisco-filho-de-manoel-justo-roza-maria-neto-de-antonio-justo-jose-fernandes"
      ],
      "mesmosPais": true
     },
@@ -7637,7 +7643,8 @@ window.DADOS = {
       "p-1803-batismo-manoel-filho-de-joao-fernandes-roza-maria-neto-de-francisco-fernandes-izabel-luiz",
       "p-1804-batismo-jose-maria-gemeos-filhos-de-joao-fernandes-roza-maria-netos-de-francisco-fernandes-izabel-luiz",
       "p-1804-batismo-manoel-filho-de-jacinto-duarte-izabel-fernandes-neto-de-pedro-duarte-faustina-marreira-jacinto-duarte",
-      "p-1805-batismo-francisco-filho-de-jose-antonio-felicidade-maria-neto-de-jacinto-duarte-maria-fernandes"
+      "p-1805-batismo-francisco-filho-de-jose-antonio-felicidade-maria-neto-de-jacinto-duarte-maria-fernandes",
+      "p-1805-batismo-catherina-filha-postuma-de-joao-fernandes-roza-maria-neta-de-francisco-fernandes-izabel-luiz"
      ],
      "mesmosPais": true
     },
@@ -7805,7 +7812,8 @@ window.DADOS = {
       "p-1796-batismo-thereza-filha-de-manoel-justo-roza-maria-neta-de-antonio-justo-jose-fernandes",
       "p-1797-batismo-custodia-filha-de-manoel-justo-roza-maria-neta-de-antonio-justo-jose-fernandes",
       "p-1800-batismo-joaquim-filho-de-manoel-justo-roza-maria-neto-de-antonio-justo-jose-fernandes",
-      "p-1802-batismo-anna-filha-de-manoel-justo-roza-maria-neta-de-antonio-justo-jose-fernandes"
+      "p-1802-batismo-anna-filha-de-manoel-justo-roza-maria-neta-de-antonio-justo-jose-fernandes",
+      "p-1805-batismo-francisco-filho-de-manoel-justo-roza-maria-neto-de-antonio-justo-jose-fernandes"
      ],
      "mesmosPais": true
     },
@@ -7837,7 +7845,8 @@ window.DADOS = {
       "p-1796-batismo-thereza-filha-de-manoel-justo-roza-maria-neta-de-antonio-justo-jose-fernandes",
       "p-1797-batismo-custodia-filha-de-manoel-justo-roza-maria-neta-de-antonio-justo-jose-fernandes",
       "p-1800-batismo-joaquim-filho-de-manoel-justo-roza-maria-neto-de-antonio-justo-jose-fernandes",
-      "p-1802-batismo-anna-filha-de-manoel-justo-roza-maria-neta-de-antonio-justo-jose-fernandes"
+      "p-1802-batismo-anna-filha-de-manoel-justo-roza-maria-neta-de-antonio-justo-jose-fernandes",
+      "p-1805-batismo-francisco-filho-de-manoel-justo-roza-maria-neto-de-antonio-justo-jose-fernandes"
      ],
      "mesmosPais": true
     }
@@ -41457,6 +41466,80 @@ window.DADOS = {
    "duvidas": "Leio bem a criança, os pais, os quatro avós, o Pé do Frio, as datas e os padrinhos. Leio com dúvida o sítio dos pais (parece «Moio» ou «Moita»). O assento diz «aos vinte e cinco do dito anno», sem o mês; deve ser agosto."
   },
   {
+   "id": "p-1805-batismo-catherina-filha-postuma-de-joao-fernandes-roza-maria-neta-de-francisco-fernandes-izabel-luiz",
+   "lado": "paterno",
+   "ano": 1805,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Catherina, filha póstuma de João Fernandes e Roza Maria, dos Três Figos, neta de Francisco Fernandes e Izabel Luiz",
+   "data": "Nascida a 3 de setembro de 1805, depois da morte do pai; batizada a 8",
+   "local": "Três Figos, Marmelete (Monchique)",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B7, imagem 28, página da esquerda, último assento, e página da direita, em cima",
+   "link": "https://digitarq.arquivos.pt/details?id=d582770ab5364363bce0e4548bd9f300",
+   "imagens": [
+    {
+     "f": "1805-batismo-catherina-filha-de-joao-fernandes-roza-maria-marmelete-b7-img28-esquerda.jpg",
+     "legenda": "Imagem 28 do livro B7 de batismos do Marmelete, página da esquerda, em baixo: Catherina, filha de João Fernandes e de Roza Maria, dos Três Figos, «nascida depois da morte de seu pai»; neta paterna de Francisco Fernandes e de Izabel Luiz, do mesmo sítio, e materna de Domingos Guerreiro e de Catherina Maria, do Monte da Gorda, freguesia de Aljezur. Nasceu a 3 de setembro de 1805."
+    },
+    {
+     "f": "1805-batismo-catherina-filha-de-joao-fernandes-roza-maria-marmelete-b7-img28-direita.jpg",
+     "legenda": "Imagem 28, página da direita, em cima: fim do assento de Catherina. Foi batizada a 8 de setembro pelo cura Joachim Palermo de Aragão. Padrinhos: Manoel Fernandes e a mulher, Delfina Maria, dos Três Figos."
+    }
+   ],
+   "pessoas": [
+    "p276",
+    "p277",
+    "p138"
+   ],
+   "parentes": [
+    "r-vicente-francisco"
+   ],
+   "estado": "hipótese",
+   "nota": "Não é da linha direta. Irmã de Manoel (1803) e dos gémeos José e Maria (1804): os mesmos pais, os Três Figos e os mesmos quatro avós. O assento diz que nasceu depois da morte do pai: João Fernandes morreu entre meados de 1804 e setembro de 1805. Os padrinhos, Manoel Fernandes e Delfina Maria, dos Três Figos, devem ser o tio paterno e a mulher, pais de Francisco (1797), Joaquim (1799) e Izabel (1802). Este assento escreve com clareza o sítio dos avós maternos, «Monte da Gorda», que em 1804 li com dúvida como «Monte da Jorda». A ligação desta família a António Justo e Izabel Fernandes (276 e 277) continua a ser a hipótese de Gregório (1769): se for certa, Catherina é trineta deles.",
+   "transcricao": [
+    "[margem:] Catherina",
+    "Catherina filha de legitimo Matrimonio de João Fernandes, e de Roza Maria do sitio dos tres figos desta freguezia, nascida depois da morte de seu Pay. Neta pela parte paterna de Francisco Fernandes, e de Izabel Luiz do mesmo sitio, e pela materna de Domingos Guerreiro, e de Catherina Maria do sitio da Guarda, digo do Monte da Gorda freguezia de Aljezur. Nasceo aos tres dias do mez de Setembro da era de mil oito centos e sinco, e foi baptizada, e postos os Santos oleos por mim o Padre Joachim Palermo de Aragão [página da direita:] Cura desta Parochial Igreja de Nossa Senhora da Encarnação do Marmelete aos oito dias do dito mez, e era; forão padrinhos Manoel Fernandes, e sua mulher Delfina Maria do mesmo sitio dos tres figos. De que para constar fiz este termo que assignei dia ut supra."
+   ],
+   "duvidas": "Leio bem a criança, os pais, os Três Figos, «nascida depois da morte de seu Pay», os quatro avós, Aljezur, as datas e os padrinhos. O escrivão escreveu primeiro «sitio da Guarda» e corrigiu para «Monte da Gorda». A assinatura do fim não está na imagem."
+  },
+  {
+   "id": "p-1805-batismo-francisco-filho-de-manoel-justo-roza-maria-neto-de-antonio-justo-jose-fernandes",
+   "lado": "paterno",
+   "ano": 1805,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Francisco, filho de Manoel Justo e Roza Maria, do Val da Cerva, neto de António Justo e Izidora Maria e de José Fernandes e Maria Rodrigues",
+   "data": "Nascido a 2 de outubro de 1805; batizado a 9",
+   "local": "Marmelete, Monchique (pais moradores no Val da Cerva)",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B7, imagem 28, página da direita, último assento",
+   "link": "https://digitarq.arquivos.pt/details?id=d582770ab5364363bce0e4548bd9f300",
+   "imagens": [
+    {
+     "f": "1805-batismo-francisco-filho-de-manoel-justo-roza-maria-marmelete-b7-img28.jpg",
+     "legenda": "Imagem 28 do livro B7 de batismos do Marmelete, página da direita, em baixo: Francisco, filho de Manoel Justo e da mulher, Roza Maria, do Val da Cerva; neto paterno de António Justo e de Izidora Maria, do mesmo sítio, e materno de José Fernandes e de Maria Rodrigues, de Gueina. Nasceu a 2 de outubro de 1805 e foi batizado a 9 pelo cura Joachim Palermo de Aragão. Padrinhos: Francisco de Mello e a mulher, Thereza Izabel, da Corte Sibrão(?)."
+    }
+   ],
+   "pessoas": [
+    "p34",
+    "p35",
+    "p68",
+    "p69",
+    "p70",
+    "p71"
+   ],
+   "parentes": [
+    "r-maria-1757",
+    "r-antonio-justo",
+    "r-irmas-bartholomeu"
+   ],
+   "estado": "documentado",
+   "nota": "Não é da linha direta. Irmão de António (1794), das duas Therezas (1795 e 1796), de Custódia (1797), de Joaquim (1800) e de Anna (1802): o mesmo pai, Manoel Justo, a mesma mãe, Roza Maria, e os mesmos quatro avós, António Justo e Izidora Maria, José Fernandes e Maria Rodrigues (70 e 71), pais de Ignácia Maria (35). Francisco é sobrinho de Ignácia Maria e filho de um primo direito de Manoel Pacheco (34). A família mora outra vez no Val da Cerva, como em 1797.",
+   "transcricao": [
+    "[margem:] Fran.co",
+    "Francisco filho de legitimo Matrimonio de Manoel Justo, e de sua legitima mulher Roza Maria do sitio do Val da Serva. Neto paterno de Antonio Justo, e de Izadora Maria do mesmo sitio, e pela parte materna de José Fernandes, e de Maria Rodrigues do sitio de Gueina. Nasceo aos dous dias do mez de Outubro da era de mil oito centos e sinco, e foi baptizado, e postos os Santos oleos por mim o Padre Joachim Palermo de Aragão Cura desta Parochial Igreja de Nossa Senhora da Encarnação do Marmelete aos nove dias do dito mez e era. Forão padrinhos Francisco de Mello, e sua mulher Thereza Izabel da Corte Sibrão(?). De que para constar fiz este termo, de que me assigno dia ut supra.",
+    "O Cura Joachim Palermo de Aragão"
+   ],
+   "duvidas": "Leio bem a criança, os pais, os quatro avós, Gueina, as datas e o padrinho. A avó paterna está escrita «Izadora», como «Izedora» em 1802: é Izidora Maria. O sítio está escrito «Val da Serva», que é o Val da Cerva de 1797. Leio com dúvida o sítio dos padrinhos («Corte Sibrão»)."
+  },
+  {
    "id": "p-1805-casamento",
    "lado": "paterno",
    "ano": 1805,
@@ -47529,7 +47612,7 @@ window.DADOS = {
     [
      "Batismos dos parentes de 1803 a 1808",
      "Marmelete B7 (1803–1808), imagem a imagem",
-     "Em curso: lidas as imagens 3 a 27 (julho de 1803 a agosto de 1805). As imagens 3 a 8 são a cópia, mandada fazer em julho de 1803, dos assentos de novembro de 1802 a junho de 1803 do livro anterior, já lidos no B6. Na imagem 10: Josefa, filha de Joaquim de São José, neta de Paulo Vicente e Barbara Duarte (documento publicado). Ainda na imagem 10: Thereza, filha de Manoel Rodrigues e Maria da Encarnação, neta de José de Freitas e Francisca Rodrigues (documento publicado). Na imagem 11: Christina, filha de Francisco Paulo e Maria Joaquina, neta de Paulo Vicente e Barbara Duarte (documento publicado). Ainda na imagem 11: Anna, filha de António Fernandes, irmão de Ignácia Maria (35), e de Izabel Josefa (documento publicado). Na imagem 12: Maria, filha de José Duarte e Maria Thereza, neta de José António do Val de Leão e Izabel Duarte (documento publicado). Na imagem 24: José, filho de Ignácio Luiz e Joachina Roza, irmão de Thereza (1802), neto de André da Costa e Marianna Duarte (documento publicado). Também na imagem 24, sem ligação de sangue encontrada: Francisco, filho de José [Roza?] e Joanna Thimotea, do Giraldo, neto de José Gonçalves e Catherina Maria, do Besteirinho, e de João de Oliveira e Juliana Maria; Joachim, filho de Balthazar Rodrigues e Francisca Marreira, da Mariola; Monica, exposta; Manoel, filho de António José e Anna Duarte, da Gestreira, neto de José António e Ignácia Maria, do mesmo sítio; e Domingas, filha de José Duarte e Antónia Maria, de Gueina, neta de António Duarte e Izabel Fernandes. Na imagem 25: Manoel, filho de Ignácio José e Maria Thereza, neto de André da Costa e Marianna Duarte (documento publicado), e Francisco, filho de José António e Felicidade Maria, da Rocha Amarela, neto de Jacinto Duarte e Maria Fernandes (documento publicado), e Francisco, filho de Joachim José e Maria Joachina, neto de José Nunes e Feliciana Maria, de Aljezur, e de Manoel Duarte Costa e Anna Maria do Nascimento, dos Gralhos (documento publicado, hipótese). Talvez da família, sem documento publicado: Manoel, filho de Manoel da Silva e Maria Joachina, do Selão, nascido a 20 de fevereiro, neto de Manoel da Silva e Guiteria Duarte, de S. Teotónio, e de José Lourenço e Josefa Maria; o pai, o Selão e o avô materno coincidem com os filhos de Manoel da Silva e Joaquina de São José, filha de José Lourenço e Anna Camacha (Maria 1792, Anna 1796, Manoel 1799, José 1800), mas aqui a mãe chama-se Maria Joachina, a avó materna Josefa Maria, e já há um Manoel de 1799. Também na imagem 25, sem ligação de sangue encontrada: Marianna, filha de Manoel Fernandes e Anna Maria, dos Picos, neta de Ignácio Fernandes e Maria Brava, de Aljezur, e de Albino da Costa e Maria da Costa, da Malhada Velha. Na imagem 26: Maria, filha de Manoel Pacheco e Ignácia Maria, irmã de Francisca Maria (já publicada antes); Francisco, filho de José da Costa e Roza Maria, dos Gralhos; Francisco, filho de António Xavier e Anna Maria, neto de Xavier Duarte e Vicência Maria; Mathias, filho de Daniel Rodrigues e Claudina Maria; e o começo do batismo de José, filho de Manoel Rodrigues e Maria da Encarnação (documentos publicados). A imagem 27 começa a meio de um assento de julho de 1805: falta nas imagens pelo menos uma folha, com o fim do batismo de José e os batismos de maio e junho de 1805. Na imagem 27: o fim de um assento de julho de 1805, sem o nome da criança (padrinhos Francisco Duarte e Jacinta Maria, da Ribeira de Santa Maria); Ignácio, filho de Ignácio Marreiro e Maria Thereza, neto de Lourenço Rodrigues e Domingas Maria; Gabriel, filho de Joachim José e Roza de Oliveira, neto de Francisco Nunes e Maria de Jesus; e Maria, filha de Ignácio José e Thereza Maria, neta de José Martins e Maria de São José e de André da Costa e Mariana Duarte, que acaba na imagem 28 (documentos publicados). Sem ligação que eu conheça: Victoria, filha de um Gonçalves(?) e Maria Joana, neta de Francisco Pereira e de Ignácio Martins e Joana Maria; e Izabel, filha de António Francisco e Maria da Roza, neta de Florêncio Francisco e Maria Fernandes, de Marianes, e de Silvestre Duarte e Roza Maria, de Aljezur."
+     "Em curso: lidas as imagens 3 a 28 (julho de 1803 a outubro de 1805). As imagens 3 a 8 são a cópia, mandada fazer em julho de 1803, dos assentos de novembro de 1802 a junho de 1803 do livro anterior, já lidos no B6. Na imagem 10: Josefa, filha de Joaquim de São José, neta de Paulo Vicente e Barbara Duarte (documento publicado). Ainda na imagem 10: Thereza, filha de Manoel Rodrigues e Maria da Encarnação, neta de José de Freitas e Francisca Rodrigues (documento publicado). Na imagem 11: Christina, filha de Francisco Paulo e Maria Joaquina, neta de Paulo Vicente e Barbara Duarte (documento publicado). Ainda na imagem 11: Anna, filha de António Fernandes, irmão de Ignácia Maria (35), e de Izabel Josefa (documento publicado). Na imagem 12: Maria, filha de José Duarte e Maria Thereza, neta de José António do Val de Leão e Izabel Duarte (documento publicado). Na imagem 24: José, filho de Ignácio Luiz e Joachina Roza, irmão de Thereza (1802), neto de André da Costa e Marianna Duarte (documento publicado). Também na imagem 24, sem ligação de sangue encontrada: Francisco, filho de José [Roza?] e Joanna Thimotea, do Giraldo, neto de José Gonçalves e Catherina Maria, do Besteirinho, e de João de Oliveira e Juliana Maria; Joachim, filho de Balthazar Rodrigues e Francisca Marreira, da Mariola; Monica, exposta; Manoel, filho de António José e Anna Duarte, da Gestreira, neto de José António e Ignácia Maria, do mesmo sítio; e Domingas, filha de José Duarte e Antónia Maria, de Gueina, neta de António Duarte e Izabel Fernandes. Na imagem 25: Manoel, filho de Ignácio José e Maria Thereza, neto de André da Costa e Marianna Duarte (documento publicado), e Francisco, filho de José António e Felicidade Maria, da Rocha Amarela, neto de Jacinto Duarte e Maria Fernandes (documento publicado), e Francisco, filho de Joachim José e Maria Joachina, neto de José Nunes e Feliciana Maria, de Aljezur, e de Manoel Duarte Costa e Anna Maria do Nascimento, dos Gralhos (documento publicado, hipótese). Talvez da família, sem documento publicado: Manoel, filho de Manoel da Silva e Maria Joachina, do Selão, nascido a 20 de fevereiro, neto de Manoel da Silva e Guiteria Duarte, de S. Teotónio, e de José Lourenço e Josefa Maria; o pai, o Selão e o avô materno coincidem com os filhos de Manoel da Silva e Joaquina de São José, filha de José Lourenço e Anna Camacha (Maria 1792, Anna 1796, Manoel 1799, José 1800), mas aqui a mãe chama-se Maria Joachina, a avó materna Josefa Maria, e já há um Manoel de 1799. Também na imagem 25, sem ligação de sangue encontrada: Marianna, filha de Manoel Fernandes e Anna Maria, dos Picos, neta de Ignácio Fernandes e Maria Brava, de Aljezur, e de Albino da Costa e Maria da Costa, da Malhada Velha. Na imagem 26: Maria, filha de Manoel Pacheco e Ignácia Maria, irmã de Francisca Maria (já publicada antes); Francisco, filho de José da Costa e Roza Maria, dos Gralhos; Francisco, filho de António Xavier e Anna Maria, neto de Xavier Duarte e Vicência Maria; Mathias, filho de Daniel Rodrigues e Claudina Maria; e o começo do batismo de José, filho de Manoel Rodrigues e Maria da Encarnação (documentos publicados). A imagem 27 começa a meio de um assento de julho de 1805: falta nas imagens pelo menos uma folha, com o fim do batismo de José e os batismos de maio e junho de 1805. Na imagem 27: o fim de um assento de julho de 1805, sem o nome da criança (padrinhos Francisco Duarte e Jacinta Maria, da Ribeira de Santa Maria); Ignácio, filho de Ignácio Marreiro e Maria Thereza, neto de Lourenço Rodrigues e Domingas Maria; Gabriel, filho de Joachim José e Roza de Oliveira, neto de Francisco Nunes e Maria de Jesus; e Maria, filha de Ignácio José e Thereza Maria, neta de José Martins e Maria de São José e de André da Costa e Mariana Duarte, que acaba na imagem 28 (documentos publicados). Sem ligação que eu conheça: Victoria, filha de um Gonçalves(?) e Maria Joana, neta de Francisco Pereira e de Ignácio Martins e Joana Maria; e Izabel, filha de António Francisco e Maria da Roza, neta de Florêncio Francisco e Maria Fernandes, de Marianes, e de Silvestre Duarte e Roza Maria, de Aljezur. Na imagem 28: o fim do batismo de Maria (agosto de 1805); Catherina, filha póstuma de João Fernandes e Roza Maria, dos Três Figos; e Francisco, filho de Manoel Justo e Roza Maria, sobrinho de Ignácia Maria (documentos publicados). Sem ligação que eu conheça: José, filho de Domingos António e Maria Thereza, de Marianes, neto de António Duarte e Izabel Marreiro e de Ignácio Furtado e Izabel de Sousa, de Aljezur, com padrinhos Thomé Lourenço e Genoveva Maria (parentes, mas só padrinhos); e Maria, filha de José Rodrigues Cavaleiro e Izabel Joachina, neta de José Rodrigues Cavaleiro e Genoveva Duarte e de Vicente Gonçalves e Ursula Maria, do Besteirinho."
     ],
     [
      "Batismo de Maria do Céu, filha de Leandros, entre 1895 e 1911",
