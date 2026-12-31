@@ -1983,7 +1983,7 @@ window.DADOS = {
     "[documentado] Vivos em agosto de 1777: ele e a mulher, moradores no Val de Orta, foram padrinhos de Bartholomeu, filho de António Pereira(?) e de Francisca Bernarda, do Tojeiro (Marmelete B4, imagem 141).",
     "[provável] Um neto em 1790: João, filho de Manoel Pacheco e de Ignácia Maria (aqui «Maria Fernandes»), nascido em Gueina a 21 de junho (Marmelete B5, imagem 86).",
     "[provável] Em setembro de 1791 nasceu o neto Matheus, filho de José António dos Santos e da filha Izidora Maria, na Ribeira de Santa Maria (Marmelete B5, imagem 99).",
-    "[provável] Em outubro(?) de 1791 nasceu Maria, filha de Joanna Maria e neta de António Justo e Izidora Maria, sobrinha em segundo grau dos dois lados (Marmelete B5, imagem 99)."
+    "[provável] Em outubro(?) de 1791 nasceu Maria, filha de Joanna Maria e neta de António Justo e Izidora Maria, sobrinha-neta de Bartholomeu e de Maria Pacheca (Marmelete B5, imagem 99)."
    ]
   },
   {
@@ -2034,7 +2034,7 @@ window.DADOS = {
     "[documentado] Vivos em agosto de 1777: ele e a mulher, moradores no Val de Orta, foram padrinhos de Bartholomeu, filho de António Pereira(?) e de Francisca Bernarda, do Tojeiro (Marmelete B4, imagem 141).",
     "[provável] Um neto em 1790: João, filho de Manoel Pacheco e de Ignácia Maria (aqui «Maria Fernandes»), nascido em Gueina a 21 de junho (Marmelete B5, imagem 86).",
     "[provável] Em setembro de 1791 nasceu o neto Matheus, filho de José António dos Santos e da filha Izidora Maria, na Ribeira de Santa Maria (Marmelete B5, imagem 99).",
-    "[provável] Em outubro(?) de 1791 nasceu Maria, filha de Joanna Maria e neta de António Justo e Izidora Maria, sobrinha em segundo grau dos dois lados (Marmelete B5, imagem 99)."
+    "[provável] Em outubro(?) de 1791 nasceu Maria, filha de Joanna Maria e neta de António Justo e Izidora Maria, sobrinha-neta de Bartholomeu e de Maria Pacheca (Marmelete B5, imagem 99)."
    ]
   },
   {
