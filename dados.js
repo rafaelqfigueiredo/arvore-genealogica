@@ -1455,7 +1455,8 @@ window.DADOS = {
     "[documentado] Teve um irmão, José, nascido a 23 de janeiro de 1794 no Val d'Orta e batizado no Marmelete a 31 (Marmelete B5, imagem 120).",
     "[provável] Uma prima direita, Elena, filha da tia Izidora Maria e de José António dos Santos, nasceu na Ribeira de Santa Maria em agosto de 1794 (Marmelete B5, imagem 126).",
     "[documentado] Teve um irmão, Alexandre, nascido a 6 de março de 1796 no Val d'Orta e batizado no Marmelete a 13 (Marmelete B5, imagem 146).",
-    "[provável] Um primo direito, Alexandre, filho da tia Izidora Maria e de José António dos Santos, nasceu na Ribeira de Santa Maria em fevereiro de 1797 (Marmelete B6, imagem 10)."
+    "[provável] Um primo direito, Alexandre, filho da tia Izidora Maria e de José António dos Santos, nasceu na Ribeira de Santa Maria em fevereiro de 1797 (Marmelete B6, imagem 10).",
+    "[documentado] Teve um irmão, Joaquim, nascido a 10 de junho de 1798 no Val d'Orta e batizado no Marmelete a 17; deve ter morrido antes de 1807, quando nasceu outro Joaquim (Marmelete B6, imagens 26 e 27)."
    ]
   },
   {
@@ -1635,7 +1636,9 @@ window.DADOS = {
     "[documentado] Em setembro de 1796 o primo Manoel Justo e Roza Maria batizaram outra filha com o nome Thereza, com os mesmos quatro avós; o padrinho foi António José, de Gueina (Marmelete B6, imagem 5).",
     "[provável] Em fevereiro de 1797 nasceu o sobrinho Alexandre, filho da irmã Izidora Maria e de José António dos Santos, na Ribeira de Santa Maria (Marmelete B6, imagem 10).",
     "[documentado] Em maio de 1797, morador no Val d'Orta, foi padrinho de Manoel, filho de António Fernandes, irmão de Ignácia Maria, e de Izabel da Costa, de Gueina (Marmelete B6, imagem 13).",
-    "[documentado] Em novembro de 1797 o primo Manoel Justo e Roza Maria batizaram outra filha, Custódia, com os mesmos quatro avós (Marmelete B6, imagem 20)."
+    "[documentado] Em novembro de 1797 o primo Manoel Justo e Roza Maria batizaram outra filha, Custódia, com os mesmos quatro avós (Marmelete B6, imagem 20).",
+    "[documentado] Em junho de 1798 batizaram no Marmelete o filho Joaquim, moradores no Val d'Orta. Os padrinhos foram outro casal com os mesmos nomes, Manoel Rodrigues Pacheco e Ignácia Maria, da freguesia de Bensafrim (Marmelete B6, imagens 26 e 27).",
+    "[provável] Por haver outro casal «Manoel Rodrigues Pacheco e Ignácia Maria», de Bensafrim, não é certo que os padrinhos de 1790 e do assento de 1784 escrito em 1811 sejam Manoel Pacheco e a mulher (Marmelete B6, imagem 26)."
    ]
   },
   {
@@ -1678,7 +1681,8 @@ window.DADOS = {
     "[documentado] Em março de 1796 batizaram no Marmelete o filho Alexandre, moradores no Val d'Orta (Marmelete B5, imagem 146).",
     "[documentado] Em setembro de 1796 nasceu outra sobrinha, também Thereza, filha de Manoel Justo e de «Roza Maria», com os mesmos quatro avós; o padrinho foi António José, de Gueina, marido da irmã Maria Fernandes (Marmelete B6, imagem 5).",
     "[documentado] Em maio de 1797 nasceu em Gueina o sobrinho Manoel, filho do irmão António Fernandes e de Izabel da Costa, neto de José Fernandes e Maria Rodrigues (Marmelete B6, imagem 13).",
-    "[documentado] Em novembro de 1797 nasceu outra sobrinha, Custódia, filha de Manoel Justo e de «Roza Maria», com os mesmos quatro avós (Marmelete B6, imagem 20)."
+    "[documentado] Em novembro de 1797 nasceu outra sobrinha, Custódia, filha de Manoel Justo e de «Roza Maria», com os mesmos quatro avós (Marmelete B6, imagem 20).",
+    "[documentado] Em junho de 1798 batizaram no Marmelete o filho Joaquim, moradores no Val d'Orta. Os padrinhos foram outro casal com os mesmos nomes, Manoel Rodrigues Pacheco e Ignácia Maria, da freguesia de Bensafrim (Marmelete B6, imagens 26 e 27)."
    ]
   },
   {
@@ -2045,7 +2049,8 @@ window.DADOS = {
     "[documentado] Natural do Val da Cerva, segundo o batismo do neto Alexandre em 1796 (Marmelete B5, imagem 146).",
     "[documentado] Outra sobrinha-neta em 1796: Thereza, filha de Manoel Justo, neta de António Justo e Izidora Maria, nascida a 8 de setembro (Marmelete B6, imagem 5).",
     "[provável] Em fevereiro de 1797 nasceu o neto Alexandre, filho de José António dos Santos e da filha Izidora Maria, na Ribeira de Santa Maria (Marmelete B6, imagem 10).",
-    "[documentado] Outra sobrinha-neta em 1797: Custódia, filha de Manoel Justo, neta de António Justo e Izidora Maria, nascida a 11 de novembro (Marmelete B6, imagem 20)."
+    "[documentado] Outra sobrinha-neta em 1797: Custódia, filha de Manoel Justo, neta de António Justo e Izidora Maria, nascida a 11 de novembro (Marmelete B6, imagem 20).",
+    "[documentado] Em junho de 1798 nasceu o neto Joaquim, filho de Manoel Pacheco e Ignácia Maria, no Val d'Orta (Marmelete B6, imagem 26)."
    ]
   },
   {
@@ -2107,7 +2112,8 @@ window.DADOS = {
     "[documentado] Outra sobrinha-neta em 1796: Thereza, filha de Manoel Justo, neta de António Justo e Izidora Maria, nascida a 8 de setembro (Marmelete B6, imagem 5).",
     "[provável] Em fevereiro de 1797 nasceu o neto Alexandre, filho de José António dos Santos e da filha Izidora Maria, na Ribeira de Santa Maria (Marmelete B6, imagem 10).",
     "[documentado] Em fevereiro de 1797 a sobrinha Maria Pacheca, filha do irmão José Dias, e o marido, José Duarte, batizaram o filho Manoel, na Rua Nova (Marmelete B6, imagem 11).",
-    "[documentado] Outra sobrinha-neta em 1797: Custódia, filha de Manoel Justo, neta de António Justo e Izidora Maria, nascida a 11 de novembro (Marmelete B6, imagem 20)."
+    "[documentado] Outra sobrinha-neta em 1797: Custódia, filha de Manoel Justo, neta de António Justo e Izidora Maria, nascida a 11 de novembro (Marmelete B6, imagem 20).",
+    "[documentado] Em junho de 1798 nasceu o neto Joaquim, filho de Manoel Pacheco e Ignácia Maria, no Val d'Orta (Marmelete B6, imagem 26)."
    ]
   },
   {
@@ -2160,7 +2166,8 @@ window.DADOS = {
     "[documentado] Em março de 1796 nasceu o neto Alexandre, filho da filha Ignácia Maria e de Manoel Pacheco; o assento diz deles «moradores que forão» em Gueina, o que pode querer dizer que já tinham morrido (Marmelete B5, imagem 146).",
     "[documentado] Em setembro de 1796 nasceu outra neta, também Thereza, filha de Manoel Justo e de «Roza Maria», que o assento dá por neta materna de José Fernandes e Maria Rodrigues, de Gueina (Marmelete B6, imagem 5).",
     "[documentado] Em maio de 1797 nasceu em Gueina o neto Manoel, filho do filho António Fernandes e de Izabel da Costa; o padrinho foi o genro, Manoel Pacheco, do Val d'Orta (Marmelete B6, imagem 13).",
-    "[documentado] Em novembro de 1797 nasceu outra neta, Custódia, filha de Manoel Justo e de «Roza Maria», que o assento dá por neta materna de José Fernandes e Maria Rodrigues, de Gueina (Marmelete B6, imagem 20)."
+    "[documentado] Em novembro de 1797 nasceu outra neta, Custódia, filha de Manoel Justo e de «Roza Maria», que o assento dá por neta materna de José Fernandes e Maria Rodrigues, de Gueina (Marmelete B6, imagem 20).",
+    "[documentado] Em junho de 1798 nasceu o neto Joaquim, filho de Manoel Pacheco e Ignácia Maria, no Val d'Orta (Marmelete B6, imagem 26)."
    ]
   },
   {
@@ -2214,7 +2221,8 @@ window.DADOS = {
     "[provável] Em maio de 1779 o irmão provável Lourenço Alvares e Izabel Joaquina batizaram no Carvalhoso mais um filho, José (Marmelete B5, imagem 10).",
     "[documentado] Em setembro de 1796 nasceu outra neta, também Thereza, filha de Manoel Justo e de «Roza Maria», que o assento dá por neta materna de José Fernandes e Maria Rodrigues, de Gueina (Marmelete B6, imagem 5).",
     "[documentado] Em maio de 1797 nasceu em Gueina o neto Manoel, filho do filho António Fernandes e de Izabel da Costa; o padrinho foi o genro, Manoel Pacheco, do Val d'Orta (Marmelete B6, imagem 13).",
-    "[documentado] Em novembro de 1797 nasceu outra neta, Custódia, filha de Manoel Justo e de «Roza Maria», que o assento dá por neta materna de José Fernandes e Maria Rodrigues, de Gueina (Marmelete B6, imagem 20)."
+    "[documentado] Em novembro de 1797 nasceu outra neta, Custódia, filha de Manoel Justo e de «Roza Maria», que o assento dá por neta materna de José Fernandes e Maria Rodrigues, de Gueina (Marmelete B6, imagem 20).",
+    "[documentado] Em junho de 1798 nasceu o neto Joaquim, filho de Manoel Pacheco e Ignácia Maria, no Val d'Orta (Marmelete B6, imagem 26)."
    ]
   },
   {
@@ -6534,7 +6542,7 @@ window.DADOS = {
    ],
    "nome": "João, José, Maria e Joaquim",
    "relacao": "irmãos de Francisca Maria",
-   "texto": "Filhos de Manoel Pacheco e de Ignacia Maria, do Val d'Horta, no Marmelete. Maria nasceu a 10 de abril de 1805 e Joaquim a 12 de novembro de 1807. Os quatro avós dos dois assentos são os mesmos do casamento de Francisca Maria em 1831. João nasceu em Gueina a 21 de junho de 1790; o assento dá-lhe os mesmos quatro avós, mas chama à mãe «Maria Fernandes», por isso fica como provável (Marmelete B5, imagem 86). Em setembro de 1790 Manoel Rodrigues Pacheco e a mulher Ignácia Maria foram padrinhos de um Manoel, filho de José Duarte (Marmelete B5, imagem 88): é a prova de que o pai de João se chamava assim e era casado com uma Ignácia Maria. Em dezembro de 1791 o casal, já no Val d'Orta, batizou o filho Manoel, e aqui a mãe chama-se Ignácia Maria, com os mesmos quatro avós e o mesmo padrinho, José Dias, que João tivera em 1790 (Marmelete B5, imagem 100). Isto apoia que João é filho do mesmo casal. José nasceu no Val d'Orta a 23 de janeiro de 1794, filho de Manoel Pacheco e Ignácia Maria, com os mesmos quatro avós; os padrinhos foram Manoel Duarte e a irmã, Barbara Maria, filhos de Alexandre Duarte (Marmelete B5, imagem 120). Alexandre nasceu no Val d'Orta a 6 de março de 1796, com os mesmos pais e os mesmos quatro avós; os padrinhos foram outra vez Manoel Duarte e a irmã, Barbara Maria (Marmelete B5, imagem 146).",
+   "texto": "Filhos de Manoel Pacheco e de Ignacia Maria, do Val d'Horta, no Marmelete. Maria nasceu a 10 de abril de 1805 e Joaquim a 12 de novembro de 1807. Os quatro avós dos dois assentos são os mesmos do casamento de Francisca Maria em 1831. João nasceu em Gueina a 21 de junho de 1790; o assento dá-lhe os mesmos quatro avós, mas chama à mãe «Maria Fernandes», por isso fica como provável (Marmelete B5, imagem 86). Em setembro de 1790 Manoel Rodrigues Pacheco e a mulher Ignácia Maria foram padrinhos de um Manoel, filho de José Duarte (Marmelete B5, imagem 88): é a prova de que o pai de João se chamava assim e era casado com uma Ignácia Maria. Em dezembro de 1791 o casal, já no Val d'Orta, batizou o filho Manoel, e aqui a mãe chama-se Ignácia Maria, com os mesmos quatro avós e o mesmo padrinho, José Dias, que João tivera em 1790 (Marmelete B5, imagem 100). Isto apoia que João é filho do mesmo casal. José nasceu no Val d'Orta a 23 de janeiro de 1794, filho de Manoel Pacheco e Ignácia Maria, com os mesmos quatro avós; os padrinhos foram Manoel Duarte e a irmã, Barbara Maria, filhos de Alexandre Duarte (Marmelete B5, imagem 120). Alexandre nasceu no Val d'Orta a 6 de março de 1796, com os mesmos pais e os mesmos quatro avós; os padrinhos foram outra vez Manoel Duarte e a irmã, Barbara Maria (Marmelete B5, imagem 146). Um primeiro Joaquim nasceu no Val d'Orta a 10 de junho de 1798, com os mesmos pais e os mesmos quatro avós; os padrinhos, Manoel Rodrigues Pacheco e Ignácia Maria, eram outro casal com os mesmos nomes, da freguesia de Bensafrim (Marmelete B6, imagens 26 e 27). Como os pais deram o nome Joaquim a outro filho em 1807, o de 1798 deve ter morrido antes. O casal de Bensafrim mostra também que os assentos em que «Manoel Rodrigues Pacheco e Ignácia Maria» aparecem só como padrinhos, como o de 1790, podem ser desse outro casal.",
    "estado": "documentado",
    "membros": [
     {
@@ -6562,6 +6570,15 @@ window.DADOS = {
      "docs": [
       "p-1796-batismo-alexandre-filho-de-manoel-pacheco-ignacia-maria-neto-de-bartholomeu-dias-jose-fernandes"
      ]
+    },
+    {
+     "nome": "Joaquim",
+     "anos": "1798",
+     "relacao": "irmão de Francisca Maria (morreu provavelmente antes de 1807)",
+     "docs": [
+      "p-1798-batismo-joaquim-filho-de-manoel-pacheco-ignacia-maria-neto-de-bartholomeu-dias-jose-fernandes"
+     ],
+     "mesmosPais": true
     },
     {
      "nome": "Maria",
@@ -6593,7 +6610,7 @@ window.DADOS = {
    ],
    "nome": "André(?) e Manoel",
    "relacao": "irmãos mais velhos de Francisca Maria",
-   "texto": "Filhos de Manoel Pacheco e de Ignacia Maria, do Val d'Horta, crismados na visita de 1803 ao Marmelete; nasceram antes de 1803. A lista não diz idades nem datas de nascimento. Um terceiro filho de Manoel Pacheco e Ignacia Maria, de nome abreviado («Joad.º»?, talvez João ou Joaquim), foi crismado no segundo dia da visita; essa linha não diz o sítio, por isso fica como provável. Pode ser João, nascido em junho de 1790 (Marmelete B5, imagem 86). Manoel nasceu no Val d'Orta em dezembro de 1791, filho de Manoel Pacheco e Ignácia Maria, com os mesmos quatro avós; o padrinho foi José Dias, da Rua Nova (Marmelete B5, imagem 100).",
+   "texto": "Filhos de Manoel Pacheco e de Ignacia Maria, do Val d'Horta, crismados na visita de 1803 ao Marmelete; nasceram antes de 1803. A lista não diz idades nem datas de nascimento. Um terceiro filho de Manoel Pacheco e Ignacia Maria, de nome abreviado («Joad.º»?, talvez João ou Joaquim), foi crismado no segundo dia da visita; essa linha não diz o sítio, por isso fica como provável. Pode ser João, nascido em junho de 1790 (Marmelete B5, imagem 86). Manoel nasceu no Val d'Orta em dezembro de 1791, filho de Manoel Pacheco e Ignácia Maria, com os mesmos quatro avós; o padrinho foi José Dias, da Rua Nova (Marmelete B5, imagem 100). Outra hipótese para o nome abreviado: Joaquim, nascido em junho de 1798, que teria cinco anos em 1803 (Marmelete B6, imagem 26).",
    "estado": "documentado",
    "membros": [
     {
@@ -6621,7 +6638,8 @@ window.DADOS = {
      "relacao": "provável irmão de Francisca Maria",
      "docs": [
       "p-1803-crisma-filhos-pacheco",
-      "p-1790-batismo-joao-filho-de-manoel-rodrigues-pacheco-neto-de-bartholomeu-dias-jose-fernandes"
+      "p-1790-batismo-joao-filho-de-manoel-rodrigues-pacheco-neto-de-bartholomeu-dias-jose-fernandes",
+      "p-1798-batismo-joaquim-filho-de-manoel-pacheco-ignacia-maria-neto-de-bartholomeu-dias-jose-fernandes"
      ],
      "mesmosPais": true
     }
@@ -35014,7 +35032,7 @@ window.DADOS = {
     "r-maria-1805"
    ],
    "estado": "documentado",
-   "nota": "Irmão de Francisca Maria (17). Os pais e os quatro avós são os do batismo de José (1794) e de Manoel (1791). Este assento, do coadjutor, diz onde cada um nasceu: Manoel Pacheco e a mãe, Maria Pacheca, no Cotofo; Bartholomeu Dias no Val da Cerva; Ignácia Maria e o pai, José Fernandes, em Gueina; Maria Rodrigues no Carvalhoso, o que confirma que é a filha de José Alves e Margarida Vicente, do Carvalhoso. Diz dos avós paternos e dos maternos «onde forão moradores»: pode querer dizer que já tinham morrido, ou só que já não moravam lá; não li os óbitos. Os padrinhos, Manoel Duarte e Barbara Maria, são outra vez os de José (1794); Alexandre tem o nome do pai deles, Alexandre Duarte.",
+   "nota": "Irmão de Francisca Maria (17). Os pais e os quatro avós são os do batismo de José (1794) e de Manoel (1791). Este assento, do coadjutor, diz onde cada um nasceu: Manoel Pacheco e a mãe, Maria Pacheca, no Cotofo; Bartholomeu Dias no Val da Cerva; Ignácia Maria e o pai, José Fernandes, em Gueina; Maria Rodrigues no Carvalhoso, o que confirma que é a filha de José Alves e Margarida Vicente, do Carvalhoso. Diz dos avós paternos e dos maternos «onde forão moradores»: pode querer dizer que já tinham morrido, ou só que já não moravam lá; não li os óbitos. Os padrinhos, Manoel Duarte e Barbara Maria, são outra vez os de José (1794); Alexandre tem o nome do pai deles, Alexandre Duarte. Um irmão, Joaquim, nasceu em junho de 1798 com os mesmos pais e avós (Marmelete B6, imagem 26).",
    "transcricao": [
     "[margem:] Alexandre",
     "Alexandre filho legitimo de Manoel Pacheco, natural do Sitio do Cotofo, e de sua mulher Ignacia Maria, natural do Sitio de Gueina, e moradores no Sitio de Val d'Orta, tudo desta Freguezia do Marmelete; neto paterno de Bartholomeu Dias, natu",
@@ -36189,6 +36207,49 @@ window.DADOS = {
     "O Coadjutor Ricardo J.e Cabrita"
    ],
    "duvidas": "Leio bem todos os nomes e as datas. Leio com alguma dúvida «Folga»."
+  },
+  {
+   "id": "p-1798-batismo-joaquim-filho-de-manoel-pacheco-ignacia-maria-neto-de-bartholomeu-dias-jose-fernandes",
+   "lado": "paterno",
+   "ano": 1798,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Joaquim, filho de Manoel Pacheco e Ignácia Maria, do Val d'Orta, neto de Bartholomeu Dias e Maria Pacheca e de José Fernandes e Maria Rodrigues",
+   "data": "Nascido a 10 de junho de 1798; batizado a 17",
+   "local": "Marmelete, Monchique (Val d'Orta)",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B6, imagem 26, fim da página direita (folha 24), e imagem 27, alto da página esquerda",
+   "link": "https://digitarq.arquivos.pt/details?id=ade70ff4808941ee9fa1201554693a64",
+   "imagens": [
+    {
+     "f": "1798-batismo-joaquim-filho-de-manoel-pacheco-ignacia-maria-marmelete-b6-img26.jpg",
+     "legenda": "Imagem 26 do livro B6 de batismos do Marmelete, página direita (folha 24), em baixo: Joaquim, filho de Manoel Pacheco e de Ignácia Maria, do sítio do Val d'Orta; neto paterno de Bartholomeu Dias e de Maria Pacheca, e materno de José Fernandes e de Maria Rodrigues, de Gueina, todos da freguesia do Marmelete. Nasceu a 10 de junho de 1798 e foi batizado a 17. Padrinhos: Manoel Rodrigues Pacheco e a mulher, Ignácia Maria, da Corte(?) de Gueina(?)…"
+    },
+    {
+     "f": "1798-batismo-joaquim-filho-de-manoel-pacheco-ignacia-maria-marmelete-b6-img27.jpg",
+     "legenda": "Imagem 27, alto da página esquerda: «…freguezia de Bensafrim», fim do assento. Assina o coadjutor Ricardo José Cabrita."
+    }
+   ],
+   "pessoas": [
+    "p17",
+    "p34",
+    "p35",
+    "p68",
+    "p69",
+    "p70",
+    "p71"
+   ],
+   "parentes": [
+    "r-maria-1805",
+    "r-crisma-1803"
+   ],
+   "estado": "documentado",
+   "nota": "Irmão de Francisca Maria (17). Os pais e os quatro avós são os do batismo de José (1794) e de Alexandre (1796). Os padrinhos têm os mesmos nomes dos pais, Manoel Rodrigues Pacheco e Ignácia Maria, mas são outro casal: o assento dá-os da freguesia de Bensafrim. Isto mostra que havia dois casais com estes nomes; por isso os assentos em que «Manoel Rodrigues Pacheco e Ignácia Maria» aparecem só como padrinhos (1790 e o assento de 1784 escrito em 1811) podem ser do outro casal. Em 1807 os pais batizaram outro Joaquim: este, de 1798, deve ter morrido antes. Pode ser o filho de nome abreviado («Joad.º»?) crismado em 1803, quando teria cinco anos; não o provei.",
+   "transcricao": [
+    "[margem:] Joaquim",
+    "Filho Legitimo de Manoel Pacheco, e Ignacia Maria do Sitio de Val d'Orta Freguezia de Marmelete; netto paterno de Bartholomeu Dias, e Maria Pacheca desta Freguezia, e materno de José Fernandez, e Maria Rodriguez de Gueina desta Freguezia; nasceo aos dez dias do mez de Junho de mil sette centos noventa e oito annos, a quem eu o Padre Ricardo José Cabrita Coadjutor desta Igreja bauptizei, e puz os Santos Oleos aos dezasete dias do dito mez, e era asima. Forão Padrinhos Manoel Rodriguez Pacheco, e sua mulher Ignacia Maria da Corte(?) de Gueina(?) Fregue-",
+    "[imagem 27:] zia de Bensafrim, de que fiz este termo, que assignei dia, mez, e era ut supra",
+    "O Coadjutor Ricardo J.e Cabrita"
+   ],
+   "duvidas": "Leio bem os pais, os quatro avós, o Val d'Orta e as datas. Leio mal o sítio dos padrinhos («da Corte de Gueina»?), mas leio bem que eram da freguesia de Bensafrim."
   },
   {
    "id": "p-1801-casamento",
@@ -42030,7 +42091,7 @@ window.DADOS = {
     [
      "Batismos dos filhos de Manoel Pacheco e Ignácia Maria (34, 35), dos irmãos deles e dos primos, de 1796 a 1803",
      "Marmelete B6 (1796–1803), imagem a imagem",
-     "Em curso: lidas as imagens 1 a 25 (capa e agosto de 1796 a maio de 1798). Na imagem 3: António, filho de Pedro da Costa e Thereza Duarte, neto de António da Costa e Izabel Fernandes (documento publicado). Maria, filha de Francisco Rodrigues e Maria da Encarnação, do Pacil, neta de João Rodrigues e Victoria Dias e de Victoriano Vicente e Maria da Encarnação; José, filho de José da Costa e Maria da Silva; Francisco, filho de António Rodrigues e Anna Pereira, neto de José Rodrigues Cavaleiro e Genoveva Duarte; António, filho de Agostinho Gomes e Gracia Maria: sem ligação provada. Na imagem 5, em setembro de 1796: Thereza, filha de Manoel Justo e Roza Maria, sobrinha de Ignácia Maria, a segunda filha com esse nome (documento publicado). Também na imagem 5: Anna, filha de Joaquim José e Roza de Oliveira, neta de Francisco Nunes, do Besteiro, e de Maria de Jesus, «natural de Bensafrim»; os padrinhos são Francisco Nunes e a filha Thereza. Pode ser neta de Francisco Nunes e Maria de Jesus, filha de João Rodrigues e Catherina de Jesus, mas a naturalidade não bate e não publico. Domingas, filha de José Duarte e Izabel Pacheca: sem ligação provada. Nas imagens 5 e 6: José, filho de Ignacio Rodrigues e Josefa Maria, do Espigueiro, neto de João Rodrigues e Maria da Encarnação (128 e 129) (documento publicado). Na imagem 6, sem ligação provada: Bebianna, filha de Ignacio Martins e Antónia Maria; Francisco, filho do segundo casamento de José António de Leão; Ignácia, filha de José António e Anna Thereza. Na imagem 7: Joanna, filha de Julião Rodrigues e Francisca Maria, neta de João Rodrigues e Catharina de Jesus (documento publicado). Na imagem 7, sem ligação provada: Izabel, filha de Balthazar Rodrigues e Francisca Maria Marreira, da Mariola; Maria, filha de Manoel Fernandes e Margarida Maria. Na imagem 8: José, filho de Francisco Duarte, da Ribeira de Santa Maria, e Maria, filha de João Varella e Perpetua Maria, sem ligação provada (madrinha desta: Joanna Maria, filha de Xavier Duarte, já viúvo); Joanna, filha de Ignácio da Costa e Barbara Maria (documento publicado). Também na imagem 8: Thereza, filha de António Simões e Claudina Maria, neta de José Rodrigues e Vicência Maria, da Rua Nova (documento publicado). Ao ler a imagem 8 voltei ao livro B5 para os irmãos mais velhos de Joanna, filha de Ignácio da Costa: Maria, nascida em abril de 1780 (imagem 17, documento publicado). Thereza, nascida em março de 1785 (B5, imagem 52, documento publicado). José, nascido em novembro de 1786 (B5, imagem 64, documento publicado). Leonor, nascida em novembro de 1791 (B5, imagem 100, documento publicado). Outra Thereza, nascida em dezembro de 1793 (B5, imagem 118, documento publicado). Com estes, conheço oito filhos de Ignácio da Costa e Barbara Maria, de 1780 a 1797. Também do B5: António, filho de Domingos Duarte e Joanna Maria, nascido em janeiro de 1793 (imagem 110, documento publicado). E Thereza, filha de Thomé Lourenço e Genoveva Maria, nascida em outubro de 1793 (imagem 115, documento publicado). Na imagem 9: Francisco, filho de Manoel Fernandes e Delfina Maria, dos Três Figos, neto de Francisco Fernandes e Izabel Luiz (documento publicado, hipótese); e Maria, filha de Ignácio Duarte e Paula Maria, neta de António Duarte Marreiros e Jacinta Tavares, que só confirma a leitura do nome da avó. Na imagem 10: Thereza, filha de Manoel Vicente e Ignácia Maria, neta de Paulo Vicente e Barbara Duarte (documento publicado). Também na imagem 10: Alexandre, filho de José António dos Santos e Izidora Maria, irmã de Manoel Pacheco, neto de Bartholomeu Dias e Maria Pacheca (documento publicado). Na imagem 11: Manoel, filho de José Duarte e Maria Pacheca, neto de José Dias e Andreza Maria, da Rua Nova (documento publicado). Também na imagem 11: João, filho de Ignácio Lourenço e Suzana Maria, do Corsino, neto de José Lourenço e Anna Camacha (documento publicado). Na imagem 12: Manoel, filho de Francisco Paulo e Maria Joaquina, da Bottoreira, neto de Paulo Vicente e Barbara Duarte (documento publicado); Izabel, filha de José Francisco e Maria Joaquina, da Malhada Velha, e José, filho do alferes António Xavier Duarte e Maria de Sintra, do Brandão, sem ligação encontrada. Nas imagens 12 e 13: Manoel, filho de António Marreyros, da Corte Cibrão, neto de Manoel Marreyros e Suzana Maria (publicado). Na imagem 13: Manoel, filho de António Fernandes e Izabel da Costa, de Gueina, neto de José Fernandes e Maria Rodrigues, com o padrinho Manoel Pacheco (publicado); Margarida, filha de José António e Barbara Maria, da Gestreira(?), sem ligação encontrada. Na imagem 14: Roza Thereza, filha de Luiz José e Valentina Maria, do Moinho de Cima, neta de José Rodrigues Andrez e Vicência Maria, da Rua Nova (publicado); José, filho de Manoel José e Thereza de Oliveira, e Mathias, filho de José Serrão e Maria Joaquina, sem ligação. Na imagem 15: Vicente, filho de Ignacio José e Maria de Jesus, as gémeas Maria e Caetana, filhas de Domingos de Mello e Joaquina Roza, e João, filho de José Nunes e Thereza de Oliveira, sem ligação encontrada. Na imagem 16: António, filho de José Fernandes e Thereza de Jesus, do Pacil, neto de Manoel Fernandes e Marianna de Jesus (publicado); Albina, exposta; Manoel, filho de José Vicente e Maria Roza, da Malhada Velha, e Maria, filha de António de Oliveira e Valentina Maria, do Giraldo, sem ligação encontrada. Nas imagens 17 a 20 (agosto a dezembro de 1797): Custódia, filha de Manoel Justo e Roza Maria, e Bibiana, filha de José Lourenço e Marianna de Freitas (publicadas). Em novembro de 1797 Maria, filha de Maria Duarte, solteira, e de pai incógnito, foi dada por neta materna de «Manoel Duarte e de Maria da Costa, do Monte Alegre»; o padrinho foi Manoel Justo. Os nomes são os de Manoel Duarte e Maria da Costa (64 e 65), mas o sítio não é o deles e não encontrei nenhuma filha Maria Duarte: fica como pista, sem ligação. Outros onze batismos destas imagens não têm ligação encontrada. Na imagem 21: Manoel, filho de Manoel da Costa e Maria Jacinta, dos Gralhos (publicado). Em dezembro de 1797 Manoel Dias e a irmã Bibiana Maria, solteiros, filhos de José Dias da Rua Nova, foram padrinhos de Maria, filha de Domingos Gonçalves e Faustina Maria, dos Gralhos. Maria, filha de Joaquim José e Maria Joaquina, e Thereza, filha de Vicente Afonso e Anna Josefa, sem ligação encontrada. Na imagem 22: Marianna, filha de José da Costa, soldado, e Maria Carvalha, neta de Luiz da Costa e Joanna Maria (publicado); Maria, filha de Amaro da Costa e Maria Roza, Francisca, filha de Joaquim [...] e Maria Victória, e Francisco, filho de Francisco Manoel e Maria da Roza, sem ligação encontrada. Na imagem 23: Violante, filha de Ignácio Pedro, António, filho de Daniel Rodrigues, e Maria, filha de Ignácio Duarte (publicados); José, filho de José Marreiros e Marcelina de Oliveira, do Monte do Brejo, sem ligação encontrada. Na imagem 24: Quitéria, filha de Jacinto Duarte e Izabel Fernandes (publicado); Maria, filha de Vicente Ferreira e Custódia Thereza, João(?), filho de José Correia, da Rua Nova, e Joaquim, filho de Manoel Joaquim e Ignácia Joaquina, da Ameixeira, sem ligação de sangue encontrada. Na imagem 25: dois José, filhos de Ignácio Duarte e de Domingos da Costa, dos Gralhos (publicados); Gregório, filho de Miguel [...] e Maria Joaquina(?), neto materno de Severino André, e Manoel, filho de Francisco de Carvalho e Francisca de Oliveira, sem ligação encontrada."
+     "Em curso: lidas as imagens 1 a 26 (capa e agosto de 1796 a junho de 1798). Na imagem 3: António, filho de Pedro da Costa e Thereza Duarte, neto de António da Costa e Izabel Fernandes (documento publicado). Maria, filha de Francisco Rodrigues e Maria da Encarnação, do Pacil, neta de João Rodrigues e Victoria Dias e de Victoriano Vicente e Maria da Encarnação; José, filho de José da Costa e Maria da Silva; Francisco, filho de António Rodrigues e Anna Pereira, neto de José Rodrigues Cavaleiro e Genoveva Duarte; António, filho de Agostinho Gomes e Gracia Maria: sem ligação provada. Na imagem 5, em setembro de 1796: Thereza, filha de Manoel Justo e Roza Maria, sobrinha de Ignácia Maria, a segunda filha com esse nome (documento publicado). Também na imagem 5: Anna, filha de Joaquim José e Roza de Oliveira, neta de Francisco Nunes, do Besteiro, e de Maria de Jesus, «natural de Bensafrim»; os padrinhos são Francisco Nunes e a filha Thereza. Pode ser neta de Francisco Nunes e Maria de Jesus, filha de João Rodrigues e Catherina de Jesus, mas a naturalidade não bate e não publico. Domingas, filha de José Duarte e Izabel Pacheca: sem ligação provada. Nas imagens 5 e 6: José, filho de Ignacio Rodrigues e Josefa Maria, do Espigueiro, neto de João Rodrigues e Maria da Encarnação (128 e 129) (documento publicado). Na imagem 6, sem ligação provada: Bebianna, filha de Ignacio Martins e Antónia Maria; Francisco, filho do segundo casamento de José António de Leão; Ignácia, filha de José António e Anna Thereza. Na imagem 7: Joanna, filha de Julião Rodrigues e Francisca Maria, neta de João Rodrigues e Catharina de Jesus (documento publicado). Na imagem 7, sem ligação provada: Izabel, filha de Balthazar Rodrigues e Francisca Maria Marreira, da Mariola; Maria, filha de Manoel Fernandes e Margarida Maria. Na imagem 8: José, filho de Francisco Duarte, da Ribeira de Santa Maria, e Maria, filha de João Varella e Perpetua Maria, sem ligação provada (madrinha desta: Joanna Maria, filha de Xavier Duarte, já viúvo); Joanna, filha de Ignácio da Costa e Barbara Maria (documento publicado). Também na imagem 8: Thereza, filha de António Simões e Claudina Maria, neta de José Rodrigues e Vicência Maria, da Rua Nova (documento publicado). Ao ler a imagem 8 voltei ao livro B5 para os irmãos mais velhos de Joanna, filha de Ignácio da Costa: Maria, nascida em abril de 1780 (imagem 17, documento publicado). Thereza, nascida em março de 1785 (B5, imagem 52, documento publicado). José, nascido em novembro de 1786 (B5, imagem 64, documento publicado). Leonor, nascida em novembro de 1791 (B5, imagem 100, documento publicado). Outra Thereza, nascida em dezembro de 1793 (B5, imagem 118, documento publicado). Com estes, conheço oito filhos de Ignácio da Costa e Barbara Maria, de 1780 a 1797. Também do B5: António, filho de Domingos Duarte e Joanna Maria, nascido em janeiro de 1793 (imagem 110, documento publicado). E Thereza, filha de Thomé Lourenço e Genoveva Maria, nascida em outubro de 1793 (imagem 115, documento publicado). Na imagem 9: Francisco, filho de Manoel Fernandes e Delfina Maria, dos Três Figos, neto de Francisco Fernandes e Izabel Luiz (documento publicado, hipótese); e Maria, filha de Ignácio Duarte e Paula Maria, neta de António Duarte Marreiros e Jacinta Tavares, que só confirma a leitura do nome da avó. Na imagem 10: Thereza, filha de Manoel Vicente e Ignácia Maria, neta de Paulo Vicente e Barbara Duarte (documento publicado). Também na imagem 10: Alexandre, filho de José António dos Santos e Izidora Maria, irmã de Manoel Pacheco, neto de Bartholomeu Dias e Maria Pacheca (documento publicado). Na imagem 11: Manoel, filho de José Duarte e Maria Pacheca, neto de José Dias e Andreza Maria, da Rua Nova (documento publicado). Também na imagem 11: João, filho de Ignácio Lourenço e Suzana Maria, do Corsino, neto de José Lourenço e Anna Camacha (documento publicado). Na imagem 12: Manoel, filho de Francisco Paulo e Maria Joaquina, da Bottoreira, neto de Paulo Vicente e Barbara Duarte (documento publicado); Izabel, filha de José Francisco e Maria Joaquina, da Malhada Velha, e José, filho do alferes António Xavier Duarte e Maria de Sintra, do Brandão, sem ligação encontrada. Nas imagens 12 e 13: Manoel, filho de António Marreyros, da Corte Cibrão, neto de Manoel Marreyros e Suzana Maria (publicado). Na imagem 13: Manoel, filho de António Fernandes e Izabel da Costa, de Gueina, neto de José Fernandes e Maria Rodrigues, com o padrinho Manoel Pacheco (publicado); Margarida, filha de José António e Barbara Maria, da Gestreira(?), sem ligação encontrada. Na imagem 14: Roza Thereza, filha de Luiz José e Valentina Maria, do Moinho de Cima, neta de José Rodrigues Andrez e Vicência Maria, da Rua Nova (publicado); José, filho de Manoel José e Thereza de Oliveira, e Mathias, filho de José Serrão e Maria Joaquina, sem ligação. Na imagem 15: Vicente, filho de Ignacio José e Maria de Jesus, as gémeas Maria e Caetana, filhas de Domingos de Mello e Joaquina Roza, e João, filho de José Nunes e Thereza de Oliveira, sem ligação encontrada. Na imagem 16: António, filho de José Fernandes e Thereza de Jesus, do Pacil, neto de Manoel Fernandes e Marianna de Jesus (publicado); Albina, exposta; Manoel, filho de José Vicente e Maria Roza, da Malhada Velha, e Maria, filha de António de Oliveira e Valentina Maria, do Giraldo, sem ligação encontrada. Nas imagens 17 a 20 (agosto a dezembro de 1797): Custódia, filha de Manoel Justo e Roza Maria, e Bibiana, filha de José Lourenço e Marianna de Freitas (publicadas). Em novembro de 1797 Maria, filha de Maria Duarte, solteira, e de pai incógnito, foi dada por neta materna de «Manoel Duarte e de Maria da Costa, do Monte Alegre»; o padrinho foi Manoel Justo. Os nomes são os de Manoel Duarte e Maria da Costa (64 e 65), mas o sítio não é o deles e não encontrei nenhuma filha Maria Duarte: fica como pista, sem ligação. Outros onze batismos destas imagens não têm ligação encontrada. Na imagem 21: Manoel, filho de Manoel da Costa e Maria Jacinta, dos Gralhos (publicado). Em dezembro de 1797 Manoel Dias e a irmã Bibiana Maria, solteiros, filhos de José Dias da Rua Nova, foram padrinhos de Maria, filha de Domingos Gonçalves e Faustina Maria, dos Gralhos. Maria, filha de Joaquim José e Maria Joaquina, e Thereza, filha de Vicente Afonso e Anna Josefa, sem ligação encontrada. Na imagem 22: Marianna, filha de José da Costa, soldado, e Maria Carvalha, neta de Luiz da Costa e Joanna Maria (publicado); Maria, filha de Amaro da Costa e Maria Roza, Francisca, filha de Joaquim [...] e Maria Victória, e Francisco, filho de Francisco Manoel e Maria da Roza, sem ligação encontrada. Na imagem 23: Violante, filha de Ignácio Pedro, António, filho de Daniel Rodrigues, e Maria, filha de Ignácio Duarte (publicados); José, filho de José Marreiros e Marcelina de Oliveira, do Monte do Brejo, sem ligação encontrada. Na imagem 24: Quitéria, filha de Jacinto Duarte e Izabel Fernandes (publicado); Maria, filha de Vicente Ferreira e Custódia Thereza, João(?), filho de José Correia, da Rua Nova, e Joaquim, filho de Manoel Joaquim e Ignácia Joaquina, da Ameixeira, sem ligação de sangue encontrada. Na imagem 25: dois José, filhos de Ignácio Duarte e de Domingos da Costa, dos Gralhos (publicados); Gregório, filho de Miguel [...] e Maria Joaquina(?), neto materno de Severino André, e Manoel, filho de Francisco de Carvalho e Francisca de Oliveira, sem ligação encontrada. Na imagem 26: Joaquim, filho de Manoel Pacheco e Ignácia Maria, irmão de Francisca Maria (17) (publicado); Sebastião, filho de Ignácio Martins e Antónia Maria, e José, filho de Domingos Duarte e Joanna Maria, da Corte Cebrão, sem ligação encontrada."
     ]
    ],
    "armadilhas": [
