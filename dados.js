@@ -1865,7 +1865,8 @@ window.DADOS = {
     "[provável] Em dezembro de 1754 o irmão Albano da Costa e Felícia Marreyra batizaram a filha Ignez (Marmelete B3, imagem 237).",
     "[provável] Em setembro de 1755 a irmã provável Maria de São José, do Pé do Frio, já era viúva (Marmelete B3, imagem 242).",
     "[documentado] Em outubro de 1755 ela e Manoel Duarte, moradores nos Gralhos, batizaram o filho Manoel, o primeiro que encontrei; o assento dá-o neto materno de «Antonio Pires e Izabel de Freitas» (Marmelete B3, imagem 243).",
-    "[provável] Em dezembro de 1755 o irmão André da Costa e Marianna Duarte batizaram a filha Maria, neta de «Antonio Pires e de Izabel de Freytas, dos Grallos» (Marmelete B3, imagem 244)."
+    "[provável] Em dezembro de 1755 o irmão André da Costa e Marianna Duarte batizaram a filha Maria, neta de «Antonio Pires e de Izabel de Freytas, dos Grallos» (Marmelete B3, imagem 244).",
+    "[provável] Em janeiro de 1757 o irmão Albano da Costa batizou a filha Izabel (Marmelete B4, imagem 6)."
    ]
   },
   {
@@ -2378,7 +2379,8 @@ window.DADOS = {
     "[provável] Outra neta em 1754: Izabel, filha da filha Quiteria de Jesus e de André da Costa, nascida nos Gralhos a 12 de setembro (Marmelete B3, imagem 235).",
     "[provável] Outra neta em 1754: Ignez, filha do filho Albano da Costa e de Felícia Marreyra, nascida no Monte de Santo António a 23 de dezembro (Marmelete B3, imagem 237).",
     "[documentado] Um neto em 1755: Manoel, filho da filha Maria da Costa e de Manoel Duarte, nascido nos Gralhos a 11 de outubro (Marmelete B3, imagem 243).",
-    "[provável] Outra neta em 1755: Maria, filha do filho André da Costa e de Marianna Duarte, nascida no Espigueiro a 3 de dezembro (Marmelete B3, imagem 244)."
+    "[provável] Outra neta em 1755: Maria, filha do filho André da Costa e de Marianna Duarte, nascida no Espigueiro a 3 de dezembro (Marmelete B3, imagem 244).",
+    "[provável] Outra neta em 1757: Izabel, filha do filho Albano da Costa e de Felicia Marreyra, nascida no Monte de Santo António a 24 de janeiro (Marmelete B4, imagem 6)."
    ]
   },
   {
@@ -2421,7 +2423,8 @@ window.DADOS = {
     "[provável] Outra neta em 1754: Izabel, filha da filha Quiteria de Jesus e de André da Costa, nascida nos Gralhos a 12 de setembro (Marmelete B3, imagem 235).",
     "[provável] Outra neta em 1754: Ignez, filha do filho Albano da Costa e de Felícia Marreyra, nascida no Monte de Santo António a 23 de dezembro (Marmelete B3, imagem 237).",
     "[documentado] Um neto em 1755: Manoel, filho da filha Maria da Costa e de Manoel Duarte, nascido nos Gralhos a 11 de outubro (Marmelete B3, imagem 243).",
-    "[provável] Outra neta em 1755: Maria, filha do filho André da Costa e de Marianna Duarte, nascida no Espigueiro a 3 de dezembro (Marmelete B3, imagem 244)."
+    "[provável] Outra neta em 1755: Maria, filha do filho André da Costa e de Marianna Duarte, nascida no Espigueiro a 3 de dezembro (Marmelete B3, imagem 244).",
+    "[provável] Outra neta em 1757: Izabel, filha do filho Albano da Costa e de Felicia Marreyra, nascida no Monte de Santo António a 24 de janeiro (Marmelete B4, imagem 6)."
    ]
   },
   {
@@ -3428,7 +3431,8 @@ window.DADOS = {
     "[provável] Outro neto em 1754: Domingos, filho do filho Silvestre Dias e de Marianna Duarte, da Barreira, nascido a 1 de maio (Marmelete B3, imagem 233).",
     "[provável] Um bisneto em 1755: Manoel, filho de Izabel Maria, filha da filha Izabel e de António da Costa, e de Alexandre Duarte, nascido no Enxameador a 12 de fevereiro (Marmelete B3, imagem 238).",
     "[provável] Outro neto em 1756: Ignacio, filho da filha Izabel Fernandes e de António da Costa, nascido na Esmoitada a 5 de setembro; o assento escreve «Antonio Justo e de Izabel Fernandes, da Esmoytada» (Marmelete B4, imagem 3).",
-    "[provável] Outra bisneta em 1756: Domingas, filha de Izabel Maria, filha da filha Izabel e de António da Costa, e de Alexandre Duarte, nascida no Enxameador a 9 de dezembro (Marmelete B4, imagem 4)."
+    "[provável] Outra bisneta em 1756: Domingas, filha de Izabel Maria, filha da filha Izabel e de António da Costa, e de Alexandre Duarte, nascida no Enxameador a 9 de dezembro (Marmelete B4, imagem 4).",
+    "[provável] Um bisneto em 1757: Vicente, filho de Francisco Vicente, filho do filho Vicente Francisco e de Ignez Duarte, nascido na Nevada a 22 de janeiro (Marmelete B4, imagem 6)."
    ]
   },
   {
@@ -3478,7 +3482,8 @@ window.DADOS = {
     "[provável] Outro neto em 1754: Domingos, filho do filho Silvestre Dias e de Marianna Duarte, da Barreira, nascido a 1 de maio (Marmelete B3, imagem 233).",
     "[provável] Um bisneto em 1755: Manoel, filho de Izabel Maria, filha da filha Izabel e de António da Costa, e de Alexandre Duarte, nascido no Enxameador a 12 de fevereiro (Marmelete B3, imagem 238).",
     "[provável] Outro neto em 1756: Ignacio, filho da filha Izabel Fernandes e de António da Costa, nascido na Esmoitada a 5 de setembro; o assento escreve «Antonio Justo e de Izabel Fernandes, da Esmoytada» (Marmelete B4, imagem 3).",
-    "[provável] Outra bisneta em 1756: Domingas, filha de Izabel Maria, filha da filha Izabel e de António da Costa, e de Alexandre Duarte, nascida no Enxameador a 9 de dezembro (Marmelete B4, imagem 4)."
+    "[provável] Outra bisneta em 1756: Domingas, filha de Izabel Maria, filha da filha Izabel e de António da Costa, e de Alexandre Duarte, nascida no Enxameador a 9 de dezembro (Marmelete B4, imagem 4).",
+    "[provável] Um bisneto em 1757: Vicente, filho de Francisco Vicente, filho do filho Vicente Francisco e de Ignez Duarte, nascido na Nevada a 22 de janeiro (Marmelete B4, imagem 6)."
    ]
   },
   {
@@ -3632,7 +3637,8 @@ window.DADOS = {
     "[provável] Outro neto em 1754: António, filho da filha Barbara Duarte e de Paulo Vicente, da Bottoreira, nascido a 31 de agosto (Marmelete B3, imagem 235).",
     "[provável] Outra neta em 1755: Ignez, filha da filha Anna Camacha e de José Lourenço, do Carvalhoso, nascida a 21 de janeiro (Marmelete B3, imagem 238).",
     "[provável] Um neto em 1755: José, filho do filho Pedro Duarte e de Faustina Marreyra, nascido na Mariola a 18 de fevereiro (Marmelete B3, imagem 239).",
-    "[provável] Outro neto em 1756: Manoel, filho do filho Pedro Duarte e de Faustina Marreyra, nascido na Mariola a 25 de dezembro (Marmelete B4, imagem 5)."
+    "[provável] Outro neto em 1756: Manoel, filho do filho Pedro Duarte e de Faustina Marreyra, nascido na Mariola a 25 de dezembro (Marmelete B4, imagem 5).",
+    "[provável] Outro neto em 1757: Francisco, filho da filha Anna Camacha e de José Lourenço, nascido no Carvalhoso a 7 de fevereiro (Marmelete B4, imagem 6)."
    ]
   },
   {
@@ -3669,7 +3675,8 @@ window.DADOS = {
     "[provável] Outro neto em 1754: António, filho da filha Barbara Duarte e de Paulo Vicente, da Bottoreira, nascido a 31 de agosto (Marmelete B3, imagem 235).",
     "[provável] Outra neta em 1755: Ignez, filha da filha Anna Camacha e de José Lourenço, do Carvalhoso, nascida a 21 de janeiro (Marmelete B3, imagem 238).",
     "[provável] Um neto em 1755: José, filho do filho Pedro Duarte e de Faustina Marreyra, nascido na Mariola a 18 de fevereiro (Marmelete B3, imagem 239).",
-    "[provável] Outro neto em 1756: Manoel, filho do filho Pedro Duarte e de Faustina Marreyra, nascido na Mariola a 25 de dezembro (Marmelete B4, imagem 5)."
+    "[provável] Outro neto em 1756: Manoel, filho do filho Pedro Duarte e de Faustina Marreyra, nascido na Mariola a 25 de dezembro (Marmelete B4, imagem 5).",
+    "[provável] Outro neto em 1757: Francisco, filho da filha Anna Camacha e de José Lourenço, nascido no Carvalhoso a 7 de fevereiro (Marmelete B4, imagem 6)."
    ]
   },
   {
@@ -5712,7 +5719,7 @@ window.DADOS = {
    ],
    "nome": "Vicente Francisco, Izabel, Maria Rodrigues, Manoel, José Rodrigues e Silvestre Dias",
    "relacao": "irmãos prováveis de Manoel Dias",
-   "texto": "Filhos de António Justo e de Izabel Fernandes(?), da Esmoitada, como Manoel Dias (138). Os dois casaram no Marmelete no mesmo dia, 9 de outubro de 1731: Vicente Francisco com Ignes Duarte, filha de Luis Camacho e de Thereza(?) Duarte, da Matta da Velha; Izabel com António da Costa, filho de Francisco(?) [...] e de Margarida Martins, de Palhas(?). Em novembro de 1720 Maria Rodrigues, filha de António Justo, da Esmoitada, foi madrinha de Manoel, filho de Manoel Vicente(?) e de Margarida Fella, de Gueina. Em abril de 1721 António Justo e Izabel Fernandes, da Esmoitada, batizaram mais um filho, Manoel, com o mesmo nome de Manoel Dias. Em outubro de 1733 Vicente Francisco e Ignes Duarte, da Malhada Velha, batizaram um filho, Francisco, com Manoel Dias e Maria Rodrigues (138 e 139) por padrinhos; no mesmo mês António da Costa e Izabel Fernandes, da Esmoitada, batizaram Manoel. Em abril de 1735 António da Costa e Izabel Fernandes, ainda na Esmoitada, batizaram outro filho, Domingos; em fevereiro desse ano Vicente Francisco e Ignes Duarte, da Malhada Velha, foram padrinhos de Theresa, filha de António Duarte e Maria Fernandes. Em outubro de 1736 Vicente Francisco e Ignes Duarte batizaram a filha Thereza; o padrinho foi José Rodrigues, solteiro, «filho de António Justo, da Esmoitada», que deve ser outro irmão. Em fevereiro(?) de 1737 António da Costa e Izabel Fernandes, ainda na Esmoitada, batizaram a filha Izabel, com padrinhos de Bensafrim. Em março de 1739 nasceu-lhes na Esmoitada a filha Maria. Em janeiro de 1740 Vicente Francisco e Ignes Duarte, da Malhada Velha, batizaram a filha Juliana. Em março de 1741 batizaram a filha Izabel, com padrinhos José Vicente e Margarida Vicente, do mesmo sítio. Em setembro de 1741 António da Costa e Izabel Fernandes, da Esmoitada, batizaram outra filha, Maria(?), com padrinhos Manoel Dias e Maria Rodrigues, da Rua Nova. Em agosto de 1742 batizaram outra filha, também Thereza, com padrinhos Francisco Ferreira(?) e Catharina Duarte, do mesmo sítio. Em fevereiro de 1743 um Manoel Fernandes Justo e Barbara Lourenço, da Esmoitada, batizaram o filho António. Pode ser o irmão Manoel, nascido em 1721, mas nenhum assento o diz. Em janeiro de 1744 António da Costa e Izabel Fernandes, da Esmoitada, batizaram o filho Pedro, com padrinhos Manoel Marreiros e Izabel Marreira, da Mariola. Em janeiro de 1744 Silvestre Dias e Marianna Duarte, da Barreira, batizaram os gémeos Francisco e Catharina; o assento diz que são netos, pela parte paterna, de António Justo e Izabel Fernandes, da Esmoitada, e pela materna de Manoel Lourenço e Maria Fernandes, da Ribeira de Santa Maria. Já em maio de 1742 Silvestre Dias e Marianna Duarte, da Barreira, tinham batizado o filho José, com padrinhos Manoel Fernandes Justo e Barbara Lourenço, da Esmoitada. Em janeiro de 1745 Izabel e António da Costa batizaram a filha Victoria(?); este assento nomeia os avós maternos, «Antonio Justo e Izabel Roiz, do mesmo sitio da Esmoitada». Em março de 1745 Vicente Francisco e Ignes Duarte, da Malhada Velha, batizaram a filha Maria; o assento dá-a neta de «Antonio Justo e de Izabel Roiz», e os padrinhos foram a irmã Izabel e o marido, António da Costa. Em janeiro de 1747 Silvestre Dias e Marianna Duarte, do Monte da Barreira, batizaram o filho Manoel; o assento dá-o neto de «Antonio Justo, morador na Esmoitada, e de Izabel Roiz». Em maio de 1747 Izabel e António da Costa, da Esmoitada, batizaram a filha Genoveva(?), de novo dada por neta materna de «Ant.o Justo e Izabel Roiz». Em maio de 1748 Izabel e António da Costa, da Esmoitada, foram padrinhos de Pedro, filho de Luis Pires e Maria Marreira, do Besteirinho; o assento dá a mãe por filha de Pedro Lourenço e Margarida Marreira, os mesmos nomes dos avós paternos da Victoria de 1745 (Marmelete B3, imagem 196, página direita). Em setembro de 1748 Vicente Francisco e Ignes Duarte, da Malhada Velha, batizaram a filha Aurora; o assento volta a dar os avós «Ant.o Justo e Izabel Roiz» (Marmelete B3, imagem 198). Em dezembro de 1748 Silvestre Dias e Marianna Duarte, do Monte da Barreira, batizaram a filha Victoria Maria, neta de António Justo e Izabel, da Esmoitada (Marmelete B3, imagem 200). No início de 1749 Izabel e António da Costa, da Esmoitada, batizaram a filha Francisca, com os mesmos avós (Marmelete B3, imagem 201). Em fevereiro de 1750 José Rodrigues e Catherina de Jesus, moradores no Besteiro, batizaram o filho José, que o assento dá por neto paterno de «Antonio Justo e de Izabel Fernandes, da Esmoytada» (Marmelete B3, imagem 206). Em março de 1750 Silvestre Dias e Marianna Duarte, da Barreira, batizaram outro filho, Manoel, com os mesmos quatro avós; os padrinhos foram Izabel e o marido, António da Costa (Marmelete B3, imagem 208). Em agosto de 1751 Izabel e António da Costa, ainda na Esmoitada, batizaram o filho Pedro, com os mesmos avós (Marmelete B3, imagem 217). Em fevereiro de 1752 o casal do Besteiro batizou outro filho, António, com os mesmos avós; desta vez o padre escreveu o pai «João Rodrigues» (Marmelete B3, imagem 220). Em dezembro de 1753 o casal do Besteiro batizou outro filho, Manoel, de novo com o pai escrito «João Rodrigues»; os padrinhos foram a irmã Izabel e o marido, António da Costa (Marmelete B3, imagem 231). Em março de 1754 Izabel e António da Costa batizaram o filho José, na Esmoitada, com os mesmos avós (Marmelete B3, imagem 233). Em maio de 1754 Silvestre Dias e Marianna Duarte, da Barreira, batizaram outro filho, Domingos, com os mesmos quatro avós (Marmelete B3, imagem 233). Em fevereiro de 1755 Izabel Maria, que o assento dá por filha de «Antonio da Costa e de Izabel Fernandes, da Esmoytada», e o marido Alexandre Duarte batizaram o filho Manoel no Enxameador; o padrinho foi Domingos da Costa, solteiro, outro filho deles (Marmelete B3, imagem 238). Em junho de 1755 Francisco Vicente, solteiro, filho de Vicente Francisco e de Ignez Duarte, da Malhada Velha, foi padrinho de Ponciano, filho de Manoel Rodrigues Dias, que seria seu primo direito (Marmelete B3, imagem 241). Em setembro de 1756 Izabel e António da Costa batizaram mais um filho, Ignacio, na Esmoitada (Marmelete B4, imagem 3). Em dezembro de 1756 a neta Izabel Maria e Alexandre Duarte batizaram a filha Domingas, no Enxameador (Marmelete B4, imagem 4).",
+   "texto": "Filhos de António Justo e de Izabel Fernandes(?), da Esmoitada, como Manoel Dias (138). Os dois casaram no Marmelete no mesmo dia, 9 de outubro de 1731: Vicente Francisco com Ignes Duarte, filha de Luis Camacho e de Thereza(?) Duarte, da Matta da Velha; Izabel com António da Costa, filho de Francisco(?) [...] e de Margarida Martins, de Palhas(?). Em novembro de 1720 Maria Rodrigues, filha de António Justo, da Esmoitada, foi madrinha de Manoel, filho de Manoel Vicente(?) e de Margarida Fella, de Gueina. Em abril de 1721 António Justo e Izabel Fernandes, da Esmoitada, batizaram mais um filho, Manoel, com o mesmo nome de Manoel Dias. Em outubro de 1733 Vicente Francisco e Ignes Duarte, da Malhada Velha, batizaram um filho, Francisco, com Manoel Dias e Maria Rodrigues (138 e 139) por padrinhos; no mesmo mês António da Costa e Izabel Fernandes, da Esmoitada, batizaram Manoel. Em abril de 1735 António da Costa e Izabel Fernandes, ainda na Esmoitada, batizaram outro filho, Domingos; em fevereiro desse ano Vicente Francisco e Ignes Duarte, da Malhada Velha, foram padrinhos de Theresa, filha de António Duarte e Maria Fernandes. Em outubro de 1736 Vicente Francisco e Ignes Duarte batizaram a filha Thereza; o padrinho foi José Rodrigues, solteiro, «filho de António Justo, da Esmoitada», que deve ser outro irmão. Em fevereiro(?) de 1737 António da Costa e Izabel Fernandes, ainda na Esmoitada, batizaram a filha Izabel, com padrinhos de Bensafrim. Em março de 1739 nasceu-lhes na Esmoitada a filha Maria. Em janeiro de 1740 Vicente Francisco e Ignes Duarte, da Malhada Velha, batizaram a filha Juliana. Em março de 1741 batizaram a filha Izabel, com padrinhos José Vicente e Margarida Vicente, do mesmo sítio. Em setembro de 1741 António da Costa e Izabel Fernandes, da Esmoitada, batizaram outra filha, Maria(?), com padrinhos Manoel Dias e Maria Rodrigues, da Rua Nova. Em agosto de 1742 batizaram outra filha, também Thereza, com padrinhos Francisco Ferreira(?) e Catharina Duarte, do mesmo sítio. Em fevereiro de 1743 um Manoel Fernandes Justo e Barbara Lourenço, da Esmoitada, batizaram o filho António. Pode ser o irmão Manoel, nascido em 1721, mas nenhum assento o diz. Em janeiro de 1744 António da Costa e Izabel Fernandes, da Esmoitada, batizaram o filho Pedro, com padrinhos Manoel Marreiros e Izabel Marreira, da Mariola. Em janeiro de 1744 Silvestre Dias e Marianna Duarte, da Barreira, batizaram os gémeos Francisco e Catharina; o assento diz que são netos, pela parte paterna, de António Justo e Izabel Fernandes, da Esmoitada, e pela materna de Manoel Lourenço e Maria Fernandes, da Ribeira de Santa Maria. Já em maio de 1742 Silvestre Dias e Marianna Duarte, da Barreira, tinham batizado o filho José, com padrinhos Manoel Fernandes Justo e Barbara Lourenço, da Esmoitada. Em janeiro de 1745 Izabel e António da Costa batizaram a filha Victoria(?); este assento nomeia os avós maternos, «Antonio Justo e Izabel Roiz, do mesmo sitio da Esmoitada». Em março de 1745 Vicente Francisco e Ignes Duarte, da Malhada Velha, batizaram a filha Maria; o assento dá-a neta de «Antonio Justo e de Izabel Roiz», e os padrinhos foram a irmã Izabel e o marido, António da Costa. Em janeiro de 1747 Silvestre Dias e Marianna Duarte, do Monte da Barreira, batizaram o filho Manoel; o assento dá-o neto de «Antonio Justo, morador na Esmoitada, e de Izabel Roiz». Em maio de 1747 Izabel e António da Costa, da Esmoitada, batizaram a filha Genoveva(?), de novo dada por neta materna de «Ant.o Justo e Izabel Roiz». Em maio de 1748 Izabel e António da Costa, da Esmoitada, foram padrinhos de Pedro, filho de Luis Pires e Maria Marreira, do Besteirinho; o assento dá a mãe por filha de Pedro Lourenço e Margarida Marreira, os mesmos nomes dos avós paternos da Victoria de 1745 (Marmelete B3, imagem 196, página direita). Em setembro de 1748 Vicente Francisco e Ignes Duarte, da Malhada Velha, batizaram a filha Aurora; o assento volta a dar os avós «Ant.o Justo e Izabel Roiz» (Marmelete B3, imagem 198). Em dezembro de 1748 Silvestre Dias e Marianna Duarte, do Monte da Barreira, batizaram a filha Victoria Maria, neta de António Justo e Izabel, da Esmoitada (Marmelete B3, imagem 200). No início de 1749 Izabel e António da Costa, da Esmoitada, batizaram a filha Francisca, com os mesmos avós (Marmelete B3, imagem 201). Em fevereiro de 1750 José Rodrigues e Catherina de Jesus, moradores no Besteiro, batizaram o filho José, que o assento dá por neto paterno de «Antonio Justo e de Izabel Fernandes, da Esmoytada» (Marmelete B3, imagem 206). Em março de 1750 Silvestre Dias e Marianna Duarte, da Barreira, batizaram outro filho, Manoel, com os mesmos quatro avós; os padrinhos foram Izabel e o marido, António da Costa (Marmelete B3, imagem 208). Em agosto de 1751 Izabel e António da Costa, ainda na Esmoitada, batizaram o filho Pedro, com os mesmos avós (Marmelete B3, imagem 217). Em fevereiro de 1752 o casal do Besteiro batizou outro filho, António, com os mesmos avós; desta vez o padre escreveu o pai «João Rodrigues» (Marmelete B3, imagem 220). Em dezembro de 1753 o casal do Besteiro batizou outro filho, Manoel, de novo com o pai escrito «João Rodrigues»; os padrinhos foram a irmã Izabel e o marido, António da Costa (Marmelete B3, imagem 231). Em março de 1754 Izabel e António da Costa batizaram o filho José, na Esmoitada, com os mesmos avós (Marmelete B3, imagem 233). Em maio de 1754 Silvestre Dias e Marianna Duarte, da Barreira, batizaram outro filho, Domingos, com os mesmos quatro avós (Marmelete B3, imagem 233). Em fevereiro de 1755 Izabel Maria, que o assento dá por filha de «Antonio da Costa e de Izabel Fernandes, da Esmoytada», e o marido Alexandre Duarte batizaram o filho Manoel no Enxameador; o padrinho foi Domingos da Costa, solteiro, outro filho deles (Marmelete B3, imagem 238). Em junho de 1755 Francisco Vicente, solteiro, filho de Vicente Francisco e de Ignez Duarte, da Malhada Velha, foi padrinho de Ponciano, filho de Manoel Rodrigues Dias, que seria seu primo direito (Marmelete B3, imagem 241). Em setembro de 1756 Izabel e António da Costa batizaram mais um filho, Ignacio, na Esmoitada (Marmelete B4, imagem 3). Em dezembro de 1756 a neta Izabel Maria e Alexandre Duarte batizaram a filha Domingas, no Enxameador (Marmelete B4, imagem 4). Em janeiro de 1757 o filho Francisco Vicente, já casado com Maria Luiz e morador na Nevada, batizou o filho Vicente, neto de Vicente Francisco e Ignez Duarte (Marmelete B4, imagem 6).",
    "estado": "provável",
    "membros": [
     {
@@ -5728,7 +5735,8 @@ window.DADOS = {
       "p-1742-batismo-thereza-filha-de-vicente-francisco-ignes-duarte",
       "p-1745-batismo-maria-filha-de-vicente-francisco-ignes-duarte-neta-de-antonio-justo",
       "p-1748-batismo-aurora-filha-de-vicente-francisco-ignes-duarte-neta-de-antonio-justo",
-      "p-1755-batismo-ponciano-filho-de-manoel-rodrigues-dias-suzanna-maria-neto-de-manoel-dias-manoel-luiz"
+      "p-1755-batismo-ponciano-filho-de-manoel-rodrigues-dias-suzanna-maria-neto-de-manoel-dias-manoel-luiz",
+      "p-1757-batismo-vicente-filho-de-francisco-vicente-maria-luiz-neto-de-vicente-francisco-ignez-duarte"
      ],
      "mesmosPais": true
     },
@@ -6116,7 +6124,7 @@ window.DADOS = {
    ],
    "nome": "Anna Camacha Duarte, Barbara Duarte, Maria, Pedro e Simão Duarte",
    "relacao": "irmãos prováveis de José Alves",
-   "texto": "Filha de Manoel Luis, já defunto, e de Maria Camacha, da Malhada(?) Velha, no Marmelete. Casou solteira a 6 de outubro de 1739 com Joze Lourenço, filho de Felipe Lourenço e de Maria Nunes. Barbara Duarte, solteira, filha de Manoel Luis e de Maria Camacha, já defuntos, moradores no Carvalhoso, casou a 1 de outubro de 1743 com Paulo Vicente(?). Maria, filha de Manoel Luis e de Maria Camacha, moradores no Carvalhoso, nasceu a 2 de fevereiro de 1729. Pedro, filho dos mesmos pais, moradores no Carvalhoso, nasceu a 22 de fevereiro de 1732. Em janeiro de 1741 Anna Camacha Duarte e José Lourenço batizaram o filho Manoel; o padrinho foi Simão Duarte, solteiro, filho de Manoel Luis e de Maria Camacha, do Carvalhoso, outro irmão. Simão Duarte casou com Catharina Vicente, filha de Vicente Francisco e Maria Rodrigues, da Bottoreira; em dezembro de 1744 batizaram o filho André, no Carvalhoso. Em dezembro de 1744 Anna Camacha e José Lourenço batizaram a filha Hilaria. Barbara Duarte casou em 1743 com Paulo Vicente, filho de Vicente Francisco e Maria Rodrigues, da Bottoreira; em novembro de 1745 batizaram o filho Sebastião. Em fevereiro de 1746 Simão Duarte e Catharina Vicente batizaram a filha Susana, no Carvalhoso. Em fevereiro de 1747 Barbara Duarte e Paulo batizaram a filha Victoria. Em novembro de 1747 Anna Camacha e José Lourenço, do Carvalhoso, batizaram a filha Maria; o assento dá-a por neta materna de «M.el Luis e Maria Camacha, do sitio do Carvalhoso». Em fevereiro de 1748 Simão Duarte e Catharina Vicente batizaram o filho João, no Carvalhoso, com os mesmos quatro avós. Em setembro de 1748 Barbara Duarte e Paulo batizaram a filha Ignácia, na Bottoreira (Marmelete B3, imagem 198). Em março de 1750 Anna Camacha e José Lourenço, do Carvalhoso, batizaram o filho Domingos, outra vez neto materno de «Manoel Luiz e de Maria Camacha, do Carvalhozo» (Marmelete B3, imagem 207). Em setembro de 1751 Barbara Duarte e Paulo Vicente batizaram o filho José, na Bottoreira (Marmelete B3, imagem 218). Em setembro de 1751 Simão Duarte e Catherina Vicente batizaram a filha Izabel, no Carvalhoso, com os mesmos quatro avós (Marmelete B3, imagem 218). Em março de 1752 Anna Camacha e José Lourenço, do Carvalhoso, batizaram o filho José, de novo neto materno de «Manoel Luiz e de Maria Camacha, do Carvalhozo» (Marmelete B3, imagem 221). Em agosto de 1754 Paulo Vicente e Barbara Duarte batizaram mais um filho, António, na Bottoreira (Marmelete B3, imagem 235). Em janeiro de 1755 Anna Camacha e José Lourenço batizaram a filha Ignez, no Carvalhoso (Marmelete B3, imagem 238). Em fevereiro de 1755 Pedro Duarte, filho de «Manoel Luiz e de Maria Camacha, do Carvalhozo», casado com Faustina Marreyra, batizou o filho José na Mariola; deve ser o Pedro de 1732 (Marmelete B3, imagem 239). Em dezembro de 1756 Pedro Duarte e Faustina Marreyra batizaram outro filho, Manoel, com o mesmo Simão Duarte, do Carvalhoso, por padrinho (Marmelete B4, imagem 5).",
+   "texto": "Filha de Manoel Luis, já defunto, e de Maria Camacha, da Malhada(?) Velha, no Marmelete. Casou solteira a 6 de outubro de 1739 com Joze Lourenço, filho de Felipe Lourenço e de Maria Nunes. Barbara Duarte, solteira, filha de Manoel Luis e de Maria Camacha, já defuntos, moradores no Carvalhoso, casou a 1 de outubro de 1743 com Paulo Vicente(?). Maria, filha de Manoel Luis e de Maria Camacha, moradores no Carvalhoso, nasceu a 2 de fevereiro de 1729. Pedro, filho dos mesmos pais, moradores no Carvalhoso, nasceu a 22 de fevereiro de 1732. Em janeiro de 1741 Anna Camacha Duarte e José Lourenço batizaram o filho Manoel; o padrinho foi Simão Duarte, solteiro, filho de Manoel Luis e de Maria Camacha, do Carvalhoso, outro irmão. Simão Duarte casou com Catharina Vicente, filha de Vicente Francisco e Maria Rodrigues, da Bottoreira; em dezembro de 1744 batizaram o filho André, no Carvalhoso. Em dezembro de 1744 Anna Camacha e José Lourenço batizaram a filha Hilaria. Barbara Duarte casou em 1743 com Paulo Vicente, filho de Vicente Francisco e Maria Rodrigues, da Bottoreira; em novembro de 1745 batizaram o filho Sebastião. Em fevereiro de 1746 Simão Duarte e Catharina Vicente batizaram a filha Susana, no Carvalhoso. Em fevereiro de 1747 Barbara Duarte e Paulo batizaram a filha Victoria. Em novembro de 1747 Anna Camacha e José Lourenço, do Carvalhoso, batizaram a filha Maria; o assento dá-a por neta materna de «M.el Luis e Maria Camacha, do sitio do Carvalhoso». Em fevereiro de 1748 Simão Duarte e Catharina Vicente batizaram o filho João, no Carvalhoso, com os mesmos quatro avós. Em setembro de 1748 Barbara Duarte e Paulo batizaram a filha Ignácia, na Bottoreira (Marmelete B3, imagem 198). Em março de 1750 Anna Camacha e José Lourenço, do Carvalhoso, batizaram o filho Domingos, outra vez neto materno de «Manoel Luiz e de Maria Camacha, do Carvalhozo» (Marmelete B3, imagem 207). Em setembro de 1751 Barbara Duarte e Paulo Vicente batizaram o filho José, na Bottoreira (Marmelete B3, imagem 218). Em setembro de 1751 Simão Duarte e Catherina Vicente batizaram a filha Izabel, no Carvalhoso, com os mesmos quatro avós (Marmelete B3, imagem 218). Em março de 1752 Anna Camacha e José Lourenço, do Carvalhoso, batizaram o filho José, de novo neto materno de «Manoel Luiz e de Maria Camacha, do Carvalhozo» (Marmelete B3, imagem 221). Em agosto de 1754 Paulo Vicente e Barbara Duarte batizaram mais um filho, António, na Bottoreira (Marmelete B3, imagem 235). Em janeiro de 1755 Anna Camacha e José Lourenço batizaram a filha Ignez, no Carvalhoso (Marmelete B3, imagem 238). Em fevereiro de 1755 Pedro Duarte, filho de «Manoel Luiz e de Maria Camacha, do Carvalhozo», casado com Faustina Marreyra, batizou o filho José na Mariola; deve ser o Pedro de 1732 (Marmelete B3, imagem 239). Em dezembro de 1756 Pedro Duarte e Faustina Marreyra batizaram outro filho, Manoel, com o mesmo Simão Duarte, do Carvalhoso, por padrinho (Marmelete B4, imagem 5). Em fevereiro de 1757 Anna Camacha e José Lourenço batizaram o filho Francisco, no Carvalhoso (Marmelete B4, imagem 6).",
    "estado": "provável",
    "membros": [
     {
@@ -6130,7 +6138,8 @@ window.DADOS = {
       "p-1747-batismo-maria-filha-de-jose-lourenco-anna-camacha-neta-de-manoel-luis-maria-camacha",
       "p-1750-batismo-domingos-filho-de-jose-lourenco-anna-camacha-neto-de-manoel-luis-maria-camacha",
       "p-1752-batismo-jose-filho-de-jose-lourenco-anna-camacha-neto-de-manoel-luiz-maria-camacha",
-      "p-1755-batismo-ignez-filha-de-jose-lourenco-anna-camacha-neta-de-manoel-luiz-maria-camacha"
+      "p-1755-batismo-ignez-filha-de-jose-lourenco-anna-camacha-neta-de-manoel-luiz-maria-camacha",
+      "p-1757-batismo-francisco-filho-de-jose-lourenco-anna-camacha-neto-de-manoel-luiz-maria-camacha"
      ],
      "mesmosPais": true
     },
@@ -6195,7 +6204,7 @@ window.DADOS = {
    ],
    "nome": "Albano, André, Manoel, Guiomar, José, Hieronimo, Maria de São José e Quiteria",
    "relacao": "irmãos prováveis de Maria da Costa",
-   "texto": "Filhos de António Pires da Costa e de Izabel de Freitas, moradores nos Grelhos, batizados no Marmelete. Albano nasceu em março de 1726, uns nove meses depois do casamento dos pais; o padrinho foi o cura. André nasceu a 22 de novembro de 1727; a madrinha foi a tia Mariana de Freitas, solteira. Manoel nasceu a 25 de dezembro de 1729; o padrinho foi um José de Freitas. Guiomar nasceu a 5 de fevereiro de 1732; o padrinho foi o tio Domingos Alvares, solteiro. A irmã Maria, que deve ser a própria Maria da Costa (65), nasceu a 29 de dezembro de 1733. José nasceu nos Gralhos em abril de 1736; o padrinho foi um Vicente, soldado pago, dos Gralhos. Hieronimo nasceu nos Gralhos a 20 de maio de 1738; os padrinhos foram Valerio Martins e a mulher. Maria de São José, cujo batismo não li, era casada com António Luiz, do Pé do Frio; em novembro de 1750 batizaram a filha Domingas, e o assento dá-a por filha de António Pires e de Izabel de Freitas, dos Gralhos. Albano, já chamado Albano da Costa, casou com Felícia Marreira, do Pé do Frio; em junho de 1750 batizaram a filha Maria, no Monte de Santo António. Quiteria de Jesus, cujo batismo também não li, era casada com André da Costa e morava nos Gralhos; em agosto de 1750 batizaram a filha Maria, e os padrinhos foram a tia Marianna de Freitas e o marido. Em novembro de 1752 Albano e Felícia Marreira batizaram o filho António, no Monte de Santo António; o assento volta a dar os avós paternos, «Antonio Pires e Izabel de Freytas, dos Grallos» (Marmelete B3, imagem 224). Em dezembro de 1752 Quiteria de Jesus e André da Costa batizaram a filha Barbara, nos Gralhos; o assento dá-a por neta materna de «Antonio Pires e de Izabel de Freytas, dos Grallos» (Marmelete B3, imagem 225). Em abril de 1753 Maria de São José batizou a filha Barbara, no Pé do Frio; este assento chama ao marido António Pires e dá Barbara por neta paterna de «Antonio Pires e de Izabel de Freytas, dos Grallos», ao contrário do de 1750, que os dava como avós maternos (Marmelete B3, imagem 229). Em abril de 1754 André da Costa e Marianna Duarte batizaram o filho Manoel, neto paterno de António Pires e Izabel de Freitas e materno de João Rodrigues e Maria da Encarnação, do Espigueiro: André deve ser o irmão nascido em 1727, casado com uma irmã de Manoel Duarte (64) (Marmelete B3, imagem 233). Em setembro de 1754 Quiteria de Jesus e André da Costa batizaram a filha Izabel, nos Gralhos, de novo neta materna de «Antonio Pires e de Izabel de Freytas, dos Grallos» (Marmelete B3, imagem 235). Em dezembro de 1754 Albano da Costa e Felícia Marreyra batizaram a filha Ignez, no Monte de Santo António (Marmelete B3, imagem 237). Em setembro de 1755 Maria de São José, do Pé do Frio, já era viúva: foi madrinha de Maria, filha de António José e Marcelina da Ascensão, com João Marreyro, do mesmo sítio (Marmelete B3, imagem 242).",
+   "texto": "Filhos de António Pires da Costa e de Izabel de Freitas, moradores nos Grelhos, batizados no Marmelete. Albano nasceu em março de 1726, uns nove meses depois do casamento dos pais; o padrinho foi o cura. André nasceu a 22 de novembro de 1727; a madrinha foi a tia Mariana de Freitas, solteira. Manoel nasceu a 25 de dezembro de 1729; o padrinho foi um José de Freitas. Guiomar nasceu a 5 de fevereiro de 1732; o padrinho foi o tio Domingos Alvares, solteiro. A irmã Maria, que deve ser a própria Maria da Costa (65), nasceu a 29 de dezembro de 1733. José nasceu nos Gralhos em abril de 1736; o padrinho foi um Vicente, soldado pago, dos Gralhos. Hieronimo nasceu nos Gralhos a 20 de maio de 1738; os padrinhos foram Valerio Martins e a mulher. Maria de São José, cujo batismo não li, era casada com António Luiz, do Pé do Frio; em novembro de 1750 batizaram a filha Domingas, e o assento dá-a por filha de António Pires e de Izabel de Freitas, dos Gralhos. Albano, já chamado Albano da Costa, casou com Felícia Marreira, do Pé do Frio; em junho de 1750 batizaram a filha Maria, no Monte de Santo António. Quiteria de Jesus, cujo batismo também não li, era casada com André da Costa e morava nos Gralhos; em agosto de 1750 batizaram a filha Maria, e os padrinhos foram a tia Marianna de Freitas e o marido. Em novembro de 1752 Albano e Felícia Marreira batizaram o filho António, no Monte de Santo António; o assento volta a dar os avós paternos, «Antonio Pires e Izabel de Freytas, dos Grallos» (Marmelete B3, imagem 224). Em dezembro de 1752 Quiteria de Jesus e André da Costa batizaram a filha Barbara, nos Gralhos; o assento dá-a por neta materna de «Antonio Pires e de Izabel de Freytas, dos Grallos» (Marmelete B3, imagem 225). Em abril de 1753 Maria de São José batizou a filha Barbara, no Pé do Frio; este assento chama ao marido António Pires e dá Barbara por neta paterna de «Antonio Pires e de Izabel de Freytas, dos Grallos», ao contrário do de 1750, que os dava como avós maternos (Marmelete B3, imagem 229). Em abril de 1754 André da Costa e Marianna Duarte batizaram o filho Manoel, neto paterno de António Pires e Izabel de Freitas e materno de João Rodrigues e Maria da Encarnação, do Espigueiro: André deve ser o irmão nascido em 1727, casado com uma irmã de Manoel Duarte (64) (Marmelete B3, imagem 233). Em setembro de 1754 Quiteria de Jesus e André da Costa batizaram a filha Izabel, nos Gralhos, de novo neta materna de «Antonio Pires e de Izabel de Freytas, dos Grallos» (Marmelete B3, imagem 235). Em dezembro de 1754 Albano da Costa e Felícia Marreyra batizaram a filha Ignez, no Monte de Santo António (Marmelete B3, imagem 237). Em setembro de 1755 Maria de São José, do Pé do Frio, já era viúva: foi madrinha de Maria, filha de António José e Marcelina da Ascensão, com João Marreyro, do mesmo sítio (Marmelete B3, imagem 242). Em janeiro de 1757 Albano da Costa e Felicia Marreyra, já no Monte de Santo António, batizaram a filha Izabel (Marmelete B4, imagem 6).",
    "estado": "provável",
    "membros": [
     {
@@ -6206,7 +6215,8 @@ window.DADOS = {
       "p-1726-batismo-albano-filho-de-antonio-pires-da-costa-izabel-de-freitas",
       "p-1750-batismo-maria-filha-de-albano-da-costa-felicia-marreira-neta-de-antonio-pires-izabel-de-freitas",
       "p-1752-batismo-antonio-filho-de-albano-da-costa-felicia-marreira-neto-de-antonio-pires-izabel-de-freitas",
-      "p-1754-batismo-ignez-filha-de-albano-da-costa-felicia-marreyra-neta-de-antonio-pires-izabel-de-freitas"
+      "p-1754-batismo-ignez-filha-de-albano-da-costa-felicia-marreyra-neta-de-antonio-pires-izabel-de-freitas",
+      "p-1757-batismo-izabel-filha-de-albano-da-costa-felicia-marreyra-neta-de-antonio-pires-izabel-de-freitas"
      ],
      "mesmosPais": true
     },
@@ -16390,6 +16400,105 @@ window.DADOS = {
    "duvidas": "O sítio onde moravam lê-se «Cotifo» ou «Cotofo», com dúvida; o Cotifo que aparece noutros assentos do site é de Bensafrim. O assento não diz o Val d'Horta, por isso a ligação a Manoel Pacheco (34) é provável e não certa. O resto lê-se bem."
   },
   {
+   "id": "p-1757-batismo-vicente-filho-de-francisco-vicente-maria-luiz-neto-de-vicente-francisco-ignez-duarte",
+   "lado": "paterno",
+   "ano": 1757,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Vicente, filho de Francisco Vicente e Maria Luiz, neto de Vicente Francisco e Ignez Duarte, da Malhada Velha",
+   "data": "Nascido a 22 de janeiro de 1757; santos óleos a 30",
+   "local": "Marmelete, Monchique (pais moradores na Nevada)",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B4, imagem 6, página esquerda",
+   "link": "https://digitarq.arquivos.pt/details?id=21d4b04cf3834d848bf996fc720c27e4",
+   "imagens": [
+    {
+     "f": "1757-batismo-vicente-filho-de-francisco-vicente-maria-luiz-marmelete-b4-img006.jpg",
+     "legenda": "Imagem 6 do livro B4 de batismos do Marmelete, página esquerda: batismo de Vicente, filho de Francisco Vicente e de Maria Luiz, moradores na Nevada, nascido a 22 de janeiro de 1757, neto paterno de «Vicente Francisco e de Ignez Duarte, da Malhada velha» e materno de Manoel Dias e Maria da Conceição, da Nevada. Padrinhos: Francisco Martins e a mulher, Maria Vicente, do Vale das Amoreiras, freguesia de Aljezur."
+    }
+   ],
+   "pessoas": [
+    "p276",
+    "p277",
+    "p138"
+   ],
+   "parentes": [
+    "r-vicente-francisco"
+   ],
+   "estado": "provável",
+   "nota": "Não é da linha direta. O pai, Francisco Vicente, é o filho de Vicente Francisco e Ignez Duarte batizado em 1733, que em 1755 ainda era solteiro. Vicente Francisco é filho provável de António Justo e Izabel Fernandes (276 e 277) e irmão provável de Manoel Dias (138). Esta criança é o primeiro neto de Vicente Francisco que encontro.",
+   "transcricao": [
+    "[margem:] Vicente",
+    "Vicente, filho de Francisco Vicente e de sua legitima mulher Maria Luiz, moradores na Nevada, limitte desta freguezia do Marmelete, netto pella parte paterna de Vicente Francisco e de Ignez Duarte, da Malhada velha, e pella materna de Manoel Dias e de Maria da Conceyção, da Nevada: nasceo aos vinte e dous dias do mez de Janeyro de mil sette centos e sincoenta e sette annos, e foy baptizado por mim o Padre Domingos Coelho de Almeyda, Cura desta Igreja de Nossa Senhora da Encarnação, Parochial de seos pays, e lhe puz os Santos Oleos aos trinta dias do dito mez e era asima. Forão padrinhos Francisco Martins e sua mulher Maria Vicente, de Vall das Amoreyras, freguezia da villa de Aljezur: de que fiz este termo, que assigney dia ut supra.",
+    "O Cura Domingos Coelho de Almeyda"
+   ],
+   "duvidas": "Não li o casamento de Francisco Vicente e Maria Luiz. Que o pai seja o Francisco de 1733 é dedução pelos nomes dos avós."
+  },
+  {
+   "id": "p-1757-batismo-izabel-filha-de-albano-da-costa-felicia-marreyra-neta-de-antonio-pires-izabel-de-freitas",
+   "lado": "paterno",
+   "ano": 1757,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Izabel, filha de Albano da Costa e Felicia Marreyra, neta de António Pires e Izabel de Freitas, dos Gralhos",
+   "data": "Nascida a 24 de janeiro de 1757; santos óleos a 30",
+   "local": "Marmelete, Monchique (pais moradores no Monte de Santo António)",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B4, imagem 6, página direita",
+   "link": "https://digitarq.arquivos.pt/details?id=21d4b04cf3834d848bf996fc720c27e4",
+   "imagens": [
+    {
+     "f": "1757-batismo-izabel-filha-de-albano-da-costa-felicia-marreyra-marmelete-b4-img006.jpg",
+     "legenda": "Imagem 6 do livro B4 de batismos do Marmelete, página direita: batismo de Izabel, filha de Albano da Costa e de Felicia Marreyra, moradores no Monte de Santo António, nascida a 24 de janeiro de 1757, neta paterna de «Antonio Pires e de Izabel de Freytas, dos Grallos» e materna de João Marreyro e Maria da Costa, do Pé do Frio. Padrinhos: Sebastião do Rio e a mulher, Izabel dos Santos, da Ribeira de Santa Maria."
+    }
+   ],
+   "pessoas": [
+    "p130",
+    "p131",
+    "p65"
+   ],
+   "parentes": [
+    "r-albano"
+   ],
+   "estado": "provável",
+   "nota": "Não é da linha direta. Mais uma filha de Albano da Costa, irmão provável de Maria da Costa (65), e de Felicia Marreyra, depois de Maria (1750), António (1752) e Ignez (1754). O assento repete os avós paternos, António Pires e Izabel de Freitas, dos Gralhos (130 e 131). Izabel é prima direita de Joaquim Duarte (32).",
+   "transcricao": [
+    "[margem:] Izabel",
+    "Izabel, filha de Albano da Costa e de sua legitima mulher Felicia Marreyra, moradores no monte de Santo Antonio, limitte desta freguezia do Marmelete, netta pella parte paterna de Antonio Pires e de Izabel de Freytas, dos Grallos, e pella materna de João Marreyro e de Maria da Costa, do Pé do Frio: nasceo aos vinte e quatro dias do mez de Janeyro de mil sette centos e sincoenta e sette annos, e foy baptizada por mim o Padre Domingos Coelho de Almeyda, Cura desta Igreja de Nossa Senhora da Encarnação, Parochial de seos pays, e lhe puz os Santos Oleos aos trinta dias do dito mez e era asima. Forão padrinhos Sebastião do Rio e sua mulher Izabel dos Santos, da Ribeyra de Santa Maria: de que fiz este termo, que assigney dia ut supra.",
+    "O Cura Domingos Coelho de Almeyda"
+   ],
+   "duvidas": "Lê-se bem."
+  },
+  {
+   "id": "p-1757-batismo-francisco-filho-de-jose-lourenco-anna-camacha-neto-de-manoel-luiz-maria-camacha",
+   "lado": "paterno",
+   "ano": 1757,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Francisco, filho de José Lourenço e Anna Camacha, neto de Manoel Luiz e Maria Camacha, do Carvalhoso",
+   "data": "Nascido a 7 de fevereiro de 1757; santos óleos a 14",
+   "local": "Marmelete, Monchique (pais moradores no Carvalhoso)",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B4, imagem 6, página direita",
+   "link": "https://digitarq.arquivos.pt/details?id=21d4b04cf3834d848bf996fc720c27e4",
+   "imagens": [
+    {
+     "f": "1757-batismo-francisco-filho-de-jose-lourenco-anna-camacha-marmelete-b4-img006.jpg",
+     "legenda": "Imagem 6 do livro B4 de batismos do Marmelete, página direita: batismo de Francisco, filho de José Lourenço e de Anna Camacha, moradores no Carvalhoso, nascido a 7 de fevereiro de 1757, neto paterno de Felippe Lourenço e Maria Nunes, do Zebro, e materno de «Manoel Luiz e de Maria Camacha, do Carvalhozo». Padrinhos: Francisco Mendes, solteiro, filho de Manoel Rodrigues Andrez e Ignez Vicente, e Suzana Maria, viúva de Affonso de Mello, ambos do lugar do Marmelete."
+    }
+   ],
+   "pessoas": [
+    "p284",
+    "p285",
+    "p142"
+   ],
+   "parentes": [
+    "r-anna-camacha"
+   ],
+   "estado": "provável",
+   "nota": "Não é da linha direta. Mais um filho de Anna Camacha, irmã provável de José Alves (142), e de José Lourenço, depois de Ignez (1755). O assento repete os avós maternos, Manoel Luiz e Maria Camacha, do Carvalhoso (284 e 285).",
+   "transcricao": [
+    "[margem:] Francisco",
+    "Francisco, filho de José Lourenço e de sua legitima mulher Anna Camacha, moradores no Carvalhozo, limitte desta freguezia do Marmelete, netto pella parte paterna de Felippe Lourenço e de Maria Nunnes, do Zebro, e pella materna de Manoel Luiz e de Maria Camacha, do Carvalhozo: nasceo aos sette dias do mez de Fevereyro de mil sette centos e sincoenta e sette annos, e foy baptizado por mim o Padre Domingos Coelho de Almeyda, Cura desta Igreja de Nossa Senhora da Encarnação, Parochial de seos pays, e lhe puz os Santos Oleos aos quatorze dias do dito mez e era asima. Forão padrinhos Francisco Mendes, solteyro, filho de Manoel Rodrigues Andrez e de Ignez Vicente, e Suzana Maria, viuva de Affonso de Mello, ambos deste lugar: de que fiz este termo, que assigney dia ut supra.",
+    "O Cura Domingos Coelho de Almeyda"
+   ],
+   "duvidas": "Lê-se bem."
+  },
+  {
    "id": "p-1758-manoel-paulo-duarte",
    "lado": "paterno",
    "ano": 1758,
@@ -24044,7 +24153,7 @@ window.DADOS = {
     [
      "Batismos dos filhos de 64 e 65, entre eles Joaquim Duarte (32), e dos primos, depois de 1756",
      "Marmelete B4 (1756–1778), relido imagem a imagem com estes nomes; falta março e abril de 1756 entre o B3 e o B4",
-     "Em curso (imagens 1 a 5, de maio de 1756 a janeiro de 1757). Na imagem 3: Ignacio, filho de António da Costa e de Izabel Fernandes, neto de António Justo e Izabel Fernandes (276 e 277), nascido na Esmoitada a 5 de setembro de 1756 (documento publicado). Na imagem 4: Domingas, filha de Alexandre Duarte e Izabel Maria, bisneta de António Justo e Izabel Fernandes, nascida no Enxameador a 9 de dezembro de 1756 (documento publicado). Na imagem 5: Manoel, filho de Pedro Duarte e Faustina Marreyra, neto de Manoel Luiz e Maria Camacha (284 e 285), nascido na Mariola a 25 de dezembro de 1756 (documento publicado)."
+     "Em curso (imagens 1 a 6, de maio de 1756 a fevereiro de 1757). Na imagem 3: Ignacio, filho de António da Costa e de Izabel Fernandes, neto de António Justo e Izabel Fernandes (276 e 277), nascido na Esmoitada a 5 de setembro de 1756 (documento publicado). Na imagem 4: Domingas, filha de Alexandre Duarte e Izabel Maria, bisneta de António Justo e Izabel Fernandes, nascida no Enxameador a 9 de dezembro de 1756 (documento publicado). Na imagem 5: Manoel, filho de Pedro Duarte e Faustina Marreyra, neto de Manoel Luiz e Maria Camacha (284 e 285), nascido na Mariola a 25 de dezembro de 1756 (documento publicado). Na imagem 6: Vicente, neto de Vicente Francisco e Ignez Duarte; Izabel, filha de Albano da Costa, prima direita de Joaquim Duarte; e Francisco, filho de Anna Camacha, neto de Manoel Luiz e Maria Camacha (documentos publicados)."
     ],
     [
      "Manuel Gomes de Figueiredo e Maria do Céu, pais do avô paterno",
