@@ -2000,7 +2000,8 @@ window.DADOS = {
     "[provável] Outra sobrinha-neta provável em 1802: Maria, filha de Manoel de Freitas e Maria da Encarnação, irmã provável de Joaquim (1800), neta paterna de «José de Freitas e de Francisca Rodrigues dos Gralhos» (Marmelete B6, imagem 68).",
     "[provável] Outra sobrinha-neta provável, de 1797: Maria, filha de José da Costa e Roza Maria, dos Gralhos, neta paterna de «José de Freitas, e de Francisca Rodriguez» (Marmelete B6, imagem 17).",
     "[provável] Outro sobrinho-neto provável em 1800: Manoel, filho de José da Costa e Roza Maria, dos Gralhos, neto paterno de «José da Costa de Freitas» (Marmelete B6, imagem 56).",
-    "[provável] Uma bisneta provável em novembro de 1802: Thereza, filha de Ignácio Luiz e Maria(?), do Pé do Frio, neta materna de «André da Costa e de Marianna Duarte» (Marmelete B6, imagem 75)."
+    "[provável] Uma bisneta provável em novembro de 1802: Thereza, filha de Ignácio Luiz e Maria(?), do Pé do Frio, neta materna de «André da Costa e de Marianna Duarte» (Marmelete B6, imagem 75).",
+    "[provável] Outra sobrinha-neta provável em 1803: Thereza, filha de Manoel Rodrigues e Maria da Encarnação, irmã provável de Joaquim (1800) e Maria (1802), neta paterna de «José de Freitas e de Francisca Roiz» (Marmelete B7, imagem 10)."
    ]
   },
   {
@@ -2774,7 +2775,8 @@ window.DADOS = {
     "[provável] Um bisneto provável em 1800: Joaquim, filho de Manoel Rodrigues e Maria da Encarnação, neto paterno de «José da Costa de Freitas, e Francisca Rodriguez» (Marmelete B6, imagem 45).",
     "[provável] Outra bisneta provável em 1802: Maria, filha de Manoel de Freitas e Maria da Encarnação, do Pé do Frio, neta paterna de «José de Freitas e de Francisca Rodrigues dos Gralhos» (Marmelete B6, imagem 68).",
     "[provável] Outra bisneta provável, de 1797: Maria, filha de José da Costa e Roza Maria, dos Gralhos, neta paterna de «José de Freitas, e de Francisca Rodriguez do mesmo sitio» (Marmelete B6, imagem 17).",
-    "[provável] Outro bisneto provável em 1800: Manoel, irmão de Maria (1797), filho de José da Costa e Roza Maria, dos Gralhos, neto paterno de «José da Costa de Freitas e de Francisca Rodrigues» (Marmelete B6, imagem 56)."
+    "[provável] Outro bisneto provável em 1800: Manoel, irmão de Maria (1797), filho de José da Costa e Roza Maria, dos Gralhos, neto paterno de «José da Costa de Freitas e de Francisca Rodrigues» (Marmelete B6, imagem 56).",
+    "[provável] Outra bisneta provável em 1803: Thereza, filha de Manoel Rodrigues e Maria da Encarnação, do Pé do Frio, neta paterna de «José de Freitas e de Francisca Roiz» (Marmelete B7, imagem 10)."
    ]
   },
   {
@@ -2872,7 +2874,8 @@ window.DADOS = {
     "[provável] Um bisneto provável em 1800: Joaquim, filho de Manoel Rodrigues e Maria da Encarnação, neto paterno de «José da Costa de Freitas, e Francisca Rodriguez» (Marmelete B6, imagem 45).",
     "[provável] Outra bisneta provável em 1802: Maria, filha de Manoel de Freitas e Maria da Encarnação, do Pé do Frio, neta paterna de «José de Freitas e de Francisca Rodrigues dos Gralhos» (Marmelete B6, imagem 68).",
     "[provável] Outra bisneta provável, de 1797: Maria, filha de José da Costa e Roza Maria, dos Gralhos, neta paterna de «José de Freitas, e de Francisca Rodriguez do mesmo sitio» (Marmelete B6, imagem 17).",
-    "[provável] Outro bisneto provável em 1800: Manoel, irmão de Maria (1797), filho de José da Costa e Roza Maria, dos Gralhos, neto paterno de «José da Costa de Freitas e de Francisca Rodrigues» (Marmelete B6, imagem 56)."
+    "[provável] Outro bisneto provável em 1800: Manoel, irmão de Maria (1797), filho de José da Costa e Roza Maria, dos Gralhos, neto paterno de «José da Costa de Freitas e de Francisca Rodrigues» (Marmelete B6, imagem 56).",
+    "[provável] Outra bisneta provável em 1803: Thereza, filha de Manoel Rodrigues e Maria da Encarnação, do Pé do Frio, neta paterna de «José de Freitas e de Francisca Roiz» (Marmelete B7, imagem 10)."
    ]
   },
   {
@@ -8217,7 +8220,8 @@ window.DADOS = {
       "p-1800-batismo-joaquim-filho-de-manoel-rodrigues-maria-da-encarnacao-neto-de-jose-da-costa-de-freitas-francisca-rodrigues",
       "p-1802-batismo-maria-filha-de-manoel-de-freitas-maria-da-encarnacao-neta-de-jose-de-freitas-francisca-rodrigues",
       "p-1797-batismo-maria-filha-de-jose-da-costa-roza-maria-neta-de-jose-de-freitas-francisca-rodrigues",
-      "p-1800-batismo-manoel-filho-de-jose-da-costa-roza-maria-neto-de-jose-da-costa-de-freitas-francisca-rodrigues"
+      "p-1800-batismo-manoel-filho-de-jose-da-costa-roza-maria-neto-de-jose-da-costa-de-freitas-francisca-rodrigues",
+      "p-1803-batismo-thereza-filha-de-manoel-rodrigues-maria-da-encarnacao-neta-de-jose-de-freitas-francisca-rodrigues"
      ],
      "mesmosPais": true
     },
@@ -39156,7 +39160,7 @@ window.DADOS = {
     "r-albano"
    ],
    "estado": "provável",
-   "nota": "Não é da linha direta. Irmã provável de Joaquim (1800): a mesma mãe, Maria da Encarnação, e os mesmos quatro avós, os paternos agora escritos «José de Freitas» e «Francisca Rodrigues», dos Gralhos, e os maternos Manoel Luiz e Roza Maria, do Pé do Frio. O pai, chamado Manoel Rodrigues em 1800, aqui é Manoel de Freitas; deve ser o Manoel nascido em 1775, filho de José da Costa de Freitas e Francisca Rodrigues, dos Gralhos. Maria é assim bisneta provável de António Pires e Izabel de Freitas (130 e 131) e sobrinha-neta provável de Maria da Costa (65). Em novembro de 1802 foi batizada no Pé do Frio Thereza, filha de Ignácio Luiz e neta paterna dos mesmos Manoel Luiz e Roza Maria: Ignácio Luiz deve ser irmão de Maria da Encarnação.",
+   "nota": "Não é da linha direta. Irmã provável de Joaquim (1800): a mesma mãe, Maria da Encarnação, e os mesmos quatro avós, os paternos agora escritos «José de Freitas» e «Francisca Rodrigues», dos Gralhos, e os maternos Manoel Luiz e Roza Maria, do Pé do Frio. O pai, chamado Manoel Rodrigues em 1800, aqui é Manoel de Freitas; deve ser o Manoel nascido em 1775, filho de José da Costa de Freitas e Francisca Rodrigues, dos Gralhos. Maria é assim bisneta provável de António Pires e Izabel de Freitas (130 e 131) e sobrinha-neta provável de Maria da Costa (65). Em novembro de 1802 foi batizada no Pé do Frio Thereza, filha de Ignácio Luiz e neta paterna dos mesmos Manoel Luiz e Roza Maria: Ignácio Luiz deve ser irmão de Maria da Encarnação. Uma irmã provável, Thereza, nasceu no Pé do Frio a 19 de setembro de 1803, com os mesmos pais e os mesmos quatro avós (Marmelete B7, imagem 10).",
    "transcricao": [
     "[margem:] Maria",
     "Maria filha de Manoel de Freitas e de sua legitima mulher Maria da Incarnação do sitio do Pé do Frio limite desta Freguezia de Marmelete, neta paterna de José de Freitas e de Francisca Rodrigues dos Gralhos, e materna de Manoel Luiz e Roza Maria do Pé do Frio todos desta Freguezia; nasceo a vinte dias [entrelinha: de Março(?)] de mil e oito centos e dois annos; foi bautizada e posto os Santos Oleos aos …(?) dias do dito mez e era a sima por mim o Padre Salvador Fernandes Ayres Prior desta Igreja de Nossa Senhora da Encarnação Parochial de seus Pais = Forão padrinhos Vicente Xavier e sua mulher Maria de Sintra(?) do Brandão(?), de que fiz este termo que assignei dia ut supra",
@@ -39979,6 +39983,39 @@ window.DADOS = {
     "O Coadjutor Antonio L.do(?) de Moura"
    ],
    "duvidas": "Leio bem a criança, o pai, os quatro avós, a Bottoreira, a Ameixeira e as datas. Não sei se «Marianna Maria» é um erro por Anna Maria ou outro nome dela. Leio com dúvida o nome da madrinha e o sítio dos padrinhos."
+  },
+  {
+   "id": "p-1803-batismo-thereza-filha-de-manoel-rodrigues-maria-da-encarnacao-neta-de-jose-de-freitas-francisca-rodrigues",
+   "lado": "paterno",
+   "ano": 1803,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Thereza, filha de Manoel Rodrigues e Maria da Encarnação, do Pé do Frio, neta de José de Freitas e Francisca Rodrigues",
+   "data": "Nasceu a 19 de setembro de 1803; batizada a 27 de setembro de 1803",
+   "local": "Pé do Frio, Marmelete (Monchique)",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B7, imagem 10, página da direita, segundo registo",
+   "link": "https://digitarq.arquivos.pt/details?id=d582770ab5364363bce0e4548bd9f300",
+   "imagens": [
+    {
+     "f": "1803-batismo-thereza-filha-de-manoel-rodrigues-maria-da-encarnacao-marmelete-b7-img10.jpg",
+     "legenda": "Registo de batismo de Thereza, filha de Manoel Rodrigues e Maria da Encarnação, do Pé do Frio (Marmelete, 27 de setembro de 1803)"
+    }
+   ],
+   "pessoas": [
+    "p130",
+    "p131",
+    "p65"
+   ],
+   "parentes": [
+    "r-albano"
+   ],
+   "estado": "provável",
+   "nota": "Não é da linha direta. Irmã provável de Joaquim (1800) e de Maria (1802): os mesmos pais, Manoel Rodrigues e Maria da Encarnação, do Pé do Frio, e os mesmos quatro avós, José de Freitas e Francisca Rodrigues, e Manoel Luiz e Roza Maria. Thereza é assim bisneta provável de António Pires e Izabel de Freitas (130 e 131) e sobrinha-neta provável de Maria da Costa (65). O que se vê é uma cópia: o prior escreveu o termo e o coadjutor copiou-o neste livro, com a nota «e mais não continha o dito termo».",
+   "transcricao": [
+    "[margem:] Thereza",
+    "Thereza filha de Manoel Roiz e de sua legitima mulher Maria da Encarnação, moradores no Pé do Frio, limite desta freguezia de Marmelete; netta paterna de José de Freitas e de Francisca Roiz, e materna de Manoel Luiz, e Roza Maria, todos desta freguezia: nasceo aos dezanove dias do mez de Setembro de mil oito centos e tres annos, e foi baptizada e posto os santos ollios por mim o P.e Salvador Fernandes Ayres, Prior desta Igreja de Nossa Senhora da Encarnação, Parochial de seus Pays, aos vinte e sete dias do dito mez e era asima. Forão Padrinhos Domingos Roiz solteiro, filho de Faustino Roiz, e sua May Maria Canella(?), moradores na freguezia de Monchique; de que fiz este termo, que assignei dia ut supra = O Prior Salvador Fernandes Ayres = e mais não continha o dito termo",
+    "O Coadjutor Antonio L.do(?) de Moura"
+   ],
+   "duvidas": "Leio bem a criança, os pais, os quatro avós, o Pé do Frio e as datas. Leio com dúvida o apelido da madrinha, «Canella». Não sei se a madrinha é a mãe do padrinho ou a mãe da criança; leio «sua May», que deve ser a mãe do padrinho."
   },
   {
    "id": "p-1804-casamento",
@@ -45671,7 +45708,7 @@ window.DADOS = {
     [
      "Batismos dos parentes de 1803 a 1808",
      "Marmelete B7 (1803–1808), imagem a imagem",
-     "Em curso: lidas as imagens 3 a 10 (julho a setembro de 1803). As imagens 3 a 8 são a cópia, mandada fazer em julho de 1803, dos assentos de novembro de 1802 a junho de 1803 do livro anterior, já lidos no B6. Na imagem 10: Josefa, filha de Joaquim de São José, neta de Paulo Vicente e Barbara Duarte (documento publicado)."
+     "Em curso: lidas as imagens 3 a 10 (julho a setembro de 1803). As imagens 3 a 8 são a cópia, mandada fazer em julho de 1803, dos assentos de novembro de 1802 a junho de 1803 do livro anterior, já lidos no B6. Na imagem 10: Josefa, filha de Joaquim de São José, neta de Paulo Vicente e Barbara Duarte (documento publicado). Ainda na imagem 10: Thereza, filha de Manoel Rodrigues e Maria da Encarnação, neta de José de Freitas e Francisca Rodrigues (documento publicado)."
     ]
    ],
    "armadilhas": [
