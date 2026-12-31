@@ -4118,12 +4118,13 @@ window.DADOS = {
     "[provável] Outra bisneta em 1778: Julianna, filha de Manoel Vicente e Thereza de Jesus, do Besteiro, neta de João Rodrigues e Catherina de Jesus, nascida a 16 de fevereiro (Marmelete B4, imagem 146).",
     "[provável] Outra bisneta em 1786: Justa, filha de Guilherme Rodrigues e Maria Marreyra, neta de José Rodrigues e Catharina de Jesus, do Besteiro, nascida a 12 de abril (Marmelete B5, imagem 61).",
     "[provável] Outro bisneto em 1786: Domingos, filho de Francisco Nunes e de Maria de Jesus, neto de José Rodrigues e Catharina de Jesus, do Besteiro, nascido em abril (Marmelete B5, imagem 61).",
-    "[provável] Outro trineto em 1787: Manoel, filho de Domingos Duarte, neto de Silvestre Dias, nascido na Corte Cibrão a 16 de novembro (Marmelete B5, imagem 70).",
+    "[provável] Uma bisneta em 1784: Maria, filha do neto Domingos Duarte, filho de Silvestre Dias, nascida na Corte Cibrão em novembro (Marmelete B5, imagem 48).",
+    "[provável] Outro bisneto em 1787: Manoel, filho do neto Domingos Duarte, filho de Silvestre Dias, nascido na Corte Cibrão a 16 de novembro (Marmelete B5, imagem 70).",
     "[provável] Outro bisneto em 1788: José, filho de Guilherme Rodrigues e Maria Marreira, neto de José Rodrigues e Catharina de Jesus, do Besteiro, nascido a 8 de fevereiro (Marmelete B5, imagem 71).",
     "[provável] Bisneta: Maria, nascida a 28 de setembro de 1788 no Besteiro, filha de Julião(?) Rodrigues e Francisca Maria, neta de João Rodrigues e Catharina de Jesus (Marmelete B5, imagem 75).",
     "[provável] Outro bisneto em 1789: Manoel, filho de Julião Rodrigues e Francisca Maria, neto de João Rodrigues e Catharina de Jesus, nascido no Besteiro a 23 de novembro (Marmelete B5, imagem 83).",
     "[provável] Outra bisneta em 1795: Jacinta, filha de Julião Rodrigues e Francisca Marreira, neta de João Rodrigues e Catharina de Jesus, nascida no Besteiro em janeiro (Marmelete B5, imagem 131).",
-    "[provável] Outra trineta em 1796: Izabel, filha de Domingos Duarte, neto de Silvestre Dias, nascida na Corte Cibrão de Cima a 1 de fevereiro (Marmelete B5, imagem 144).",
+    "[provável] Outra bisneta em 1796: Izabel, filha do neto Domingos Duarte, filho de Silvestre Dias, nascida na Corte Cibrão de Cima a 1 de fevereiro (Marmelete B5, imagem 144).",
     "[provável] Outra trineta em 1796: Maria, filha de Izabel Fernandes (a filha de Jacinto Duarte e Maria Fernandes nascida em 1767) e de Jacinto Duarte, da Mariola, nascida a 23 de fevereiro (Marmelete B5, imagens 145 e 146).",
     "[provável] Outra trineta em 1796: Catharina, filha de Genoveva Maria (a filha de Ignácio da Costa e Maria Duarte nascida em 1772) e de Manoel Vicente, nascida na Malhada Velha em julho (Marmelete B5, imagem 150).",
     "[provável] Outra bisneta em 1778: Anna, filha de Maria Fernandes e Jacinto Duarte, neta da filha Izabel, nascida na Rocha Amarela a 24 de outubro(?) (Marmelete B5, imagem 3).",
@@ -4221,12 +4222,13 @@ window.DADOS = {
     "[provável] Outra bisneta em 1778: Julianna, filha de Manoel Vicente e Thereza de Jesus, do Besteiro, neta de João Rodrigues e Catherina de Jesus, nascida a 16 de fevereiro (Marmelete B4, imagem 146).",
     "[provável] Outra bisneta em 1786: Justa, filha de Guilherme Rodrigues e Maria Marreyra, neta de José Rodrigues e Catharina de Jesus, do Besteiro, nascida a 12 de abril (Marmelete B5, imagem 61).",
     "[provável] Outro bisneto em 1786: Domingos, filho de Francisco Nunes e de Maria de Jesus, neto de José Rodrigues e Catharina de Jesus, do Besteiro, nascido em abril (Marmelete B5, imagem 61).",
-    "[provável] Outro trineto em 1787: Manoel, filho de Domingos Duarte, neto de Silvestre Dias, nascido na Corte Cibrão a 16 de novembro (Marmelete B5, imagem 70).",
+    "[provável] Uma bisneta em 1784: Maria, filha do neto Domingos Duarte, filho de Silvestre Dias, nascida na Corte Cibrão em novembro (Marmelete B5, imagem 48).",
+    "[provável] Outro bisneto em 1787: Manoel, filho do neto Domingos Duarte, filho de Silvestre Dias, nascido na Corte Cibrão a 16 de novembro (Marmelete B5, imagem 70).",
     "[provável] Outro bisneto em 1788: José, filho de Guilherme Rodrigues e Maria Marreira, neto de José Rodrigues e Catharina de Jesus, do Besteiro, nascido a 8 de fevereiro (Marmelete B5, imagem 71).",
     "[provável] Bisneta: Maria, nascida a 28 de setembro de 1788 no Besteiro, filha de Julião(?) Rodrigues e Francisca Maria, neta de João Rodrigues e Catharina de Jesus (Marmelete B5, imagem 75).",
     "[provável] Outro bisneto em 1789: Manoel, filho de Julião Rodrigues e Francisca Maria, neto de João Rodrigues e Catharina de Jesus, nascido no Besteiro a 23 de novembro (Marmelete B5, imagem 83).",
     "[provável] Outra bisneta em 1795: Jacinta, filha de Julião Rodrigues e Francisca Marreira, neta de João Rodrigues e Catharina de Jesus, nascida no Besteiro em janeiro (Marmelete B5, imagem 131).",
-    "[provável] Outra trineta em 1796: Izabel, filha de Domingos Duarte, neto de Silvestre Dias, nascida na Corte Cibrão de Cima a 1 de fevereiro (Marmelete B5, imagem 144).",
+    "[provável] Outra bisneta em 1796: Izabel, filha do neto Domingos Duarte, filho de Silvestre Dias, nascida na Corte Cibrão de Cima a 1 de fevereiro (Marmelete B5, imagem 144).",
     "[provável] Outra trineta em 1796: Maria, filha de Izabel Fernandes (a filha de Jacinto Duarte e Maria Fernandes nascida em 1767) e de Jacinto Duarte, da Mariola, nascida a 23 de fevereiro (Marmelete B5, imagens 145 e 146).",
     "[provável] Outra trineta em 1796: Catharina, filha de Genoveva Maria (a filha de Ignácio da Costa e Maria Duarte nascida em 1772) e de Manoel Vicente, nascida na Malhada Velha em julho (Marmelete B5, imagem 150).",
     "[provável] Outra bisneta em 1778: Anna, filha de Maria Fernandes e Jacinto Duarte, neta da filha Izabel, nascida na Rocha Amarela a 24 de outubro(?) (Marmelete B5, imagem 3).",
@@ -30493,7 +30495,7 @@ window.DADOS = {
     "r-vicente-francisco"
    ],
    "estado": "provável",
-   "nota": "Não é da linha direta. O pai, Domingos Duarte, é dado por filho de Sylvestre Dias e Marianna Duarte: deve ser o Domingos nascido na Barreira em 1754 (hipótese: é o único Domingos destes pais que li). Sylvestre Dias é irmão provável de Manoel Dias (138), filho provável de António Justo e Izabel Fernandes (276 e 277). Maria é assim trineta provável de 276 e 277. Em novembro de 1787 os pais batizaram outro filho, Manoel, com os mesmos quatro avós (Marmelete B5, imagem 70).",
+   "nota": "Não é da linha direta. O pai, Domingos Duarte, é dado por filho de Sylvestre Dias e Marianna Duarte: deve ser o Domingos nascido na Barreira em 1754 (hipótese: é o único Domingos destes pais que li). Sylvestre Dias é irmão provável de Manoel Dias (138), filho provável de António Justo e Izabel Fernandes (276 e 277). Maria é assim bisneta provável de 276 e 277. Em novembro de 1787 os pais batizaram outro filho, Manoel, com os mesmos quatro avós (Marmelete B5, imagem 70).",
    "transcricao": [
     "[margem:] Maria",
     "Maria filha de Domingos Duarte e de sua legitima mulher Joanna Maria moradores na Corte Cibrão limite desta freguezia do Marmelete, netta pella parte paterna de Sylvestre Dias e de Marianna Duarte do mesmo sitio, e pella materna de Baptista Carvalho e de Margarida Dias do Enxameador desta mesma freguezia; nasceo aos oito dias do mez de Novembro da era de mil e sette centos oitenta e quatro annos; foi baptizada e postos os Santos Oleos por mim o Padre Salvador Fernandes Ayres Prior desta Igreja de Nossa Senhora da Encarnação, Parochial de seus Pays, aos [dezaseis?] dias do ditto mez e era a sima. Forão Padrinhos Manoel Rodrigues e sua mulher Catharina Alvares do sitio do Val d'Agua de baixo desta freguezia, de que fiz este termo que asignei dia ut supra.",
@@ -31583,7 +31585,7 @@ window.DADOS = {
     "r-vicente-francisco"
    ],
    "estado": "provável",
-   "nota": "Não é da linha direta. É irmão de Maria (1784): os mesmos pais, Domingos Duarte e Joanna Maria, e os mesmos quatro avós. Sylvestre Dias é irmão provável de Manoel Dias (138), filho provável de António Justo e Izabel Fernandes (276 e 277); Manoel é assim trineto provável de 276 e 277. Os padrinhos, Ignacio Marreiros e Ignácia Duarte, da Malhada Velha, devem ser o casal que batizou o filho Manoel em 1786; Ignacio é filho de Izabel, irmã de Silvestre, e seria primo direito do pai. Uma irmã, Izabel, nasceu a 1 de fevereiro de 1796 (Marmelete B5, imagem 144).",
+   "nota": "Não é da linha direta. É irmão de Maria (1784): os mesmos pais, Domingos Duarte e Joanna Maria, e os mesmos quatro avós. Sylvestre Dias é irmão provável de Manoel Dias (138), filho provável de António Justo e Izabel Fernandes (276 e 277); Manoel é assim bisneto provável de 276 e 277. Os padrinhos, Ignacio Marreiros e Ignácia Duarte, da Malhada Velha, devem ser o casal que batizou o filho Manoel em 1786; Ignacio é filho de Izabel, irmã de Silvestre, e seria primo direito do pai. Uma irmã, Izabel, nasceu a 1 de fevereiro de 1796 (Marmelete B5, imagem 144).",
    "transcricao": [
     "[margem:] Manoel",
     "Manoel filho legitimo de Domingos Duarte e de sua mulher Joanna Maria moradores da Corte Seirão(?), neto pela parte paterna de Silvestre Dias e Marianna Duarte do mesmo sitio, e pela materna de Baptista Carvalho e Margarida Dias do Enxameador, todos desta freguezia do Marmelete; nasceo a dezaseis de Novembro de mil sete centos oitenta e sete, e foi baptizado por mim Fr. João de Pedro(?), Con.[fessor?] Relig.[ioso] da Terceira Ordem, com licença do R.[everendo] Parocho Salvador Fernandes Ayres, que lhe puz os Santos Oleos nesta Igreja de Nossa Senhora da Encarnação do Marmelete aos vinte dias do dito mez e era; e forão Padrinhos Ignacio Marr[eiros] e Ignacia Duarte da Malhada Velha desta freguezia, de que fiz este termo no dito dia mez e era ut supra, que assignei.",
@@ -34682,7 +34684,7 @@ window.DADOS = {
     "r-vicente-francisco"
    ],
    "estado": "provável",
-   "nota": "Não é da linha direta. Irmã de Maria (1784) e de Manoel (1787): os mesmos pais e os mesmos avós paternos, Silvestre Dias e Marianna Duarte. Este assento diz que Silvestre Dias era natural da Esmoitada e que a mãe, Joanna Maria, era do Enxameador, filha de Baptista Carvalho e Margarida Dias. Sylvestre Dias é irmão provável de Manoel Dias (138), filho provável de António Justo e Izabel Fernandes (276 e 277); Izabel é assim trineta provável de 276 e 277.",
+   "nota": "Não é da linha direta. Irmã de Maria (1784) e de Manoel (1787): os mesmos pais e os mesmos avós paternos, Silvestre Dias e Marianna Duarte. Este assento diz que Silvestre Dias era natural da Esmoitada e que a mãe, Joanna Maria, era do Enxameador, filha de Baptista Carvalho e Margarida Dias. Sylvestre Dias é irmão provável de Manoel Dias (138), filho provável de António Justo e Izabel Fernandes (276 e 277); Izabel é assim bisneta provável de 276 e 277.",
    "transcricao": [
     "[margem:] Izabel",
     "Izabel filha legitima de Domingos Duarte, e de Joanna Maria, esta natural do Sitio do Enxamiador, e aquelle natural do Sitio da Corte Cibrão de Sima, onde são moradores, desta Freguezia do Marmelete; neta paterna de Silvestre Dias, natural do Sitio da Esmoitada, e de Marianna",
