@@ -2221,7 +2221,7 @@ window.DADOS = {
    "lugar": "Marmelete (Rua Nova)",
    "texto": [
     "[documentado] Batismo de Maria, nascida a 9 de setembro de 1757 no Marmelete, filha de José Rodrigues Andrez e de Vicência de Jesus Maria, da Rua Nova. [provável, forte] Que é ela: única filha Maria de José entre 1752 e 1768; 22 anos em 1780.",
-    "Irmãos: Ignacio (1753, da primeira mulher do pai), Claudina (1760), Daniel (1765) e Manoel (1768)."
+    "Irmãos: Ignacio (1753, da primeira mulher do pai), Claudina (1760), Daniel (1765), Manoel (1768) e Lucas (1771)."
    ]
   },
   {
@@ -3549,7 +3549,8 @@ window.DADOS = {
     "[provável] Outro neto em 1762: Elias, filho da filha Marianna de Jesus e de Manoel Fernandes, nascido no Moinho de Cima a 5 de novembro (Marmelete B4, imagem 42).",
     "[provável] Outro neto em 1764: Francisco, filho da filha Marianna de Jesus e de Manoel Fernandes, nascido no Moinho de Cima a 30 de abril (Marmelete B4, imagem 52).",
     "[provável] Outra neta em 1765: Maria, filha de Zacharias de São José e Izabel de Freitas, nascida no lugar do Marmelete a 23 de março (Marmelete B4, imagem 57).",
-    "[provável] Outro neto em 1767: António, filho do filho Zacharias de São José e de Izabel de Freitas, nascido no Marmelete a 30 de outubro (Marmelete B4, imagens 74 e 75)."
+    "[provável] Outro neto em 1767: António, filho do filho Zacharias de São José e de Izabel de Freitas, nascido no Marmelete a 30 de outubro (Marmelete B4, imagens 74 e 75).",
+    "[documentado] Outro neto em 1771: Lucas, filho da filha Vicência de Jesus Maria (183) e de José Rodrigues Andrez (182), nascido na Rua Nova a 14 de julho (Marmelete B4, imagem 98)."
    ]
   },
   {
@@ -3584,7 +3585,8 @@ window.DADOS = {
     "[provável] Outro neto em 1762: Elias, filho da filha Marianna de Jesus e de Manoel Fernandes, nascido no Moinho de Cima a 5 de novembro (Marmelete B4, imagem 42).",
     "[provável] Outro neto em 1764: Francisco, filho da filha Marianna de Jesus e de Manoel Fernandes, nascido no Moinho de Cima a 30 de abril (Marmelete B4, imagem 52).",
     "[provável] Outra neta em 1765: Maria, filha de Zacharias de São José e Izabel de Freitas, nascida no lugar do Marmelete a 23 de março (Marmelete B4, imagem 57).",
-    "[provável] Outro neto em 1767: António, filho do filho Zacharias de São José e de Izabel de Freitas, nascido no Marmelete a 30 de outubro (Marmelete B4, imagens 74 e 75)."
+    "[provável] Outro neto em 1767: António, filho do filho Zacharias de São José e de Izabel de Freitas, nascido no Marmelete a 30 de outubro (Marmelete B4, imagens 74 e 75).",
+    "[documentado] Outro neto em 1771: Lucas, filho da filha Vicência de Jesus Maria (183) e de José Rodrigues Andrez (182), nascido na Rua Nova a 14 de julho (Marmelete B4, imagem 98)."
    ]
   },
   {
@@ -5497,9 +5499,9 @@ window.DADOS = {
     "p182",
     "p183"
    ],
-   "nome": "Ignacio, Claudina, Daniel e Manoel",
+   "nome": "Ignacio, Claudina, Daniel, Manoel e Lucas",
    "relacao": "irmãos de Maria Vicência",
-   "texto": "Ignacio (n. 1-3-1753, da primeira mulher do pai), Claudina (n. 10-1-1760), Daniel (n. 3-5-1765) e Manoel (n. 24-1-1768), batizados no Marmelete.",
+   "texto": "Ignacio (n. 1-3-1753, da primeira mulher do pai), Claudina (n. 10-1-1760), Daniel (n. 3-5-1765), Manoel (n. 24-1-1768) e Lucas (n. 14-7-1771), batizados no Marmelete.",
    "estado": "documentado",
    "membros": [
     {
@@ -5532,6 +5534,14 @@ window.DADOS = {
      "relacao": "irmão de Maria Vicência",
      "docs": [
       "p-1768-manoel"
+     ]
+    },
+    {
+     "nome": "Lucas",
+     "anos": "1771",
+     "relacao": "irmão de Maria Vicência",
+     "docs": [
+      "p-1771-batismo-lucas-irmao-de-maria-vicencia"
      ]
     }
    ]
@@ -23033,6 +23043,42 @@ window.DADOS = {
     "O Cura Dom.os Coelho de Almeyda"
    ],
    "duvidas": "Lê-se bem. Não sei com quem Suzana Maria foi casada antes, nem li o casamento dela com Manoel Marreyro da Costa."
+  },
+  {
+   "id": "p-1771-batismo-lucas-irmao-de-maria-vicencia",
+   "lado": "paterno",
+   "ano": 1771,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Lucas, irmão de Maria Vicência",
+   "data": "Nascido a 14 de julho de 1771; santos óleos a 18",
+   "local": "Marmelete, Monchique (pais moradores na Rua Nova)",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B4, imagem 98, página esquerda, primeiro assento",
+   "link": "https://digitarq.arquivos.pt/details?id=21d4b04cf3834d848bf996fc720c27e4",
+   "imagens": [
+    {
+     "f": "1771-batismo-lucas-irmao-de-maria-vicencia-marmelete-b4-img098.jpg",
+     "legenda": "Imagem 98 do livro B4 de batismos do Marmelete, página esquerda, em cima: batismo de Lucas, filho de José Rodrigues Andrez e de Vicência de Jesus Maria, moradores na Rua Nova, nascido a 14 de julho de 1771, neto paterno de Lourenço Rodrigues Andrez e de Izabel de Souza, do mesmo sítio, e materno de Domingos Pires e de Francisca de Jesus, do lugar do Marmelete. Padrinhos: José de Mello Deniz e a mulher, Cecília Roza."
+    }
+   ],
+   "pessoas": [
+    "p182",
+    "p183",
+    "p364",
+    "p365",
+    "p366",
+    "p367"
+   ],
+   "parentes": [
+    "r-irmaos-vicencia"
+   ],
+   "estado": "documentado",
+   "nota": "O irmão mais novo de Maria Vicência (91) que encontrei: os mesmos pais e os mesmos quatro avós de Manoel (1768). Nasceu quando Maria Vicência tinha 13 anos.",
+   "transcricao": [
+    "[margem:] Lucas",
+    "Lucas, filho de Jozé Rodriguez Andrez, e de sua legitima mulher Vicencia de Jezus Maria, moradores na Rua nova, limite desta freguezia do Marmelete, netto pela parte paterna de Lourenço Rodriguez Andrez, e de Izabel de Souza do mesmo sitio, e pela materna de Domingos Pires, e de Francisca de Jezus deste lugar: nasceo aos quatorze dias do mez de Julho de mil sete centos e setenta e hum annos, e foy baptizado por mim o Padre Domingos Coelho de Almeyda, Cura desta Igreja de Nossa Senhora da Encarnação, Parochial de seos Pays, e lhe puz os Santos Oleos aos dezouto dias do dito mez e era asima. Forão padrinhos Jozé de Mello Deniz, e sua mulher Cecilia Roza, moradores no Adro(?): de que fiz este termo, que asigney dia ut supra.",
+    "O Cura Dom.os Coelho de Almeyda"
+   ],
+   "duvidas": "Lê-se bem, salvo o sítio dos padrinhos, que leio com dúvida («no Adro»)."
   },
   {
    "id": "p-1772-joaquim",
