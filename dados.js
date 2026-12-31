@@ -1558,7 +1558,7 @@ window.DADOS = {
     "[documentado] Outro irmão, Domingos, nasceu nos Gralhos a 6 de novembro de 1757 (Marmelete B4, imagem 12). Não sei se Joaquim nasceu antes ou depois dele.",
     "[documentado] Outro irmão, José, nasceu nos Gralhos a 29 de dezembro de 1759 (Marmelete B4, imagem 24). Não sei se Joaquim nasceu antes ou depois dele.",
     "[documentado] Uma irmã, Domingas, nasceu nos Gralhos a 24 de outubro de 1762 (Marmelete B4, imagem 42). Não sei se Joaquim nasceu antes ou depois dela.",
-    "[hipótese] Li todos os batismos do Marmelete de janeiro de 1760 a outubro de 1762 sem encontrar o de Joaquim. Deve ter nascido antes de 1755, entre fevereiro e setembro de 1759 (meses que faltam no livro) ou depois de outubro de 1762."
+    "[hipótese] Li todos os batismos do Marmelete até 1756 (livro B3) e de janeiro de 1760 a outubro de 1762 sem encontrar o de Joaquim. Deve ter nascido entre fevereiro e setembro de 1759 (meses que faltam no livro B4) ou depois de outubro de 1762."
    ]
   },
   {
@@ -19228,7 +19228,7 @@ window.DADOS = {
     "r-irmaos-joaquim-duarte"
    ],
    "estado": "documentado",
-   "nota": "Irmã de Joaquim Duarte (32): os pais e os quatro avós são os mesmos do casamento de Joaquim em 1801. É o quarto filho de Manoel Duarte e Maria da Costa que encontro, e a primeira filha, depois de Manoel (1755), Domingos (1757) e José (1759). Li todos os batismos do Marmelete de janeiro de 1760 até este e o batismo de Joaquim não apareceu: deve ser anterior a 1755, do intervalo de fevereiro a setembro de 1759 que falta no livro, ou posterior a outubro de 1762.",
+   "nota": "Irmã de Joaquim Duarte (32): os pais e os quatro avós são os mesmos do casamento de Joaquim em 1801. É o quarto filho de Manoel Duarte e Maria da Costa que encontro, e a primeira filha, depois de Manoel (1755), Domingos (1757) e José (1759). Li todos os batismos do Marmelete de janeiro de 1760 até este e o batismo de Joaquim não apareceu: como também li o livro anterior (B3) até 1756, deve ser do intervalo de fevereiro a setembro de 1759 que falta no livro B4, ou posterior a outubro de 1762.",
    "transcricao": [
     "[margem:] Domingas",
     "Domingas, filha de Manoel Duarte e de sua legitima mulher Maria da Costa, moradores nos Grallos, limite desta freguezia do Marmelete, netta pella parte paterna de João Rodriguez e de Maria da Encarnação do Espigueyro, e pella materna de Antonio Pires e de Izabel de Freytas dos Grallos: nasceo aos vinte e quatro dias do mez de Outubro de mil sette centos e sessenta e dous annos, e foy baptizada por mim o Padre Domingos Coelho de Almeyda, Cura desta Igreja de Nossa Senhora da Encarnação, Parochial de Seos Pays, e lhe puz os Santos Oleos em o primeyro dia do mez de Novembro da era asima. Forão padrinhos Lourenço Rodriguez Lopes e sua mulher Marianna Furtada, de Val de Corvos(?), freguezia da Mixilhoeyra Grande: de que fiz este termo, que assigney dia ut supra.",
