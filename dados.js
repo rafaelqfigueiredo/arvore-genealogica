@@ -3171,7 +3171,7 @@ window.DADOS = {
     "[provável] Mãe de Manoel, nascido no Pacil a 28 de setembro de 1753, que deve ser Manoel Rodrigues (90); o assento repete os pais dela, «Francisco Rodrigues e Margarida Loppes, do Pé do Frio» (Marmelete B3, imagem 230).",
     "[documentado] Em janeiro de 1756, moradores no Pacil, batizaram a filha Domingas, nascida a 21; o assento repete os quatro avós dos batismos de 1751 e 1753 (Marmelete B3, imagem 245).",
     "[provável] Uma irmã, Ignácia Maria de Jesus, casada com João Fernandes, de Vale de Lobo, batizou o filho Francisco em março de 1775 (Marmelete B4, imagem 119).",
-    "[provável] Sobrinhos, filhos da irmã Ignácia Maria de Jesus e de João Fernandes, de Vale de Lobo: Manoel (1758), Francisca (1760), Francisco (1761) e José (1762) (Marmelete B4, imagens 15, 26, 37 e 44)."
+    "[provável] Sobrinhos, filhos da irmã Ignácia Maria de Jesus e de João Fernandes, de Vale de Lobo: Manoel (1758), Francisca (1760), Francisco (1761), José (1762), José (1764), Antónia (1767), Joaquina (1769) e José (1771) (Marmelete B4, imagens 15, 26, 37, 44, 53, 70, 83 e 96)."
    ]
   },
   {
@@ -3534,7 +3534,7 @@ window.DADOS = {
     "[provável] Neto em 1753: Manoel, filho da filha Francisca Duarte e de Ponciano da Costa, nascido no Pacil a 28 de setembro, que deve ser Manoel Rodrigues (90); o assento escreve «Francisco Rodrigues e Margarida Loppes, do Pé do Frio» (Marmelete B3, imagem 230).",
     "[documentado] Outra neta em 1756: Domingas, filha da filha Francisca Duarte e de Ponciano da Costa, nascida no Pacil a 21 de janeiro; o assento escreve «Francisco Rodrigues e de Margarida Lopes, do Pé do Frio» (Marmelete B3, imagem 245).",
     "[provável] Outro neto em 1775: Francisco, filho da filha Ignácia Maria de Jesus e de João Fernandes, nascido em Vale de Lobo a 10 de março (Marmelete B4, imagem 119).",
-    "[provável] Mais netos, filhos da filha Ignácia Maria de Jesus e de João Fernandes, de Vale de Lobo: Manoel (1758), Francisca (1760), Francisco (1761) e José (1762) (Marmelete B4, imagens 15, 26, 37 e 44)."
+    "[provável] Mais netos, filhos da filha Ignácia Maria de Jesus e de João Fernandes, de Vale de Lobo: Manoel (1758), Francisca (1760), Francisco (1761), José (1762), José (1764), Antónia (1767), Joaquina (1769) e José (1771) (Marmelete B4, imagens 15, 26, 37, 44, 53, 70, 83 e 96)."
    ]
   },
   {
@@ -3555,7 +3555,7 @@ window.DADOS = {
     "[provável] Neto em 1753: Manoel, filho da filha Francisca Duarte e de Ponciano da Costa, nascido no Pacil a 28 de setembro, que deve ser Manoel Rodrigues (90); o assento escreve «Francisco Rodrigues e Margarida Loppes, do Pé do Frio» (Marmelete B3, imagem 230).",
     "[documentado] Outra neta em 1756: Domingas, filha da filha Francisca Duarte e de Ponciano da Costa, nascida no Pacil a 21 de janeiro; o assento escreve «Francisco Rodrigues e de Margarida Lopes, do Pé do Frio» (Marmelete B3, imagem 245).",
     "[provável] Outro neto em 1775: Francisco, filho da filha Ignácia Maria de Jesus e de João Fernandes, nascido em Vale de Lobo a 10 de março (Marmelete B4, imagem 119).",
-    "[provável] Mais netos, filhos da filha Ignácia Maria de Jesus e de João Fernandes, de Vale de Lobo: Manoel (1758), Francisca (1760), Francisco (1761) e José (1762) (Marmelete B4, imagens 15, 26, 37 e 44)."
+    "[provável] Mais netos, filhos da filha Ignácia Maria de Jesus e de João Fernandes, de Vale de Lobo: Manoel (1758), Francisca (1760), Francisco (1761), José (1762), José (1764), Antónia (1767), Joaquina (1769) e José (1771) (Marmelete B4, imagens 15, 26, 37, 44, 53, 70, 83 e 96)."
    ]
   },
   {
@@ -8080,7 +8080,7 @@ window.DADOS = {
    ],
    "nome": "Ignácia Maria de Jesus",
    "relacao": "irmã provável de Francisca Duarte (181)",
-   "texto": "Ignácia Maria de Jesus, filha de Francisco Rodrigues e Margarida Lopes, do Pé do Frio, cujo batismo não li, era casada com João Fernandes e morava em Vale de Lobo. Em março de 1775 batizaram o filho Francisco, neto materno de «Francisco Rodriguez, e de Margarida Lopes do Pé do Frio»; os padrinhos foram António Duarte, das Marias, e Francisca Duarte, mulher de José Rodrigues Dias, do Pacil (Marmelete B4, imagem 119). Antes de Francisco, os mesmos pais batizaram em Vale de Lobo Manoel (1758), Francisca (1760), Francisco (1761) e José (1762), todos netos maternos de Francisco Rodrigues e Margarida Lopes, do Pé do Frio (Marmelete B4, imagens 15, 26, 37 e 44).",
+   "texto": "Ignácia Maria de Jesus, filha de Francisco Rodrigues e Margarida Lopes, do Pé do Frio, cujo batismo não li, era casada com João Fernandes e morava em Vale de Lobo. Em março de 1775 batizaram o filho Francisco, neto materno de «Francisco Rodriguez, e de Margarida Lopes do Pé do Frio»; os padrinhos foram António Duarte, das Marias, e Francisca Duarte, mulher de José Rodrigues Dias, do Pacil (Marmelete B4, imagem 119). Antes de Francisco, os mesmos pais batizaram em Vale de Lobo Manoel (1758), Francisca (1760), Francisco (1761), José (1762), José (1764), Antónia (1767), Joaquina (1769) e José (1771), todos netos maternos de Francisco Rodrigues e Margarida Lopes, do Pé do Frio (Marmelete B4, imagens 15, 26, 37, 44, 53, 70, 83 e 96).",
    "estado": "provável",
    "membros": [
     {
@@ -8092,6 +8092,10 @@ window.DADOS = {
       "p-1760-batismo-francisca-filha-de-joao-fernandes-ignacia-maria-de-jesus-neta-de-francisco-rodrigues-margarida-lopes",
       "p-1761-batismo-francisco-filho-de-joao-fernandes-ignacia-maria-de-jesus-neto-de-francisco-rodrigues-margarida-lopes",
       "p-1762-batismo-jose-filho-de-joao-fernandes-ignacia-maria-de-jesus-neto-de-francisco-rodrigues-margarida-lopes",
+      "p-1764-batismo-jose-filho-de-joao-fernandes-ignacia-maria-de-jesus-neto-de-francisco-rodrigues-margarida-lopes",
+      "p-1767-batismo-antonia-filha-de-joao-fernandes-ignacia-maria-de-jesus-neta-de-francisco-rodrigues-margarida-lopes",
+      "p-1769-batismo-joaquina-filha-de-joao-fernandes-ignacia-maria-de-jesus-neta-de-francisco-rodrigues-margarida-lopes",
+      "p-1771-batismo-jose-filho-de-joao-fernandes-ignacia-maria-de-jesus-neto-de-francisco-rodrigues-margarida-lopes",
       "p-1775-batismo-francisco-filho-de-joao-fernandes-ignacia-maria-de-jesus-neto-de-francisco-rodrigues-margarida-lopes"
      ],
      "mesmosPais": true
@@ -20795,6 +20799,40 @@ window.DADOS = {
    "duvidas": "O apelido do pai, «Tello», lê-se com dúvida. Não li o batismo nem o casamento de Marianna Duarte: a ligação a José Lourenço e Anna Camacha vem só deste assento."
   },
   {
+   "id": "p-1764-batismo-jose-filho-de-joao-fernandes-ignacia-maria-de-jesus-neto-de-francisco-rodrigues-margarida-lopes",
+   "lado": "paterno",
+   "ano": 1764,
+   "tipo": "Batismo",
+   "titulo": "Batismo de José, filho de João Fernandes e Ignácia Maria de Jesus, de Vale de Lobo, neto de Francisco Rodrigues e Margarida Lopes, do Pé do Frio",
+   "data": "Nascido a 16 de setembro de 1764; santos óleos a 24",
+   "local": "Marmelete, Monchique (pais moradores em Vale de Lobo)",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B4, imagem 53, página esquerda, último assento",
+   "link": "https://digitarq.arquivos.pt/details?id=21d4b04cf3834d848bf996fc720c27e4",
+   "imagens": [
+    {
+     "f": "1764-batismo-jose-filho-de-joao-fernandes-ignacia-maria-de-jesus-marmelete-b4-img53.jpg",
+     "legenda": "Imagem 53 do livro B4 de batismos do Marmelete, página esquerda, em baixo: batismo de José, filho de João Fernandes e de Ignácia Maria de Jesus, moradores em Vale de Lobo, neto paterno de «Jozé Fernandes, e de Margarida da Luz deste Lugar» e materno de «Francisco Rodriguez, e de Margarida Lopes do Pé do Frio». Padrinhos: José Nunes e a mulher, Anna Maria, do Corcino(?), freguesia do Marmelete."
+    }
+   ],
+   "pessoas": [
+    "p362",
+    "p363",
+    "p181",
+    "p90"
+   ],
+   "parentes": [
+    "r-ignacia-maria-de-jesus"
+   ],
+   "estado": "provável",
+   "nota": "Não é da linha direta. Irmão de Francisco (1775): os mesmos pais e os mesmos avós maternos, Francisco Rodrigues e Margarida Lopes, do Pé do Frio (362 e 363). A mãe é irmã provável de Francisca Duarte (181), e José é primo direito provável de Manoel Rodrigues (90). Tinha posto este assento de lado na primeira leitura; acrescentei-o quando o batismo de 1775 me mostrou quem eram os avós maternos.",
+   "transcricao": [
+    "[margem:] José",
+    "Jozé filho de João Fernandes, e de sua legitima mulher Ignacia Maria de Jezus moradores em Val de Lobbo limite desta freguezia do Marmelete, netto pela parte paterna de Jozé Fernandes, e de Margarida da Luz deste Lugar, e pela materna de Francisco Rodriguez, e de Margarida Lopes do Pé do Frio desta mesma freguezia: nasceo aos dezaseis dias do mez de Setembro de mil sete centos, e sessenta, e quatro annos, e foy baptizado por mim o Padre Domingos Coelho de Almeyda Cura desta Igreja de Nossa Senhora da Encarnação Parochial de seos Pays, e lhe puz os Santos Oleos aos vinte e quatro dias do mesmo mez e era asima. Forão Padrinhos Jozé Nunes, e sua mulher Anna Maria moradores no Corcino(?) limite desta freguezia do Marmelete: de que fiz este termo, que asigney dia ut supra.",
+    "O Cura Dom.os Coelho de Almeyda"
+   ],
+   "duvidas": "Lê-se bem; leio com dúvida o sítio dos padrinhos. É o segundo José destes pais; em 1771 batizaram um terceiro, o que faz pensar que os dois primeiros morreram pequenos. Não li os óbitos."
+  },
+  {
    "id": "p-1765-daniel",
    "lado": "paterno",
    "ano": 1765,
@@ -22078,6 +22116,40 @@ window.DADOS = {
    "duvidas": "Lê-se bem. O coadjutor batizou, mas quem escreveu e assinou o assento foi o cura. Continuo sem ler o batismo e o casamento de Marianna Duarte: a ligação a José Lourenço e Anna Camacha vem dos batismos dos filhos."
   },
   {
+   "id": "p-1767-batismo-antonia-filha-de-joao-fernandes-ignacia-maria-de-jesus-neta-de-francisco-rodrigues-margarida-lopes",
+   "lado": "paterno",
+   "ano": 1767,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Antónia, filha de João Fernandes e Ignácia Maria de Jesus, de Vale de Lobo, neta de Francisco Rodrigues e Margarida Lopes, do Pé do Frio",
+   "data": "Nascida a 24 de fevereiro de 1767; batizada e santos óleos a 2 de março",
+   "local": "Marmelete, Monchique (pais moradores em Vale de Lobo)",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B4, imagem 70, página direita, último assento",
+   "link": "https://digitarq.arquivos.pt/details?id=21d4b04cf3834d848bf996fc720c27e4",
+   "imagens": [
+    {
+     "f": "1767-batismo-antonia-filha-de-joao-fernandes-ignacia-maria-de-jesus-marmelete-b4-img70.jpg",
+     "legenda": "Imagem 70 do livro B4 de batismos do Marmelete, página direita, em baixo: batismo de Antónia, filha de João Fernandes e de Ignácia Maria de Jesus, moradores em Vale de Lobo, neta paterna de «Jozé Fernandes, e de Margarida da Luz deste Lugar» e materna de «Francisco Rodriguez, e de Margarida Lopes do sitio do Pé do Frio». Padrinho: António Rodrigues Barbudo, da Corte do Bispo, freguesia de Bensafrim."
+    }
+   ],
+   "pessoas": [
+    "p362",
+    "p363",
+    "p181",
+    "p90"
+   ],
+   "parentes": [
+    "r-ignacia-maria-de-jesus"
+   ],
+   "estado": "provável",
+   "nota": "Não é da linha direta. Irmã de Francisco (1775): os mesmos pais e os mesmos avós maternos, Francisco Rodrigues e Margarida Lopes, do Pé do Frio (362 e 363). A mãe é irmã provável de Francisca Duarte (181), e Antónia é prima direita provável de Manoel Rodrigues (90). Tinha posto este assento de lado na primeira leitura; acrescentei-o quando o batismo de 1775 me mostrou quem eram os avós maternos.",
+   "transcricao": [
+    "[margem:] Antonia",
+    "Antonia filha de João Fernandes, e de sua legitima mulher Ignacia Maria de Jezus moradores no sitio de Val de Lobo freguezia deste Lugar do Marmelete, netta pela parte paterna de Jozé Fernandes, e de Margarida da Luz deste Lugar, e pela materna de Francisco Rodriguez, e de Margarida Lopes do sitio do Pé do Frio desta freguezia: nasceo em os vinte e quatro dias de Fevereyro de mil sete centos e sessenta e sete annos, e foi baptizada, e postos os Santos oleos por mim o Padre Jozé Antonio de Seixas Braga Coadjutor desta Igreja de Nossa Senhora da Encarnação Parochial de seus Pays em os dous dias de Março da era asima. Foi Padrinho Antonio Rodriguez Barbudo morador na Corte do Bispo freguezia de Bensafrim: de que fiz este termo, que asignei.",
+    "O Coadj.or José Ant.o de Seixas Br.a"
+   ],
+   "duvidas": "Lê-se bem. Os padrinhos dos filhos de 1761, 1762 e 1767 têm o apelido Barbudo e moram na Corte do Bispo, em Bensafrim; podem ser parentes de João Fernandes, mas não li nada que o diga."
+  },
+  {
    "id": "p-1768-manoel",
    "lado": "paterno",
    "ano": 1768,
@@ -22821,6 +22893,41 @@ window.DADOS = {
    "duvidas": "Lê-se bem. Como nos irmãos, a ligação aos pais de Ignácia Maria vem dos nomes, do sítio e dos avós; o assento não fala dela."
   },
   {
+   "id": "p-1769-batismo-joaquina-filha-de-joao-fernandes-ignacia-maria-de-jesus-neta-de-francisco-rodrigues-margarida-lopes",
+   "lado": "paterno",
+   "ano": 1769,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Joaquina, filha de João Fernandes e Ignácia Maria de Jesus, de Vale de Lobo, neta de Francisco Rodrigues e Margarida Lopes, do Pé do Frio",
+   "data": "Nascida a 21 de março de 1769; batizada a 28",
+   "local": "Marmelete, Monchique (pais moradores em Vale de Lobo)",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B4, imagem 83, página esquerda, último assento",
+   "link": "https://digitarq.arquivos.pt/details?id=21d4b04cf3834d848bf996fc720c27e4",
+   "imagens": [
+    {
+     "f": "1769-batismo-joaquina-filha-de-joao-fernandes-ignacia-maria-de-jesus-marmelete-b4-img83.jpg",
+     "legenda": "Imagem 83 do livro B4 de batismos do Marmelete, página esquerda, em baixo: batismo de Joaquina, filha de João Fernandes e de Ignácia Maria de Jesus, moradores em Vale de Lobo, neta paterna de «Jozé Fernandes, e de Margarida da Luz deste Lugar» e materna de «Francisco Rodriguez, e de Margarida Lopes do Pé do Frio». Padrinhos: Manoel José Faleiro(?) e Leonor Maria, solteiros, filhos de José Fernandes e de Apolónia Maria, do lugar do Marmelete."
+    }
+   ],
+   "pessoas": [
+    "p362",
+    "p363",
+    "p181",
+    "p90"
+   ],
+   "parentes": [
+    "r-ignacia-maria-de-jesus"
+   ],
+   "estado": "provável",
+   "nota": "Não é da linha direta. Irmã de Francisco (1775): os mesmos pais e os mesmos avós maternos, Francisco Rodrigues e Margarida Lopes, do Pé do Frio (362 e 363). A mãe é irmã provável de Francisca Duarte (181), e Joaquina é prima direita provável de Manoel Rodrigues (90). Tinha posto este assento de lado na primeira leitura; acrescentei-o quando o batismo de 1775 me mostrou quem eram os avós maternos.",
+   "transcricao": [
+    "[margem:] Joaquina",
+    "Joaquina filha de João Fernandes, e de sua legitima mulher Ignacia Maria de Jezus, moradores em Val de Lobo limite desta freguezia do Marmelete, netta pela parte paterna de Jozé Fernandes, e de Margarida da Luz deste Lugar, e pela materna de Francisco Rodriguez, e de Margarida Lopes do Pé do Frio desta freguezia: nasceo aos vinte, e hum dias do mez de Março de mil sete centos, e sessenta e nove annos, e foy baptizada por mim o Padre Domingos Coelho de Almeyda Cura desta Igreja de Nossa Senhora da Encarnação Parochial de seos Pays, aos vinte e oyto dias do dito mez e era asima. Forão Padrinhos Manoel Jozé Faleyro(?), e Leonor Maria solteyros filhos de Jozé Fernandes, e de Apolonia Maria deste Lugar: de que fiz este termo que asigney dia ut supra.",
+    "O Cura Dom.os Coelho de Almeyda",
+    "[à direita:] Puz-lhe os S.tos Oleos. [rubrica]"
+   ],
+   "duvidas": "Lê-se bem; leio com dúvida o apelido do padrinho. Os padrinhos são filhos de um José Fernandes do lugar do Marmelete casado com Apolónia Maria; não sei se é o avô paterno de Joaquina casado outra vez."
+  },
+  {
    "id": "p-1770-batismo-francisca-filha-de-jacinto-duarte-maria-fernandes-neta-de-antonio-da-costa-izabel-fernandes",
    "lado": "paterno",
    "ano": 1770,
@@ -23543,6 +23650,41 @@ window.DADOS = {
     "O Cura Dom.os Coelho de Almeyda"
    ],
    "duvidas": "Lê-se bem. O assento não diz com quem foi o primeiro casamento de Guiteria de Jesus; que tenha sido André da Costa é provável, mas não li o óbito dele nem o casamento dela com Vicente Marreyro."
+  },
+  {
+   "id": "p-1771-batismo-jose-filho-de-joao-fernandes-ignacia-maria-de-jesus-neto-de-francisco-rodrigues-margarida-lopes",
+   "lado": "paterno",
+   "ano": 1771,
+   "tipo": "Batismo",
+   "titulo": "Batismo de José, filho de João Fernandes e Ignácia Maria de Jesus, de Vale de Lobo, neto de Francisco Rodrigues e Margarida Lopes, do Pé do Frio",
+   "data": "Nascido a 17 de abril de 1771; santos óleos a 24",
+   "local": "Marmelete, Monchique (pais moradores em Vale de Lobo)",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B4, imagem 96, página direita (folha 99), primeiro assento",
+   "link": "https://digitarq.arquivos.pt/details?id=21d4b04cf3834d848bf996fc720c27e4",
+   "imagens": [
+    {
+     "f": "1771-batismo-jose-filho-de-joao-fernandes-ignacia-maria-de-jesus-marmelete-b4-img96.jpg",
+     "legenda": "Imagem 96 do livro B4 de batismos do Marmelete, página direita, em cima: batismo de José, filho de João Fernandes e de Ignácia Maria de Jesus, moradores em Vale de Lobo, neto paterno de «Jozé Fernandes, e de Margarida da Luz deste Lugar» e materno de «Francisco Rodriguez, e de Margarida Lopes do Pé do Frio». Padrinhos: José Rodrigues Dias e a mulher, Francisca Duarte, do Pacil."
+    }
+   ],
+   "pessoas": [
+    "p362",
+    "p363",
+    "p181",
+    "p90"
+   ],
+   "parentes": [
+    "r-ignacia-maria-de-jesus"
+   ],
+   "estado": "provável",
+   "nota": "Não é da linha direta. Irmão de Francisco (1775): os mesmos pais e os mesmos avós maternos, Francisco Rodrigues e Margarida Lopes, do Pé do Frio (362 e 363). A mãe é irmã provável de Francisca Duarte (181), e José é primo direito provável de Manoel Rodrigues (90). Tinha posto este assento de lado na primeira leitura; acrescentei-o quando o batismo de 1775 me mostrou quem eram os avós maternos.",
+   "transcricao": [
+    "[margem:] José",
+    "[à direita:] 99",
+    "Jozé filho de João Fernandes, e de sua legitima mulher Ignacia Maria de Jezus moradores em Val de Lobo limite desta freguezia do Marmelete, netto pela parte paterna de Jozé Fernandes, e de Margarida da Luz deste Lugar, e pela materna de Francisco Rodriguez, e de Margarida Lopes do Pé do Frio, todos desta mesma freguezia: nasceo aos dezasete dias do mez de Abril de mil sete centos, e setenta, e hum annos, e foy baptizado por mim o Padre Domingos Coelho de Almeyda Cura desta Igreja de Nossa Senhora da Encarnação Parochial de seos Pays, e lhe puz os Santos Oleos aos vinte e quatro dias do dito mez e era asima. Forão Padrinhos Jozé Rodriguez Dias, e sua mulher Francisca Duarte do Pasil: de que fiz este termo, que asigney dia ut supra.",
+    "O Cura Dom.os Coelho de Almeyda"
+   ],
+   "duvidas": "Lê-se bem. A madrinha, Francisca Duarte, mulher de José Rodrigues Dias, do Pacil, voltou a ser madrinha em 1775. Tem o nome e o sítio de Francisca Duarte (181), irmã da mãe, mas o marido não é Ponciano da Costa; não sei se é a mesma pessoa casada outra vez."
   },
   {
    "id": "p-1772-joaquim",
