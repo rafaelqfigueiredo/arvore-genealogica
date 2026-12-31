@@ -3540,7 +3540,8 @@ window.DADOS = {
     "[documentado] Viúva de Ponciano da Costa, casou com José Rodrigues Dias, do Pacil, filho de João Rodrigues e de Victoria Dias. Em dezembro de 1765 batizaram o filho João, neto materno de «Francisco Rodrigues e de Margarida Loppes do Pé do Frio» (Marmelete B4, imagem 62). Em março de 1775 era «mulher de José Rodrigues Dias, do Pacil» (Marmelete B4, imagem 119).",
     "[provável] Uma filha deste segundo casamento, Maria Duarte Pacheca, casada com Joaquim José, de São Teotónio, batizou o filho João em fevereiro de 1801; os padrinhos foram Manoel Rodrigues e Maria Vicência, do Pacil (Marmelete B6, imagem 59).",
     "[documentado] O batismo da filha Thereza, em 1771, diz que Francisca Duarte está «do segundo matrimonio da parte della» (Marmelete B4, imagem 99).",
-    "[provável] A filha Thereza, de 1771, deve ser a Thereza Izabel que casou com António Marreiros, da Corte Cibrão, filho da tia Suzana Maria: batizaram Izabel (1795), Manoel (1797), Francisca (1799) e outra Francisca (1801), netos maternos de «José Rodrigues e Francisca Duarte» (em 1795 a avó lê-se «Cecília(?) Duarte») (Marmelete B5, imagem 136, e B6, imagens 13, 35 e 59)."
+    "[provável] A filha Thereza, de 1771, deve ser a Thereza Izabel que casou com António Marreiros, da Corte Cibrão, filho da tia Suzana Maria: batizaram Izabel (1795), Manoel (1797), Francisca (1799) e outra Francisca (1801), netos maternos de «José Rodrigues e Francisca Duarte» (em 1795 a avó lê-se «Cecília(?) Duarte») (Marmelete B5, imagem 136, e B6, imagens 13, 35 e 59).",
+    "[provável] O filho João, de 1765, deve ser o João Rodrigues que casou com Joaquina Maria e morava no Besteirinho: batizaram José (1793) e Izabel (1800), netos paternos de «José Rodrigues e de Francisca Duarte» (Marmelete B5, imagem 117, e B6, imagem 57)."
    ]
   },
   {
@@ -9246,7 +9247,7 @@ window.DADOS = {
    ],
    "nome": "Maria, João, Agostinho e Thereza",
    "relacao": "meios-irmãos de Manoel Rodrigues (90), pela mãe",
-   "texto": "Filhos de Francisca Duarte (181) e do segundo marido, José Rodrigues Dias, do Pacil, filho de João Rodrigues e de Victoria Dias. Ponciano da Costa, o primeiro marido, ainda vivia em janeiro de 1756 e já tinha morrido em 1780; não li o óbito dele nem o segundo casamento de Francisca. João nasceu no Pacil a 15 de dezembro de 1765 e foi batizado a 23; o assento dá-o neto materno de «Francisco Rodrigues e de Margarida Loppes do Pé do Frio», os pais de Francisca Duarte; os padrinhos foram Manoel Vicente e Catherina Adanja, do Pacil (Marmelete B4, imagem 62). Antes, os mesmos pais batizaram no Pacil Maria, nascida a 3 de maio de 1764 e batizada a 10, com os mesmos quatro avós; os padrinhos foram José Nunes e Anna Maria, do Corsino (Marmelete B4, imagem 52). Depois batizaram Agostinho, nascido a 29 de abril de 1769 e batizado a 8 de maio; os padrinhos foram António Gomes de Sá e Izabel de Oliveira, do lugar do Marmelete (Marmelete B4, imagem 84). Thereza nasceu a 26 de setembro de 1771; os padrinhos foram Luiz Gomes de Oliveira e Theodora de Sá, solteiros, filhos de António Gomes e de Izabel de Oliveira (Marmelete B4, imagem 99). O assento de Thereza diz que a mãe está «do segundo matrimonio da parte della», o que confirma o segundo casamento de Francisca Duarte. Em março de 1775 Francisca Duarte, «mulher de José Rodrigues Dias, do Pacil», foi madrinha de um filho da irmã, Ignácia Maria de Jesus (Marmelete B4, imagem 119). Em fevereiro de 1801 Maria Duarte Pacheca, filha de «José Rodrigues e de Francisca Duarte», casada com Joaquim José, de São Teotónio, batizou o filho João; os padrinhos foram Manoel Rodrigues e Maria Vicência, do Pacil (Marmelete B6, imagem 59). Deve ser a Maria de 1764, a única Maria deste casal que encontrei. Thereza deve ser a Thereza Izabel que casou com António Marreiros, da Corte Cibrão, filho de Manoel Marreiros e de Suzana Maria, irmã de Bartholomeu Dias (68). Dos quatro filhos deste casal que encontrei, batizados entre 1795 e 1801, três têm por avós maternos «José Rodrigues e Francisca Duarte»; em 1795 a avó lê-se «Cecília(?) Duarte». Thereza é a única filha com este nome que encontrei do casal do Pacil. Em 1795 e 1797 os avós maternos aparecem como moradores na Foz do Besteiro, não no Pacil. Em 1797 os padrinhos foram Manoel Rodrigues e Maria Vicência, do Pacil. Se for assim, estes filhos descendem duas vezes da família: de Suzana Maria, pelo pai, e de Francisca Duarte, pela mãe. Outro casal tem os mesmos avós maternos e pode ser também deste casamento: João Rodrigues e Joaquina Maria, do Besteirinho (filhos em 1793 e 1800).",
+   "texto": "Filhos de Francisca Duarte (181) e do segundo marido, José Rodrigues Dias, do Pacil, filho de João Rodrigues e de Victoria Dias. Ponciano da Costa, o primeiro marido, ainda vivia em janeiro de 1756 e já tinha morrido em 1780; não li o óbito dele nem o segundo casamento de Francisca. João nasceu no Pacil a 15 de dezembro de 1765 e foi batizado a 23; o assento dá-o neto materno de «Francisco Rodrigues e de Margarida Loppes do Pé do Frio», os pais de Francisca Duarte; os padrinhos foram Manoel Vicente e Catherina Adanja, do Pacil (Marmelete B4, imagem 62). Antes, os mesmos pais batizaram no Pacil Maria, nascida a 3 de maio de 1764 e batizada a 10, com os mesmos quatro avós; os padrinhos foram José Nunes e Anna Maria, do Corsino (Marmelete B4, imagem 52). Depois batizaram Agostinho, nascido a 29 de abril de 1769 e batizado a 8 de maio; os padrinhos foram António Gomes de Sá e Izabel de Oliveira, do lugar do Marmelete (Marmelete B4, imagem 84). Thereza nasceu a 26 de setembro de 1771; os padrinhos foram Luiz Gomes de Oliveira e Theodora de Sá, solteiros, filhos de António Gomes e de Izabel de Oliveira (Marmelete B4, imagem 99). O assento de Thereza diz que a mãe está «do segundo matrimonio da parte della», o que confirma o segundo casamento de Francisca Duarte. Em março de 1775 Francisca Duarte, «mulher de José Rodrigues Dias, do Pacil», foi madrinha de um filho da irmã, Ignácia Maria de Jesus (Marmelete B4, imagem 119). Em fevereiro de 1801 Maria Duarte Pacheca, filha de «José Rodrigues e de Francisca Duarte», casada com Joaquim José, de São Teotónio, batizou o filho João; os padrinhos foram Manoel Rodrigues e Maria Vicência, do Pacil (Marmelete B6, imagem 59). Deve ser a Maria de 1764, a única Maria deste casal que encontrei. Thereza deve ser a Thereza Izabel que casou com António Marreiros, da Corte Cibrão, filho de Manoel Marreiros e de Suzana Maria, irmã de Bartholomeu Dias (68). Dos quatro filhos deste casal que encontrei, batizados entre 1795 e 1801, três têm por avós maternos «José Rodrigues e Francisca Duarte»; em 1795 a avó lê-se «Cecília(?) Duarte». Thereza é a única filha com este nome que encontrei do casal do Pacil. Em 1795 e 1797 os avós maternos aparecem como moradores na Foz do Besteiro, não no Pacil. Em 1797 os padrinhos foram Manoel Rodrigues e Maria Vicência, do Pacil. Se for assim, estes filhos descendem duas vezes da família: de Suzana Maria, pelo pai, e de Francisca Duarte, pela mãe. João deve ser o João Rodrigues que casou com Joaquina Maria, filha de José Gonçalves e de Cristina Maria, e morava no Besteirinho: em novembro de 1793 batizaram José e em dezembro de 1800 Izabel, ambos netos paternos de «José Rodrigues e de Francisca Duarte» (Marmelete B5, imagem 117, e B6, imagem 57). João é o único filho com este nome que encontrei do casal do Pacil.",
    "estado": "documentado",
    "membros": [
     {
@@ -9262,9 +9263,11 @@ window.DADOS = {
     {
      "nome": "João",
      "anos": "1765",
-     "relacao": "meio-irmão de Manoel Rodrigues (90), pela mãe",
+     "relacao": "meio-irmão de Manoel Rodrigues (90), pela mãe; deve ser o João Rodrigues casado com Joaquina Maria, do Besteirinho",
      "docs": [
-      "p-1765-batismo-joao-filho-de-jose-rodrigues-dias-francisca-duarte-neto-de-francisco-rodrigues-margarida-lopes"
+      "p-1765-batismo-joao-filho-de-jose-rodrigues-dias-francisca-duarte-neto-de-francisco-rodrigues-margarida-lopes",
+      "p-1793-batismo-jose-filho-de-joao-rodrigues-joaquina-maria-neto-de-jose-rodrigues-francisca-duarte",
+      "p-1800-batismo-izabel-filha-de-joao-rodrigues-joaquina-maria-neta-de-jose-rodrigues-francisca-duarte"
      ],
      "mesmosPais": false
     },
@@ -34188,6 +34191,40 @@ window.DADOS = {
    "duvidas": "Leio com clareza a criança, os pais, os quatro avós, o Zebro, Marianes e as datas. Não leio a palavra depois do Val de São Thiago (talvez o bispado)."
   },
   {
+   "id": "p-1793-batismo-jose-filho-de-joao-rodrigues-joaquina-maria-neto-de-jose-rodrigues-francisca-duarte",
+   "lado": "paterno",
+   "ano": 1793,
+   "tipo": "Batismo",
+   "titulo": "Batismo de José, filho de João Rodrigues e Joaquina Maria, neto de José Rodrigues e Francisca Duarte",
+   "data": "Nascido a 8 de novembro de 1793; batizado a 14",
+   "local": "Marmelete (Monchique), sítio do Besteirinho",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B5, imagem 117, página direita, primeiro assento",
+   "link": "https://digitarq.arquivos.pt/details?id=29bc6a2f369e49de987dba1ad5faaf81",
+   "imagens": [
+    {
+     "f": "1793-batismo-jose-filho-de-joao-rodrigues-joaquina-maria-marmelete-b5-img117.jpg",
+     "legenda": "Imagem 117 do livro B5 de batismos do Marmelete, página direita, em cima: José, filho de João Rodrigues e da mulher, Joaquina Maria, moradores no Besteirinho; neto paterno de José Rodrigues e de Francisca Duarte, e materno de José Gonçalves e de Cristina Maria. Nasceu a 8 de novembro de 1793 e foi batizado a 14 pelo prior, Salvador Fernandes Ayres. Padrinhos: Luiz(?) de Mello(?) e a mulher, Theodora Jacinta(?), do lugar do Marmelete."
+    }
+   ],
+   "pessoas": [
+    "p181",
+    "p362",
+    "p363",
+    "p90"
+   ],
+   "parentes": [
+    "r-meios-irmaos-manoel-rodrigues"
+   ],
+   "estado": "provável",
+   "nota": "Não é da linha direta. O avô paterno, José Rodrigues, e a avó, Francisca Duarte, devem ser José Rodrigues Dias e Francisca Duarte (181), a mãe de Manoel Rodrigues (90). O pai, João Rodrigues, deve ser o filho João, nascido no Pacil em dezembro de 1765 (Marmelete B4, imagem 62): o assento não o diz, mas é o único João deste casal que encontrei, e os nomes dos avós coincidem. Se for assim, José é neto de Francisca Duarte e sobrinho, por meio-irmão, de Manoel Rodrigues.",
+   "transcricao": [
+    "[margem:] José",
+    "José filho de João Rodrigues e de sua Legitima mulher Joaquina Maria moradores no Besteirinho limite desta freguezia do Marmelete neto paterno de José Rodrigues e de Francisca Duarte e pella materna de José Gonçalves e de Cristina Maria todos desta freguezia; nasceo aos oito dias do mez de Novembro de mil sete centos e noventa e tres annos foi baptizado e posto os Santos Oleos por mim o Padre Salvador Fernandes Ayres Prior desta Igreja de Nossa Senhora da Encarnação Parochial de seus Pays aos quatorze dias do dito mez e era a sima: Forão Padrinhos Luiz(?) de Mello(?) e sua mulher Theodora Jacinta(?) deste Lugar de que fiz este termo que assignei dia ut supra",
+    "O P.e Salv.or Fern.des Ayres"
+   ],
+   "duvidas": "Leio bem a criança, os pais, o Besteirinho, os quatro avós e as datas. Os nomes dos padrinhos leem-se mal: «Luiz de Mello» e «Theodora Jacinta» são a minha melhor leitura."
+  },
+  {
    "id": "p-1794-batismo-jose-filho-de-manoel-pacheco-ignacia-maria-neto-de-bartholomeu-dias-jose-fernandes",
    "lado": "paterno",
    "ano": 1794,
@@ -38246,6 +38283,40 @@ window.DADOS = {
     "O P.r Salv.or Fern.des Ayres"
    ],
    "duvidas": "Leio bem a criança, os pais, os quatro avós, os Gralhos, o mês de novembro de 1800 e o dia 13 do batismo. Leio com dúvida o dia do nascimento (6) e o que vem depois do nome da madrinha."
+  },
+  {
+   "id": "p-1800-batismo-izabel-filha-de-joao-rodrigues-joaquina-maria-neta-de-jose-rodrigues-francisca-duarte",
+   "lado": "paterno",
+   "ano": 1800,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Izabel, filha de João Rodrigues e Joaquina Maria, neta de José Rodrigues e Francisca Duarte",
+   "data": "Nascida a 1 de dezembro de 1800; santos óleos a 8",
+   "local": "Marmelete (Monchique), sítio do Besteirinho",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B6, imagem 57, página esquerda, primeiro assento",
+   "link": "https://digitarq.arquivos.pt/details?id=ade70ff4808941ee9fa1201554693a64",
+   "imagens": [
+    {
+     "f": "1800-batismo-izabel-filha-de-joao-rodrigues-joaquina-maria-marmelete-b6-img57.jpg",
+     "legenda": "Imagem 57 do livro B6 de batismos do Marmelete, página esquerda, em cima: Izabel, filha de João Rodrigues e da mulher, Joaquina Maria, moradores no Besteirinho; neta paterna de José Rodrigues e de Francisca Duarte, e materna de José Gonçalves e de Cristina Maria. Nasceu a 1 de dezembro de 1800 e foi batizada pelo coadjutor, Ricardo José Cabrita, que lhe pôs os santos óleos a 8. Padrinhos: José Serrão e a irmã, Francisca Maria Varella, solteiros, deste povo."
+    }
+   ],
+   "pessoas": [
+    "p181",
+    "p362",
+    "p363",
+    "p90"
+   ],
+   "parentes": [
+    "r-meios-irmaos-manoel-rodrigues"
+   ],
+   "estado": "provável",
+   "nota": "Não é da linha direta. O avô paterno, José Rodrigues, e a avó, Francisca Duarte, devem ser José Rodrigues Dias e Francisca Duarte (181), a mãe de Manoel Rodrigues (90). O pai, João Rodrigues, deve ser o filho João, nascido no Pacil em dezembro de 1765 (Marmelete B4, imagem 62): o assento não o diz, mas é o único João deste casal que encontrei, e os nomes dos avós coincidem. Se for assim, Izabel é neta de Francisca Duarte e sobrinha, por meio-irmão, de Manoel Rodrigues. Irmã de José (1793): os mesmos pais, o Besteirinho e os mesmos quatro avós.",
+   "transcricao": [
+    "[margem:] Izabel",
+    "Filha Legitima de João Rodrigues, e de sua mulher Joaquina Maria naturaes, e moradores no Besteirinho limite desta Freguezia de Marmelete; netta pella parte paterna de José Rodrigues, e de Francisca Duarte, e pella materna de José Gonçalves, e Cristina Maria todos naturaes desta mesma Freguezia; nasceo no primeiro dia do mez de Dezembro de mil e oito sentos annos, a quem eu o Padre Ricardo José Cabrita Coadjutor desta Freguezia bauptizei, e puz os Santos Oleos aos oito dias do dito mez, e era a sima: Forão padrinhos José Serrão e sua Irmam Francisca Maria Varella solteiros moradores neste Povo de que fiz este termo, que assignei dia, mez, e era ut supra =",
+    "O Coadjutor Ricardo J.e Cabritta"
+   ],
+   "duvidas": "Leio bem todo o assento."
   },
   {
    "id": "p-1801-casamento",
