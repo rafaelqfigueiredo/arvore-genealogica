@@ -3835,7 +3835,8 @@ window.DADOS = {
     "[provável] Também dado como morto a 24 de agosto(?) de 1703, quando a viúva, Margarida Lourenço, casou outra vez no Marmelete.",
     "[provável] Um bisneto em 1746: José, filho de Domingos da Costa e de Maria Duarte, neto materno de «Manoel Duarte e Maria Alveres», a filha que casou em 1702 (Marmelete B3, imagem 185).",
     "[hipótese] Talvez um trineto em 1760: António, filho de Alexandre Rodrigues e de Catherina Furtada, neto materno de Domingos da Costa e Maria Duarte, dos Gralhos (Marmelete B4, imagem 25).",
-    "[hipótese] Talvez outro trineto em 1763: Domingos, filho póstumo de Alexandre Rodrigues e de Catherina Furtada, dos Gralhos, irmão do António de 1760 (Marmelete B4, imagem 47)."
+    "[hipótese] Talvez outro trineto em 1763: Domingos, filho póstumo de Alexandre Rodrigues e de Catherina Furtada, dos Gralhos, irmão do António de 1760 (Marmelete B4, imagem 47).",
+    "[hipótese] Talvez uma trineta em 1773: Anna, filha de Manoel Duarte da Costa e de Anna Maria do Nascimento, neta paterna de Domingos da Costa e Maria Duarte, dos Gralhos (Marmelete B4, imagem 107)."
    ]
   },
   {
@@ -3856,7 +3857,8 @@ window.DADOS = {
     "[provável] A irmã Izabel Pires já tinha morrido a 2 de outubro de 1708, quando o viúvo, Vicente Francisco, dos Grelhos, casou outra vez no Marmelete.",
     "[provável] Um bisneto em 1746: José, filho de Domingos da Costa e de Maria Duarte, neto materno de «Manoel Duarte e Maria Alveres», a filha que casou em 1702 (Marmelete B3, imagem 185).",
     "[hipótese] Talvez um trineto em 1760: António, filho de Alexandre Rodrigues e de Catherina Furtada, neto materno de Domingos da Costa e Maria Duarte, dos Gralhos (Marmelete B4, imagem 25).",
-    "[hipótese] Talvez outro trineto em 1763: Domingos, filho póstumo de Alexandre Rodrigues e de Catherina Furtada, dos Gralhos, irmão do António de 1760 (Marmelete B4, imagem 47)."
+    "[hipótese] Talvez outro trineto em 1763: Domingos, filho póstumo de Alexandre Rodrigues e de Catherina Furtada, dos Gralhos, irmão do António de 1760 (Marmelete B4, imagem 47).",
+    "[hipótese] Talvez uma trineta em 1773: Anna, filha de Manoel Duarte da Costa e de Anna Maria do Nascimento, neta paterna de Domingos da Costa e Maria Duarte, dos Gralhos (Marmelete B4, imagem 107)."
    ]
   },
   {
@@ -7291,7 +7293,7 @@ window.DADOS = {
    ],
    "nome": "Maria Alvares",
    "relacao": "irmã provável de Domingos Fernandes",
-   "texto": "Filha de Phelippe Lourenço, já defunto, e de Margarida Lourenço, moradores nos Grelhos, os nomes e o sítio dos pais de Domingos Fernandes (140). Casou no Marmelete a 12 de agosto de 1702 com Manoel Duarte, filho de Pedro Furtado e de Beatriz Domingues. Em novembro de 1746 a filha Maria Duarte, casada com Domingos da Costa, dos Gralhos, batizou o filho José; o assento dá-o neto materno de «Manoel Duarte e Maria Alveres». Em janeiro de 1760 Alexandre Rodrigues e Catherina Furtada, dos Gralhos, batizaram o filho António, neto materno de «Domingos da Costa e de Maria Duarte»; se é o mesmo casal, António é bisneto de Maria Alvares (Marmelete B4, imagem 25). Em abril de 1763 Catherina Furtada, já viúva de Alexandre Rodrigues, batizou nos Gralhos o filho póstumo Domingos, outra vez neto materno de «Domingos da Costa, e de Maria Duarte» (Marmelete B4, imagem 47).",
+   "texto": "Filha de Phelippe Lourenço, já defunto, e de Margarida Lourenço, moradores nos Grelhos, os nomes e o sítio dos pais de Domingos Fernandes (140). Casou no Marmelete a 12 de agosto de 1702 com Manoel Duarte, filho de Pedro Furtado e de Beatriz Domingues. Em novembro de 1746 a filha Maria Duarte, casada com Domingos da Costa, dos Gralhos, batizou o filho José; o assento dá-o neto materno de «Manoel Duarte e Maria Alveres». Em janeiro de 1760 Alexandre Rodrigues e Catherina Furtada, dos Gralhos, batizaram o filho António, neto materno de «Domingos da Costa e de Maria Duarte»; se é o mesmo casal, António é bisneto de Maria Alvares (Marmelete B4, imagem 25). Em abril de 1763 Catherina Furtada, já viúva de Alexandre Rodrigues, batizou nos Gralhos o filho póstumo Domingos, outra vez neto materno de «Domingos da Costa, e de Maria Duarte» (Marmelete B4, imagem 47). Em janeiro de 1773 Manoel Duarte da Costa e Anna Maria do Nascimento, dos Gralhos, batizaram a filha Anna, neta paterna de «Domingos da Costa, e de Maria Duarte do mesmo sitio»; se é o mesmo casal, Manoel Duarte da Costa é outro filho de Maria Duarte, e Anna é bisneta de Maria Alvares (Marmelete B4, imagem 107).",
    "estado": "provável",
    "membros": [
     {
@@ -7302,7 +7304,8 @@ window.DADOS = {
       "p-1702-casamento-manoel-duarte-maria-alvares",
       "p-1746-batismo-jose-filho-de-domingos-da-costa-maria-duarte-neto-de-manoel-duarte-maria-alvares",
       "p-1760-batismo-antonio-filho-de-alexandre-rodrigues-catherina-furtada-neto-de-domingos-da-costa-maria-duarte",
-      "p-1763-batismo-domingos-filho-postumo-de-alexandre-rodrigues-catherina-furtada-neto-de-domingos-da-costa-maria-duarte"
+      "p-1763-batismo-domingos-filho-postumo-de-alexandre-rodrigues-catherina-furtada-neto-de-domingos-da-costa-maria-duarte",
+      "p-1773-batismo-anna-filha-de-manoel-duarte-da-costa-anna-maria-do-nascimento-neta-de-domingos-da-costa-maria-duarte"
      ],
      "mesmosPais": true
     }
@@ -24574,6 +24577,40 @@ window.DADOS = {
     "O Cura Pedro de Oliveira"
    ],
    "duvidas": "O dia do nascimento, o termo da freguesia, os nomes dos padrinhos e várias palavras leem-se mal. A ligação a José Tiburcio é provável."
+  },
+  {
+   "id": "p-1773-batismo-anna-filha-de-manoel-duarte-da-costa-anna-maria-do-nascimento-neta-de-domingos-da-costa-maria-duarte",
+   "lado": "paterno",
+   "ano": 1773,
+   "tipo": "Batismo",
+   "titulo": "Batismo de Anna, filha de Manoel Duarte da Costa e Anna Maria do Nascimento, dos Gralhos, neta de Domingos da Costa e Maria Duarte",
+   "data": "Nascida a 6 de janeiro de 1773; santos óleos a 13",
+   "local": "Marmelete, Monchique (pais moradores nos Gralhos)",
+   "cota": "PT/TT/PRQ/PMCQ02/001/B4, imagem 107, página direita (folha 110), primeiro assento",
+   "link": "https://digitarq.arquivos.pt/details?id=21d4b04cf3834d848bf996fc720c27e4",
+   "imagens": [
+    {
+     "f": "1773-batismo-anna-filha-de-manoel-duarte-da-costa-anna-maria-do-nascimento-marmelete-b4-img107.jpg",
+     "legenda": "Imagem 107 do livro B4 de batismos do Marmelete, página direita (folha 110), em cima: batismo de Anna, filha de Manoel Duarte da Costa e de Anna Maria do Nascimento, moradores nos Gralhos, nascida a 6 de janeiro de 1773, neta paterna de «Domingos da Costa, e de Maria Duarte do mesmo sitio» e materna de António do Nascimento e de Angela do Sacramento, de Val de Rosal, freguesia de Aljezur. Padrinho: António Rodrigues da Costa, da Ribeira de Santa Maria."
+    }
+   ],
+   "pessoas": [
+    "p280",
+    "p281",
+    "p140"
+   ],
+   "parentes": [
+    "r-maria-alvares"
+   ],
+   "estado": "hipótese",
+   "nota": "Não é da linha direta. Domingos da Costa e Maria Duarte, dos Gralhos, são os avós paternos. Se são o casal que em 1746 batizou José, neto materno de Manoel Duarte e Maria Alvares, o pai, Manoel Duarte da Costa, é irmão desse José, e Anna é bisneta de Maria Alvares e trineta de Phelippe Lourenço e Margarida Lourenço (280 e 281). Não li o batismo nem o casamento de Manoel Duarte da Costa. Pode ser o Manoel Duarte da Costa que, com Juliana da Páscoa, do Brandão, foi padrinho em 1762 e 1769, num primeiro casamento, mas isso não está provado.",
+   "transcricao": [
+    "[margem:] Anna",
+    "[canto superior direito:] 110 [e uma anotação que não sei ler]",
+    "Anna, filha de Manoel Duarte da Costa, e de sua legitima mulher Anna Maria do Nasimento, moradores nos Grallos, limite desta freguezia do Marmelete, netta pela parte paterna de Domingos da Costa, e de Maria Duarte do mesmo sitio, e pela materna de Antonio do Nasimento, e de Angela do Sacramento de Val de Rozal, freguezia da Villa de Aljezur: nasceo aos seis dias do mez de Janeyro de mil sete centos e setenta e tres annos, e foy baptizada por mim o Padre Domingos Coelho de Almeyda, Cura desta Igreja de Nossa Senhora da Encarnação, Parochial de seos Pays, e lhe puz os Santos Oleos aos treze dias do dito mez e era asima. Foy Padrinho Antonio Rodriguez da Costa da Ribeyra de Santa Maria: de que fiz este termo, que asigney dia ut supra.",
+    "O Cura Dom.os Coelho de Almeyda"
+   ],
+   "duvidas": "O assento lê-se bem. A ligação a Maria Alvares depende de os avós paternos serem o casal de 1746; há pelo menos dois casais com estes nomes vulgares. Não sei ler a anotação à direita, por baixo do número da folha."
   },
   {
    "id": "p-1780-casamento",
